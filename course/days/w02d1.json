@@ -90,11 +90,30 @@
     "pattern": {
       "minutes": 4,
       "title": "στο, στη, στον: in, at and to",
+      "rule": "In, at and to are one word, σε. It joins 'the': στο, στη(ν), στον.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "from": "σε + το σπίτι", "el": "στο σπίτι", "en": "at home", "mark": "στο" },
+            { "from": "σε + την Αθήνα", "el": "στην Αθήνα", "en": "in Athens", "mark": "στην" },
+            { "from": "σε + τον Καναδά", "el": "στον Καναδά", "en": "in Canada", "mark": "στον" }
+          ]
+        },
+        {
+          "type": "place",
+          "items": [
+            { "pos": "in", "el": "στην Αθήνα", "mark": "στην", "en": "in Athens" },
+            { "pos": "to", "el": "στην Αθήνα", "mark": "στην", "en": "to Athens" },
+            { "pos": "from", "el": "από την Αθήνα", "mark": "από", "en": "from Athens" }
+          ]
+        }
+      ],
       "explain": "Greek has one small word for in, at and to: σε. Before 'the' it joins it into one word: σε + το = στο, σε + τη(ν) = στη(ν), σε + τον = στον. So στο σπίτι is 'at home' or 'to the house', and στην Αθήνα is 'in Athens' or 'to Athens'. 'From' is από, with the full 'the': από την Αθήνα. Countries and cities take 'the', like names.",
       "examples": [
-        {"el": "Η γιαγιά μένει στην Αθήνα.", "en": "Grandma lives in Athens."},
-        {"el": "Ο θείος είναι στο σπίτι.", "en": "Uncle is at home."},
-        {"el": "Η κυρία Σούλα είναι από την Κέρκυρα.", "en": "Mrs Soula is from Corfu."}
+        { "el": "Η γιαγιά μένει στην Αθήνα.", "en": "Grandma lives in Athens." },
+        { "el": "Ο θείος είναι στο σπίτι.", "en": "Uncle is at home." },
+        { "el": "Η κυρία Σούλα είναι από την Κέρκυρα.", "en": "Mrs Soula is from Corfu." }
       ]
     },
     "sayIt": {

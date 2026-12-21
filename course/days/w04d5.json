@@ -64,11 +64,54 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "γιατί, επειδή, αλλά", "en": "Because and but"},
+      "rule": "Join two halves: γιατί or επειδή for because, αλλά for but.",
+      "show": [
+        {
+          "type": "steps",
+          "style": "path",
+          "items": [
+            { "label": "sorry", "el": "Δυστυχώς δεν μπορώ,", "en": "unfortunately I can't" },
+            { "label": "reason", "el": "γιατί έχω δουλειά.", "mark": "γιατί", "en": "because I'm busy" },
+            { "label": "another day", "el": "Άλλη φορά;", "en": "another time?" }
+          ]
+        }
+      ],
       "explain": "To say why, add γιατί or επειδή, both 'because': Δεν μπορώ, γιατί έχω δουλειά. επειδή can also start the sentence: Επειδή έχω δουλειά, δεν μπορώ. To turn a sentence, use αλλά, 'but': Θέλω να έρθω, αλλά δεν μπορώ. A kind Greek refusal has three parts: unfortunately, the reason, another day. Δυστυχώς δεν μπορώ, γιατί έχω δουλειά. Άλλη φορά;",
       "examples": [
-        {"el": "Θέλω να έρθω, αλλά έχω δουλειά.", "en": "I want to come, but I'm busy."},
-        {"el": "Δεν μπορώ απόψε, γιατί είμαι κουρασμένος.", "en": "I can't tonight, because I'm tired."},
-        {"el": "Επειδή έχω δουλειά, θα έρθω στις εννιά.", "en": "Because I'm busy, I'll come at nine."}
+        {
+          "el": "Θέλω να έρθω, αλλά έχω δουλειά.",
+          "en": "I want to come, but I'm busy.",
+          "parts": [
+            { "el": "Θέλω", "en": "I want", "role": "act" },
+            { "el": "να", "en": "to", "role": "small" },
+            { "el": "έρθω,", "en": "I come", "role": "act" },
+            { "el": "αλλά", "en": "but", "role": "link", "mark": "αλλά", "br": true },
+            { "el": "έχω δουλειά", "en": "I have work", "role": "act" }
+          ]
+        },
+        {
+          "el": "Δεν μπορώ απόψε, γιατί είμαι κουρασμένος.",
+          "en": "I can't tonight, because I'm tired.",
+          "parts": [
+            { "el": "Δεν", "en": "not", "role": "small" },
+            { "el": "μπορώ", "en": "I can", "role": "act" },
+            { "el": "απόψε,", "en": "tonight", "role": "when" },
+            { "el": "γιατί", "en": "because", "role": "link", "mark": "γιατί", "br": true },
+            { "el": "είμαι", "en": "I am", "role": "act" },
+            { "el": "κουρασμένος", "en": "tired", "role": "how" }
+          ]
+        },
+        {
+          "el": "Επειδή έχω δουλειά, θα έρθω στις εννιά.",
+          "en": "Because I'm busy, I'll come at nine.",
+          "parts": [
+            { "el": "Επειδή", "en": "because", "role": "link", "mark": "Επειδή" },
+            { "el": "έχω δουλειά,", "en": "I have work", "role": "act" },
+            { "el": "θα", "en": "will", "role": "small", "br": true },
+            { "el": "έρθω", "en": "I come", "role": "act" },
+            { "el": "στις εννιά", "en": "at nine", "role": "when" }
+          ]
+        }
       ]
     },
     "sayIt": {

@@ -63,11 +63,56 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "θέλω να πάω", "en": "I want to go"},
+      "rule": "No 'to go' in Greek: both verbs carry the person, joined by να.",
+      "show": [
+        {
+          "type": "frame",
+          "before": "Θέλω να",
+          "after": ".",
+          "en": "I want to …",
+          "options": [
+            { "el": "πάω", "en": "go" },
+            { "el": "έρθω", "en": "come" },
+            { "el": "φάω", "en": "eat" },
+            { "el": "πιω νερό", "en": "drink water" },
+            { "el": "σε δω", "en": "see you" },
+            { "el": "φύγω", "en": "leave" }
+          ]
+        }
+      ],
       "explain": "English says 'I want to go'. Greek has no 'to go': both verbs carry the person, joined by να. θέλω να πάω, θέλεις να πας, θέλουμε να πάμε. μπορώ works the same way: μπορώ να έρθω. πρέπει να never changes: πρέπει να φύγω, πρέπει να φύγεις. The verb after να often has a short form (να φάω from τρώω, να πιω from πίνω). Learn these as whole phrases for now; week 6 shows the system.",
       "examples": [
-        {"el": "Θέλω να πάω για καφέ.", "en": "I want to go for a coffee."},
-        {"el": "Μπορείς να έρθεις αύριο;", "en": "Can you come tomorrow?"},
-        {"el": "Δεν μπορώ, πρέπει να φύγω.", "en": "I can't, I have to leave."}
+        {
+          "el": "Θέλω να πάω για καφέ.",
+          "en": "I want to go for a coffee.",
+          "parts": [
+            { "el": "Θέλω", "en": "I want", "role": "act" },
+            { "el": "να", "en": "to", "role": "small", "mark": "να" },
+            { "el": "πάω", "en": "I go", "role": "act" },
+            { "el": "για καφέ", "en": "for coffee", "role": "what" }
+          ]
+        },
+        {
+          "el": "Μπορείς να έρθεις αύριο;",
+          "en": "Can you come tomorrow?",
+          "parts": [
+            { "el": "Μπορείς", "en": "you can", "role": "act" },
+            { "el": "να", "en": "to", "role": "small", "mark": "να" },
+            { "el": "έρθεις", "en": "you come", "role": "act" },
+            { "el": "αύριο;", "en": "tomorrow", "role": "when" }
+          ]
+        },
+        {
+          "el": "Δεν μπορώ, πρέπει να φύγω.",
+          "en": "I can't, I have to leave.",
+          "parts": [
+            { "el": "Δεν", "en": "not", "role": "small" },
+            { "el": "μπορώ,", "en": "I can", "role": "act" },
+            { "el": "πρέπει", "en": "must", "role": "act", "br": true },
+            { "el": "να", "en": "to", "role": "small", "mark": "να" },
+            { "el": "φύγω", "en": "I leave", "role": "act" }
+          ]
+        }
       ]
     },
     "sayIt": {

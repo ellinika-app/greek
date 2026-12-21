@@ -65,13 +65,52 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Δεν ξέρω αν… / Δεν κατάλαβα τι…", "en": "I don't know if… / I didn't get what…"},
-      "explain": "A question can sit inside a sentence, after ξέρω, θυμάμαι, κατάλαβα or πες μου. A yes-or-no question takes αν (if): Έρχεται; → Δεν ξέρω αν έρχεται. Other questions keep their question word, τι, πού, πότε, πώς or ποιος: Τι είπες; → Δεν κατάλαβα τι είπες. The words stay in normal order, and the tense does not change.",
-      "examples": [
-        {"el": "Δεν ξέρω αν θα έρθει.", "en": "I don't know if he'll come."},
-        {"el": "Δεν κατάλαβα τι είπες.", "en": "I didn't get what you said."},
-        {"el": "Πες μου πότε φτάνεις.", "en": "Tell me when you arrive."}
+      "rule": "Inside a sentence, a yes-or-no question takes αν. Others keep τι, πού, πότε.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "from": "Έρχεται;", "el": "αν έρχεται", "en": "if he's coming", "mark": "αν" },
+            { "from": "Τι είπες;", "el": "τι είπες", "en": "what you said", "mark": "τι" },
+            { "from": "Πότε φτάνεις;", "el": "πότε φτάνεις", "en": "when you arrive", "mark": "πότε" }
+          ]
+        }
       ],
-      "link": "French works the same way: je ne sais pas si…, dis-moi quand…"
+      "explain": "A question can sit inside a sentence, after ξέρω, θυμάμαι, κατάλαβα or πες μου. A yes-or-no question takes αν (if): Έρχεται; → Δεν ξέρω αν έρχεται. Other questions keep their question word, τι, πού, πότε, πώς or ποιος: Τι είπες; → Δεν κατάλαβα τι είπες. The words stay in normal order, and the tense does not change.",
+      "link": "French works the same way: je ne sais pas si…, dis-moi quand…",
+      "examples": [
+        {
+          "el": "Δεν ξέρω αν θα έρθει.",
+          "en": "I don't know if he'll come.",
+          "parts": [
+            { "el": "Δεν", "en": "not", "role": "small" },
+            { "el": "ξέρω", "en": "I know", "role": "act" },
+            { "el": "αν", "en": "if", "role": "link", "mark": "αν", "br": true },
+            { "el": "θα", "en": "will", "role": "small" },
+            { "el": "έρθει", "en": "he comes", "role": "act" }
+          ]
+        },
+        {
+          "el": "Δεν κατάλαβα τι είπες.",
+          "en": "I didn't get what you said.",
+          "parts": [
+            { "el": "Δεν", "en": "not", "role": "small" },
+            { "el": "κατάλαβα", "en": "I understood", "role": "act" },
+            { "el": "τι", "en": "what", "role": "link", "mark": "τι", "br": true },
+            { "el": "είπες", "en": "you said", "role": "act" }
+          ]
+        },
+        {
+          "el": "Πες μου πότε φτάνεις.",
+          "en": "Tell me when you arrive.",
+          "parts": [
+            { "el": "Πες", "en": "tell", "role": "act" },
+            { "el": "μου", "en": "to me", "role": "small", "mark": "μου" },
+            { "el": "πότε", "en": "when", "role": "link", "mark": "πότε", "br": true },
+            { "el": "φτάνεις", "en": "you arrive", "role": "act" }
+          ]
+        }
+      ]
     },
     "sayIt": {
       "minutes": 12,

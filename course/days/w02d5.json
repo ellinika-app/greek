@@ -85,12 +85,33 @@
     },
     "pattern": {
       "minutes": 4,
-      "title": {"el": "Στις οχτώ", "en": "At eight: στις + the hour"},
+      "title": { "el": "Στις οχτώ", "en": "At eight: στις + the hour" },
+      "rule": "At a time: στις + the hour. One o'clock is στη μία.",
+      "show": [
+        {
+          "type": "clock",
+          "items": [
+            { "h": 8, "m": 0, "el": "στις οχτώ", "en": "at eight" },
+            { "h": 1, "m": 0, "el": "στη μία", "en": "at one" },
+            { "h": 3, "m": 0, "el": "στις τρεις", "en": "at three" },
+            { "h": 8, "m": 30, "el": "στις οχτώ και μισή", "mark": "και μισή", "en": "at half past eight" }
+          ]
+        },
+        {
+          "type": "forms",
+          "items": [
+            { "el": "το πρωί", "en": "in the morning", "pic": "🌅" },
+            { "el": "το μεσημέρι", "en": "at midday", "pic": "☀️" },
+            { "el": "το απόγευμα", "en": "in the afternoon", "pic": "🌇" },
+            { "el": "το βράδυ", "en": "in the evening", "pic": "🌙" }
+          ]
+        }
+      ],
       "explain": "To say at what time, use στις and the number: στις οχτώ, στις δέκα. One o'clock is στη μία. Hours are η-words, so 3 and 4 change: στις τρεις, στις τέσσερις. Half past is και μισή: στις οχτώ και μισή. To answer «Τι ώρα είναι;», drop στις: Είναι οχτώ. Parts of the day take το: το πρωί, το βράδυ.",
       "examples": [
-        {"el": "Ξυπνάω στις εφτά.", "en": "I wake up at seven."},
-        {"el": "Το φαγητό είναι στη μία και μισή.", "en": "The meal is at half past one."},
-        {"el": "Τι ώρα είναι; Δέκα και μισή.", "en": "What time is it? Half past ten."}
+        { "el": "Ξυπνάω στις εφτά.", "en": "I wake up at seven." },
+        { "el": "Το φαγητό είναι στη μία και μισή.", "en": "The meal is at half past one." },
+        { "el": "Τι ώρα είναι; Δέκα και μισή.", "en": "What time is it? Half past ten." }
       ]
     },
     "sayIt": {

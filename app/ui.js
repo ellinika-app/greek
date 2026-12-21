@@ -70,6 +70,55 @@
     return wrap;
   };
 
+  // A sentence map: the sentence cut into blocks, each with its literal meaning underneath and a colour for its job
+  // (who, action, what, when, where, how); the letters that matter are underlined; a line shows where it sits in time.
+  const ROLE = { who: 'who', act: 'action', what: 'what', when: 'when', where: 'where', how: 'how' };
+  const TIME = {
+    past: ['once, and finished', [['t-dot', 26]]],
+    'past-habit': ['again and again, back then', [['t-dot', 12], ['t-dot', 24], ['t-dot', 36]]],
+    'past-ongoing': ['going on, back then', [['t-bar', 8, 34]]],
+    now: ['now', [['t-dot', 50]]],
+    always: ['in general', [['t-bar', 6, 88]]],
+    future: ['later', [['t-dot', 76]]],
+    'past-interrupted': ['going on, then something happened', [['t-bar', 8, 34], ['t-dot hit', 30]]],
+    'up-to-now': ['at some point, up to now', [['t-bar soft', 6, 44], ['t-dot', 30]]],
+  };
+  const marked = G.marked = (el, mark) => { const i = mark ? el.lastIndexOf(mark) : -1; return i < 0 ? el : [el.slice(0, i), h('mark', null, mark), el.slice(i + mark.length)]; };
+  G.timeline = function (time) {
+    const t = TIME[time]; if (!t) return null;
+    return h('div', { class: 'tline', role: 'img', 'aria-label': 'When: ' + t[0] },
+      h('span', { lang: 'el' }, 'πριν'),
+      h('div', { class: 'track' }, h('i', { class: 'tick' }), h('em', { lang: 'el' }, 'τώρα'),
+        t[1].map((m) => h('i', { class: m[0], style: 'left:' + m[1] + '%' + (m[2] ? ';width:' + m[2] + '%' : '') }))),
+      h('span', { lang: 'el' }, 'μετά'),
+      h('small', null, t[0]));
+  };
+  G.smap = function (ex, o) {
+    o = o || {};
+    const row = [];
+    for (const p of ex.parts) {
+      if (p.br) row.push(h('i', { class: 'brk' }));
+      row.push(h('button', { class: 'blk r-' + p.role, type: 'button', title: ROLE[p.role] || '', onclick: () => G.audio.speak(p.el) },
+        h('b', { lang: 'el' }, marked(p.el, p.mark)), h('small', null, p.en.replace(/[.,]+$/, ''))));
+    }
+    return h('div', { class: 'smapbox' }, o.time ? G.timeline(ex.time) : null, h('div', { class: 'smap' },
+        h('button', { class: 'say', type: 'button', 'aria-label': 'Hear the whole sentence', onclick: () => G.audio.speak(ex.el) }, G.icon('speaker')),
+        h('div', { class: 'blks' }, row)), h('p', { class: 'smap-en' }, ex.en));
+  };
+  // One legend for the screen: every colour the examples use, in a fixed order.
+  G.smapLegend = function (examples) {
+    const used = new Set(); for (const e of examples) for (const p of e.parts || []) used.add(p.role);
+    const list = Object.keys(ROLE).filter((r) => used.has(r));
+    return list.length ? h('div', { class: 'legend' }, list.map((r) => h('span', { class: 'r-' + r }, ROLE[r]))) : null;
+  };
+  // The forms at a glance: six persons in two columns, or a few before-and-after pairs in rows.
+  G.forms = function (forms) {
+    const two = forms.length > 4 && !forms.some((f) => f.from);
+    return h('div', { class: 'forms' + (two ? ' two' : ''), style: two ? 'grid-template-rows:repeat(' + Math.ceil(forms.length / 2) + ',auto)' : null }, forms.map((f) => h('button', { class: 'form', type: 'button', onclick: () => G.audio.speak(f.el) },
+      G.pic(f.pic), h('b', { lang: 'el' }, f.from ? [h('span', { class: 'from' }, f.from), h('span', { class: 'arrow', 'aria-hidden': 'true' }, '→')] : null, h('span', null, marked(f.el, f.mark))),
+      h('small', null, f.en))));
+  };
+
   // Instruction text: a plain string is English. { el, en } shows the Greek with English behind a tap.
   G.text = function (t, cls) {
     if (t == null) return null;

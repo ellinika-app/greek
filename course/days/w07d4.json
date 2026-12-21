@@ -64,12 +64,34 @@
     },
     "pattern": {
       "minutes": 5,
-      "title": {"el": "Δίπλα στο, απέναντι από", "en": "Place words"},
+      "title": { "el": "Δίπλα στο, απέναντι από", "en": "Place words" },
+      "rule": "Place words come with σε or with από. Learn each one as a piece.",
+      "show": [
+        {
+          "type": "place",
+          "items": [
+            { "pos": "next", "el": "δίπλα στο", "mark": "στο", "en": "next to the" },
+            { "pos": "front", "el": "μπροστά στο", "mark": "στο", "en": "in front of the" },
+            { "pos": "behind", "el": "πίσω από", "mark": "από", "en": "behind" },
+            { "pos": "opposite", "el": "απέναντι από", "mark": "από", "en": "opposite" },
+            { "pos": "corner", "el": "στη γωνία", "en": "at the corner" },
+            { "pos": "until", "el": "μέχρι", "en": "as far as" }
+          ]
+        },
+        {
+          "type": "place",
+          "items": [
+            { "pos": "left", "el": "αριστερά", "en": "left" },
+            { "pos": "straight", "el": "ευθεία", "en": "straight on" },
+            { "pos": "right", "el": "δεξιά", "en": "right" }
+          ]
+        }
+      ],
       "explain": "Place words come in two families. With σε: δίπλα στο φαρμακείο (next to), μπροστά στο σπίτι (in front of), στη γωνία. With από: απέναντι από την πλατεία (opposite), πίσω από τον φούρνο (behind). μέχρι takes just the article: μέχρι το φανάρι. Polite directions: στρίψτε δεξιά, πηγαίνετε ευθεία. Repeat directions back: it helps you remember and lets them correct you.",
       "examples": [
-        {"el": "Το φαρμακείο είναι δίπλα στον φούρνο.", "en": "The pharmacy is next to the bakery."},
-        {"el": "Στρίψτε αριστερά στη γωνία.", "en": "Turn left at the corner."},
-        {"el": "Πηγαίνετε ευθεία μέχρι την πλατεία.", "en": "Go straight on as far as the square."}
+        { "el": "Το φαρμακείο είναι δίπλα στον φούρνο.", "en": "The pharmacy is next to the bakery." },
+        { "el": "Στρίψτε αριστερά στη γωνία.", "en": "Turn left at the corner." },
+        { "el": "Πηγαίνετε ευθεία μέχρι την πλατεία.", "en": "Go straight on as far as the square." }
       ]
     },
     "sayIt": {

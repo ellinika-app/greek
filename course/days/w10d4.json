@@ -63,11 +63,54 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "μου το, σου το, του το", "en": "it to me, it to you, it to him"},
+      "rule": "Two small words: the person first, then the thing. μου το, σου το, του το.",
+      "show": [
+        {
+          "type": "frame",
+          "after": "το είπε.",
+          "en": "he, she told it …",
+          "options": [
+            { "el": "Μου", "en": "to me" },
+            { "el": "Σου", "en": "to you" },
+            { "el": "Του", "en": "to him" },
+            { "el": "Της", "en": "to her" }
+          ]
+        }
+      ],
       "explain": "When two small words go together, the person comes first and the thing second: μου το (it to me), σου το (it to you), του το (it to him). Both sit before the verb, after δεν, θα or να: Θα σου το στείλω. Δεν μου το είπε. After a command they follow the verb in the same order: Δώσ' μου το. Πες μου το. In speech σου το often becomes σ' το.",
       "examples": [
-        {"el": "Μου το είπε η γιαγιά.", "en": "Grandma told me."},
-        {"el": "Θα σου το στείλω απόψε.", "en": "I'll send it to you tonight."},
-        {"el": "Πες μου το ξανά, σιγά σιγά.", "en": "Tell me again, slowly."}
+        {
+          "el": "Μου το είπε η γιαγιά.",
+          "en": "Grandma told me.",
+          "parts": [
+            { "el": "Μου", "en": "to me", "role": "small", "mark": "Μου" },
+            { "el": "το", "en": "it", "role": "small", "mark": "το" },
+            { "el": "είπε", "en": "told", "role": "act" },
+            { "el": "η γιαγιά", "en": "grandma", "role": "who" }
+          ]
+        },
+        {
+          "el": "Θα σου το στείλω απόψε.",
+          "en": "I'll send it to you tonight.",
+          "parts": [
+            { "el": "Θα", "en": "will", "role": "small" },
+            { "el": "σου", "en": "to you", "role": "small", "mark": "σου" },
+            { "el": "το", "en": "it", "role": "small", "mark": "το" },
+            { "el": "στείλω", "en": "I send", "role": "act" },
+            { "el": "απόψε", "en": "tonight", "role": "when" }
+          ]
+        },
+        {
+          "el": "Πες μου το ξανά, σιγά σιγά.",
+          "en": "Tell me again, slowly.",
+          "parts": [
+            { "el": "Πες", "en": "tell", "role": "act" },
+            { "el": "μου", "en": "to me", "role": "small", "mark": "μου" },
+            { "el": "το", "en": "it", "role": "small", "mark": "το" },
+            { "el": "ξανά,", "en": "again", "role": "when" },
+            { "el": "σιγά σιγά", "en": "slowly", "role": "how" }
+          ]
+        }
       ]
     },
     "sayIt": {

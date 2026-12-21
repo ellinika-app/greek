@@ -115,6 +115,51 @@ async function icons() {
 }
 
 // Smoke test of the content: play every written day (both sessions), every test and every Athens scenario to the end.
+// --patterns: opens the grammar screen of every lesson at phone width, presses everything on it, and fails if anything
+// runs off the screen, is cut off, or if a visible block of text is over three lines. Takes a picture of each one.
+async function patterns(ok) {
+  await size(375, 812, 2);
+  await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'light' }] });
+  await send('Page.navigate', { url: BASE });
+  await waitFor(`document.querySelector('.hero')`, 'home screen');
+  await js(`(G.resetAll(), G.audio.speak = () => {}, 1)`);
+  const days = await js(`G.dayList.filter((d) => d.ready).map((d) => d.id)`);
+  const bad = []; let seen = 0, visual = 0; const kinds = {};
+  for (const id of days) {
+    const info = await js(`(async () => { const d = await G.loadDay('${id}'); const p = (d.sessionA || {}).pattern; return p ? { i: G.sessionSteps(d, 'A').indexOf('pattern'), rule: !!p.rule, kinds: (p.show || []).map((b) => b.type).concat(p.examples.some((e) => e.parts) ? ['map'] : [], p.examples.some((e) => e.time) ? ['time'] : []) } : null; })()`);
+    if (!info) continue;
+    seen++;
+    if (!info.rule) { bad.push(id + ': no rule line'); continue; }
+    visual++; for (const k of info.kinds) kinds[k] = (kinds[k] || 0) + 1;
+    await js(`(G.dayState('${id}').A = { i: ${info.i}, done: false }, 1)`);
+    await go(''); await go(`day/${id}/A`); await waitFor(`document.querySelector('.stage .rule')`, id + ' grammar screen');
+    const tall = await js(`Math.max(812, ...[...document.querySelectorAll('.stage, main, .player')].map((e) => e.scrollHeight + 160))`);
+    await size(375, Math.min(4200, tall), 2); await sleep(200);
+    const m = await js(`(() => {
+      const out = [], W = innerWidth, stage = document.querySelector('.stage');
+      for (const e of stage.querySelectorAll('*')) {
+        if (!e.offsetParent || e.closest('details:not([open])') || e.closest('svg')) continue;
+        const r = e.getBoundingClientRect();
+        if (r.right > W + 1 || r.left < -1) out.push('off the screen: ' + (e.className || e.tagName) + ' "' + e.textContent.trim().slice(0, 40) + '"');
+        else if (e.matches('button, .v-tc, .v-opt, p, b, small') && e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).display !== 'inline') out.push('cut off: ' + (e.className || e.tagName) + ' "' + e.textContent.trim().slice(0, 40) + '"');
+      }
+      for (const p of stage.querySelectorAll('p, .v-when, small')) {
+        if (!p.offsetParent || p.closest('details:not([open])')) continue;
+        const lines = Math.round(p.getBoundingClientRect().height / parseFloat(getComputedStyle(p).lineHeight));
+        if (lines > 3) out.push(lines + ' lines of text: "' + p.textContent.trim().slice(0, 50) + '"');
+      }
+      for (const b of stage.querySelectorAll('button')) if (!b.closest('details') && !b.disabled) b.click();
+      return out;
+    })()`);
+    for (const x of m) bad.push(id + ': ' + x);
+    await shot('pattern-' + id);
+    await size(375, 812, 2);
+  }
+  if (errors.length) throw new Error('page errors:\n  ' + [...new Set(errors)].join('\n  '));
+  if (bad.length) throw new Error('grammar screens:\n  ' + bad.join('\n  '));
+  ok(`${visual} of ${seen} grammar screens checked at phone width: nothing off the screen, cut off or over three lines; every button pressed. Used: ${Object.entries(kinds).sort((a, b) => b[1] - a[1]).map(([k, n]) => k + ' ' + n).join(', ')}`);
+}
+
 async function content(ok) {
   await size(375, 812, 2);
   await send('Page.navigate', { url: BASE });
@@ -160,12 +205,23 @@ async function main() {
   const steps = [];
   const ok = (s) => { steps.push(s); console.log('  ok  ' + s); };
   if (process.argv.includes('--content')) return content(ok);
+  if (process.argv.includes('--patterns')) return patterns(ok);
   if (process.argv.includes('--look')) { // screenshots of the given routes at phone width: --look day/w09d1,day/w09d1/B,map
     await size(375, 812, 2);
     const routes = (process.argv[process.argv.indexOf('--look') + 1] || '').split(',').filter(Boolean);
     await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'light' }] });
     await send('Page.navigate', { url: BASE }); await waitFor(`document.querySelector('.hero')`, 'home screen');
-    for (const [i, r] of routes.entries()) { await go(r); await sleep(1200); await shot('look-' + (i + 1) + '-' + r.replace(/\W+/g, '-')); }
+    // day/w08d3/A@2 opens that session at step 2 (0 Review, 1 Listen, 2 Pattern...); a route ending in ! is taken in the dark theme
+    for (const [i, r0] of routes.entries()) {
+      const dark = r0.endsWith('!'), r1 = dark ? r0.slice(0, -1) : r0, at = r1.split('@'), r = at[0], m = r.match(/^day\/(w\d\dd\d)\/([AB])$/);
+      await js(`(G.state.settings.theme = '${dark ? 'dark' : 'light'}', G.applyTheme(), 1)`);
+      if (m && at[1]) await js(`(G.dayState('${m[1]}').${m[2]} = { i: ${+at[1]}, done: false }, 1)`);
+      await go(''); await sleep(200); await go(r); await sleep(1200);
+      const tall = await js(`Math.max(812, ...[...document.querySelectorAll('.stage, main, .player')].map((e) => e.scrollHeight + 160))`);
+      await size(375, Math.min(2600, tall), 2); await sleep(300);
+      await shot('look-' + (i + 1) + '-' + r0.replace(/\W+/g, '-'));
+      await size(375, 812, 2);
+    }
     return;
   }
 
@@ -369,6 +425,26 @@ async function main() {
     await go('');
     await js(`(G.importText(${JSON.stringify('__SNAP__')}), 1)`.replace(JSON.stringify('__SNAP__'), JSON.stringify(snap)));
     ok('pictures: day page, Listen word grid, Say-it cue, Build matching and Review picture choice all show');
+  }
+
+  // --- sentence maps: a pattern whose examples are cut into blocks shows them, with the ending marked and a timeline ---
+  {
+    const day = await js(`fetch('course/days/w08d3.json').then((r) => r.json()).then((d) => d.sessionA.pattern.examples.filter((e) => e.parts).length)`);
+    if (day) {
+      const snap = await js(`G.exportText()`);
+      await js(`(G.dayState('w08d3').A = { i: 2, done: false }, 1)`);
+      await go('day/w08d3/A'); await waitFor(`document.querySelector('.smap .blk')`, 'a sentence map in the Pattern step');
+      const m = await js(`({ maps: document.querySelectorAll('.smapbox').length, marks: document.querySelectorAll('.smap mark').length, lines: document.querySelectorAll('.tline').length,
+        wide: [...document.querySelectorAll('.blk, .form')].some((b) => b.getBoundingClientRect().right > innerWidth), legend: document.querySelectorAll('.legend').length,
+        forms: document.querySelectorAll('.form').length, folded: !!document.querySelector('details.more:not([open])'),
+        longest: Math.max(0, ...[...document.querySelectorAll('.stage p')].filter((p) => p.offsetParent && !p.closest('details:not([open])')).map((p) => Math.round(p.getBoundingClientRect().height / parseFloat(getComputedStyle(p).lineHeight)))) })`);
+      if (m.maps !== day || !m.marks || !m.lines || m.wide || m.legend !== 1 || !m.forms || !m.folded || m.longest > 3) throw new Error('sentence maps: ' + JSON.stringify(m) + ' for ' + day + ' mapped examples');
+      await js(`document.querySelector('.smap .blk').click()`);
+      await shot('smap-375-light');
+      await go('');
+      await js(`(G.importText(${JSON.stringify('__SNAP__')}), 1)`.replace(JSON.stringify('__SNAP__'), JSON.stringify(snap)));
+      ok('sentence maps: one rule line, forms, legend, blocks with marked letters and a timeline; the long explanation is folded; no text block over three lines');
+    }
   }
 
   // --- course map, tests, dark theme ---

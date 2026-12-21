@@ -67,11 +67,34 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Ο, η → οι, το → τα", "en": "More than one"},
+      "rule": "More than one: ο and η become οι, το becomes τα, and the ending changes.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "from": "η ντομάτα", "el": "οι ντομάτες", "en": "tomatoes", "mark": "ες", "pic": "🍅" },
+            { "from": "η ελιά", "el": "οι ελιές", "en": "olives", "mark": "ές", "pic": "🫒" },
+            { "from": "το πορτοκάλι", "el": "τα πορτοκάλια", "en": "oranges", "mark": "α", "pic": "🍊" },
+            { "from": "το αυγό", "el": "τα αυγά", "en": "eggs", "mark": "ά", "pic": "🥚" }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "One, or several?",
+          "options": ["one", "several"],
+          "items": [
+            { "el": "τα φρούτα", "a": 1 },
+            { "el": "πόσο κάνει;", "a": 0 },
+            { "el": "πόσο κάνουν;", "a": 1 },
+            { "el": "το τυρί", "a": 0 }
+          ]
+        }
+      ],
       "explain": "For more than one, the article changes: ο and η become οι, το becomes τα. The endings change too: η ντομάτα → οι ντομάτες, η ελιά → οι ελιές, το πορτοκάλι → τα πορτοκάλια, το αυγό → τα αυγά. After a verb, οι becomes τους for ο-words and τις for η-words; τα stays τα: Θέλω τις ελιές. One thing: πόσο κάνει; several: πόσο κάνουν;",
       "examples": [
-        {"el": "Πόσο κάνουν οι ντομάτες;", "en": "How much are the tomatoes?"},
-        {"el": "Τα αυγά είναι φρέσκα.", "en": "The eggs are fresh."},
-        {"el": "Θέλω τις ελιές και τα πορτοκάλια.", "en": "I want the olives and the oranges."}
+        { "el": "Πόσο κάνουν οι ντομάτες;", "en": "How much are the tomatoes?" },
+        { "el": "Τα αυγά είναι φρέσκα.", "en": "The eggs are fresh." },
+        { "el": "Θέλω τις ελιές και τα πορτοκάλια.", "en": "I want the olives and the oranges." }
       ]
     },
     "sayIt": {

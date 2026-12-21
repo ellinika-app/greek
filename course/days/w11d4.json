@@ -64,12 +64,35 @@
     },
     "pattern": {
       "minutes": 5,
-      "title": {"el": "Ενοικιάζεται, πωλείται, απαγορεύεται", "en": "For rent, for sale, not allowed"},
+      "title": { "el": "Ενοικιάζεται, πωλείται, απαγορεύεται", "en": "For rent, for sale, not allowed" },
+      "rule": "Notices use a verb in -ται: for rent, for sale, not allowed.",
+      "show": [
+        {
+          "type": "signs",
+          "items": [
+            { "el": "Ενοικιάζεται διαμέρισμα", "tone": "rent", "en": "flat for rent" },
+            { "el": "Πωλείται αυτοκίνητο", "tone": "sale", "en": "car for sale" },
+            { "el": "Απαγορεύεται το κάπνισμα", "tone": "no", "en": "no smoking" },
+            { "el": "Είσοδος", "tone": "info", "en": "entrance" },
+            { "el": "Έξοδος", "tone": "info", "en": "exit" }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "What does it tell you?",
+          "options": ["for rent", "for sale", "not allowed"],
+          "items": [
+            { "el": "Απαγορεύεται", "a": 2 },
+            { "el": "Ενοικιάζεται", "a": 0 },
+            { "el": "Πωλείται", "a": 1 }
+          ]
+        }
+      ],
       "explain": "Notices use a form ending in -εται that says what is done, with no person: Ενοικιάζεται διαμέρισμα (flat for rent), Πωλείται αυτοκίνητο (car for sale), Απαγορεύεται το κάπνισμα (smoking is not allowed). Read them as 'for rent', 'for sale', 'not allowed'. You do not need to make these forms; you need to spot them fast. Small ads like these are often the first reading task of the A2 exam.",
       "examples": [
-        {"el": "Ενοικιάζεται διαμέρισμα, 3ος όροφος.", "en": "Flat for rent, third floor."},
-        {"el": "Πωλείται αυτοκίνητο σε καλή τιμή.", "en": "Car for sale at a good price."},
-        {"el": "Απαγορεύεται η είσοδος.", "en": "No entry."}
+        { "el": "Ενοικιάζεται διαμέρισμα, 3ος όροφος.", "en": "Flat for rent, third floor." },
+        { "el": "Πωλείται αυτοκίνητο σε καλή τιμή.", "en": "Car for sale at a good price." },
+        { "el": "Απαγορεύεται η είσοδος.", "en": "No entry." }
       ]
     },
     "sayIt": {

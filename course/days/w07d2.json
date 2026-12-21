@@ -67,6 +67,38 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Πες μου, δώσ' μου, μην φύγεις", "en": "Telling someone to do it"},
+      "rule": "An order puts the small word after the verb: πες μου. With μην it goes back in front.",
+      "show": [
+        {
+          "type": "choice",
+          "items": [
+            {
+              "el": "πες μου",
+              "mark": "πες",
+              "en": "tell me",
+              "pic": "👵",
+              "when": "One person you know: family, friends.",
+              "ex": [ { "el": "Δώσε μου το ψωμί.", "mark": "Δώσε", "en": "give me the bread" } ]
+            },
+            {
+              "el": "πείτε μου",
+              "mark": "πείτε",
+              "en": "tell me",
+              "pic": "🏪",
+              "when": "Several people, or politely: shop staff, strangers.",
+              "ex": [ { "el": "Περιμένετε λίγο.", "mark": "Περιμένετε", "en": "wait a moment" } ]
+            }
+          ]
+        },
+        {
+          "type": "forms",
+          "items": [
+            { "el": "πάρ' το", "en": "take it", "mark": "το" },
+            { "el": "δώσ' μου το", "en": "give it to me", "mark": "μου το" },
+            { "el": "μην το πάρεις", "en": "don't take it", "mark": "το" }
+          ]
+        }
+      ],
       "explain": "To one person you know: πες, δώσε, πάρε, φάε, βάλε, φέρε, κοίτα, άκου. To several people, or politely: πείτε, δώστε, πάρτε, ελάτε, περιμένετε. The small word moves after the order: πες μου, δώσ' μου το, πάρ' το. For 'don't', use μην with the να-form, and the small word goes back in front: μην το πάρεις, μην φύγεις.",
       "examples": [
         {"el": "Πες μου τι να κάνω.", "en": "Tell me what to do."},

@@ -63,6 +63,32 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Αλλάζουμε το σχέδιο", "en": "Changing the plan: να…; ας… γίνεται να…;"},
+      "rule": "να…; proposes, ας… decides, γίνεται να…; asks if it can be done.",
+      "show": [
+        {
+          "type": "choice",
+          "items": [
+            {
+              "el": "να…;",
+              "en": "shall we…?",
+              "when": "You propose and ask what they think.",
+              "ex": [ { "el": "Να το αλλάξουμε;", "en": "shall we change it?", "mark": "Να" } ]
+            },
+            {
+              "el": "ας…",
+              "en": "let's…",
+              "when": "You decide. It is not a question.",
+              "ex": [ { "el": "Ας πάμε αλλού.", "en": "let's go somewhere else", "mark": "Ας" } ]
+            },
+            {
+              "el": "γίνεται να…;",
+              "en": "is it possible to…?",
+              "when": "You ask if it can be done.",
+              "ex": [ { "el": "Γίνεται να έρθουμε πιο αργά;", "en": "can we come later?", "mark": "Γίνεται να" } ]
+            }
+          ]
+        }
+      ],
       "explain": "Three ways to propose a change. να + we-form with a question mark proposes: Να το αλλάξουμε; Να πάμε την Κυριακή; ας + we-form says 'let's' and decides: Ας πάμε αλλού. Γίνεται να…; asks whether something is possible: Γίνεται να έρθουμε πιο αργά; All three take the one-event form. Answer with Κανένα πρόβλημα!, Ωραία ιδέα! or, to refuse, Δεν γίνεται.",
       "examples": [
         {"el": "Να το αλλάξουμε για την Κυριακή;", "en": "Shall we change it to Sunday?"},

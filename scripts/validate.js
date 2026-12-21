@@ -102,7 +102,7 @@ function checkGreek(str, at) {
   }
 }
 const privateTerms = fs.existsSync(P('.private-terms')) ? fs.readFileSync(P('.private-terms'), 'utf8').split('\n').map((l) => l.trim()).filter(Boolean).map((l) => new RegExp(l, 'i')) : [];
-function walkStrings(v, at, skipKeys = new Set(['id', 'test', 'grammarId', 'voice', 'type', 'kind', 'skill', 'g'])) {
+function walkStrings(v, at, skipKeys = new Set(['id', 'test', 'grammarId', 'voice', 'type', 'kind', 'skill', 'g', 'mark', 'role', 'time', 'pos', 'tone', 'style', 'pic'])) {
   if (typeof v === 'string') {
     // Course text is Greek and Latin script only. Extra terms that must never appear can be listed, one pattern per line, in the local file .private-terms (not published).
     if (/[\u0400-\u052F\u0590-\u08FF\u3040-\u30FF\u4E00-\u9FFF]/.test(v)) err(at, 'text in a script the course does not use');
@@ -111,6 +111,48 @@ function walkStrings(v, at, skipKeys = new Set(['id', 'test', 'grammarId', 'voic
   }
   if (Array.isArray(v)) return v.forEach((x, i) => walkStrings(x, `${at}[${i}]`, skipKeys));
   if (v && typeof v === 'object') for (const k of Object.keys(v)) if (!skipKeys.has(k) && k !== 'items' || (k === 'items' && Array.isArray(v[k]) && typeof v[k][0] === 'object')) walkStrings(v[k], `${at}.${k}`, skipKeys);
+}
+
+// ---------- the visuals of a pattern: every block has the fields its type needs, and nothing is too long for a phone ----------
+function checkShow(f, p) {
+  if (!p) return;
+  const mapped = (p.examples || []).some((e) => e.parts || e.time), show = p.show || [];
+  if (p.rule && !show.length && !mapped) err(f, 'pattern has a rule line but no visual');
+  if ((show.length || mapped) && !p.rule) err(f, 'pattern with a visual needs a rule line');
+  if (show.filter((b) => b.type === 'pick').length > 1) err(f, 'pattern: one quick check at most');
+  const POS = ['in', 'next', 'front', 'behind', 'opposite', 'to', 'from', 'until', 'corner', 'straight', 'left', 'right'];
+  show.forEach((b, i) => {
+    const bad = (m) => err(f, `pattern visual ${i + 1} (${b.type}): ${m}`);
+    const str = (o, k, max, need = true) => { const v = o == null ? undefined : o[k]; if (v == null) { if (need) bad(`"${k}" is missing`); return; } if (typeof v !== 'string' || !v.trim()) bad(`"${k}" must be text`); else if (v.length > max) bad(`"${k}" is longer than ${max} characters: ${v}`); };
+    const mark = (o) => { if (o && o.mark != null && !(typeof o.el === 'string' && o.el.includes(o.mark))) bad(`"${o.mark}" is not inside "${o.el}"`); };
+    const pic = (o) => { if (o && o.pic != null && (typeof o.pic !== 'string' || /[\p{L}\p{N}]/u.test(o.pic.replace(/\uFE0F|\u20E3/g, '').replace(/[0-9#*]/g, '')))) bad(`"pic" must be emoji only`); };
+    const list = (k, min, max) => { const v = b[k]; if (!Array.isArray(v) || v.length < min || v.length > max) { bad(`"${k}" needs ${min} to ${max} entries`); return []; } return v; };
+    const one = (v, set, k) => { if (!set.includes(v)) bad(`"${k}" must be one of: ${set.join(', ')}`); };
+    const only = (o, keys) => { for (const k of Object.keys(o || {})) if (!keys.includes(k)) bad(`unknown field "${k}"`); };
+    if (b.type === 'forms') { only(b, ['type', 'items']); for (const o of list('items', 2, 8)) { only(o, ['from', 'el', 'en', 'mark', 'pic']); str(o, 'el', 22); str(o, 'en', 24); str(o, 'from', 16, false); mark(o); pic(o); } }
+    else if (b.type === 'table') {
+      only(b, ['type', 'cols', 'rows']);
+      const cols = list('cols', 2, 3); for (const c of cols) { only(c, ['h', 'sub', 'tone']); str(c, 'h', 12); str(c, 'sub', 14, false); if (c.tone != null) one(c.tone, ['m', 'f', 'n', 'none'], 'tone'); }
+      for (const r of list('rows', 1, 5)) { only(r, ['label', 'cells']); str(r, 'label', 28, false); if (!Array.isArray(r.cells) || r.cells.length !== cols.length) { bad('each row needs one cell per column (null for an empty cell)'); continue; }
+        for (const c of r.cells) if (c != null) { only(c, ['el', 'en', 'mark', 'pic']); str(c, 'el', cols.length === 3 ? 13 : 20); str(c, 'en', cols.length === 3 ? 14 : 22, false); mark(c); pic(c); } }
+    } else if (b.type === 'choice') { only(b, ['type', 'items']); for (const o of list('items', 2, 3)) { only(o, ['el', 'en', 'mark', 'pic', 'when', 'ex']); str(o, 'el', 22); str(o, 'en', 28, false); str(o, 'when', 64); mark(o); pic(o);
+      if (o.ex != null) { if (!Array.isArray(o.ex) || o.ex.length < 1 || o.ex.length > 2) bad('"ex" needs 1 or 2 entries'); else for (const x of o.ex) { only(x, ['el', 'en', 'mark']); str(x, 'el', 28); str(x, 'en', 34); mark(x); } } } }
+    else if (b.type === 'frame') { only(b, ['type', 'before', 'after', 'en', 'options']); str(b, 'before', 22, false); str(b, 'after', 22, false); str(b, 'en', 30);
+      if (!b.before && !b.after) bad('needs "before" or "after"'); if (typeof b.en === 'string' && b.en.split('…').length !== 2) bad('"en" needs exactly one … where the swapped word goes');
+      for (const o of list('options', 3, 6)) { only(o, ['el', 'en', 'pic']); str(o, 'el', 18); str(o, 'en', 22); pic(o); if (((b.before || '') + ' ' + (o.el || '') + ' ' + (b.after || '')).trim().length > 36) bad(`the sentence with "${o.el}" is longer than 36 characters`); } }
+    else if (b.type === 'steps') { only(b, ['type', 'style', 'items']); if (b.style != null) one(b.style, ['path', 'scale'], 'style');
+      for (const o of list('items', 2, 6)) { only(o, ['label', 'el', 'en', 'mark', 'level']); str(o, 'label', 22, false); str(o, 'el', 34); str(o, 'en', 44); mark(o);
+        if (b.style === 'scale' ? !(Number.isInteger(o.level) && o.level >= 0 && o.level <= 4) : o.level != null) bad(b.style === 'scale' ? 'a scale needs "level" 0 to 4 on every entry' : '"level" belongs to style "scale"'); } }
+    else if (b.type === 'place') { only(b, ['type', 'items']); for (const o of list('items', 2, 8)) { only(o, ['pos', 'el', 'en', 'mark']); one(o.pos, POS, 'pos'); str(o, 'el', 22); str(o, 'en', 22); mark(o); } }
+    else if (b.type === 'clock') { only(b, ['type', 'items']); for (const o of list('items', 2, 6)) { only(o, ['h', 'm', 'el', 'en', 'mark']); if (!(Number.isInteger(o.h) && o.h >= 1 && o.h <= 12)) bad('"h" is the hour, 1 to 12'); if (![undefined, 0, 15, 30, 45].includes(o.m)) bad('"m" is 0, 15, 30 or 45'); str(o, 'el', 24); str(o, 'en', 22); mark(o); } }
+    else if (b.type === 'talk') { only(b, ['type', 'lines']); for (const o of list('lines', 2, 8)) { only(o, ['who', 'el', 'en', 'mark', 'note', 'pic']); one(o.who, ['a', 'b'], 'who'); str(o, 'el', 40); str(o, 'en', 48); str(o, 'note', 28, false); mark(o); pic(o); if (o.pic && !o.note) bad('a picture goes with a note'); } }
+    else if (b.type === 'signs') { only(b, ['type', 'items']); for (const o of list('items', 2, 5)) { only(o, ['el', 'en', 'mark', 'tone']); one(o.tone, ['rent', 'sale', 'no', 'info'], 'tone'); str(o, 'el', 28); str(o, 'en', 36); mark(o); } }
+    else if (b.type === 'letter') { only(b, ['type', 'parts']); for (const o of list('parts', 3, 7)) { only(o, ['label', 'el', 'en']); str(o, 'label', 12); str(o, 'el', 64); str(o, 'en', 72); } }
+    else if (b.type === 'pick') { only(b, ['type', 'q', 'options', 'items']); str(b, 'q', 40); const opts = list('options', 2, 3); for (const o of opts) if (typeof o !== 'string' || !o || o.length > 20) bad('each option is text of at most 20 characters');
+      for (const o of list('items', 2, 4)) { only(o, ['el', 'mark', 'a']); str(o, 'el', 30); mark(o); if (!(Number.isInteger(o.a) && o.a >= 0 && o.a < opts.length)) bad('"a" is the number of the right option, counting from 0'); }
+      if (new Set(b.items.map((o) => o.a)).size < 2) bad('the right answers must not all be the same option'); }
+    else bad('unknown type');
+  });
 }
 
 // ---------- load ----------
@@ -160,6 +202,14 @@ for (const { f, d } of days) {
   out.forEach((m) => errors.push(m));
   if (out.length) continue; // structure is wrong; later checks would only add noise
   walkStrings(d, f);
+  // Sentence maps: the blocks, read in order, must be the example itself, and a highlighted ending must be inside its block.
+  checkShow(f, (d.sessionA || {}).pattern);
+  for (const [i, ex] of (((d.sessionA || {}).pattern || {}).examples || []).entries()) {
+    if (!ex.parts) continue;
+    const flat = (t) => String(t).replace(/[.,;!?…·«»]/g, '').replace(/\s+/g, ' ').trim();
+    if (flat(ex.parts.map((p) => p.el).join(' ')) !== flat(ex.el)) err(f, `pattern example ${i + 1}: the blocks do not add up to the sentence`);
+    for (const p of ex.parts) if (p.mark && !p.el.includes(p.mark)) err(f, `pattern example ${i + 1}: "${p.mark}" is not inside "${p.el}"`);
+  }
   if (`${d.id}.json` !== f) err(f, `id ${d.id} does not match the file name`);
   const A = d.sessionA, B = d.sessionB, syl = sylDay.get(d.id), today = order(d.id);
   const lesson = d.kind === 'lesson';

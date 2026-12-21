@@ -1,5 +1,5 @@
 {
- "version": "e76f0311fd",
+ "version": "d685428973",
  "files": [
   "index.html",
   "manifest.webmanifest",
@@ -10,6 +10,7 @@
   "app/flows.js",
   "app/prompt.js",
   "app/questions.js",
+  "app/show.js",
   "app/srs.js",
   "app/steps.js",
   "app/style.css",

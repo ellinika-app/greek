@@ -65,11 +65,34 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "θα + ρήμα", "en": "θα + verb = will"},
+      "rule": "Future: θα + the same verb form you use after να.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "from": "να πάω", "el": "θα πάω", "en": "I will go", "mark": "θα" },
+            { "from": "να έρθω", "el": "θα έρθω", "en": "I will come", "mark": "θα" },
+            { "from": "να φάω", "el": "θα φάω", "en": "I will eat", "mark": "θα" },
+            { "from": "είμαι", "el": "θα είμαι", "en": "I will be", "mark": "θα" }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "Now, or later?",
+          "options": ["now", "later"],
+          "items": [
+            { "el": "θα κάνω", "a": 1 },
+            { "el": "τρώμε", "a": 0 },
+            { "el": "θα φάμε", "a": 1 },
+            { "el": "κάνω", "a": 0 }
+          ]
+        }
+      ],
       "explain": "Put θα in front of a verb and you have the future: θα πάω, θα έρθω, θα φάμε. The verb after θα is the same form you learned after να: να πάω, θα πάω; να φάω, θα φάω. θα itself never changes. 'Not' goes first: δεν θα έρθω = I won't come. Verbs with only one form just take θα: θα είμαι, θα έχω.",
       "examples": [
-        {"el": "Αύριο θα πάω στη γιαγιά.", "en": "Tomorrow I'll go to grandma's."},
-        {"el": "Δεν θα έρθω απόψε.", "en": "I won't come tonight."},
-        {"el": "Θα φάμε μαζί την Κυριακή.", "en": "We'll eat together on Sunday."}
+        { "el": "Αύριο θα πάω στη γιαγιά.", "en": "Tomorrow I'll go to grandma's.", "time": "future" },
+        { "el": "Δεν θα έρθω απόψε.", "en": "I won't come tonight.", "time": "future" },
+        { "el": "Θα φάμε μαζί την Κυριακή.", "en": "We'll eat together on Sunday.", "time": "future" }
       ]
     },
     "sayIt": {

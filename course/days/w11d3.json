@@ -66,6 +66,30 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Μου αρέσει να… / Ποια ταινία;", "en": "I like to… / Which film?"},
+      "rule": "Μου αρέσει να + the habit form. ποιος, ποια, ποιο match the noun.",
+      "show": [
+        {
+          "type": "frame",
+          "before": "Μου αρέσει να",
+          "after": ".",
+          "en": "I like …",
+          "options": [
+            { "el": "βγαίνω", "en": "going out" },
+            { "el": "χορεύω", "en": "dancing", "pic": "💃" },
+            { "el": "τρέχω", "en": "running", "pic": "🏃" },
+            { "el": "διαβάζω", "en": "reading", "pic": "📖" },
+            { "el": "βλέπω ταινίες", "en": "watching films", "pic": "🎬" }
+          ]
+        },
+        {
+          "type": "table",
+          "cols": [ { "h": "ο", "sub": "masculine", "tone": "m" }, { "h": "η", "sub": "feminine", "tone": "f" }, { "h": "το", "sub": "neuter", "tone": "n" } ],
+          "rows": [
+            { "label": "the", "cells": [ { "el": "ο αγώνας", "en": "the match" }, { "el": "η ταινία", "en": "the film" }, { "el": "το τραγούδι", "en": "the song" } ] },
+            { "label": "which?", "cells": [ { "el": "ποιος αγώνας", "mark": "ποιος" }, { "el": "ποια ταινία", "mark": "ποια" }, { "el": "ποιο τραγούδι", "mark": "ποιο" } ] }
+          ]
+        }
+      ],
       "explain": "To like doing something: μου αρέσει να + verb. For a habit use the first form: Μου αρέσει να βγαίνω. Δεν μου αρέσει να τρέχω. 'Which' before a noun is ποιος, ποια, ποιο, and it agrees like a describing word: ποιος αγώνας, ποια ταινία, ποιο τραγούδι. In speech τι often replaces it, and never changes: Τι ομάδα είσαι; Τι ταινία είδες;",
       "examples": [
         {"el": "Μου αρέσει να βγαίνω το Σάββατο.", "en": "I like going out on Saturday."},

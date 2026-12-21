@@ -31,7 +31,7 @@ Session A (about 45 minutes): learn. Session B (about 45 minutes): use.
 |---|---|---|---|
 | Review | `sessionA.review` | 8 | Only `{"minutes": 8}`. The app schedules the cards. Every day starts with it. |
 | Listen | `sessionA.listen` | 10 | A dialogue of 8 to 16 lines between speakers A and B, 3 to 6 comprehension questions, up to 6 glosses, 3 to 8 line indexes to shadow (choose the learner's most useful lines). |
-| Pattern | `sessionA.pattern` | 5 | One structure: title, an explanation of at most 80 English words, exactly 3 examples. Optional real `link` (English / French). |
+| Pattern | `sessionA.pattern` | 5 | One structure: title, one `rule` line, the visual that fits it (`show`, and `parts` / `time` on the examples), an explanation of at most 80 English words (shown folded), exactly 3 examples. Optional real `link` (English / French). Read `references/visuals.md` before writing one. |
 | Say it | `sessionA.sayIt` | 12 | 18 to 24 cues (the learner asked for more speaking than week 1 has): English cue, Greek answer, the item ids it practises. About half the cues mix today's items with older ones in new combinations. |
 | Build | `sessionA.build` | 10 | 10 to 16 quick drills: `order`, `gap`, `transform`, `mc`, `match`. |
 | Talk | `sessionB.talk` | 20 | Character, setting, 2 to 5 goals, the character's opening line, and from week 3 a `twist`. |

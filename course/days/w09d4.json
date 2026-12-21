@@ -68,11 +68,63 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Η δουλειά που κάνω", "en": "που = who, which, that"},
+      "rule": "που means who, which or that. It never changes and is never left out.",
+      "show": [
+        {
+          "type": "choice",
+          "items": [
+            {
+              "el": "που",
+              "en": "who, which, that",
+              "when": "No stress mark: joins a description to a noun.",
+              "ex": [ { "el": "Ο πελάτης που ήρθε.", "en": "the client who came", "mark": "που" } ]
+            },
+            {
+              "el": "πού;",
+              "en": "where?",
+              "when": "With a stress mark: asks where.",
+              "ex": [ { "el": "Πού είναι ο πελάτης;", "en": "where is the client?", "mark": "Πού" } ]
+            }
+          ]
+        }
+      ],
       "explain": "που joins a description to a noun: η δουλειά που κάνω, ο πελάτης που είδα χθες. It means who, which or that, it never changes, and unlike English it is never left out: 'the client I saw' must be ο πελάτης που είδα. It has no stress mark. With a mark, πού; asks 'where?': Πού είναι ο πελάτης; Ο πελάτης που ήρθε.",
       "examples": [
-        {"el": "Η εταιρεία που έχω είναι μικρή.", "en": "The company I have is small."},
-        {"el": "Ο πελάτης που είδα χθες έχει τρία ξενοδοχεία.", "en": "The client I saw yesterday has three hotels."},
-        {"el": "Αυτός είναι ο συνάδελφος που μου είπε για την Αθήνα.", "en": "This is the colleague who told me about Athens."}
+        {
+          "el": "Η εταιρεία που έχω είναι μικρή.",
+          "en": "The company I have is small.",
+          "parts": [
+            { "el": "Η εταιρεία", "en": "the company", "role": "who" },
+            { "el": "που", "en": "that", "role": "link", "mark": "που" },
+            { "el": "έχω", "en": "I have", "role": "act" },
+            { "el": "είναι μικρή", "en": "is small", "role": "act" }
+          ]
+        },
+        {
+          "el": "Ο πελάτης που είδα χθες έχει τρία ξενοδοχεία.",
+          "en": "The client I saw yesterday has three hotels.",
+          "parts": [
+            { "el": "Ο πελάτης", "en": "the client", "role": "who" },
+            { "el": "που", "en": "that", "role": "link", "mark": "που" },
+            { "el": "είδα", "en": "I saw", "role": "act" },
+            { "el": "χθες", "en": "yesterday", "role": "when" },
+            { "el": "έχει", "en": "has", "role": "act" },
+            { "el": "τρία ξενοδοχεία", "en": "three hotels", "role": "what" }
+          ]
+        },
+        {
+          "el": "Αυτός είναι ο συνάδελφος που μου είπε για την Αθήνα.",
+          "en": "This is the colleague who told me about Athens.",
+          "parts": [
+            { "el": "Αυτός", "en": "this", "role": "who" },
+            { "el": "είναι", "en": "is", "role": "act" },
+            { "el": "ο συνάδελφος", "en": "the colleague", "role": "who" },
+            { "el": "που", "en": "who", "role": "link", "mark": "που" },
+            { "el": "μου", "en": "to me", "role": "small", "mark": "μου" },
+            { "el": "είπε", "en": "told", "role": "act" },
+            { "el": "για την Αθήνα", "en": "about Athens", "role": "what" }
+          ]
+        }
       ]
     },
     "sayIt": {

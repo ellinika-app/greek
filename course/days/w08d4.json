@@ -67,11 +67,51 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Πιο μεγάλος από…", "en": "Bigger than…"},
+      "rule": "To compare: πιο … από. For 'the most', the article goes in front: η πιο, το πιο.",
+      "show": [
+        {
+          "type": "steps",
+          "style": "scale",
+          "items": [
+            { "el": "μεγάλη πόλη", "en": "a big city", "level": 1 },
+            { "el": "πιο μεγάλη πόλη", "en": "a bigger city", "mark": "πιο", "level": 2 },
+            { "el": "η πιο μεγάλη πόλη", "en": "the biggest city", "mark": "η πιο", "level": 4 }
+          ]
+        }
+      ],
       "explain": "To compare, put πιο before the describing word and από after it: Η Αθήνα είναι πιο μεγάλη από την Κέρκυρα. After από comes τον, την, το. For 'the most', put the article in front: το πιο ωραίο νησί. Good and bad have their own words: καλύτερος (better), χειρότερος (worse), never with πιο. With verbs use περισσότερο and λιγότερο: μου αρέσει περισσότερο.",
       "examples": [
-        {"el": "Η Αθήνα είναι πιο μεγάλη από την Κέρκυρα.", "en": "Athens is bigger than Corfu."},
-        {"el": "Ο χειμώνας στο νησί είναι χειρότερος.", "en": "Winter on the island is worse."},
-        {"el": "Για μένα, η Κέρκυρα είναι το πιο ωραίο νησί.", "en": "For me, Corfu is the most beautiful island."}
+        {
+          "el": "Η Αθήνα είναι πιο μεγάλη από την Κέρκυρα.",
+          "en": "Athens is bigger than Corfu.",
+          "parts": [
+            { "el": "Η Αθήνα", "en": "Athens", "role": "who" },
+            { "el": "είναι", "en": "is", "role": "act" },
+            { "el": "πιο μεγάλη", "en": "more big", "role": "how", "mark": "πιο" },
+            { "el": "από", "en": "than", "role": "link", "mark": "από" },
+            { "el": "την Κέρκυρα", "en": "Corfu", "role": "what" }
+          ]
+        },
+        {
+          "el": "Ο χειμώνας στο νησί είναι χειρότερος.",
+          "en": "Winter on the island is worse.",
+          "parts": [
+            { "el": "Ο χειμώνας", "en": "winter", "role": "who" },
+            { "el": "στο νησί", "en": "on the island", "role": "where" },
+            { "el": "είναι", "en": "is", "role": "act" },
+            { "el": "χειρότερος", "en": "worse", "role": "how" }
+          ]
+        },
+        {
+          "el": "Για μένα, η Κέρκυρα είναι το πιο ωραίο νησί.",
+          "en": "For me, Corfu is the most beautiful island.",
+          "parts": [
+            { "el": "Για μένα,", "en": "for me", "role": "link" },
+            { "el": "η Κέρκυρα", "en": "Corfu", "role": "who" },
+            { "el": "είναι", "en": "is", "role": "act" },
+            { "el": "το πιο ωραίο νησί", "en": "the more beautiful island", "role": "how", "mark": "το πιο" }
+          ]
+        }
       ]
     },
     "sayIt": {

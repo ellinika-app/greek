@@ -66,6 +66,28 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Πολύς, πολλή, πολύ", "en": "Much and many agree"},
+      "rule": "With a noun, πολύς agrees like any describing word. As 'very', πολύ never changes.",
+      "show": [
+        {
+          "type": "table",
+          "cols": [ { "h": "ο", "sub": "masculine", "tone": "m" }, { "h": "η", "sub": "feminine", "tone": "f" }, { "h": "το", "sub": "neuter", "tone": "n" } ],
+          "rows": [
+            { "label": "one", "cells": [ { "el": "πολύς κόσμος", "en": "lots of people", "mark": "ύς" }, { "el": "πολλή δουλειά", "en": "a lot of work", "mark": "λλή" }, { "el": "πολύ νερό", "en": "a lot of water", "mark": "ύ" } ] },
+            { "label": "several", "cells": [ { "el": "πολλοί φίλοι", "en": "many friends", "mark": "λλοί" }, { "el": "πολλές φορές", "en": "many times", "mark": "λλές" }, { "el": "πολλά δώρα", "en": "many gifts", "mark": "λλά" } ] }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "A lot of, or very?",
+          "options": ["a lot of", "very"],
+          "items": [
+            { "el": "πολύ ωραίο", "a": 1 },
+            { "el": "πολλή ζάχαρη", "a": 0 },
+            { "el": "πολλές μέρες", "a": 0 },
+            { "el": "πολύ μεγάλο", "a": 1 }
+          ]
+        }
+      ],
       "explain": "With a noun, πολύς means much or many, and it agrees like any describing word: πολύς κόσμος (a lot of people), πολλή δουλειά, πολύ νερό; πολλοί φίλοι, πολλές φορές, πολλά δώρα. Before a describing word, or with a verb, it means 'very' or 'a lot' and never changes: πολύ ακριβό, πεινάω πολύ. On its own, πολλά means 'lots of things': έχουμε πολλά.",
       "examples": [
         {"el": "Έχω πολλή δουλειά σήμερα.", "en": "I have a lot of work today."},

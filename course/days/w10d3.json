@@ -64,11 +64,44 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Αν… θα…", "en": "If… will…; would"},
+      "rule": "If, about later: no θα after αν. For would: θα + the used-to form.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "el": "θα ήταν", "en": "it would be", "mark": "ήταν" },
+            { "el": "θα μπορούσα", "en": "I could", "mark": "ούσα" },
+            { "el": "θα προτιμούσα", "en": "I would prefer", "mark": "ούσα" }
+          ]
+        }
+      ],
       "explain": "αν (if) about the future takes the one-event form, with no θα: αν βρέξει, αν μπορέσεις. The θα goes in the other half: Αν βρέξει, θα μείνουμε σπίτι. For something true now, use the present: Αν έχεις χρόνο, έλα. For 'would', put θα before the 'used to' form: θα ήταν (it would be), θα μπορούσα (I could), θα προτιμούσα (I'd prefer).",
       "examples": [
-        {"el": "Αν βρέξει, θα μείνουμε σπίτι.", "en": "If it rains, we'll stay at home."},
-        {"el": "Αν έχεις χρόνο, έλα για καφέ.", "en": "If you have time, come for a coffee."},
-        {"el": "Θα προτιμούσα το Σάββατο.", "en": "I'd prefer Saturday."}
+        {
+          "el": "Αν βρέξει, θα μείνουμε σπίτι.",
+          "en": "If it rains, we'll stay at home.",
+          "time": "future",
+          "parts": [
+            { "el": "Αν", "en": "if", "role": "link", "mark": "Αν" },
+            { "el": "βρέξει,", "en": "it rains", "role": "act" },
+            { "el": "θα", "en": "will", "role": "small", "mark": "θα", "br": true },
+            { "el": "μείνουμε", "en": "we stay", "role": "act" },
+            { "el": "σπίτι", "en": "at home", "role": "where" }
+          ]
+        },
+        {
+          "el": "Αν έχεις χρόνο, έλα για καφέ.",
+          "en": "If you have time, come for a coffee.",
+          "time": "now",
+          "parts": [
+            { "el": "Αν", "en": "if", "role": "link", "mark": "Αν" },
+            { "el": "έχεις", "en": "you have", "role": "act" },
+            { "el": "χρόνο,", "en": "time", "role": "what" },
+            { "el": "έλα", "en": "come", "role": "act", "br": true },
+            { "el": "για καφέ", "en": "for a coffee", "role": "what" }
+          ]
+        },
+        {"el": "Θα προτιμούσα το Σάββατο.", "en": "I'd prefer Saturday.", "time": "now"}
       ]
     },
     "sayIt": {

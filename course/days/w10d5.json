@@ -65,12 +65,25 @@
     },
     "pattern": {
       "minutes": 5,
-      "title": {"el": "Ένα επίσημο email", "en": "A formal email"},
+      "title": { "el": "Ένα επίσημο email", "en": "A formal email" },
+      "rule": "A formal email has a fixed frame. Use εσείς all the way through.",
+      "show": [
+        {
+          "type": "letter",
+          "parts": [
+            { "label": "Opening", "el": "Αγαπητή κυρία Αλεξίου,", "en": "Dear Ms Alexiou," },
+            { "label": "Ask", "el": "Θα ήθελα να ρωτήσω αν έχετε ελεύθερο δωμάτιο.", "en": "I would like to ask if you have a room available." },
+            { "label": "Thanks", "el": "Σας ευχαριστώ εκ των προτέρων.", "en": "Thank you in advance." },
+            { "label": "Close", "el": "Με εκτίμηση,", "en": "Yours sincerely," },
+            { "label": "Name", "el": "Κρις", "en": "Chris" }
+          ]
+        }
+      ],
       "explain": "A formal email has a fixed frame. Open with Αγαπητέ κύριε + surname for a man, Αγαπητή κυρία + surname for a woman; if you don't know who reads it, write Αγαπητέ κύριε / Αγαπητή κυρία. Use εσείς throughout: θα ήθελα να ρωτήσω, μπορείτε να…; Close with Σας ευχαριστώ εκ των προτέρων, then Με εκτίμηση and your name. This is the second writing task of the A2 exam.",
       "examples": [
-        {"el": "Αγαπητή κυρία Αλεξίου,", "en": "Dear Ms Alexiou,"},
-        {"el": "Θα ήθελα να ρωτήσω αν έχετε ελεύθερο δωμάτιο.", "en": "I would like to ask if you have a free room."},
-        {"el": "Σας ευχαριστώ εκ των προτέρων. Με εκτίμηση, Κρις", "en": "Thank you in advance. Yours sincerely, Chris"}
+        { "el": "Αγαπητή κυρία Αλεξίου,", "en": "Dear Ms Alexiou," },
+        { "el": "Θα ήθελα να ρωτήσω αν έχετε ελεύθερο δωμάτιο.", "en": "I would like to ask if you have a free room." },
+        { "el": "Σας ευχαριστώ εκ των προτέρων. Με εκτίμηση, Κρις", "en": "Thank you in advance. Yours sincerely, Chris" }
       ],
       "link": "The same frame as Dear… / Yours sincerely, and French Madame… / Cordialement."
     },

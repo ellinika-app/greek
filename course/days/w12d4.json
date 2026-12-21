@@ -62,6 +62,18 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Ανοίγω, γυρίζω, κλείνω", "en": "Steering a call: open, come back, close"},
+      "rule": "Open a topic, come back to it, then close in a few lines, never one word.",
+      "show": [
+        {
+          "type": "steps",
+          "style": "path",
+          "items": [
+            { "label": "open", "el": "Α, και κάτι άλλο…", "en": "oh, and another thing…" },
+            { "label": "come back", "el": "Πού είχαμε μείνει;", "en": "where were we?" },
+            { "label": "close", "el": "Λοιπόν, δεν σε κρατάω άλλο.", "en": "well, I won't keep you any longer" }
+          ]
+        }
+      ],
       "explain": "Three small moves make a long call feel natural. To open a new topic: Α, και κάτι άλλο… or Να μην το ξεχάσω… To come back after an interruption: Πού είχαμε μείνει; or Τι λέγαμε; To close, go in steps, never with one word: Λοιπόν, δεν σε κρατάω άλλο. Χάρηκα που τα είπαμε. Τα λέμε σύντομα. Φιλιά! Greeks close slowly; three closing lines are normal, one sounds abrupt.",
       "examples": [
         {"el": "Α, και κάτι άλλο: τι να φέρω την Κυριακή;", "en": "Oh, and another thing: what shall I bring on Sunday?"},

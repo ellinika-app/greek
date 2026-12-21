@@ -91,13 +91,34 @@
     "pattern": {
       "minutes": 4,
       "title": {"el": "Εμείς, εσείς, αυτοί", "en": "We, you (polite or several), they"},
-      "explain": "Three more endings: -ουμε we, -ετε you, -ουν they: έχουμε, έχετε, έχουν; θέλουμε, θέλετε, θέλουν. είμαι goes είμαστε, είστε, είναι. The -ετε form is also the polite 'you' to one person: Τι κάνετε; Θέλετε κάτι; Use it with shop staff, drivers and older people you don't know. Family always gets εσύ: Τι κάνεις, γιαγιά;",
-      "examples": [
-        {"el": "Τι κάνετε, κύριε Στέλιο;", "en": "How are you, Mr Stelios?"},
-        {"el": "Είμαστε εδώ, στο σπίτι.", "en": "We're here, at home."},
-        {"el": "Θέλετε νερό;", "en": "Would you like water?"}
+      "rule": "We -ουμε, you -ετε, they -ουν. -ετε is also the polite you to one person.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "el": "έχω", "en": "I have" },
+            { "el": "έχεις", "en": "you have" },
+            { "el": "έχει", "en": "he, she has" },
+            { "el": "έχουμε", "en": "we have", "mark": "ουμε" },
+            { "el": "έχετε", "en": "you all have", "mark": "ετε" },
+            { "el": "έχουν", "en": "they have", "mark": "ουν" }
+          ]
+        },
+        {
+          "type": "choice",
+          "items": [
+            { "el": "Τι κάνεις;", "mark": "εις", "en": "how are you?", "pic": "👵", "when": "Family and friends: one person you know." },
+            { "el": "Τι κάνετε;", "mark": "ετε", "en": "how are you?", "pic": "🏪", "when": "Shop staff, drivers, older strangers, or several people." }
+          ]
+        }
       ],
-      "link": "Like French vous: plural, and polite to one person."
+      "explain": "Three more endings: -ουμε we, -ετε you, -ουν they: έχουμε, έχετε, έχουν; θέλουμε, θέλετε, θέλουν. είμαι goes είμαστε, είστε, είναι. The -ετε form is also the polite 'you' to one person: Τι κάνετε; Θέλετε κάτι; Use it with shop staff, drivers and older people you don't know. Family always gets εσύ: Τι κάνεις, γιαγιά;",
+      "link": "Like French vous: plural, and polite to one person.",
+      "examples": [
+        { "el": "Τι κάνετε, κύριε Στέλιο;", "en": "How are you, Mr Stelios?" },
+        { "el": "Είμαστε εδώ, στο σπίτι.", "en": "We're here, at home." },
+        { "el": "Θέλετε νερό;", "en": "Would you like water?" }
+      ]
     },
     "sayIt": {
       "minutes": 10,

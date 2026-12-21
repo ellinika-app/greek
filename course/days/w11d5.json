@@ -65,6 +65,20 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Ένα φιλικό γράμμα", "en": "A friendly letter"},
+      "rule": "Greet, say why you write, give your news, then close warmly with your name.",
+      "show": [
+        {
+          "type": "letter",
+          "parts": [
+            { "label": "Opening", "el": "Αγαπητή μου Δάφνη,", "en": "My dear Dafni," },
+            { "label": "Why", "el": "Σου γράφω για να σε ευχαριστήσω.", "en": "I'm writing to thank you." },
+            { "label": "News", "el": "Επίσης, ήθελα να σου πω τα νέα μου.", "en": "Also, I wanted to tell you my news." },
+            { "label": "Closing", "el": "Περιμένω νέα σου!", "en": "I look forward to hearing from you!" },
+            { "label": "Sign-off", "el": "Φιλιά πολλά,", "en": "Lots of love," },
+            { "label": "Name", "el": "Κρις", "en": "Chris" }
+          ]
+        }
+      ],
       "explain": "The A2 exam's first writing task is a friendly letter. Open with Αγαπητέ μου Νίκο, or Γεια σου, Δάφνη! Say why you write: Σου γράφω για να… Then two or three short parts joined with επίσης, γι' αυτό and τέλος. Close with Περιμένω νέα σου! and Φιλιά πολλά or Με αγάπη, then your name. For a photo: Στη φωτογραφία βλέπω… Υπάρχει… Φοράει… Κρατάει…",
       "examples": [
         {"el": "Αγαπητή μου Δάφνη, σου γράφω για να σε ευχαριστήσω.", "en": "My dear Dafni, I'm writing to thank you."},

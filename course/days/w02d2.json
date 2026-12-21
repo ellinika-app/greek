@@ -90,11 +90,58 @@
     "pattern": {
       "minutes": 4,
       "title": "-ω, -εις, -ει: I, you, he or she",
+      "rule": "The ending says who: -ω I, -εις you, -ει he, she or it.",
+      "show": [
+        {
+          "type": "table",
+          "cols": [
+            { "h": "I" },
+            { "h": "you" },
+            { "h": "he, she" }
+          ],
+          "rows": [
+            {
+              "label": "work",
+              "cells": [
+                { "el": "δουλεύω", "mark": "ω" },
+                { "el": "δουλεύεις", "mark": "εις" },
+                { "el": "δουλεύει", "mark": "ει" }
+              ]
+            },
+            {
+              "label": "have",
+              "cells": [
+                { "el": "έχω", "mark": "ω" },
+                { "el": "έχεις", "mark": "εις" },
+                { "el": "έχει", "mark": "ει" }
+              ]
+            },
+            {
+              "label": "live",
+              "cells": [
+                { "el": "μένω", "mark": "ω" },
+                { "el": "μένεις", "mark": "εις" },
+                { "el": "μένει", "mark": "ει" }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "Who?",
+          "options": ["I", "you", "he, she"],
+          "items": [
+            { "el": "Δουλεύεις πολύ;", "a": 1 },
+            { "el": "Θέλει νερό.", "a": 2 },
+            { "el": "Έχω πολλή δουλειά.", "a": 0 }
+          ]
+        }
+      ],
       "explain": "You know -ω for 'I' and -εις for 'you'. Add -ει for 'he', 'she' or 'it': δουλεύω, δουλεύεις, δουλεύει. The same endings work on έχω, κάνω, μένω, θέλω: έχει, κάνει, μένει, θέλει. With no name in front, the -ει form alone means 'he' or 'she': Δουλεύει πολύ = He works a lot, or She works a lot.",
       "examples": [
-        {"el": "Δουλεύω σε μια εταιρεία.", "en": "I work for a company."},
-        {"el": "Πού δουλεύεις;", "en": "Where do you work?"},
-        {"el": "Η θεία δεν δουλεύει τώρα.", "en": "Aunt isn't working now."}
+        { "el": "Δουλεύω σε μια εταιρεία.", "en": "I work for a company." },
+        { "el": "Πού δουλεύεις;", "en": "Where do you work?" },
+        { "el": "Η θεία δεν δουλεύει τώρα.", "en": "Aunt isn't working now." }
       ]
     },
     "sayIt": {

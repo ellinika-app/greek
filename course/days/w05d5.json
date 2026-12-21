@@ -65,11 +65,46 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Είδα τον θείο", "en": "People after a verb"},
+      "rule": "After a verb, ο becomes τον and -ος drops its ς; η becomes τη or την.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "from": "ο θείος", "el": "είδα τον θείο", "en": "I saw uncle", "mark": "τον" },
+            { "from": "ο Νίκος", "el": "πήρα τηλέφωνο τον Νίκο", "en": "I called Nikos", "mark": "τον" },
+            { "from": "η Άννα", "el": "γνώρισα την Άννα", "en": "I met Anna", "mark": "την" },
+            { "from": "η φίλη", "el": "είδα τη φίλη μου", "en": "I saw my friend", "mark": "τη" }
+          ]
+        }
+      ],
       "explain": "After a verb, a person changes just like a thing does: ο θείος becomes τον θείο: Είδα τον θείο. Masculine -ος drops its ς: ο Νίκος → Πήρα τηλέφωνο τον Νίκο. Names keep their article: Γνώρισα την Άννα. Feminine words keep their ending and η becomes τη(ν): η φίλη → Είδα τη φίλη μου. The same after σε and με: στον θείο, με τη Δάφνη.",
       "examples": [
-        {"el": "Είδα τον θείο Νίκο στο Σύνταγμα.", "en": "I saw uncle Nikos in Syntagma."},
-        {"el": "Πήρα τηλέφωνο την ξαδέρφη μου.", "en": "I called my cousin."},
-        {"el": "Χθες γνώρισα τον αδερφό της.", "en": "Yesterday I met her brother."}
+        {
+          "el": "Είδα τον θείο Νίκο στο Σύνταγμα.",
+          "en": "I saw uncle Nikos in Syntagma.",
+          "parts": [
+            { "el": "Είδα", "en": "I saw", "role": "act" },
+            { "el": "τον θείο Νίκο", "en": "uncle Nikos", "role": "what", "mark": "τον" },
+            { "el": "στο Σύνταγμα", "en": "in Syntagma", "role": "where" }
+          ]
+        },
+        {
+          "el": "Πήρα τηλέφωνο την ξαδέρφη μου.",
+          "en": "I called my cousin.",
+          "parts": [
+            { "el": "Πήρα τηλέφωνο", "en": "I called", "role": "act" },
+            { "el": "την ξαδέρφη μου", "en": "my cousin", "role": "what", "mark": "την" }
+          ]
+        },
+        {
+          "el": "Χθες γνώρισα τον αδερφό της.",
+          "en": "Yesterday I met her brother.",
+          "parts": [
+            { "el": "Χθες", "en": "yesterday", "role": "when" },
+            { "el": "γνώρισα", "en": "I met", "role": "act" },
+            { "el": "τον αδερφό της", "en": "her brother", "role": "what", "mark": "τον" }
+          ]
+        }
       ]
     },
     "sayIt": {

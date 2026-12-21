@@ -65,11 +65,23 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Τώρα, τον τελευταίο καιρό, σε λίγο", "en": "Now, lately, soon: one answer in three times"},
+      "rule": "Now takes the present, lately the past, soon θα + the one-event form.",
+      "show": [
+        {
+          "type": "steps",
+          "style": "path",
+          "items": [
+            { "label": "now", "el": "Τώρα είμαι…", "en": "now I am…", "mark": "είμαι" },
+            { "label": "lately", "el": "Τον τελευταίο καιρό είχα…", "en": "lately I've had…", "mark": "είχα" },
+            { "label": "soon", "el": "Σε λίγο θα…", "en": "soon I will…", "mark": "θα" }
+          ]
+        }
+      ],
       "explain": "A real answer to «Τι κάνεις;» from a relative who hasn't seen you in months moves through three times. Now, in the present: Τώρα είμαι καλά. Lately, in the past, usually with είχα or ήμουν: Τον τελευταίο καιρό είχα πολύ τρέξιμο. Soon, with θα and the one-event form: Σε λίγο θα ξεκουραστώ. Three sentences instead of «Καλά». Then turn it round: Εσύ; Πώς είναι η υγεία σου;",
       "examples": [
-        {"el": "Τώρα είμαι καλά, λίγο κουρασμένος.", "en": "Now I'm fine, a little tired."},
-        {"el": "Τον τελευταίο καιρό είχα πολλή δουλειά.", "en": "Lately I've had a lot of work."},
-        {"el": "Σε λίγο θα ξεκουραστώ.", "en": "Soon I'll rest."}
+        {"el": "Τώρα είμαι καλά, λίγο κουρασμένος.", "en": "Now I'm fine, a little tired.", "time": "now"},
+        {"el": "Τον τελευταίο καιρό είχα πολλή δουλειά.", "en": "Lately I've had a lot of work.", "time": "past"},
+        {"el": "Σε λίγο θα ξεκουραστώ.", "en": "Soon I'll rest.", "time": "future"}
       ]
     },
     "sayIt": {

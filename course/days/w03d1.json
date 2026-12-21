@@ -67,11 +67,63 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Μου αρέσει, μου αρέσουν", "en": "I like: one thing, several things"},
+      "rule": "Greek says 'it pleases me'. One thing: μου αρέσει. Several: μου αρέσουν.",
+      "show": [
+        {
+          "type": "choice",
+          "items": [
+            {
+              "el": "μου αρέσει",
+              "mark": "ει",
+              "en": "it pleases me",
+              "when": "One thing you like.",
+              "ex": [
+                { "el": "Μου αρέσει το ψάρι.", "mark": "ει", "en": "I like fish" }
+              ]
+            },
+            {
+              "el": "μου αρέσουν",
+              "mark": "ουν",
+              "en": "they please me",
+              "when": "Several things you like.",
+              "ex": [
+                { "el": "Μου αρέσουν τα φρούτα.", "mark": "ουν", "en": "I like fruit" }
+              ]
+            }
+          ]
+        }
+      ],
       "explain": "Greek says 'it pleases me': μου αρέσει. The thing you like is the subject, so the verb agrees with it. One thing: μου αρέσει το ψάρι. Several things: μου αρέσουν τα φρούτα. Keep the article. Change μου to σου to ask: σου αρέσει; Put δεν first to say no: δεν μου αρέσει.",
       "examples": [
-        {"el": "Μου αρέσει πάρα πολύ το τυρί.", "en": "I really like cheese."},
-        {"el": "Σου αρέσουν τα λαχανικά;", "en": "Do you like vegetables?"},
-        {"el": "Δεν μου αρέσει το κρέας.", "en": "I don't like meat."}
+        {
+          "el": "Μου αρέσει πάρα πολύ το τυρί.",
+          "en": "I really like cheese.",
+          "parts": [
+            { "el": "Μου", "en": "to me", "role": "small", "mark": "Μου" },
+            { "el": "αρέσει", "en": "pleases", "role": "act", "mark": "ει" },
+            { "el": "πάρα πολύ", "en": "very much", "role": "how" },
+            { "el": "το τυρί", "en": "the cheese", "role": "what" }
+          ]
+        },
+        {
+          "el": "Σου αρέσουν τα λαχανικά;",
+          "en": "Do you like vegetables?",
+          "parts": [
+            { "el": "Σου", "en": "to you", "role": "small", "mark": "Σου" },
+            { "el": "αρέσουν", "en": "please", "role": "act", "mark": "ουν" },
+            { "el": "τα λαχανικά;", "en": "the vegetables", "role": "what" }
+          ]
+        },
+        {
+          "el": "Δεν μου αρέσει το κρέας.",
+          "en": "I don't like meat.",
+          "parts": [
+            { "el": "Δεν", "en": "not", "role": "small" },
+            { "el": "μου", "en": "to me", "role": "small", "mark": "μου" },
+            { "el": "αρέσει", "en": "pleases", "role": "act", "mark": "ει" },
+            { "el": "το κρέας", "en": "the meat", "role": "what" }
+          ]
+        }
       ]
     },
     "sayIt": {

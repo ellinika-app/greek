@@ -68,11 +68,52 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Νομίζω ότι… / Λέει ότι…", "en": "ότι joins two sentences"},
+      "rule": "After think, know or say, ότι means that. Greek never leaves it out.",
+      "show": [
+        {
+          "type": "frame",
+          "after": "ότι έχεις δίκιο.",
+          "en": "… that you're right",
+          "options": [
+            { "el": "Νομίζω", "en": "I think" },
+            { "el": "Πιστεύω", "en": "I believe" },
+            { "el": "Ξέρω", "en": "I know" },
+            { "el": "Λέει", "en": "he, she says" }
+          ]
+        }
+      ],
       "explain": "ότι means 'that' and joins a thought to what it says: Νομίζω ότι έχεις δίκιο. It comes after verbs of thinking and saying: νομίζω ότι, πιστεύω ότι, ξέρω ότι, λέει ότι, φαίνεται ότι. Unlike English 'that', ότι is never left out. In speech πως does the same job: Νομίζω πως βρέχει. Don't confuse it with πώς; (how?), which has a stress mark.",
       "examples": [
-        {"el": "Νομίζω ότι έχεις δίκιο.", "en": "I think you're right."},
-        {"el": "Η γιαγιά λέει ότι θα βρέξει.", "en": "Grandma says it's going to rain."},
-        {"el": "Φαίνεται ότι ο θείος κάνει λάθος.", "en": "It seems that uncle is wrong."}
+        {
+          "el": "Νομίζω ότι έχεις δίκιο.",
+          "en": "I think you're right.",
+          "parts": [
+            { "el": "Νομίζω", "en": "I think", "role": "act" },
+            { "el": "ότι", "en": "that", "role": "link", "mark": "ότι", "br": true },
+            { "el": "έχεις δίκιο", "en": "you're right", "role": "act" }
+          ]
+        },
+        {
+          "el": "Η γιαγιά λέει ότι θα βρέξει.",
+          "en": "Grandma says it's going to rain.",
+          "parts": [
+            { "el": "Η γιαγιά", "en": "grandma", "role": "who" },
+            { "el": "λέει", "en": "says", "role": "act" },
+            { "el": "ότι", "en": "that", "role": "link", "mark": "ότι", "br": true },
+            { "el": "θα", "en": "will", "role": "small" },
+            { "el": "βρέξει", "en": "it rains", "role": "act" }
+          ]
+        },
+        {
+          "el": "Φαίνεται ότι ο θείος κάνει λάθος.",
+          "en": "It seems that uncle is wrong.",
+          "parts": [
+            { "el": "Φαίνεται", "en": "it seems", "role": "act" },
+            { "el": "ότι", "en": "that", "role": "link", "mark": "ότι", "br": true },
+            { "el": "ο θείος", "en": "uncle", "role": "who" },
+            { "el": "κάνει λάθος", "en": "is wrong", "role": "act" }
+          ]
+        }
       ]
     },
     "sayIt": {

@@ -85,11 +85,43 @@
     "pattern": {
       "minutes": 4,
       "title": "δεν, and how to ask",
+      "rule": "δεν before the verb says not. A question keeps the same words and ends in ;",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "from": "θέλω", "el": "δεν θέλω", "en": "I don't want", "mark": "δεν" },
+            { "from": "θέλεις", "el": "θέλεις;", "en": "do you want?", "mark": ";" }
+          ]
+        }
+      ],
       "explain": "To say 'not', put δεν in front of the verb: θέλω, δεν θέλω. Nothing else changes. To ask a yes-or-no question, nothing changes either: say the same words and let your voice rise at the end. In writing, the Greek question mark looks like a semicolon: Θέλεις καφέ; There is no helping word like the English 'do'.",
       "examples": [
-        {"el": "Θέλω νερό.", "en": "I want water."},
-        {"el": "Δεν θέλω ζάχαρη.", "en": "I don't want sugar."},
-        {"el": "Θέλεις τσάι;", "en": "Do you want tea?"}
+        {
+          "el": "Θέλω νερό.",
+          "en": "I want water.",
+          "parts": [
+            { "el": "Θέλω", "en": "I want", "role": "act" },
+            { "el": "νερό", "en": "water", "role": "what" }
+          ]
+        },
+        {
+          "el": "Δεν θέλω ζάχαρη.",
+          "en": "I don't want sugar.",
+          "parts": [
+            { "el": "Δεν", "en": "not", "role": "small", "mark": "Δεν" },
+            { "el": "θέλω", "en": "I want", "role": "act" },
+            { "el": "ζάχαρη", "en": "sugar", "role": "what" }
+          ]
+        },
+        {
+          "el": "Θέλεις τσάι;",
+          "en": "Do you want tea?",
+          "parts": [
+            { "el": "Θέλεις", "en": "you want", "role": "act" },
+            { "el": "τσάι;", "en": "tea?", "role": "what", "mark": ";" }
+          ]
+        }
       ]
     },
     "sayIt": {

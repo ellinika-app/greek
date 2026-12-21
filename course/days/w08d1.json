@@ -67,6 +67,19 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Ρήματα σε -μαι", "en": "Verbs ending in -μαι"},
+      "rule": "Verbs in -μαι have their own endings: -μαι, -σαι, -ται, -μαστε.",
+      "show": [
+        {
+          "type": "table",
+          "cols": [ { "h": "-ομαι", "sub": "come" }, { "h": "-άμαι", "sub": "remember" } ],
+          "rows": [
+            { "label": "I", "cells": [ { "el": "έρχομαι", "mark": "ομαι" }, { "el": "θυμάμαι", "mark": "άμαι" } ] },
+            { "label": "you", "cells": [ { "el": "έρχεσαι", "mark": "εσαι" }, { "el": "θυμάσαι", "mark": "άσαι" } ] },
+            { "label": "he or she", "cells": [ { "el": "έρχεται", "mark": "εται" }, { "el": "θυμάται", "mark": "άται" } ] },
+            { "label": "we", "cells": [ { "el": "ερχόμαστε", "mark": "όμαστε" }, { "el": "θυμόμαστε", "mark": "όμαστε" } ] }
+          ]
+        }
+      ],
       "explain": "Some everyday verbs end in -μαι, not -ω. They look passive, but mostly mean plain actions: I sit, I sleep, I remember. Two families. -ομαι: έρχομαι, έρχεσαι, έρχεται, ερχόμαστε. -άμαι: θυμάμαι, θυμάσαι, θυμάται, θυμόμαστε. You already know two of them: έρχομαι (week 4) and κοιμήθηκα (week 5). δεν goes in front as usual: δεν θυμάμαι.",
       "examples": [
         {"el": "Δεν θυμάμαι το όνομά του.", "en": "I don't remember his name."},

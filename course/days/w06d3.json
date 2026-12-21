@@ -65,11 +65,55 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Θα διαβάζω ή θα διαβάσω;", "en": "Two forms: ongoing or once"},
+      "rule": "After να and θα: the present form for habits, a second form for one event.",
+      "show": [
+        {
+          "type": "choice",
+          "items": [
+            {
+              "el": "να διαβάζω",
+              "mark": "ζω",
+              "en": "to study, in general",
+              "pic": "🔁",
+              "when": "Habits and things that go on: the form you know.",
+              "ex": [ { "el": "Θέλω να διαβάζω κάθε μέρα.", "mark": "ζω", "en": "I want to study every day" } ]
+            },
+            {
+              "el": "να διαβάσω",
+              "mark": "σω",
+              "en": "to study, once",
+              "pic": "☝️",
+              "when": "One whole event: the σ of the past, διάβασα.",
+              "ex": [ { "el": "Θα διαβάσω απόψε.", "mark": "σω", "en": "I'll study tonight" } ]
+            }
+          ]
+        },
+        {
+          "type": "forms",
+          "items": [
+            { "from": "τρώω", "el": "να φάω", "en": "to eat", "mark": "φάω" },
+            { "from": "πίνω", "el": "να πιω", "en": "to drink", "mark": "πιω" },
+            { "from": "βλέπω", "el": "να δω", "en": "to see", "mark": "δω" },
+            { "from": "λέω", "el": "να πω", "en": "to say", "mark": "πω" }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "A habit, or one time?",
+          "options": ["a habit", "one time"],
+          "items": [
+            { "el": "να δώσω", "a": 1 },
+            { "el": "να μιλάω", "a": 0 },
+            { "el": "να ρωτήσω", "a": 1 },
+            { "el": "να πληρώνω", "a": 0 }
+          ]
+        }
+      ],
       "explain": "After να and θα, most verbs have two forms. The first is the present form you know (διαβάζω): use it for habits and things that go on. θέλω να διαβάζω κάθε μέρα. The second is for one whole event: θα διαβάσω απόψε. You already know it from the past: διάβασα → να διαβάσω. Some common verbs change completely: τρώω → να φάω, βλέπω → να δω, λέω → να πω.",
       "examples": [
-        {"el": "Θέλω να τρώω καλά.", "en": "I want to eat well. (in general)"},
-        {"el": "Θέλω να φάω τώρα.", "en": "I want to eat now. (once)"},
-        {"el": "Θα διαβάζω κάθε μέρα. Απόψε θα διαβάσω λίγο.", "en": "I'll study every day. Tonight I'll study a bit."}
+        {"el": "Θέλω να τρώω καλά.", "en": "I want to eat well. (in general)", "time": "always"},
+        {"el": "Θέλω να φάω τώρα.", "en": "I want to eat now. (once)", "time": "now"},
+        {"el": "Θα διαβάζω κάθε μέρα. Απόψε θα διαβάσω λίγο.", "en": "I'll study every day. Tonight I'll study a bit.", "time": "future"}
       ]
     },
     "sayIt": {

@@ -67,6 +67,29 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Χαρούμενος, χαρούμενη", "en": "Feelings agree with who feels them"},
+      "rule": "Feeling words agree with the person: -ος for a man, -η for a woman.",
+      "show": [
+        {
+          "type": "table",
+          "cols": [ { "h": "a man", "tone": "m" }, { "h": "a woman", "tone": "f" } ],
+          "rows": [
+            { "label": "happy", "cells": [ { "el": "χαρούμενος", "mark": "ος" }, { "el": "χαρούμενη", "mark": "η" } ] },
+            { "label": "stressed", "cells": [ { "el": "αγχωμένος", "mark": "ος" }, { "el": "αγχωμένη", "mark": "η" } ] },
+            { "label": "ready", "cells": [ { "el": "έτοιμος", "mark": "ος" }, { "el": "έτοιμη", "mark": "η" } ] },
+            { "label": "sure", "cells": [ { "el": "σίγουρος", "mark": "ος" }, { "el": "σίγουρη", "mark": "η" } ] }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "A man, or a woman?",
+          "options": ["a man", "a woman"],
+          "items": [
+            { "el": "κουρασμένη", "a": 1 },
+            { "el": "άρρωστος", "a": 0 },
+            { "el": "κρυωμένη", "a": 1 }
+          ]
+        }
+      ],
       "explain": "Feeling words agree with the person. A man is χαρούμενος, αγχωμένος, έτοιμος, σίγουρος; a woman is χαρούμενη, αγχωμένη, έτοιμη, σίγουρη. You know this from κουρασμένος. Many feeling words end in -μένος, for a woman -μένη. Several people: χαρούμενοι (men, or mixed), χαρούμενες (women). About yourself, always the -ος form.",
       "examples": [
         {"el": "Είμαι πολύ χαρούμενος σήμερα.", "en": "I'm very happy today."},

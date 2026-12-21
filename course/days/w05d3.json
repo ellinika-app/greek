@@ -64,6 +64,29 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "αγόρασα, πλήρωσα", "en": "The regular past"},
+      "rule": "Most verbs add σ for the past, and the stress moves back: αγοράζω → αγόρασα.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "from": "αγοράζω", "el": "αγόρασα", "en": "I bought", "mark": "σ" },
+            { "from": "πληρώνω", "el": "πλήρωσα", "en": "I paid", "mark": "σ" },
+            { "from": "μιλάω", "el": "μίλησα", "en": "I spoke", "mark": "σ" },
+            { "from": "δουλεύω", "el": "δούλεψα", "en": "I worked", "mark": "ψ" }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "Now, or yesterday?",
+          "options": ["now", "yesterday"],
+          "items": [
+            { "el": "ξύπνησα", "a": 1 },
+            { "el": "πληρώνω", "a": 0 },
+            { "el": "ρώτησα", "a": 1 },
+            { "el": "αγοράζω", "a": 0 }
+          ]
+        }
+      ],
       "explain": "Most verbs make the past with a σ before the endings: αγοράζω → αγόρασα, μιλάω → μίλησα, πληρώνω → πλήρωσα. After π, β, φ or ευ the σ shows as ψ: δουλεύω → δούλεψα. The stress jumps back to the third syllable from the end: αγόρασα, μίλησα, τελείωσα. If the word is too short for that, an έ goes in front: έμεινα, έφαγα. The endings are the ones you know: -α, -ες, -ε, -αμε, -ατε, -αν.",
       "examples": [
         {"el": "Χθες δούλεψα όλη μέρα.", "en": "Yesterday I worked all day."},

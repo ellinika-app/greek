@@ -91,11 +91,50 @@
     "pattern": {
       "minutes": 4,
       "title": {"el": "Τι; Πού; Πότε; Πώς;", "en": "Question words"},
+      "rule": "The question word comes first, the verb straight after it.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "el": "τι;", "en": "what?" },
+            { "el": "πού;", "en": "where?", "pic": "📍" },
+            { "el": "πότε;", "en": "when?", "pic": "🕒" },
+            { "el": "πώς;", "en": "how?" },
+            { "el": "ποιος; ποια;", "en": "who? (man, woman)", "pic": "👤" },
+            { "el": "πόσο;", "en": "how much?", "pic": "💶" }
+          ]
+        }
+      ],
       "explain": "Put the question word first and the verb straight after it: Πού μένεις; Τι θέλεις; Πότε είναι; The words: τι what, πού where, πότε when, πώς how, ποιος / ποια who (a man / a woman), πόσο how much, γιατί why. γιατί also gives the answer: Γιατί; Γιατί είμαι κουρασμένος! = Why? Because I'm tired!",
       "examples": [
-        {"el": "Πού είναι ο παππούς;", "en": "Where is grandpa?"},
-        {"el": "Πότε είναι το φαγητό;", "en": "When is the meal?"},
-        {"el": "Γιατί δεν θέλεις καφέ;", "en": "Why don't you want coffee?"}
+        {
+          "el": "Πού είναι ο παππούς;",
+          "en": "Where is grandpa?",
+          "parts": [
+            { "el": "Πού", "en": "where", "role": "where", "mark": "Πού" },
+            { "el": "είναι", "en": "is", "role": "act" },
+            { "el": "ο παππούς;", "en": "grandpa", "role": "who" }
+          ]
+        },
+        {
+          "el": "Πότε είναι το φαγητό;",
+          "en": "When is the meal?",
+          "parts": [
+            { "el": "Πότε", "en": "when", "role": "when", "mark": "Πότε" },
+            { "el": "είναι", "en": "is", "role": "act" },
+            { "el": "το φαγητό;", "en": "the meal", "role": "who" }
+          ]
+        },
+        {
+          "el": "Γιατί δεν θέλεις καφέ;",
+          "en": "Why don't you want coffee?",
+          "parts": [
+            { "el": "Γιατί", "en": "why", "role": "link", "mark": "Γιατί" },
+            { "el": "δεν", "en": "not", "role": "small" },
+            { "el": "θέλεις", "en": "you want", "role": "act" },
+            { "el": "καφέ;", "en": "coffee", "role": "what" }
+          ]
+        }
       ]
     },
     "sayIt": {

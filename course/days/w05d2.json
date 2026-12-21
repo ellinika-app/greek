@@ -64,12 +64,63 @@
     },
     "pattern": {
       "minutes": 5,
-      "title": {"el": "πήγα, πήγες, πήγε", "en": "Past endings"},
+      "title": { "el": "πήγα, πήγες, πήγε", "en": "Past endings" },
+      "rule": "One set of endings puts almost every verb in the past.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "el": "πήγα", "en": "I went", "mark": "α" },
+            { "el": "πήγες", "en": "you went", "mark": "ες" },
+            { "el": "πήγε", "en": "he, she went", "mark": "ε" },
+            { "el": "πήγαμε", "en": "we went", "mark": "αμε" },
+            { "el": "πήγατε", "en": "you all went", "mark": "ατε" },
+            { "el": "πήγαν", "en": "they went", "mark": "αν" }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "Who went?",
+          "options": ["I", "we", "they"],
+          "items": [
+            { "el": "πήγαμε", "a": 1 },
+            { "el": "πήγαν", "a": 2 },
+            { "el": "πήγα", "a": 0 }
+          ]
+        }
+      ],
       "explain": "Almost every past verb takes one set of endings: πήγα (I went), πήγες (you went), πήγε (he, she went), πήγαμε (we), πήγατε (you, several), πήγαν (they). The most used verbs have their own past form, so learn them as words: τρώω → έφαγα, πίνω → ήπια, λέω → είπα, κάνω → έκανα; είδα and ήρθα share their root with να δω and να έρθω. One trap: the first ε drops in the we-form: έφαγα but φάγαμε, έκανα but κάναμε.",
       "examples": [
-        {"el": "Χθες πήγαμε στην Πλάκα.", "en": "Yesterday we went to Plaka."},
-        {"el": "Τι έφαγες; Σουβλάκι;", "en": "What did you eat? Souvlaki?"},
-        {"el": "Δεν είδα τον παππού.", "en": "I didn't see grandpa."}
+        {
+          "el": "Χθες πήγαμε στην Πλάκα.",
+          "en": "Yesterday we went to Plaka.",
+          "time": "past",
+          "parts": [
+            { "el": "Χθες", "en": "yesterday", "role": "when" },
+            { "el": "πήγαμε", "en": "we went", "role": "act", "mark": "αμε" },
+            { "el": "στην Πλάκα", "en": "to Plaka", "role": "where" }
+          ]
+        },
+        {
+          "el": "Τι έφαγες; Σουβλάκι;",
+          "en": "What did you eat? Souvlaki?",
+          "time": "past",
+          "parts": [
+            { "el": "Τι", "en": "what", "role": "what" },
+            { "el": "έφαγες;", "en": "did you eat?", "role": "act", "mark": "ες" },
+            { "el": "Σουβλάκι;", "en": "souvlaki?", "role": "what" }
+          ]
+        },
+        {
+          "el": "Δεν είδα τον παππού.",
+          "en": "I didn't see grandpa.",
+          "time": "past",
+          "parts": [
+            { "el": "Δεν", "en": "not", "role": "small" },
+            { "el": "είδα", "en": "I saw", "role": "act", "mark": "α" },
+            { "el": "τον παππού", "en": "grandpa", "role": "what" }
+          ]
+        }
       ]
     },
     "sayIt": {

@@ -67,12 +67,47 @@
     },
     "pattern": {
       "minutes": 5,
-      "title": {"el": "Όταν έρθω, θα σε πάρω", "en": "When and if, about the future"},
+      "title": { "el": "Όταν έρθω, θα σε πάρω", "en": "When and if, about the future" },
+      "rule": "No θα after όταν or αν. It goes in the other half.",
       "explain": "About the future, όταν (when) and αν (if) take the second form, the one you use after να, and never θα: όταν έρθω, αν μπορέσω. θα goes only in the other half of the sentence: Όταν έρθω, θα σε πάρω τηλέφωνο. Αν μπορέσω, θα πάω στο νησί. The halves can swap: Θα σε πάρω όταν έρθω.",
       "examples": [
-        {"el": "Όταν έρθω στην Αθήνα, θα σε πάρω τηλέφωνο.", "en": "When I come to Athens, I'll call you."},
-        {"el": "Αν μπορέσω, θα μείνω περισσότερο.", "en": "If I can, I'll stay longer."},
-        {"el": "Θα πάμε στη θάλασσα όταν κάνει ζέστη.", "en": "We'll go to the sea when it's hot."}
+        {
+          "el": "Όταν έρθω στην Αθήνα, θα σε πάρω τηλέφωνο.",
+          "en": "When I come to Athens, I'll call you.",
+          "time": "future",
+          "parts": [
+            { "el": "Όταν", "en": "when", "role": "link", "mark": "Όταν" },
+            { "el": "έρθω", "en": "I come", "role": "act" },
+            { "el": "στην Αθήνα,", "en": "to Athens", "role": "where" },
+            { "el": "θα", "en": "will", "role": "small", "mark": "θα", "br": true },
+            { "el": "σε", "en": "you", "role": "small", "mark": "σε" },
+            { "el": "πάρω τηλέφωνο", "en": "I call", "role": "act" }
+          ]
+        },
+        {
+          "el": "Αν μπορέσω, θα μείνω περισσότερο.",
+          "en": "If I can, I'll stay longer.",
+          "time": "future",
+          "parts": [
+            { "el": "Αν", "en": "if", "role": "link", "mark": "Αν" },
+            { "el": "μπορέσω,", "en": "I can", "role": "act" },
+            { "el": "θα", "en": "will", "role": "small", "mark": "θα", "br": true },
+            { "el": "μείνω", "en": "I stay", "role": "act" },
+            { "el": "περισσότερο", "en": "longer", "role": "how" }
+          ]
+        },
+        {
+          "el": "Θα πάμε στη θάλασσα όταν κάνει ζέστη.",
+          "en": "We'll go to the sea when it's hot.",
+          "time": "future",
+          "parts": [
+            { "el": "Θα", "en": "will", "role": "small", "mark": "Θα" },
+            { "el": "πάμε", "en": "we go", "role": "act" },
+            { "el": "στη θάλασσα", "en": "to the sea", "role": "where" },
+            { "el": "όταν", "en": "when", "role": "link", "mark": "όταν", "br": true },
+            { "el": "κάνει ζέστη", "en": "it is hot", "role": "act" }
+          ]
+        }
       ]
     },
     "sayIt": {

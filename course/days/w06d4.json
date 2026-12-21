@@ -65,12 +65,49 @@
     },
     "pattern": {
       "minutes": 5,
-      "title": {"el": "Πάντα, ποτέ, συχνά", "en": "Time words choose the form"},
+      "title": { "el": "Πάντα, ποτέ, συχνά", "en": "Time words choose the form" },
+      "rule": "How-often words take the ongoing form. One-time words take the one-event form.",
+      "show": [
+        {
+          "type": "steps",
+          "style": "scale",
+          "items": [
+            { "el": "ποτέ", "en": "never", "level": 0 },
+            { "el": "μερικές φορές", "en": "sometimes", "level": 1 },
+            { "el": "συχνά", "en": "often", "level": 2 },
+            { "el": "συνήθως", "en": "usually", "level": 3 },
+            { "el": "πάντα", "en": "always", "level": 4 }
+          ]
+        },
+        {
+          "type": "choice",
+          "items": [
+            {
+              "el": "κάθε μέρα",
+              "en": "every day",
+              "pic": "🔁",
+              "when": "How often: the ongoing form.",
+              "ex": [
+                { "el": "Θα πίνω νερό κάθε μέρα.", "mark": "πίνω", "en": "I'll drink water every day" }
+              ]
+            },
+            {
+              "el": "αύριο",
+              "en": "tomorrow",
+              "pic": "☝️",
+              "when": "One time: the one-event form.",
+              "ex": [
+                { "el": "Θα ξεκινήσω αύριο.", "mark": "ξεκινήσω", "en": "I'll start tomorrow" }
+              ]
+            }
+          ]
+        }
+      ],
       "explain": "Words for how often take the first form: πάντα, συχνά, μερικές φορές, κάθε μέρα, συνήθως. Θα πίνω νερό κάθε μέρα. Words for one time take the second: αύριο, απόψε, μια φορά. Θα ξεκινήσω αύριο. ποτέ also needs δεν: δεν πίνω ποτέ καφέ. Two handy openers: να σου πω (let me tell you) and θα σου πω (I'll tell you).",
       "examples": [
-        {"el": "Δεν πίνω ποτέ καφέ το βράδυ.", "en": "I never drink coffee in the evening."},
-        {"el": "Θα προσπαθήσω να διαβάζω κάθε μέρα.", "en": "I'll try to study every day."},
-        {"el": "Θα ξεκινήσω αύριο.", "en": "I'll start tomorrow."}
+        { "el": "Δεν πίνω ποτέ καφέ το βράδυ.", "en": "I never drink coffee in the evening." },
+        { "el": "Θα προσπαθήσω να διαβάζω κάθε μέρα.", "en": "I'll try to study every day." },
+        { "el": "Θα ξεκινήσω αύριο.", "en": "I'll start tomorrow." }
       ],
       "link": "French does the same: je ne bois jamais. Greek: δεν πίνω ποτέ."
     },

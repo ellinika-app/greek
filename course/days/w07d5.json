@@ -66,12 +66,28 @@
     },
     "pattern": {
       "minutes": 5,
-      "title": {"el": "Με το μετρό, με τα πόδια", "en": "How you travel: με + το / τα"},
+      "title": { "el": "Με το μετρό, με τα πόδια", "en": "How you travel: με + το / τα" },
+      "rule": "How you travel: με + το (με το μετρό). On foot: με τα πόδια. Taxi: με ταξί.",
+      "show": [
+        {
+          "type": "frame",
+          "before": "Πάω με",
+          "after": ".",
+          "en": "I go …",
+          "options": [
+            { "el": "το μετρό", "en": "by metro", "pic": "🚇" },
+            { "el": "το λεωφορείο", "en": "by bus", "pic": "🚌" },
+            { "el": "το αυτοκίνητο", "en": "by car", "pic": "🚗" },
+            { "el": "τα πόδια", "en": "on foot", "pic": "🚶" },
+            { "el": "ταξί", "en": "by taxi", "pic": "🚕" }
+          ]
+        }
+      ],
       "explain": "To say how you travel, use με and the article: με το μετρό, με το λεωφορείο, με το αυτοκίνητο, με τα πόδια (on foot). With a taxi people often drop the article: με ταξί. πηγαίνω is the longer form of πάω; in the present both work: πηγαίνω στη δουλειά με το μετρό. After θα or να they differ: θα πηγαίνω (regularly), θα πάω (once).",
       "examples": [
-        {"el": "Πηγαίνω στη δουλειά με το μετρό.", "en": "I go to work by metro."},
-        {"el": "Πάμε με τα πόδια; Είναι κοντά.", "en": "Shall we walk? It's close."},
-        {"el": "Ένα εισιτήριο για τον Πειραιά, παρακαλώ.", "en": "A ticket to Piraeus, please."}
+        { "el": "Πηγαίνω στη δουλειά με το μετρό.", "en": "I go to work by metro." },
+        { "el": "Πάμε με τα πόδια; Είναι κοντά.", "en": "Shall we walk? It's close." },
+        { "el": "Ένα εισιτήριο για τον Πειραιά, παρακαλώ.", "en": "A ticket to Piraeus, please." }
       ]
     },
     "sayIt": {

@@ -63,11 +63,51 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Μου λες; Σου είπα.", "en": "To me, to you: μου, σου, του, της"},
+      "rule": "The words for 'my, your' also mean 'to me, to you' in front of a verb.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "el": "μου", "en": "to me" },
+            { "el": "σου", "en": "to you" },
+            { "el": "του, της", "en": "to him, to her" },
+            { "el": "μας", "en": "to us" },
+            { "el": "σας", "en": "to you all, polite" },
+            { "el": "τους", "en": "to them" }
+          ]
+        }
+      ],
       "explain": "'To me, to you' uses the same small words as 'my, your', but placed just before the verb: μου λες; (will you tell me?), σου είπα (I told you), του έδωσα (I gave him), της έστειλα (I sent her). Plural: μας (to us), σας (to you all, or polite), τους (to them). The thing given comes after the verb: του έδωσα το δώρο.",
       "examples": [
-        {"el": "Σου είπα, έρχομαι την Κυριακή.", "en": "I told you, I'm coming on Sunday."},
-        {"el": "Της έστειλα μήνυμα χθες.", "en": "I sent her a message yesterday."},
-        {"el": "Μου φέρνεις ένα νερό;", "en": "Will you bring me a water?"}
+        {
+          "el": "Σου είπα, έρχομαι την Κυριακή.",
+          "en": "I told you, I'm coming on Sunday.",
+          "parts": [
+            { "el": "Σου", "en": "to you", "role": "small", "mark": "Σου" },
+            { "el": "είπα,", "en": "I said", "role": "act" },
+            { "el": "έρχομαι", "en": "I'm coming", "role": "act", "br": true },
+            { "el": "την Κυριακή", "en": "on Sunday", "role": "when" }
+          ]
+        },
+        {
+          "el": "Της έστειλα μήνυμα χθες.",
+          "en": "I sent her a message yesterday.",
+          "parts": [
+            { "el": "Της", "en": "to her", "role": "small", "mark": "Της" },
+            { "el": "έστειλα", "en": "I sent", "role": "act" },
+            { "el": "μήνυμα", "en": "a message", "role": "what" },
+            { "el": "χθες", "en": "yesterday", "role": "when" }
+          ]
+        },
+        {
+          "el": "Μου φέρνεις ένα νερό;",
+          "en": "Will you bring me a water?",
+          "parts": [
+            { "el": "Μου", "en": "to me", "role": "small", "mark": "Μου" },
+            { "el": "φέρνεις", "en": "you bring", "role": "act" },
+            { "el": "ένα νερό;", "en": "a water", "role": "what" }
+          ]
+        }
       ]
     },
     "sayIt": {

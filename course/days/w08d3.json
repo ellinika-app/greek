@@ -65,12 +65,63 @@
     },
     "pattern": {
       "minutes": 5,
-      "title": {"el": "Πήγαινα: κάθε καλοκαίρι, παλιά", "en": "The 'used to' past: πήγαινα"},
+      "title": { "el": "Πήγαινα: κάθε καλοκαίρι, παλιά", "en": "The 'used to' past: πήγαινα" },
+      "rule": "What used to happen, or was going on: the 'always' form with past endings.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "from": "πηγαίνω", "el": "πήγαινα", "en": "I used to go", "mark": "πήγαιν" },
+            { "from": "μένω", "el": "έμενα", "en": "I used to live", "mark": "έμεν" },
+            { "from": "παίζω", "el": "έπαιζα", "en": "I used to play", "mark": "έπαιζ" }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "Once, or again and again?",
+          "options": ["once", "again and again"],
+          "items": [
+            { "el": "πήγαινα", "a": 1 },
+            { "el": "πήγα", "a": 0 },
+            { "el": "έφαγα", "a": 0 },
+            { "el": "έτρωγα", "a": 1 }
+          ]
+        }
+      ],
       "explain": "For what used to happen again and again, or was going on, Greek takes the first form (the 'always' form) with past endings: πηγαίνω → πήγαινα, μένω → έμενα, παίζω → έπαιζα. The endings are the ones you know from πήγα: -α, -ες, -ε, -αμε, -ατε, -αν. Compare: Κάθε καλοκαίρι πηγαίναμε στο χωριό (again and again). Πέρσι πήγαμε στο χωριό (once). ήθελα and μπορούσα are this form too.",
       "examples": [
-        {"el": "Όταν ήμουν μικρός, έμενα σε ένα μικρό σπίτι.", "en": "When I was little, I lived in a small house."},
-        {"el": "Κάθε καλοκαίρι πηγαίναμε στο χωριό.", "en": "Every summer we went to the village."},
-        {"el": "Πέρσι πήγα στο χωριό μία φορά.", "en": "Last year I went to the village once."}
+        {
+          "el": "Όταν ήμουν μικρός, έμενα σε ένα μικρό σπίτι.",
+          "en": "When I was little, I lived in a small house.",
+          "time": "past-ongoing",
+          "parts": [
+            { "el": "Όταν", "en": "when", "role": "link" },
+            { "el": "ήμουν μικρός,", "en": "I was little", "role": "act" },
+            { "el": "έμενα", "en": "I lived", "role": "act", "mark": "έμεν", "br": true },
+            { "el": "σε ένα μικρό σπίτι", "en": "in a small house", "role": "where" }
+          ]
+        },
+        {
+          "el": "Κάθε καλοκαίρι πηγαίναμε στο χωριό.",
+          "en": "Every summer we went to the village.",
+          "time": "past-habit",
+          "parts": [
+            { "el": "Κάθε καλοκαίρι", "en": "every summer", "role": "when" },
+            { "el": "πηγαίναμε", "en": "we used to go", "role": "act", "mark": "πηγαίν" },
+            { "el": "στο χωριό", "en": "to the village", "role": "where" }
+          ]
+        },
+        {
+          "el": "Πέρσι πήγαμε στο χωριό μία φορά.",
+          "en": "Last year we went to the village once.",
+          "time": "past",
+          "parts": [
+            { "el": "Πέρσι", "en": "last year", "role": "when" },
+            { "el": "πήγαμε", "en": "we went", "role": "act", "mark": "πήγ" },
+            { "el": "στο χωριό", "en": "to the village", "role": "where" },
+            { "el": "μία φορά", "en": "one time", "role": "when" }
+          ]
+        }
       ]
     },
     "sayIt": {

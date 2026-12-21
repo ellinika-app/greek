@@ -86,11 +86,38 @@
     "pattern": {
       "minutes": 4,
       "title": "ο, η, το",
+      "rule": "Every noun is ο, η or το. Learn each noun with its little word.",
+      "show": [
+        {
+          "type": "table",
+          "cols": [
+            { "h": "ο", "sub": "masculine", "tone": "m" },
+            { "h": "η", "sub": "feminine", "tone": "f" },
+            { "h": "το", "sub": "neuter", "tone": "n" }
+          ],
+          "rows": [
+            {
+              "cells": [
+                { "el": "ο παππούς", "en": "grandpa", "pic": "👴" },
+                { "el": "η γιαγιά", "en": "grandma", "pic": "👵" },
+                { "el": "το παιδί", "en": "child", "pic": "🧒" }
+              ]
+            },
+            {
+              "cells": [
+                { "el": "ο καφές", "en": "coffee", "pic": "☕" },
+                { "el": "η μέρα", "en": "day", "pic": "☀️" },
+                { "el": "το νερό", "en": "water", "pic": "💧" }
+              ]
+            }
+          ]
+        }
+      ],
       "explain": "Every Greek noun is one of three kinds, and the word for 'the' shows which: ο for masculine, η for feminine, το for neuter. Men are ο and women are η, but things can be any of the three, so learn each noun with its little word: ο καφές, η μέρα, το παιδί. Names take it too: ο Κρις, η Ελένη. 'My' comes after the noun: η μαμά μου.",
       "examples": [
-        {"el": "Ο παππούς είναι εδώ.", "en": "Grandpa is here."},
-        {"el": "Η γιαγιά μου είναι καλά.", "en": "My grandma is well."},
-        {"el": "Το παιδί είναι εδώ.", "en": "The child is here."}
+        { "el": "Ο παππούς είναι εδώ.", "en": "Grandpa is here." },
+        { "el": "Η γιαγιά μου είναι καλά.", "en": "My grandma is well." },
+        { "el": "Το παιδί είναι εδώ.", "en": "The child is here." }
       ],
       "link": "French has le and la; Greek adds a third."
     },

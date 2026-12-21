@@ -63,13 +63,25 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Ζητάω ευγενικά", "en": "Asking nicely"},
+      "rule": "For a softer request, put θα before μπορούσες. To a stranger: θα μπορούσατε.",
+      "show": [
+        {
+          "type": "steps",
+          "style": "scale",
+          "items": [
+            { "label": "family, friends", "el": "Μπορείς να…;", "en": "can you…?", "level": 1 },
+            { "label": "older relatives", "el": "Θα μπορούσες να…;", "en": "could you…?", "mark": "Θα", "level": 3 },
+            { "label": "a stranger", "el": "Θα μπορούσατε να…;", "en": "could you…? (polite)", "mark": "ατε", "level": 4 }
+          ]
+        }
+      ],
       "explain": "To ask someone to do something, use μπορείς να + the one-event form: Μπορείς να μιλήσεις; Μπορείς να με πάρεις; To sound softer, put θα before μπορούσες, the 'used to' form you know from μπορούσα. Θα μπορούσες is like English 'could you'; to a stranger it is θα μπορούσατε. On the phone, with older relatives and with strangers, the softer form is always safe.",
+      "link": "The same softening as English can → could, French peux-tu → pourrais-tu.",
       "examples": [
         {"el": "Μπορείς να μιλήσεις τώρα;", "en": "Can you talk now?"},
         {"el": "Θα μπορούσες να με πάρεις αργότερα;", "en": "Could you call me later?"},
         {"el": "Θα μπορούσατε να μιλάτε λίγο πιο σιγά;", "en": "Could you speak a little more slowly? (polite)"}
-      ],
-      "link": "The same softening as English can → could, French peux-tu → pourrais-tu."
+      ]
     },
     "sayIt": {
       "minutes": 12,

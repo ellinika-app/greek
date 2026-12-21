@@ -88,11 +88,21 @@
     "pattern": {
       "minutes": 4,
       "title": "σου or σας",
+      "rule": "Two words for 'you': σου to someone close, σας to strangers and groups.",
+      "show": [
+        {
+          "type": "choice",
+          "items": [
+            { "el": "γεια σου", "mark": "σου", "en": "hi, bye", "pic": "👵", "when": "One person you know: family, friends, children." },
+            { "el": "γεια σας", "mark": "σας", "en": "hello, goodbye", "pic": "🏪", "when": "A stranger, or several people at once." }
+          ]
+        }
+      ],
       "explain": "Greek has two ways to say 'you'. σου is for one person you know: family, friends, children. σας is for several people, or for one person you don't know, such as a shopkeeper or an older stranger. So it is γεια σου to your grandmother, and γεια σας in a shop or to the whole table. This choice comes back again and again, so start hearing it now.",
       "examples": [
-        {"el": "Γεια σου, θεία!", "en": "Hi, auntie!"},
-        {"el": "Γεια σας!", "en": "Hello! (walking into a shop, or to everyone at the table)"},
-        {"el": "Καλημέρα σας!", "en": "Good morning! (polite, to a neighbour)"}
+        { "el": "Γεια σου, θεία!", "en": "Hi, auntie!" },
+        { "el": "Γεια σας!", "en": "Hello! (walking into a shop, or to everyone at the table)" },
+        { "el": "Καλημέρα σας!", "en": "Good morning! (polite, to a neighbour)" }
       ],
       "link": "The same split as French tu and vous."
     },

@@ -65,11 +65,24 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "ήμουν, είχα", "en": "I was, I had"},
+      "rule": "The past of είμαι is ήμουν, the past of έχω is είχα. Stress on the first syllable.",
+      "show": [
+        {
+          "type": "table",
+          "cols": [ { "h": "είμαι", "sub": "was, were" }, { "h": "έχω", "sub": "had" } ],
+          "rows": [
+            { "label": "I", "cells": [ { "el": "ήμουν", "mark": "μουν" }, { "el": "είχα", "mark": "α" } ] },
+            { "label": "you", "cells": [ { "el": "ήσουν", "mark": "σουν" }, { "el": "είχες", "mark": "ες" } ] },
+            { "label": "he or she", "cells": [ { "el": "ήταν", "mark": "ταν" }, { "el": "είχε", "mark": "ε" } ] },
+            { "label": "we", "cells": [ { "el": "ήμασταν", "mark": "μασταν" }, { "el": "είχαμε", "mark": "αμε" } ] }
+          ]
+        }
+      ],
       "explain": "The past of είμαι has its own forms: ήμουν (I was), ήσουν (you were), ήταν (he, she, it was, and also they were), ήμασταν (we were). The past of έχω takes the usual past endings: είχα, είχες, είχε, είχαμε. Questions and 'not' work as in the present: Ήσουν σπίτι; Δεν ήμουν εκεί. In all of them the stress sits on the first syllable.",
       "examples": [
-        {"el": "Χθες ήμουν στη δουλειά.", "en": "Yesterday I was at work."},
-        {"el": "Πού ήσουν, παιδί μου;", "en": "Where were you, my dear?"},
-        {"el": "Είχα πολλή δουλειά.", "en": "I had a lot of work."}
+        {"el": "Χθες ήμουν στη δουλειά.", "en": "Yesterday I was at work.", "time": "past"},
+        {"el": "Πού ήσουν, παιδί μου;", "en": "Where were you, my dear?", "time": "past"},
+        {"el": "Είχα πολλή δουλειά.", "en": "I had a lot of work.", "time": "past"}
       ]
     },
     "sayIt": {

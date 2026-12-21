@@ -66,11 +66,35 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Μιλάω, μιλάς, μιλάει", "en": "Verbs in -άω"},
+      "rule": "Verbs in -άω keep the stressed ά in every ending: μιλάς, μιλάμε.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "el": "μιλάω", "en": "I speak", "mark": "άω" },
+            { "el": "μιλάς", "en": "you speak", "mark": "άς" },
+            { "el": "μιλάει", "en": "he, she speaks", "mark": "άει" },
+            { "el": "μιλάμε", "en": "we speak", "mark": "άμε" },
+            { "el": "μιλάτε", "en": "you all speak", "mark": "άτε" },
+            { "el": "μιλάνε", "en": "they speak", "mark": "άνε" }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "Who?",
+          "options": ["I", "you", "we"],
+          "items": [
+            { "el": "Πεινάς;", "a": 1 },
+            { "el": "Μιλάμε μόνο ελληνικά!", "a": 2 },
+            { "el": "Ναι, πεινάω.", "a": 0 }
+          ]
+        }
+      ],
       "explain": "Some verbs end in -άω, not -ω. You know μιλάω and πεινάω. Their endings: μιλάω, μιλάς, μιλάει, μιλάμε, μιλάτε, μιλάνε. The same for ρωτάω, διψάω, αγαπάω, ξυπνάω. τρώω (I eat) is close: τρώω, τρως, τρώει, τρώμε, τρώτε, τρώνε. πίνω (I drink) is a plain -ω verb: πίνω, πίνεις, πίνει.",
       "examples": [
-        {"el": "Μιλάς ελληνικά;", "en": "Do you speak Greek?"},
-        {"el": "Τι τρώμε σήμερα;", "en": "What are we eating today?"},
-        {"el": "Διψάω. Πίνω λίγο νερό.", "en": "I'm thirsty. I'll drink some water."}
+        { "el": "Μιλάς ελληνικά;", "en": "Do you speak Greek?" },
+        { "el": "Τι τρώμε σήμερα;", "en": "What are we eating today?" },
+        { "el": "Διψάω. Πίνω λίγο νερό.", "en": "I'm thirsty. I'll drink some water." }
       ]
     },
     "sayIt": {

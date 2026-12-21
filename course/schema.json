@@ -206,6 +206,34 @@
         }
       }
     },
+    "example": {
+      "$comment": "A pattern example. parts = the sentence cut into blocks, in order, each with its literal meaning and its job; mark = the letters inside the block to highlight (an ending, a small word); time = where it sits on the timeline.",
+      "type": "object",
+      "required": ["el", "en"],
+      "additionalProperties": false,
+      "properties": {
+        "el": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 },
+        "time": { "enum": ["past", "past-habit", "past-ongoing", "past-interrupted", "up-to-now", "now", "always", "future"] },
+        "parts": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": ["el", "en", "role"],
+            "additionalProperties": false,
+            "properties": {
+              "el": { "type": "string", "minLength": 1 },
+              "en": { "type": "string", "minLength": 1 },
+              "role": { "enum": ["who", "act", "what", "when", "where", "how", "link", "small"] },
+              "mark": { "type": "string", "minLength": 1 },
+              "br": { "type": "boolean", "$comment": "This block starts a new line: the second half of a two-part sentence." }
+            }
+          }
+        }
+      }
+    },
     "ids": {
       "type": "array",
       "items": {
@@ -511,14 +539,33 @@
         "explain": {
           "type": "string",
           "minLength": 1,
-          "$comment": "English, at most 80 words."
+          "$comment": "English, at most 80 words. Shown folded behind a tap when rule is present."
+        },
+        "rule": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 90,
+          "$comment": "The pattern in one short line, English. The only prose shown before the examples."
+        },
+        "show": {
+          "$comment": "The visuals for this grammar point, in order: one to three blocks. Each block has a type and the fields that type needs; scripts/validate.js checks them and .claude/skills/lesson-format/references/visuals.md describes them.",
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["type"],
+            "properties": {
+              "type": { "enum": ["forms", "table", "choice", "frame", "steps", "place", "clock", "talk", "signs", "letter", "pick"] }
+            }
+          }
         },
         "examples": {
           "type": "array",
           "minItems": 3,
           "maxItems": 3,
           "items": {
-            "$ref": "#/$defs/pair"
+            "$ref": "#/$defs/example"
           }
         },
         "link": {

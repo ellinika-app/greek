@@ -1,6 +1,6 @@
 // Offline support. scripts/build.js rewrites the VERSION line whenever any site file changes,
 // which makes the browser install this worker again and fetch a fresh copy of everything.
-const VERSION = 'e76f0311fd';
+const VERSION = 'd685428973';
 const CACHE = 'greek-' + VERSION;
 
 self.addEventListener('install', (event) => {

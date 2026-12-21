@@ -68,11 +68,56 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Ενώ περίμενα, ξαφνικά…", "en": "Background and event in one story"},
+      "rule": "The was-doing past sets the scene. The one-event past moves the story on.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "el": "όταν", "en": "when" },
+            { "el": "ενώ", "en": "while" },
+            { "el": "ξαφνικά", "en": "suddenly" },
+            { "el": "τελικά", "en": "in the end" },
+            { "el": "γι' αυτό", "en": "that's why" }
+          ]
+        }
+      ],
       "explain": "A story mixes the two pasts. The 'was doing' form paints the background: έτρωγα, πήγαινα, έβρεχε. The one-event form moves the story on: ήρθε, άρχισε, έφυγε. Linking words hold it together: όταν and ενώ (when, while), ξαφνικά, μετά, όμως, τελικά, γι' αυτό. A background verb usually sits next to όταν or ενώ; the event follows.",
       "examples": [
-        {"el": "Όταν έτρωγα, ήρθε ο Νίκος.", "en": "When I was eating, Nikos came."},
-        {"el": "Ενώ περίμενα το λεωφορείο, άρχισε να βρέχει.", "en": "While I was waiting for the bus, it started to rain."},
-        {"el": "Άργησα, γι' αυτό πήρα ταξί.", "en": "I was late, that's why I took a taxi."}
+        {
+          "el": "Όταν έτρωγα, ήρθε ο Νίκος.",
+          "en": "When I was eating, Nikos came.",
+          "time": "past-interrupted",
+          "parts": [
+            { "el": "Όταν", "en": "when", "role": "link", "mark": "Όταν" },
+            { "el": "έτρωγα,", "en": "I was eating", "role": "act" },
+            { "el": "ήρθε", "en": "came", "role": "act", "br": true },
+            { "el": "ο Νίκος", "en": "Nikos", "role": "who" }
+          ]
+        },
+        {
+          "el": "Ενώ περίμενα το λεωφορείο, άρχισε να βρέχει.",
+          "en": "While I was waiting for the bus, it started to rain.",
+          "time": "past-interrupted",
+          "parts": [
+            { "el": "Ενώ", "en": "while", "role": "link", "mark": "Ενώ" },
+            { "el": "περίμενα", "en": "I was waiting for", "role": "act" },
+            { "el": "το λεωφορείο,", "en": "the bus", "role": "what" },
+            { "el": "άρχισε", "en": "it started", "role": "act", "br": true },
+            { "el": "να", "en": "to", "role": "small" },
+            { "el": "βρέχει", "en": "it rains", "role": "act" }
+          ]
+        },
+        {
+          "el": "Άργησα, γι' αυτό πήρα ταξί.",
+          "en": "I was late, that's why I took a taxi.",
+          "time": "past",
+          "parts": [
+            { "el": "Άργησα,", "en": "I was late", "role": "act" },
+            { "el": "γι' αυτό", "en": "that's why", "role": "link", "mark": "γι' αυτό", "br": true },
+            { "el": "πήρα", "en": "I took", "role": "act" },
+            { "el": "ταξί", "en": "a taxi", "role": "what" }
+          ]
+        }
       ]
     },
     "sayIt": {

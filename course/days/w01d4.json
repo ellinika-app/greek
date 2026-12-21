@@ -85,11 +85,34 @@
     "pattern": {
       "minutes": 4,
       "title": "-ω is I, -εις is you",
+      "rule": "The ending says who: -ω is I, -εις is you.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "el": "θέλω", "en": "I want", "mark": "ω" },
+            { "el": "θέλεις", "en": "you want", "mark": "εις" },
+            { "el": "καταλαβαίνω", "en": "I understand", "mark": "ω" },
+            { "el": "καταλαβαίνεις", "en": "you understand", "mark": "εις" }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "Who?",
+          "options": ["I", "you"],
+          "items": [
+            { "el": "Θέλεις νερό;", "a": 1 },
+            { "el": "Δεν καταλαβαίνω.", "a": 0 },
+            { "el": "Μιλάω λίγο ελληνικά.", "a": 0 },
+            { "el": "Θέλεις καφέ, γιαγιά;", "a": 1 }
+          ]
+        }
+      ],
       "explain": "The end of the verb tells you who. -ω is 'I': θέλω, καταλαβαίνω. -εις is 'you', to one person you know: θέλεις, καταλαβαίνεις. So Greek usually leaves out the words for I and you; εγώ and εσύ are added only to stress or contrast: Εγώ θέλω τσάι. Εσύ; Some verbs end in -άω and -άς instead: μιλάω, μιλάς. Those come in week 3.",
       "examples": [
-        {"el": "Καταλαβαίνω λίγο.", "en": "I understand a little."},
-        {"el": "Καταλαβαίνεις;", "en": "Do you understand?"},
-        {"el": "Δεν θέλεις καφέ;", "en": "Don't you want coffee?"}
+        { "el": "Καταλαβαίνω λίγο.", "en": "I understand a little." },
+        { "el": "Καταλαβαίνεις;", "en": "Do you understand?" },
+        { "el": "Δεν θέλεις καφέ;", "en": "Don't you want coffee?" }
       ]
     },
     "sayIt": {

@@ -67,13 +67,37 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Ημερομηνίες και «για πόσο»", "en": "Dates, and how long"},
+      "rule": "A date: στις + number + month in -ου; the 1st is την πρώτη. How long: για.",
+      "show": [
+        {
+          "type": "frame",
+          "before": "στις",
+          "en": "on …",
+          "options": [
+            { "el": "δέκα Απριλίου", "en": "10 April" },
+            { "el": "είκοσι Ιουλίου", "en": "20 July" },
+            { "el": "τρεις Οκτωβρίου", "en": "3 October" }
+          ]
+        },
+        {
+          "type": "frame",
+          "before": "Θα μείνω για",
+          "after": ".",
+          "en": "I'll stay for …",
+          "options": [
+            { "el": "δύο μέρες", "en": "two days" },
+            { "el": "τρεις εβδομάδες", "en": "three weeks" },
+            { "el": "έναν μήνα", "en": "a month" }
+          ]
+        }
+      ],
       "explain": "A date is στις + number + the month in its του-form: στις δέκα Απριλίου, στις είκοσι Ιουλίου, στις τρεις Οκτωβρίου. The numbers are feminine here (στις τέσσερις), because ημέρα is understood. Only 'the first' is different: την πρώτη Αυγούστου. Most months simply end in -ου: Απριλίου, Ιουλίου, Αυγούστου, Ιανουαρίου. How long takes για: για τρεις εβδομάδες, για δύο μέρες, για έναν μήνα.",
+      "link": "για + a length of time works like French «pour trois semaines».",
       "examples": [
         {"el": "Η Δάφνη φτάνει στις δέκα Απριλίου.", "en": "Dafni arrives on the tenth of April."},
         {"el": "Η πτήση φεύγει την πρώτη Ιουλίου.", "en": "The flight leaves on the first of July."},
         {"el": "Θα μείνω για τρεις εβδομάδες.", "en": "I'll stay for three weeks."}
-      ],
-      "link": "για + a length of time works like French «pour trois semaines»."
+      ]
     },
     "sayIt": {
       "minutes": 12,

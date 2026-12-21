@@ -128,9 +128,24 @@
   };
 
   STEP.pattern = function (ctx, d, api) {
-    ctx.card(G.text(d.title, 'h-big'), h('p', { class: 'lead' }, d.explain),
-      d.link ? h('p', { class: 'note' }, d.link) : null,
-      d.examples.map((e) => h('div', { class: 'box flat' }, G.gr(e.el, { size: 'l', tr: ctx.tr, en: e.en, enOpen: true }))));
+    const plain = (e) => h('div', { class: 'box flat' }, G.gr(e.el, { size: 'l', tr: ctx.tr, en: e.en, enOpen: true }));
+    if (d.rule) { // one rule line, the visual that fits the point, the examples, a quick check; the long explanation waits behind a tap
+      const show = (d.show || []).filter((b) => b.type !== 'pick'), pick = (d.show || []).filter((b) => b.type === 'pick');
+      // an example that a visual already shows (a letter's lines, a dialogue) is not shown twice
+      const flat = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}]/gu, ''), els = [];
+      (function grab(v) { if (Array.isArray(v)) v.forEach(grab); else if (v && typeof v === 'object') { if (typeof v.el === 'string') els.push(flat(v.el)); Object.values(v).forEach(grab); } })(show);
+      const shown = els.join(''), ex = d.examples.filter((e) => e.parts || !shown.includes(flat(e.el)));
+      const times = new Set(ex.map((e) => e.time || '')), shared = ex.length > 1 && times.size === 1 && !times.has('');
+      ctx.card(G.text(d.title, 'h-big'), h('p', { class: 'rule' }, d.rule),
+        G.show(show),
+        G.smapLegend(ex),
+        shared ? h('div', { class: 'tline-one' }, G.timeline(ex[0].time)) : null,
+        ex.map((e) => (e.parts ? G.smap(e, { time: !shared }) : e.time && !shared ? h('div', { class: 'smapbox' }, G.timeline(e.time), plain(e)) : plain(e))),
+        G.show(pick),
+        h('details', { class: 'more' }, h('summary', null, 'The full explanation'), h('p', { class: 'note' }, d.explain), d.link ? h('p', { class: 'note' }, d.link) : null));
+    } else {
+      ctx.card(G.text(d.title, 'h-big'), h('p', { class: 'lead' }, d.explain), d.link ? h('p', { class: 'note' }, d.link) : null, d.examples.map(plain));
+    }
     api.progress(0.5);
     ctx.dock(primary('Got it', api.done));
   };

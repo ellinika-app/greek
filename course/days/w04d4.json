@@ -66,12 +66,26 @@
     },
     "pattern": {
       "minutes": 5,
-      "title": {"el": "Πάμε; Τι λες να…;", "en": "Suggesting a plan"},
+      "title": { "el": "Πάμε; Τι λες να…;", "en": "Suggesting a plan" },
+      "rule": "Three ways to suggest a plan: Πάμε; Τι λες να…; Να…;",
+      "show": [
+        {
+          "type": "talk",
+          "lines": [
+            { "who": "a", "el": "Πάμε για καφέ;", "mark": "Πάμε", "en": "shall we go for a coffee?" },
+            { "who": "b", "el": "Ωραία ιδέα!", "en": "nice idea" },
+            { "who": "a", "el": "Τι λες να φάμε μαζί;", "mark": "Τι λες να", "en": "how about we eat together?" },
+            { "who": "b", "el": "Σύμφωνοι!", "en": "agreed" },
+            { "who": "a", "el": "Να φέρω κρασί;", "mark": "Να", "en": "shall I bring wine?" },
+            { "who": "b", "el": "Ναι, ευχαριστώ!", "en": "yes, thank you" }
+          ]
+        }
+      ],
       "explain": "Three ways to suggest a plan. Πάμε; on its own: Πάμε για καφέ; = Shall we go for a coffee? Τι λες να + a we-form: Τι λες να φάμε μαζί; = How about we eat together? And a question that starts with να asks 'shall I' or 'shall we': Να έρθω στις οχτώ; Τι να φέρω; Say yes with «Ωραία ιδέα!» or close the plan with «Σύμφωνοι!».",
       "examples": [
-        {"el": "Πάμε για φαγητό;", "en": "Shall we go for something to eat?"},
-        {"el": "Τι λες να έρθεις το Σάββατο;", "en": "How about you come on Saturday?"},
-        {"el": "Να φέρω κρασί;", "en": "Shall I bring wine?"}
+        { "el": "Πάμε για φαγητό;", "en": "Shall we go for something to eat?" },
+        { "el": "Τι λες να έρθεις το Σάββατο;", "en": "How about you come on Saturday?" },
+        { "el": "Να φέρω κρασί;", "en": "Shall I bring wine?" }
       ]
     },
     "sayIt": {

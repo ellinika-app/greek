@@ -67,6 +67,29 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Πονάει το κεφάλι μου", "en": "My head hurts"},
+      "rule": "In Greek the body part does the hurting: πονάει το κεφάλι μου.",
+      "show": [
+        {
+          "type": "frame",
+          "before": "Πονάει",
+          "after": "μου.",
+          "en": "my … hurts",
+          "options": [
+            { "el": "το κεφάλι", "en": "head", "pic": "🤕" },
+            { "el": "ο λαιμός", "en": "throat" },
+            { "el": "η πλάτη", "en": "back" },
+            { "el": "το πόδι", "en": "leg", "pic": "🦵" },
+            { "el": "το χέρι", "en": "hand", "pic": "✋" }
+          ]
+        },
+        {
+          "type": "choice",
+          "items": [
+            { "el": "πονάει", "mark": "ει", "en": "it hurts", "pic": "🦵", "when": "One part: το κεφάλι, ο λαιμός." },
+            { "el": "πονάνε", "mark": "νε", "en": "they hurt", "pic": "🦵🦵", "when": "Several parts: τα πόδια, τα χέρια." }
+          ]
+        }
+      ],
       "explain": "In Greek the body part is what hurts: πονάει το κεφάλι μου, 'my head hurts'. For several parts, πονάνε: πονάνε τα πόδια μου. You also hear it with με in front: με πονάει ο λαιμός μου, 'my throat is hurting me'. Symptoms you 'have', without an article: έχω πυρετό, έχω βήχα. Ill and with a cold are describing words: είμαι άρρωστος, κρυωμένος (a woman: άρρωστη, κρυωμένη).",
       "examples": [
         {"el": "Πονάει το στομάχι μου.", "en": "My stomach hurts."},

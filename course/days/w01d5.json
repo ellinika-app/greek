@@ -86,11 +86,27 @@
     "pattern": {
       "minutes": 4,
       "title": "είναι + a describing word",
+      "rule": "Describe it with είναι + the word. πολύ in front makes it stronger.",
+      "show": [
+        {
+          "type": "frame",
+          "before": "Είναι",
+          "after": "!",
+          "en": "it's …",
+          "options": [
+            { "el": "νόστιμο", "en": "tasty" },
+            { "el": "ωραίο", "en": "nice" },
+            { "el": "καλό", "en": "good" },
+            { "el": "πολύ νόστιμο", "en": "very tasty" },
+            { "el": "πολύ ωραίο", "en": "very nice" }
+          ]
+        }
+      ],
       "explain": "To describe something, say είναι and the describing word: Το φαγητό είναι νόστιμο. For το-words the describing word ends in -ο: νόστιμο, ωραίο, καλό. For a thing in front of you, the -ο form is safe: Είναι ωραίο! means 'It's nice!'. The ending changes for ο- and η-words; that comes in week 3. Put πολύ in front to make it stronger: πολύ νόστιμο.",
       "examples": [
-        {"el": "Το φαγητό είναι νόστιμο.", "en": "The food is delicious."},
-        {"el": "Το ψωμί είναι πολύ ωραίο.", "en": "The bread is very nice."},
-        {"el": "Είναι καλό;", "en": "Is it good?"}
+        { "el": "Το φαγητό είναι νόστιμο.", "en": "The food is delicious." },
+        { "el": "Το ψωμί είναι πολύ ωραίο.", "en": "The bread is very nice." },
+        { "el": "Είναι καλό;", "en": "Is it good?" }
       ]
     },
     "sayIt": {

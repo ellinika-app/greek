@@ -67,11 +67,40 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Ο καφές, τον καφέ", "en": "The thing you want changes"},
+      "rule": "The thing you want: ο becomes τον, η becomes τη(ν), το stays το.",
+      "show": [
+        {
+          "type": "table",
+          "cols": [
+            { "h": "ο", "sub": "masculine", "tone": "m" },
+            { "h": "η", "sub": "feminine", "tone": "f" },
+            { "h": "το", "sub": "neuter", "tone": "n" }
+          ],
+          "rows": [
+            {
+              "label": "it is",
+              "cells": [
+                { "el": "ο καφές" },
+                { "el": "η σαλάτα" },
+                { "el": "το νερό" }
+              ]
+            },
+            {
+              "label": "I want",
+              "cells": [
+                { "el": "τον καφέ", "mark": "τον" },
+                { "el": "τη σαλάτα", "mark": "τη" },
+                { "el": "το νερό" }
+              ]
+            }
+          ]
+        }
+      ],
       "explain": "When a ο-word is the thing you want, order or ask for, it changes: ο becomes τον, ένας becomes έναν, and the final -ς drops. ο καφές → Θέλω έναν καφέ. ο λογαριασμός → Τον λογαριασμό, παρακαλώ. η-words change only the article: η → την, or τη before most consonants: τη σαλάτα. το-words never change: Ένα νερό, παρακαλώ.",
       "examples": [
-        {"el": "Θα ήθελα έναν φρέντο εσπρέσο.", "en": "I'd like a freddo espresso."},
-        {"el": "Τον λογαριασμό, παρακαλώ.", "en": "The bill, please."},
-        {"el": "Θέλω τη σαλάτα και ένα νερό.", "en": "I want the salad and a water."}
+        { "el": "Θα ήθελα έναν φρέντο εσπρέσο.", "en": "I'd like a freddo espresso." },
+        { "el": "Τον λογαριασμό, παρακαλώ.", "en": "The bill, please." },
+        { "el": "Θέλω τη σαλάτα και ένα νερό.", "en": "I want the salad and a water." }
       ]
     },
     "sayIt": {

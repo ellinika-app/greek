@@ -35,7 +35,7 @@
         {"s": "B", "el": "«Να ζήσετε!» Σωστά;", "en": "«Να ζήσετε!» Right?"},
         {"s": "A", "el": "Μπράβο! Και στους γονείς τους;", "en": "Well done! And to their parents?"},
         {"s": "B", "el": "Μισό λεπτό… «Να σας ζήσουν!»", "en": "Hang on… «Να σας ζήσουν!»"},
-        {"s": "A", "el": "Τέλεια. Και αν ακούσεις «Και στα δικά σου!», τι απαντάς;", "en": "Perfect. And if you hear «Και στα δικά σου!», what do you answer?"},
+        {"s": "A", "el": "Τέλεια. Και στο «Και στα δικά σου!» τι απαντάμε;", "en": "Perfect. And what do we answer to «Και στα δικά σου!»?"},
         {"s": "B", "el": "Τι εννοείς; Τα δικά μου τι;", "en": "What do you mean? My what?"},
         {"s": "A", "el": "Το λένε σε όσους δεν είναι παντρεμένοι: ότι θα παντρευτούν κι αυτοί! Λες απλώς «Ευχαριστώ!» και χαμογελάς.", "en": "People say it to guests who aren't married: that they'll get married too! You just say «Ευχαριστώ!» and smile."},
         {"s": "B", "el": "Α, κατάλαβα! Και στην κουμπάρα;", "en": "Ah, I see! And to the maid of honour?"},
@@ -67,6 +67,20 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Ευχές με «να»", "en": "Wishes with να"},
+      "rule": "A wish is often να + verb on its own. Each wish has its moment and its reply.",
+      "show": [
+        {
+          "type": "talk",
+          "lines": [
+            { "who": "a", "note": "On your birthday", "pic": "🎂", "el": "Χρόνια πολλά!", "en": "happy birthday" },
+            { "who": "b", "el": "Ευχαριστώ! Να είσαι καλά!", "mark": "Να", "en": "thank you, be well" },
+            { "who": "b", "note": "At a wedding", "pic": "💍", "el": "Να ζήσετε!", "mark": "Να", "en": "may you live long (to the couple)" },
+            { "who": "a", "el": "Να είσαι καλά!", "mark": "Να", "en": "thanks (lit. be well)" },
+            { "who": "a", "note": "Before a trip", "pic": "✈️", "el": "Καλό ταξίδι!", "en": "have a good trip" },
+            { "who": "b", "el": "Ευχαριστώ!", "en": "thank you" }
+          ]
+        }
+      ],
       "explain": "A Greek wish is often a να-phrase on its own, with no 'may' or 'I hope': Να ζήσετε! (may you live long), Να είσαι καλά! (be well). Others are fixed phrases: Χρόνια πολλά! Καλό ταξίδι! Καλή επιτυχία! They cannot be translated word for word, so learn each with its moment and its reply. Most replies are simply Ευχαριστώ! or Να 'σαι καλά!",
       "examples": [
         {"el": "Να ζήσετε!", "en": "May you live long! (to the bride and groom)"},
@@ -132,11 +146,11 @@
       "goals": [
         {"el": "Δώσε τη σωστή ευχή για κάθε στιγμή.", "en": "Give the right wish for each moment."},
         {"el": "Όταν δεν καταλαβαίνεις, ρώτα: «Τι εννοείς;».", "en": "When you don't understand, ask: «Τι εννοείς;»."},
-        {"el": "Απάντησε σωστά στο «Και στα δικά σου!».", "en": "Answer «Και στα δικά σου!» correctly."},
+        {"el": "Πες τι απαντάμε στο «Και στα δικά σου!».", "en": "Say what people answer to «Και στα δικά σου!»."},
         {"el": "Στο τέλος, ευχαρίστησέ τη: «Να είσαι καλά, θεία!».", "en": "At the end, thank her: «Να είσαι καλά, θεία!»."}
       ],
       "opener": "Λοιπόν, αγόρι μου, κουίζ! Η νύφη και ο γαμπρός βγαίνουν από την εκκλησία. Τι τους λες;",
-      "twist": "Halfway through she slips in moments that are not weddings (her own name day, a neighbour leaving for Corfu, the bride's mother) and one trick: she plays an older guest and says «Και στα δικά σου!», as she would to an unmarried guest, to see whether he just smiles and says «Ευχαριστώ!»."
+      "twist": "Halfway through she slips in moments that are not weddings (her own name day, a neighbour leaving for Corfu, the bride's mother) and one trick question: what does an unmarried guest answer when an older guest says «Και στα δικά σου!»? (Just «Ευχαριστώ!» and a smile, not «Επίσης!».)"
     },
     "mission": {
       "minutes": 12,

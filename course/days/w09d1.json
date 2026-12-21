@@ -68,11 +68,34 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Σηκώθηκα, φοβήθηκα: -θηκα", "en": "The past of -μαι verbs: -θηκα"},
+      "rule": "Verbs in -μαι end in -θηκα in the past, sometimes -τηκα or -στηκα.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "from": "κοιμάμαι", "el": "κοιμήθηκα", "en": "I slept", "mark": "θηκα" },
+            { "from": "θυμάμαι", "el": "θυμήθηκα", "en": "I remembered", "mark": "θηκα" },
+            { "from": "σκέφτομαι", "el": "σκέφτηκα", "en": "I thought", "mark": "τηκα" },
+            { "from": "ετοιμάζομαι", "el": "ετοιμάστηκα", "en": "I got ready", "mark": "στηκα" }
+          ]
+        },
+        {
+          "type": "pick",
+          "q": "Now, or before?",
+          "options": ["now", "before"],
+          "items": [
+            { "el": "φοβήθηκα", "a": 1 },
+            { "el": "φοβάμαι", "a": 0 },
+            { "el": "κοιμάμαι", "a": 0 },
+            { "el": "ξεκουράστηκα", "a": 1 }
+          ]
+        }
+      ],
       "explain": "The -μαι verbs have their own one-event past, ending in -θηκα (sometimes -τηκα or -στηκα): κοιμάμαι → κοιμήθηκα, θυμάμαι → θυμήθηκα, σκέφτομαι → σκέφτηκα, ετοιμάζομαι → ετοιμάστηκα. Endings: -ηκα, -ηκες, -ηκε, -ήκαμε, -ήκατε, -ηκαν. In 'we' and 'you all' the stress moves forward: βρεθήκαμε, χαθήκαμε. You already know two: κοιμήθηκα and χάθηκα.",
       "examples": [
-        {"el": "Χθες σηκώθηκα στις εφτά.", "en": "Yesterday I got up at seven."},
-        {"el": "Η ξαδέρφη μου παντρεύτηκε πέρσι.", "en": "My cousin got married last year."},
-        {"el": "Πού είσαι; Χαθήκαμε!", "en": "Where have you been? Long time no see!"}
+        {"el": "Χθες σηκώθηκα στις εφτά.", "en": "Yesterday I got up at seven.", "time": "past"},
+        {"el": "Η ξαδέρφη μου παντρεύτηκε πέρσι.", "en": "My cousin got married last year.", "time": "past"},
+        {"el": "Πού είσαι; Χαθήκαμε!", "en": "Where have you been? Long time no see!", "time": "past"}
       ]
     },
     "sayIt": {

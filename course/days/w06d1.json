@@ -64,11 +64,51 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Το θέλω: η μικρή λέξη πάει μπροστά", "en": "Το θέλω: the small word goes in front"},
+      "rule": "It, him, her, them: a small word in front of the verb. Το θέλω, I want it.",
+      "show": [
+        {
+          "type": "frame",
+          "after": "θέλω.",
+          "en": "I want …",
+          "options": [
+            { "el": "Τον", "en": "it (the coffee)", "pic": "☕" },
+            { "el": "Τη", "en": "it (the salad)", "pic": "🥗" },
+            { "el": "Το", "en": "it (the water)", "pic": "💧" },
+            { "el": "Τα", "en": "them (the keys)", "pic": "🔑" }
+          ]
+        }
+      ],
       "explain": "Greek says it, him, her, me and you with a small word placed just before the verb: το θέλω (I want it), τον ξέρω, την είδα, με ακούς;, σε αγαπάω. For several: τα for neuter nouns (τα κλειδιά), τους for masculine or a mixed group, τις for feminine. Only δεν, θα and να may come before it: δεν το ξέρω, θα το πάρω, θέλω να το δω.",
       "examples": [
-        {"el": "Τα κλειδιά; Τα έχω εγώ.", "en": "The keys? I have them."},
-        {"el": "Τη θεία; Την είδα χθες.", "en": "Aunt? I saw her yesterday."},
-        {"el": "Δεν το ξέρω.", "en": "I don't know it."}
+        {
+          "el": "Τα κλειδιά; Τα έχω εγώ.",
+          "en": "The keys? I have them.",
+          "parts": [
+            { "el": "Τα κλειδιά;", "en": "the keys?", "role": "what" },
+            { "el": "Τα", "en": "them", "role": "small", "mark": "Τα" },
+            { "el": "έχω", "en": "I have", "role": "act" },
+            { "el": "εγώ", "en": "I", "role": "who" }
+          ]
+        },
+        {
+          "el": "Τη θεία; Την είδα χθες.",
+          "en": "Aunt? I saw her yesterday.",
+          "parts": [
+            { "el": "Τη θεία;", "en": "aunt?", "role": "what" },
+            { "el": "Την", "en": "her", "role": "small", "mark": "Την" },
+            { "el": "είδα", "en": "I saw", "role": "act" },
+            { "el": "χθες", "en": "yesterday", "role": "when" }
+          ]
+        },
+        {
+          "el": "Δεν το ξέρω.",
+          "en": "I don't know it.",
+          "parts": [
+            { "el": "Δεν", "en": "not", "role": "small" },
+            { "el": "το", "en": "it", "role": "small", "mark": "το" },
+            { "el": "ξέρω", "en": "I know", "role": "act" }
+          ]
+        }
       ]
     },
     "sayIt": {

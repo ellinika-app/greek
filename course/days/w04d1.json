@@ -65,11 +65,26 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Τη Δευτέρα, το Σάββατο", "en": "On Monday, on Saturday"},
+      "rule": "No word for 'on' with days: τη Δευτέρα, το Σάββατο. Every: κάθε, no article.",
+      "show": [
+        {
+          "type": "frame",
+          "after": "δουλεύω.",
+          "en": "… I work",
+          "options": [
+            { "el": "Τη Δευτέρα", "en": "on Monday" },
+            { "el": "Την Τρίτη", "en": "on Tuesday" },
+            { "el": "Την Πέμπτη", "en": "on Thursday" },
+            { "el": "Το Σάββατο", "en": "on Saturday" },
+            { "el": "Κάθε Κυριακή", "en": "every Sunday" }
+          ]
+        }
+      ],
       "explain": "Greek has no word for 'on' with days: put the article in front, in its after-a-verb form. η Δευτέρα becomes τη Δευτέρα; the ν stays before a vowel and before κ, π, τ: την Τρίτη, την Πέμπτη, την Κυριακή. The one neuter day stays το Σάββατο. Every Monday is κάθε Δευτέρα, with no article, and so is the answer to 'what day is it': Σήμερα είναι Τρίτη.",
       "examples": [
-        {"el": "Τη Δευτέρα δουλεύω.", "en": "On Monday I work."},
-        {"el": "Το Σάββατο είμαι ελεύθερος.", "en": "On Saturday I'm free."},
-        {"el": "Κάθε Κυριακή τρώμε στη γιαγιά.", "en": "Every Sunday we eat at grandma's."}
+        { "el": "Τη Δευτέρα δουλεύω.", "en": "On Monday I work." },
+        { "el": "Το Σάββατο είμαι ελεύθερος.", "en": "On Saturday I'm free." },
+        { "el": "Κάθε Κυριακή τρώμε στη γιαγιά.", "en": "Every Sunday we eat at grandma's." }
       ]
     },
     "sayIt": {

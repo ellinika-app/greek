@@ -63,12 +63,25 @@
     },
     "pattern": {
       "minutes": 5,
-      "title": {"el": "Πρώτα, μετά, στο τέλος", "en": "Telling it in order"},
+      "title": { "el": "Πρώτα, μετά, στο τέλος", "en": "Telling it in order" },
+      "rule": "Tell your day in order: one small word opens each sentence.",
+      "show": [
+        {
+          "type": "steps",
+          "style": "path",
+          "items": [
+            { "el": "πρώτα", "en": "first" },
+            { "el": "μετά", "en": "then" },
+            { "el": "ύστερα", "en": "then, afterwards" },
+            { "el": "στο τέλος", "en": "in the end" }
+          ]
+        }
+      ],
       "explain": "Tell a day in order with these words at the start of each sentence: πρώτα (first), μετά (then), ύστερα (then, afterwards), στο τέλος (in the end). Swap between μετά and ύστερα so it doesn't sound like a list. Questions and 'not' work as in the present: Πήγες; Δεν πήγα. And «Και μετά;» (and then?) keeps a story going: Greek grandparents say it a lot.",
       "examples": [
-        {"el": "Πρώτα ήπια καφέ.", "en": "First I drank a coffee."},
-        {"el": "Ύστερα πήγα στη δουλειά.", "en": "Then I went to work."},
-        {"el": "Στο τέλος γύρισα σπίτι.", "en": "In the end I came back home."}
+        { "el": "Πρώτα ήπια καφέ.", "en": "First I drank a coffee." },
+        { "el": "Ύστερα πήγα στη δουλειά.", "en": "Then I went to work." },
+        { "el": "Στο τέλος γύρισα σπίτι.", "en": "In the end I came back home." }
       ]
     },
     "sayIt": {

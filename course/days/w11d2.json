@@ -66,13 +66,24 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Έχεις πάει ποτέ…;", "en": "Have you ever been…?"},
-      "explain": "To say 'have done', use έχω + a form ending in -ει: έχω πάει (I have been), έχεις φάει; (have you eaten?), δεν έχω δει (I haven't seen). Only έχω changes; the -ει word stays the same for everyone. Its main use for you is 'have you ever…?': Έχεις πάει ποτέ…; Answer Ναι, έχω πάει, or Όχι, δεν έχω πάει ποτέ.",
-      "examples": [
-        {"el": "Έχεις πάει ποτέ στην Κέρκυρα;", "en": "Have you ever been to Corfu?"},
-        {"el": "Ναι, έχω πάει δύο φορές.", "en": "Yes, I've been twice."},
-        {"el": "Όχι, δεν έχω πάει ποτέ.", "en": "No, I've never been."}
+      "rule": "Have done: έχω + a fixed -ει form. Only έχω changes.",
+      "show": [
+        {
+          "type": "forms",
+          "items": [
+            { "el": "έχω πάει", "en": "I have been", "mark": "έχω" },
+            { "el": "έχεις πάει", "en": "you have been", "mark": "έχεις" },
+            { "el": "έχει πάει", "en": "he, she has been", "mark": "έχει" }
+          ]
+        }
       ],
-      "link": "Built like English 'I have been' and French 'j'ai été': have + a fixed second word."
+      "explain": "To say 'have done', use έχω + a form ending in -ει: έχω πάει (I have been), έχεις φάει; (have you eaten?), δεν έχω δει (I haven't seen). Only έχω changes; the -ει word stays the same for everyone. Its main use for you is 'have you ever…?': Έχεις πάει ποτέ…; Answer Ναι, έχω πάει, or Όχι, δεν έχω πάει ποτέ.",
+      "link": "Built like English 'I have been' and French 'j'ai été': have + a fixed second word.",
+      "examples": [
+        {"el": "Έχεις πάει ποτέ στην Κέρκυρα;", "en": "Have you ever been to Corfu?", "time": "up-to-now"},
+        {"el": "Ναι, έχω πάει δύο φορές.", "en": "Yes, I've been twice.", "time": "up-to-now"},
+        {"el": "Όχι, δεν έχω πάει ποτέ.", "en": "No, I've never been.", "time": "up-to-now"}
+      ]
     },
     "sayIt": {
       "minutes": 12,

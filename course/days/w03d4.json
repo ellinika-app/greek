@@ -66,11 +66,48 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Καλός, καλή, καλό", "en": "Describing words follow the noun"},
+      "rule": "A describing word takes the gender of its noun: καλός, καλή, καλό.",
+      "show": [
+        {
+          "type": "table",
+          "cols": [
+            { "h": "ο", "sub": "masculine", "tone": "m" },
+            { "h": "η", "sub": "feminine", "tone": "f" },
+            { "h": "το", "sub": "neuter", "tone": "n" }
+          ],
+          "rows": [
+            {
+              "label": "good",
+              "cells": [
+                { "el": "καλός", "mark": "ός" },
+                { "el": "καλή", "mark": "ή" },
+                { "el": "καλό", "mark": "ό" }
+              ]
+            },
+            {
+              "label": "big",
+              "cells": [
+                { "el": "μεγάλος", "mark": "ος" },
+                { "el": "μεγάλη", "mark": "η" },
+                { "el": "μεγάλο", "mark": "ο" }
+              ]
+            },
+            {
+              "label": "fresh",
+              "cells": [
+                { "el": "φρέσκος", "mark": "ος" },
+                { "el": "φρέσκια", "mark": "ια" },
+                { "el": "φρέσκο", "mark": "ο" }
+              ]
+            }
+          ]
+        }
+      ],
       "explain": "A describing word takes the gender of its noun. Most go -ος, -η, -ο: ο καφές είναι καλός, η σαλάτα είναι καλή, το νερό είναι καλό. A few go -ος, -ια, -ο or -ός, -ιά, -ό: φρέσκια, καινούργια, παλιά. Before the noun it agrees too: ένας ζεστός καφές. For weather use κάνει: κάνει ζέστη, κάνει κρύο. A person who is cold says κρυώνω.",
       "examples": [
-        {"el": "Ο καφές είναι πολύ ζεστός.", "en": "The coffee is very hot."},
-        {"el": "Η σαλάτα είναι φρέσκια.", "en": "The salad is fresh."},
-        {"el": "Το σπίτι είναι μεγάλο και όμορφο.", "en": "The house is big and beautiful."}
+        { "el": "Ο καφές είναι πολύ ζεστός.", "en": "The coffee is very hot." },
+        { "el": "Η σαλάτα είναι φρέσκια.", "en": "The salad is fresh." },
+        { "el": "Το σπίτι είναι μεγάλο και όμορφο.", "en": "The house is big and beautiful." }
       ]
     },
     "sayIt": {

@@ -66,11 +66,48 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Του παππού, της γιαγιάς", "en": "'Of' and 's: του and της"},
+      "rule": "The owner comes after the thing: ο and το become του, η becomes της.",
+      "show": [
+        {
+          "type": "table",
+          "cols": [ { "h": "ο", "sub": "masculine", "tone": "m" }, { "h": "η", "sub": "feminine", "tone": "f" } ],
+          "rows": [
+            { "label": "the", "cells": [ { "el": "ο παππούς", "en": "grandpa", "pic": "👴" }, { "el": "η γιαγιά", "en": "grandma", "pic": "👵" } ] },
+            { "label": "of the", "cells": [ { "el": "του παππού", "en": "grandpa's", "mark": "του" }, { "el": "της γιαγιάς", "en": "grandma's", "mark": "της" } ] }
+          ]
+        }
+      ],
       "explain": "Greek says 'grandpa's house' as 'the house of the grandpa': το σπίτι του παππού. ο and το become του; η becomes της. The noun changes too: -ος becomes -ου (ο Νίκος → του Νίκου); -ας, -ης and -ούς drop the ς (ο παππούς → του παππού); -α and -η add ς (η γιαγιά → της γιαγιάς, η Ελένη → της Ελένης). Whose? Τίνος;",
       "examples": [
-        {"el": "Αυτό είναι το σπίτι της γιαγιάς.", "en": "This is grandma's house."},
-        {"el": "Η Δάφνη είναι η κόρη του Νίκου.", "en": "Dafni is Nikos's daughter."},
-        {"el": "Τίνος είναι αυτά τα κλειδιά;", "en": "Whose keys are these?"}
+        {
+          "el": "Αυτό είναι το σπίτι της γιαγιάς.",
+          "en": "This is grandma's house.",
+          "parts": [
+            { "el": "Αυτό", "en": "this", "role": "who" },
+            { "el": "είναι", "en": "is", "role": "act" },
+            { "el": "το σπίτι", "en": "the house", "role": "what" },
+            { "el": "της γιαγιάς", "en": "of the grandma", "role": "what", "mark": "της" }
+          ]
+        },
+        {
+          "el": "Η Δάφνη είναι η κόρη του Νίκου.",
+          "en": "Dafni is Nikos's daughter.",
+          "parts": [
+            { "el": "Η Δάφνη", "en": "Dafni", "role": "who" },
+            { "el": "είναι", "en": "is", "role": "act" },
+            { "el": "η κόρη", "en": "the daughter", "role": "what" },
+            { "el": "του Νίκου", "en": "of the Nikos", "role": "what", "mark": "του" }
+          ]
+        },
+        {
+          "el": "Τίνος είναι αυτά τα κλειδιά;",
+          "en": "Whose keys are these?",
+          "parts": [
+            { "el": "Τίνος", "en": "of whom", "role": "what", "mark": "Τίνος" },
+            { "el": "είναι", "en": "are", "role": "act" },
+            { "el": "αυτά τα κλειδιά;", "en": "these keys", "role": "who" }
+          ]
+        }
       ]
     },
     "sayIt": {

@@ -66,6 +66,16 @@
     "pattern": {
       "minutes": 5,
       "title": {"el": "Αυτό το πουκάμισο", "en": "This shirt: αυτός keeps the article"},
+      "rule": "'This shirt' keeps the article: αυτό το πουκάμισο.",
+      "show": [
+        {
+          "type": "table",
+          "cols": [ { "h": "αυτός ο", "sub": "masculine", "tone": "m" }, { "h": "αυτή η", "sub": "feminine", "tone": "f" }, { "h": "αυτό το", "sub": "neuter", "tone": "n" } ],
+          "rows": [
+            { "cells": [ { "el": "καφές", "en": "coffee", "pic": "☕" }, { "el": "τσάντα", "en": "bag", "pic": "👜" }, { "el": "πουκάμισο", "en": "shirt", "pic": "👔" } ] }
+          ]
+        }
+      ],
       "explain": "'This shirt' keeps both words in Greek: αυτό το πουκάμισο, αυτός ο καφές, αυτή η τσάντα, αυτά τα παπούτσια. After a verb both change together: θέλω αυτόν τον καφέ. Colours are describing words, so they agree with the noun: άσπρο πουκάμισο, άσπρη τσάντα, μαύρα παπούτσια. For bigger or smaller, put πιο in front: πιο μεγάλο, πιο μικρό.",
       "examples": [
         {"el": "Αυτό το πουκάμισο μου αρέσει.", "en": "I like this shirt."},
