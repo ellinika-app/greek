@@ -128,7 +128,7 @@
   };
 
   STEP.pattern = function (ctx, d, api) {
-    const plain = (e) => h('div', { class: 'box flat' }, G.gr(e.el, { size: 'l', tr: ctx.tr, en: e.en, enOpen: true }));
+    const plain = (e) => d.rule ? h('div', { class: 'box flat ex' }, G.gr(e.el, { tr: ctx.tr, en: e.en, enOpen: true })) : h('div', { class: 'box flat' }, G.gr(e.el, { size: 'l', tr: ctx.tr, en: e.en, enOpen: true }));
     if (d.rule) { // one rule line, the visual that fits the point, the examples, a quick check; the long explanation waits behind a tap
       const show = (d.show || []).filter((b) => b.type !== 'pick'), pick = (d.show || []).filter((b) => b.type === 'pick');
       // an example that a visual already shows (a letter's lines, a dialogue) is not shown twice

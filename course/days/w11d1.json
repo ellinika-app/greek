@@ -37,7 +37,7 @@
         {"s": "B", "el": "Μισό λεπτό… «Να σας ζήσουν!»", "en": "Hang on… «Να σας ζήσουν!»"},
         {"s": "A", "el": "Τέλεια. Και στο «Και στα δικά σου!» τι απαντάμε;", "en": "Perfect. And what do we answer to «Και στα δικά σου!»?"},
         {"s": "B", "el": "Τι εννοείς; Τα δικά μου τι;", "en": "What do you mean? My what?"},
-        {"s": "A", "el": "Το λένε σε όσους δεν είναι παντρεμένοι: ότι θα παντρευτούν κι αυτοί! Λες απλώς «Ευχαριστώ!» και χαμογελάς.", "en": "People say it to guests who aren't married: that they'll get married too! You just say «Ευχαριστώ!» and smile."},
+        {"s": "A", "el": "Το λένε σε όσους δεν είναι παντρεμένοι: ότι θα παντρευτούν κι αυτοί! Αυτοί απαντάνε απλώς «Ευχαριστώ!» και χαμογελάνε.", "en": "People say it to guests who aren't married: that they'll get married too! They just answer «Ευχαριστώ!» and smile."},
         {"s": "B", "el": "Α, κατάλαβα! Και στην κουμπάρα;", "en": "Ah, I see! And to the maid of honour?"},
         {"s": "A", "el": "«Πάντα άξια!» Αυτό είναι πιο δύσκολο, το μαθαίνεις μετά.", "en": "«Πάντα άξια!» That one's harder, you'll learn it later."},
         {"s": "B", "el": "Και στην εκκλησία; Μιλάμε;", "en": "And in the church? Do we talk?"},
@@ -52,7 +52,7 @@
         {"el": "τα δικά σου", "en": "your own (wedding)"},
         {"el": "όσους δεν είναι παντρεμένοι", "en": "people who aren't married"},
         {"el": "θα παντρευτούν", "en": "they'll get married"},
-        {"el": "χαμογελάς", "en": "you smile"},
+        {"el": "χαμογελάνε", "en": "they smile"},
         {"el": "πάντα άξια", "en": "always worthy (to the maid of honour)"}
       ],
       "questions": [
