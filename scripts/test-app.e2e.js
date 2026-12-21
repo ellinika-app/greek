@@ -242,6 +242,32 @@ async function main() {
   } else ok('shadowing: no microphone here, fell back to listen-and-repeat');
   await js(`(G.state.days.w01d1.A = { i: 0, done: true }, G.save(), 1)`);
 
+  // --- starting check: "I don't know", and leaving in the middle continues where he stopped ---
+  await js(`(delete G.state.resume['t:diagnostic'], 1)`);
+  await go('test/diagnostic'); await waitFor(`document.querySelector('.dock [data-act="primary"]')`, 'starting check intro');
+  await js(`document.querySelector('.dock [data-act="primary"]').click()`); await sleep(150);
+  await js(`document.querySelector('.dock [data-act="primary"]').click()`);
+  await waitFor(`document.querySelector('.dock [data-act="dunno"]')`, "the I don't know button");
+  await js(`document.querySelector('.dock [data-act="dunno"]').click()`);
+  await waitFor(`document.body.innerText.includes('Here it is.')`, 'the answer shown without a guess'); await shot('diag-dont-know');
+  await waitFor(`(G.state.resume['t:diagnostic'] || {}).seen >= 1`, 'the position to be saved (it moves on by itself)', 5000);
+  await waitFor(`document.querySelector('.stage [data-opt]:not([disabled])')`, 'the second question');
+  await js(`document.querySelector('.stage [data-opt]').click()`);
+  await waitFor(`(G.state.resume['t:diagnostic'] || {}).seen >= 2`, 'the second answer to be saved', 5000);
+  const before = await js(`G.state.resume['t:diagnostic'].seen`);
+  await go(''); await waitFor(`document.querySelector('.hero')`, 'home'); await go('test/diagnostic');
+  await waitFor(`document.body.innerText.includes('You stopped at question ' + (${before} + 1))`, 'the offer to continue'); await shot('diag-continue');
+  await js(`document.querySelector('.dock [data-act="primary"]').click()`); await sleep(150);
+  await js(`document.querySelector('.dock [data-act="primary"]').click()`);
+  await waitFor(`document.querySelector('.stage [data-opt]:not([disabled])')`, 'the question he stopped at');
+  if ((await js(`G.state.resume['t:diagnostic'].seen`)) !== before) throw new Error('the starting check did not continue from where it stopped');
+  await js(`(delete G.state.resume['t:diagnostic'], G.saveNow(), 1)`); await go('');
+  ok("starting check: I don't know shows the answer, and leaving then returning continues at question " + (before + 1));
+
+  // --- where this takes you ---
+  await go('goal'); await waitFor(`document.querySelectorAll('.lines .ln').length >= 10 && document.querySelectorAll('.stop').length === 3`, 'goal page'); await shot('goal-375');
+  ok('goal page shows the week 12 conversation and the three milestones');
+
   // --- next day: review ---
   await js(`(Object.values(G.state.srs).forEach((c) => (c.due -= 1)), G.saveNow(), 1)`);
   await go('');

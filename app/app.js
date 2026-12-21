@@ -72,11 +72,43 @@
       due ? h('section', { class: 'panel' }, h('h3', null, `${due} ${due === 1 ? 'card is' : 'cards are'} due`), h('p', { class: 'small muted' }, 'Session A starts with them. You can also clear them now.'),
         G.btn([G.icon('cards'), 'Review now'], 'slim', () => G.go('review'))) : null,
       h('nav', { class: 'list', 'aria-label': 'More' },
+        row({ icon: 'flag', title: 'Where this takes you', meta: 'Hear the conversation you will hold in week 12', go: () => G.go('goal') }),
         row({ icon: 'map', title: 'Course map', meta: '12 weeks, 72 days', go: () => G.go('map') }),
         row({ icon: 'test', title: 'Tests', meta: 'Starting check, checkpoints, mock exam', go: () => G.go('tests') }),
         row({ icon: 'pin', title: 'Athens mode', meta: 'Real-life scenarios in Greece', go: () => G.go('athens') })));
     root().replaceChildren(p);
     window.scrollTo(0, 0);
+  }
+
+  // Where the course ends: the week 12 conversation to listen to now, and what he can do after weeks 4, 8 and 12.
+  async function goal() {
+    let call = null; const stops = [];
+    try {
+      call = (await G.loadDay('w12d4')).sessionA.listen;
+      for (const [id, when] of [['w04d6', 'After week 4'], ['w08d6', 'After week 8'], ['w12d6', 'After week 12']]) stops.push([when, (await G.loadDay(id)).canDo]);
+    } catch (e) { call = null; }
+    const words = G.items.filter((it) => /^w\d\dd\d$/.test(it.day)).length;
+    const lines = call ? h('div', { class: 'lines' }, call.lines.map((l) => h('div', { class: 'ln' + (l.s === 'B' ? ' b' : '') },
+      h('span', { class: 'sp', lang: 'el' }, call.speakers[l.s].name.split(' ').pop()[0]),
+      G.gr(l.el, { en: l.en, pitch: call.speakers[l.s].voice })))) : null;
+    const playBtn = call ? G.btn([G.icon('play'), 'Play the conversation'], 'primary slim', () => G.audio.playLines(call.lines, call.speakers), { 'data-act': 'goal-play' }) : null;
+    G.page('Where this takes you', '',
+      h('section', { class: 'hero' },
+        h('div', { class: 'label' }, 'The finish line · week 12'),
+        h('h2', { class: 'hero-title' }, 'A 15-minute family call in Greek, with no script.'),
+        h('p', { class: 'hero-sub' }, 'Beside it, a full mock exam at level A2: simple, real conversation about everyday, familiar things.')),
+      h('div', { class: 'tiles' },
+        h('div', { class: 'tile' }, h('b', null, words), h('span', null, 'words and phrases')),
+        h('div', { class: 'tile' }, h('b', null, '72'), h('span', null, 'days, 90 min each')),
+        h('div', { class: 'tile' }, h('b', null, '20'), h('span', null, 'real-life scenarios'))),
+      call ? h('section', { class: 'panel' }, h('h3', null, 'Listen to week 12 now'),
+        h('p', { class: 'small muted' }, 'This is a lesson conversation from week 12. Today it will sound fast and you may catch a few words. By then you follow it without the text, and you hold your half of it.'),
+        playBtn, h('details', null, h('summary', null, 'Read it line by line'), h('div', { class: 'box flat' }, lines))) : null,
+      stops.length ? h('section', { class: 'panel' }, h('h3', null, 'What you can do, and when'),
+        stops.map(([when, can]) => h('div', { class: 'stop' }, h('div', { class: 'label' }, when), h('p', null, G.duo(can))))) : null,
+      h('section', { class: 'panel tint' }, h('h3', null, 'What it will not do'),
+        h('p', { class: 'small' }, 'Twelve weeks do not make anyone fluent. You will speak simply and a little slowly about family, food, work, plans, the past and travel, and people will need to speak clearly to you. Fast group talk and television come later. The quickest way past this level is the family call each day asks of you.')),
+      h('nav', { class: 'list', 'aria-label': 'More' }, row({ icon: 'map', title: 'Look inside any week', meta: 'Every day is open to browse', go: () => G.go('map') })));
   }
 
   async function dayPage(id) {
@@ -172,6 +204,37 @@
         G.btn([G.icon('speaker'), 'Play «Γεια σου! Τι κάνεις;»'], 'slim', () => { A.speak('Γεια σου! Τι κάνεις;'); asked.hidden = false; }),
         asked, help);
     };
+    // Microphone check: record three seconds, play them back, and if that fails show what the phone reports.
+    const micCheck = () => {
+      const R = G.rec;
+      if (!R.supported) return h('p', { class: 'note' }, 'This browser cannot record here. Nothing is lost: say every line aloud and compare it with the model by ear. Recording yourself is an extra.');
+      const facts = h('textarea', { class: 'report', readonly: true, rows: 5, 'aria-label': 'What this phone reports about the microphone' });
+      const report = () => ['recording supported: ' + R.supported, 'last error: ' + (R.last || 'none'), 'standalone: ' + (!!navigator.standalone || (window.matchMedia && matchMedia('(display-mode: standalone)').matches)), navigator.userAgent].join('\n');
+      const help = h('div', { hidden: true },
+        h('p', { class: 'note' }, 'If the phone asked to use the microphone and you tapped "Don\'t Allow", reload this page, press the button again and allow it. If it still fails, copy the report and send it to Claude.'),
+        G.btn([G.icon('copy'), 'Copy the report'], 'slim', () => { facts.value = report(); G.copy(facts.value); G.toast('Report copied'); }), facts);
+      const asked = h('div', { hidden: true },
+        h('p', { class: 'note' }, 'Did you hear your own voice played back?'),
+        h('div', { class: 'btnrow' },
+          G.btn('Yes', 'slim', () => { s.micOk = true; G.saveNow(); G.toast('Microphone works'); settings(); }),
+          G.btn('No', 'slim', () => { s.micOk = false; G.saveNow(); help.hidden = false; facts.value = report(); })));
+      const go = G.btn([G.icon('record'), 'Record 3 seconds'], 'slim', async () => {
+        go.disabled = true;
+        try {
+          A.stop(); await R.start(); go.lastChild.textContent = 'Recording… say «Γεια σου!»';
+          await new Promise((r) => setTimeout(r, 3000));
+          const url = await R.stop(); go.lastChild.textContent = 'Record 3 seconds';
+          if (url) await new Audio(url).play();
+        } catch (e) { R.last = R.last || (e && (e.name || e.message)) || 'error'; help.hidden = false; facts.value = report(); go.lastChild.textContent = 'Record 3 seconds'; }
+        go.disabled = false; asked.hidden = false;
+      }, { 'data-act': 'mic-check' });
+      return h('div', { id: 'miccheck' },
+        h('p', { class: 'note' }, s.micOk ? 'Microphone check passed on this phone.' : 'In speaking steps you can record yourself and play it back next to the model. Check once that it works here.'),
+        go, asked, help);
+    };
+    const mic = h('section', { class: 'panel' }, h('h3', null, 'Your voice'), micCheck(),
+      G.sr.supported ? [label('Speech check (experimental)'), seg([[false, 'Off'], [true, 'On']], !!s.speechCheck, (v) => (s.speechCheck = v)),
+        h('p', { class: 'small muted' }, 'The phone tries to write down what you said. On iPhones it is often slow or wrong, so it is off unless you switch it on.')] : null);
     const voiceSel = h('select', { 'aria-label': 'Greek voice', onchange: (e) => { s.voice = e.target.value; G.saveNow(); A.refresh(); } },
       A.voices.map((v) => h('option', { value: v.voiceURI, selected: A.voice && v.voiceURI === A.voice.voiceURI }, `${v.name} (${v.lang})`)));
     const voice = h('section', { class: 'panel' }, h('h3', null, 'Greek voice'),
@@ -219,6 +282,7 @@
     G.page('Settings', '',
       h('section', { class: 'panel' }, h('h3', null, 'Appearance'), seg([['auto', 'Auto'], ['light', 'Light'], ['dark', 'Dark']], s.theme, (v) => { s.theme = v; G.applyTheme(); })),
       voice,
+      mic,
       h('section', { class: 'panel' }, h('h3', null, 'Speaking partner'), h('p', { class: 'small muted' }, 'The voice AI you paste the Talk prompt into.'),
         seg([['claude', 'Claude'], ['chatgpt', 'ChatGPT'], ['gemini', 'Gemini']], s.ai, (v) => (s.ai = v))),
       h('section', { class: 'panel' }, h('h3', null, 'About me (stays on this phone)'),
@@ -235,12 +299,13 @@
   let token = 0;
   async function render() {
     const mine = ++token;
-    if (G.activeShell) { G.activeShell.leave(); G.activeShell = null; }
+    if (G.activeShell) { G.activeShell.leave(); G.activeShell = null; } else if (G.audio) G.audio.stop();
     const p = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
     try {
       if (p[0] === 'day' && p[2]) { loading(); await G.runSession(p[1], p[2] === 'B' ? 'B' : 'A'); }
       else if (p[0] === 'day' && p[1]) await dayPage(p[1]);
       else if (p[0] === 'map') map();
+      else if (p[0] === 'goal') await goal();
       else if (p[0] === 'tests') tests();
       else if (p[0] === 'test' && p[1]) { loading(); await G.runTest(p[1]); }
       else if (p[0] === 'athens' && p[1]) { loading(); await G.runAthens(p[1]); }

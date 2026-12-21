@@ -126,9 +126,9 @@
   };
 
   STEP.sayIt = function (ctx, d, api) {
-    G.questions(ctx, d.cues.map((c) => Object.assign({ type: 'say' }, c)), api.progress, api.done);
+    G.questions(ctx, d.cues.map((c) => Object.assign({ type: 'say' }, c)), api.progress, api.done, ctx.day.id + ':sayIt');
   };
-  STEP.build = function (ctx, d, api) { G.questions(ctx, d.drills, api.progress, api.done); };
+  STEP.build = function (ctx, d, api) { G.questions(ctx, d.drills, api.progress, api.done, ctx.day.id + ':build'); };
   STEP.test = function (ctx, d, api) {
     G.testFlow(ctx, { id: ctx.day.id + '-test', kind: 'mini', title: d.title, minutes: d.minutes, passPercent: d.passPercent, sections: d.sections }, { progress: api.progress }, api.done);
   };

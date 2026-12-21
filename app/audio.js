@@ -131,8 +131,9 @@
   // ---------- recording (memory only) ----------
   const R = (G.rec = { supported: !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder), urls: [] });
   let stream = null, recorder = null, chunks = [];
+  R.last = '';
   R.start = async function () {
-    if (!stream) stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    try { if (!stream) stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { R.last = (e && (e.name || e.message)) || 'error'; throw e; }
     const types = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg'];
     const type = types.find((t) => { try { return MediaRecorder.isTypeSupported(t); } catch (e) { return false; } });
     chunks = [];
@@ -145,6 +146,8 @@
       if (!recorder || recorder.state === 'inactive') return res(null);
       recorder.onstop = () => {
         const url = URL.createObjectURL(new Blob(chunks, { type: recorder.mimeType || 'audio/mp4' }));
+        // An open microphone makes iPhones play speech quietly through the earpiece: close it after each take.
+        if (stream) { stream.getTracks().forEach((t) => t.stop()); stream = null; }
         R.urls.push(url); res(url);
       };
       recorder.stop();

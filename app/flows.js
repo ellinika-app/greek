@@ -76,21 +76,30 @@
   // With `only`, just those sections run and their scores are merged into the result saved for the same test.
   G.testFlow = function (ctx, test, o, onEnd) {
     const prog = (o && o.progress) || (() => {});
-    const wasExam = ctx.exam, wasContext = ctx.context;
+    const wasExam = ctx.exam, wasContext = ctx.context, wasFast = ctx.fast;
+    const diag = test.kind === 'diagnostic';
     ctx.exam = test.kind === 'mock';
-    const skills = {}, known = new Set();
+    let skills = {}, known = new Set();
     const only = o && o.only && o.only.length ? o.only : null;
     const allSkills = [...new Set(test.sections.map((s) => s.skill))];
     if (only) test = Object.assign({}, test, { sections: test.sections.filter((s) => only.includes(s.skill)) });
     const count = test.sections.reduce((n, s) => n + s.questions.length, 0);
-    let seen = 0, si = 0;
+    let seen = 0, si = 0, qi0 = 0;
+    // Where he stopped last time, saved after every question.
+    const key = 't:' + test.id + (only ? ':' + only.join('+') : '');
+    const mem = G.state.resume, saved = mem[key];
+    const remember = (qi) => { mem[key] = { si, qi, seen, skills, known: [...known] }; G.save(); };
+    const restore = () => { si = saved.si; qi0 = saved.qi; seen = saved.seen; skills = saved.skills || {}; known = new Set(saved.known || []); section(); };
+    const canResume = saved && saved.si < test.sections.length && (saved.si > 0 || saved.qi > 0);
 
     ctx.card(h('div', { class: 'spacer' }), label(test.kind === 'mock' ? 'Mock exam' : test.kind === 'diagnostic' ? 'Where you are now' : 'Test'),
       h('h2', { class: 'h-big' }, G.duo(test.title)), G.text(test.intro, 'lead muted'),
-      test.minutes && !only ? h('p', { class: 'note' }, 'About ' + test.minutes + ' minutes. ' + (test.kind === 'mock' ? 'Recordings play twice at most and answers are marked only at the end, as in the real exam.' : test.kind === 'diagnostic' ? 'Not knowing an answer is useful: it tells the course where to start.' : 'No help, no looking back.')) : null,
+      test.minutes && !only ? h('p', { class: 'note' }, 'About ' + test.minutes + ' minutes. ' + (test.kind === 'mock' ? 'Recordings play twice at most and answers are marked only at the end, as in the real exam.' : diag ? 'Less if a part ends early, which it does once you are past what you know. This is not the level of the course: open "Where this takes you" on the home screen to hear week 12.' : 'No help, no looking back.')) : null,
+      canResume ? h('p', { class: 'note' }, `You stopped at question ${saved.seen + 1} of ${count}. Your answers so far are saved.`) : null,
       h('div', { class: 'spacer' }));
-    ctx.dock(G.btn('Begin', 'primary', section, { 'data-act': 'primary' }));
-    prog(0);
+    if (canResume) ctx.dock(G.btn('Start again', 'quiet', () => { delete mem[key]; G.save(); section(); }, { 'data-act': 'restart' }), G.btn('Continue', 'primary', restore, { 'data-act': 'primary' }));
+    else ctx.dock(G.btn('Begin', 'primary', section, { 'data-act': 'primary' }));
+    prog(canResume ? saved.seen / count : 0);
 
     function context(sec, plays) {
       return () => {
@@ -113,25 +122,41 @@
       if (!sec) return finish();
       ctx.card(h('div', { class: 'spacer' }), label(`Part ${si + 1} of ${test.sections.length} · ${SKILL[sec.skill] || sec.skill}`),
         h('h2', { class: 'h-big' }, G.duo(sec.title)), G.text(sec.intro, 'lead muted'), h('div', { class: 'spacer' }));
-      ctx.dock(G.btn('Start this part', 'primary', () => {
+      const from = qi0; qi0 = 0;
+      ctx.dock(G.btn(from ? 'Continue this part' : 'Start this part', 'primary', () => {
         ctx.context = context(sec, { n: 0 });
+        ctx.fast = diag;
         const tally = (skills[sec.skill] = skills[sec.skill] || [0, 0]);
-        let qi = 0;
+        let qi = from, misses = 0;
+        const endPart = () => { ctx.context = null; ctx.fast = wasFast; G.audio.stop(); si++; remember(0); section(); };
         const one = () => {
           prog(seen / count);
           const q = sec.questions[qi];
-          if (!q) { ctx.context = null; G.audio.stop(); si++; return section(); }
+          if (!q) return endPart();
+          // The starting check stops a part after six misses in a row: the rest would only be guessing.
+          if (diag && misses >= 6 && sec.questions.length - qi > 1) {
+            const left = sec.questions.length - qi;
+            for (let k = qi; k < sec.questions.length; k++) tally[1] += 1;
+            seen += left; prog(seen / count);
+            ctx.fast = wasFast;
+            ctx.card(h('div', { class: 'spacer' }), label('Enough for this part'), h('h2', { class: 'h-big' }, 'That is all this part needs.'),
+              h('p', { class: 'lead muted' }, 'The rest of it is taught from the start in week 1, so there is nothing to gain from guessing.'), h('div', { class: 'spacer' }));
+            return ctx.dock(G.btn('Next part', 'primary', endPart, { 'data-act': 'primary' }));
+          }
           G.question(ctx, q, (r) => {
             tally[0] += r.score; tally[1] += r.max;
-            if (test.kind === 'diagnostic' && q.items && r.max > 0 && r.score >= r.max) q.items.forEach((id) => known.add(id));
-            qi++; seen++; one();
+            const right = r.max > 0 && r.score >= r.max;
+            misses = right ? 0 : misses + 1;
+            if (diag && q.items && right) q.items.forEach((id) => known.add(id));
+            qi++; seen++; remember(qi); one();
           });
         };
         one();
       }, { 'data-act': 'primary' }));
     }
     function finish() {
-      ctx.exam = wasExam; ctx.context = wasContext;
+      ctx.exam = wasExam; ctx.context = wasContext; ctx.fast = wasFast;
+      delete mem[key];
       prog(1);
       const prev = G.state.tests[test.id];
       const all = only ? Object.assign({}, prev && prev.skills, skills) : skills;

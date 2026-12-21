@@ -37,6 +37,7 @@
     map: '<path d="M9 4L3.5 6v14L9 18l6 2 5.5-2V4L15 6 9 4zM9 4v14M15 6v14"/>',
     test: '<rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M9 8.5h6M9 12h6M9 15.5h3.5"/>',
     pin: '<path d="M12 21s6.5-5.8 6.5-11a6.5 6.5 0 1 0-13 0c0 5.200 6.5 11 6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
+    flag: '<path d="M6 21V4M6 5h11l-2 3.500 2 3.500H6"/>',
     cards: '<rect x="4" y="7" width="13" height="13" rx="2.5"/><path d="M8 7V5.500A1.500 1.500 0 0 1 9.500 4H18.500A1.500 1.500 0 0 1 20 5.500V15"/>',
   };
   G.icon = function (name) {
@@ -77,7 +78,7 @@
   const KEY = 'greek.v1';
   const blank = () => ({
     v: 1,
-    settings: { theme: 'auto', voice: null, slow: false, ai: null, lettersShort: false, about: '' },
+    settings: { theme: 'auto', voice: null, slow: false, ai: null, lettersShort: false, about: '', speechCheck: false },
     days: {},      // dayId -> { A: {i, done}, B: {i, done}, done }
     athens: {},    // scenario id -> true
     tests: {},     // test id -> { skills, pct, pass, n }
@@ -85,6 +86,7 @@
     miss: {},      // item ids missed in a lesson before they entered the deck
     writing: {},   // day id -> what he typed
     log: {},       // calendar day number -> ms studied
+    resume: {},    // where he stopped inside a test or a long step: key -> position
     ms: 0, run: 0, lastDone: 0, daysDone: 0, exportAt: 0,
   });
   function load() {

@@ -7,9 +7,29 @@
   const pre = (ctx) => (ctx.context ? ctx.context() : null);
   const label = (t) => h('div', { class: 'label' }, t);
   const result = (ok) => ({ score: ok ? 1 : 0, max: 1 });
-  function feedback(ok, why) {
-    return h('div', { class: 'fb ' + (ok ? 'ok' : 'bad'), role: 'status' }, G.icon(ok ? 'check' : 'cross'),
-      h('div', null, ok ? 'Σωστά! Correct.' : 'Not quite.', why ? h('small', null, why) : null));
+  function feedback(ok, why, shown) {
+    return h('div', { class: 'fb ' + (ok ? 'ok' : shown ? 'shown' : 'bad'), role: 'status' }, G.icon(ok ? 'check' : shown ? 'speaker' : 'cross'),
+      h('div', null, ok ? 'Σωστά! Correct.' : shown ? 'Here it is.' : 'Not quite.', why ? h('small', null, why) : null));
+  }
+  // "I don't know": always there, so a guess is never forced. It counts as not known and shows the answer.
+  const dunno = (fn) => G.btn("I don't know", 'quiet', fn, { 'data-act': 'dunno' });
+  // Record yourself, then play your take next to the model. Nothing is kept; the microphone closes after each take.
+  function recRow() {
+    if (!G.rec.supported) return null;
+    let mine = null;
+    const mineBtn = G.btn([G.icon('play'), 'My take'], '', () => { if (mine) { G.audio.stop(); new Audio(mine).play().catch(() => G.toast('Could not play the recording.')); } }, { disabled: true });
+    const recBtn = G.btn([G.icon('record'), 'Record'], '', async () => {
+      if (recBtn.classList.contains('live')) {
+        mine = await G.rec.stop();
+        recBtn.classList.remove('live'); recBtn.lastChild.textContent = 'Redo'; mineBtn.disabled = !mine;
+        return;
+      }
+      try { G.audio.stop(); await G.rec.start(); recBtn.classList.add('live'); recBtn.lastChild.textContent = 'Stop'; }
+      catch (e) { row.replaceWith(h('p', { class: 'note' }, 'The microphone is not available here. Say it aloud, then compare with the model.')); }
+    });
+    const row = h('div', { class: 'rec' }, recBtn, mineBtn);
+    row.finish = async () => { if (recBtn.classList.contains('live')) { mine = await G.rec.stop(); recBtn.classList.remove('live'); recBtn.lastChild.textContent = 'Redo'; mineBtn.disabled = !mine; } };
+    return row;
   }
   function next(ctx, done, r, text) {
     ctx.dock(G.btn(text || 'Continue', 'primary', () => done(r), { 'data-act': 'primary' }));
@@ -23,20 +43,26 @@
   // A play button for text that is heard, not shown. In the mock exam it plays twice at most.
   function listenBtn(ctx, text, pitch) {
     let plays = 0;
-    const b = G.btn([G.icon('speaker'), 'Listen'], 'slim block', async () => {
+    const b = G.btn([G.icon('speaker'), ctx.exam ? 'Listen' : 'Listen again'], 'slim block', async () => {
       if (ctx.exam && plays >= 2) return;
       plays++;
       if (ctx.exam && plays >= 2) { b.disabled = true; b.lastChild.textContent = 'Played twice'; }
       await G.audio.speak(text, { pitch });
     });
+    if (!ctx.exam) G.audio.speak(text, { pitch }); // plays by itself; the button repeats it
     return b;
   }
   // Auto-marked answers: outside the mock exam the learner sees right or wrong at once.
-  function settle(ctx, card, ok, why, done, speak) {
+  function settle(ctx, card, ok, why, done, speak, shown) {
     if (ctx.exam) return next(ctx, done, result(ok));
-    show(card, feedback(ok, why));
+    show(card, feedback(ok, why, shown));
     if (speak) G.audio.speak(speak);
-    next(ctx, done, result(ok));
+    if (!ctx.fast) return next(ctx, done, result(ok));
+    // The starting check moves on by itself: quickly when right, a little slower when the answer is being shown.
+    let gone = false;
+    const go = () => { if (!gone) { gone = true; clearTimeout(t); if (G.activeShell === ctx) done(result(ok)); } };
+    const t = setTimeout(go, ok ? 650 : 1500);
+    ctx.dock(G.btn('Continue', 'primary', go, { 'data-act': 'primary' }));
   }
 
   Q.mc = function (ctx, q, done) {
@@ -47,11 +73,12 @@
       const ok = i === q.answer, kids = [...opts.children];
       if (ctx.exam) { kids.forEach((b, k) => b.classList.toggle('sel', k === i)); return next(ctx, done, result(ok)); }
       kids.forEach((b) => (b.disabled = true));
-      kids[i].classList.add(ok ? 'ok' : 'bad');
+      if (i >= 0) kids[i].classList.add(ok ? 'ok' : 'bad');
       if (!ok) kids[q.answer].classList.add('ok');
       const right = q.options[q.answer];
-      settle(ctx, card, ok, q.why, done, G.hasGreek(right) ? right : null);
+      settle(ctx, card, ok, q.why, done, G.hasGreek(right) ? right : null, i < 0);
     }
+    ctx.dock(dunno(() => pick(-1)));
   };
 
   Q.tf = function (ctx, q, done) {
@@ -64,10 +91,11 @@
       const ok = val === q.answer, kids = [...opts.children];
       if (ctx.exam) { kids.forEach((b, k) => b.classList.toggle('sel', k === i)); return next(ctx, done, result(ok)); }
       kids.forEach((b) => (b.disabled = true));
-      kids[i].classList.add(ok ? 'ok' : 'bad');
-      if (!ok) kids[1 - i].classList.add('ok');
-      settle(ctx, card, ok, q.why, done);
+      if (i >= 0) kids[i].classList.add(ok ? 'ok' : 'bad');
+      if (!ok) kids[q.answer ? 0 : 1].classList.add('ok');
+      settle(ctx, card, ok, q.why, done, null, i < 0);
     }
+    ctx.dock(dunno(() => pick(null, -1)));
   };
 
   Q.gap = function (ctx, q, done) {
@@ -81,11 +109,12 @@
       const ok = i === q.answer, kids = [...opts.children];
       if (ctx.exam) { kids.forEach((b, k) => b.classList.toggle('sel', k === i)); blank.textContent = q.options[i]; return next(ctx, done, result(ok)); }
       kids.forEach((b) => (b.disabled = true));
-      kids[i].classList.add(ok ? 'ok' : 'bad');
+      if (i >= 0) kids[i].classList.add(ok ? 'ok' : 'bad');
       if (!ok) kids[q.answer].classList.add('ok');
       blank.textContent = q.options[q.answer];
-      settle(ctx, card, ok, q.why, done, q.el.replace(/_{3,}/, q.options[q.answer]));
+      settle(ctx, card, ok, q.why, done, q.el.replace(/_{3,}/, q.options[q.answer]), i < 0);
     }
+    ctx.dock(dunno(() => pick(-1)));
   };
 
   Q.order = function (ctx, q, done) {
@@ -102,18 +131,18 @@
       tray.replaceChildren(...pool.map((p) => h('button', { class: 'tok' + (picked.includes(p) ? ' used' : ''), type: 'button', 'data-tok': p.i, disabled: picked.includes(p), onclick: () => { picked.push(p); draw(); } }, p.t)));
       check.disabled = picked.length === 0;
     }
-    function verify() {
-      const ok = picked.map((p) => p.t).join(' ') === want;
+    function verify(giveUp) {
+      const ok = giveUp !== true && picked.map((p) => p.t).join(' ') === want;
       [...line.children, ...tray.children].forEach((b) => (b.disabled = true));
       line.classList.add(ok ? 'ok' : 'bad');
       if (ctx.exam) return done(result(ok));
-      show(card, feedback(ok));
+      show(card, feedback(ok, null, giveUp === true));
       show(card, G.gr(want, { size: 'l', tr: ctx.tr }));
       G.audio.speak(want);
       next(ctx, done, result(ok));
     }
     draw();
-    ctx.dock(check);
+    ctx.dock(dunno(() => verify(true)), check);
   };
 
   Q.match = function (ctx, q, done) {
@@ -147,13 +176,17 @@
   Q.say = function (ctx, q, done) {
     const card = ctx.card(pre(ctx), label('Say it in Greek'), h('p', { class: 'cue' }, q.en), q.note ? h('p', { class: 'note' }, q.note) : null);
     const heard = h('p', { class: 'note', hidden: true });
+    const rec = recRow();
+    if (rec) card.append(rec);
     card.append(heard);
-    const reveal = () => {
+    const reveal = async (gaveUp) => {
+      if (rec) await rec.finish();
       show(card, h('div', { class: 'box tint' }, G.gr(q.el, { size: 'l', tr: ctx.tr })));
       G.audio.speak(q.el);
+      if (gaveUp === true) return next(ctx, done, result(false));
       grade(ctx, done);
     };
-    const mic = G.sr.supported ? G.btn([G.icon('mic'), 'Check me'], 'quiet', async () => {
+    const mic = G.sr.supported && G.state.settings.speechCheck ? G.btn([G.icon('mic'), 'Check me'], 'quiet', async () => {
       mic.disabled = true; mic.lastChild.textContent = 'Listening…';
       const said = await G.sr.listen();
       mic.disabled = false; mic.lastChild.textContent = 'Check me';
@@ -162,7 +195,7 @@
       const m = G.sr.match(said, q.el);
       heard.replaceChildren(h('b', null, m >= 0.99 ? 'Heard it right: ' : 'Heard: '), h('span', { lang: 'el' }, said));
     }) : null;
-    ctx.dock(mic, G.btn('Show answer', 'primary', reveal, { 'data-act': 'primary' }));
+    ctx.dock(dunno(() => reveal(true)), mic, G.btn('Show answer', 'primary', () => reveal(), { 'data-act': 'primary' }));
   };
 
   Q.transform = function (ctx, q, done) {
@@ -175,12 +208,16 @@
   };
 
   Q.readAloud = function (ctx, q, done) {
-    const card = ctx.card(pre(ctx), label('Read it aloud'), h('p', { class: 'gapline', lang: 'el', style: 'font-size:38px' }, q.el));
-    ctx.dock(G.btn('Hear it', 'primary', () => {
+    const rec = recRow();
+    const card = ctx.card(pre(ctx), label('Read it aloud'), h('p', { class: 'gapline', lang: 'el', style: 'font-size:38px' }, q.el), rec);
+    const reveal = async (gaveUp) => {
+      if (rec) await rec.finish();
       show(card, h('div', { class: 'box tint' }, G.gr(q.el, { tr: ctx.tr, en: q.en, enOpen: true })));
       G.audio.speak(q.el);
+      if (gaveUp === true) return next(ctx, done, result(false));
       grade(ctx, done);
-    }, { 'data-act': 'primary' }));
+    };
+    ctx.dock(dunno(() => reveal(true)), G.btn('Hear it', 'primary', () => reveal(), { 'data-act': 'primary' }));
   };
 
   // Listen and note short answers, then mark each one against the key.
@@ -234,12 +271,14 @@
   };
 
   // Run a list of questions one after another. onProgress(fraction); onEnd({ score, max }).
-  G.questions = function (ctx, list, onProgress, onEnd) {
-    let i = 0; const total = { score: 0, max: 0 };
+  // key (optional): remembers the position, so leaving in the middle and coming back continues from there.
+  G.questions = function (ctx, list, onProgress, onEnd, key) {
+    const mem = G.state.resume;
+    let i = key && mem[key] > 0 && mem[key] < list.length ? mem[key] : 0; const total = { score: 0, max: 0 };
     const step = () => {
       if (onProgress) onProgress(i / list.length);
-      if (i >= list.length) return onEnd(total);
-      G.question(ctx, list[i], (r) => { total.score += r.score; total.max += r.max; i++; step(); });
+      if (i >= list.length) { if (key) { delete mem[key]; G.save(); } return onEnd(total); }
+      G.question(ctx, list[i], (r) => { total.score += r.score; total.max += r.max; i++; if (key) { mem[key] = i; G.save(); } step(); });
     };
     step();
   };
