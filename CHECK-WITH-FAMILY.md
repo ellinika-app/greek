@@ -5,7 +5,6 @@ Greek that the course's reviewers were not fully sure about. Show this list to a
 Format: where it is · the Greek · the question.
 
 - Week 12 Day 4 · «ήταν χαρά μου» to close a family call · Would you say this to a relative at the end of a call, or does it sound like a hotel? Reviewer's alternative: «χάρηκα πολύ που τα είπαμε».
-- Week 6 Day 5 (not yet in the course) · «Να σας το κάνω δώρο;» · Is this what a shop assistant asks when offering to gift-wrap? If yes, it will be added for recognition next to «είναι για δώρο».
 - Week 2 Day 2 · «Δουλεύω στην τεχνητή νοημοσύνη» · Is this how you would say "I work in AI" in conversation, or «Ασχολούμαι με την τεχνητή νοημοσύνη», or simply «Δουλεύω στο AI»?
 - Week 2 Day 4 · «είκοσι ενός χρονών», «τριάντα τριών χρονών» · For ages ending in 1, 3 or 4, do you say these, or «είκοσι ένα χρονών», «τριάντα τρία χρονών»?
 - Week 3 Day 3 · «Θέλεις ταβέρνα αύριο το βράδυ;» · Natural as an invitation, or would you say «Πάμε ταβέρνα αύριο το βράδυ;»?
