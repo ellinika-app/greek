@@ -350,6 +350,27 @@ async function main() {
   if (st.days !== 1 || st.saved !== 1 || st.deck < 14) throw new Error('import failed: ' + JSON.stringify(st));
   ok('export, erase, import: progress came back ' + JSON.stringify(st));
 
+  // --- pictures: day page, Listen, Say it, Build, Review (week 3 day 1 has pictures) ---
+  if (await js(`G.items.some((it) => it.id.startsWith('w03d1-') && it.pic)`)) {
+    const snap = await js(`G.exportText()`);
+    await go('day/w03d1'); await waitFor(`document.querySelectorAll('.chip .pic').length >= 4`, 'pictures on the day page'); await shot('pic-1-day');
+    await js(`(async () => { const d = await G.loadDay('w03d1'); G.state.days.w03d1 = { A: { i: G.sessionSteps(d, 'A').indexOf('listen'), done: false }, B: { i: 0, done: false }, done: false }; })()`);
+    await go('day/w03d1/A'); await waitFor(`document.querySelector('.subbar b') && document.querySelector('.subbar b').textContent === 'Listen'`, 'Listen step');
+    await play(`document.querySelectorAll('.picgrid .pictile').length >= 3`, null, 120); await shot('pic-2-listen-words');
+    await js(`(async () => { const d = await G.loadDay('w03d1'); const k = d.sessionA.sayIt.cues.findIndex((c) => (c.items || []).some((id) => G.picOf(id))); G.state.resume['w03d1:sayIt'] = Math.max(0, k); G.state.days.w03d1.A.i = G.sessionSteps(d, 'A').indexOf('sayIt'); })()`);
+    await go(''); await go('day/w03d1/A'); await waitFor(`document.querySelector('.cuepics .pic')`, 'a picture cue in Say it'); await shot('pic-3-say-it');
+    await js(`(async () => { const d = await G.loadDay('w03d1'); delete G.state.resume['w03d1:build']; G.state.days.w03d1.A.i = G.sessionSteps(d, 'A').indexOf('build'); })()`);
+    await go(''); await go('day/w03d1/A'); await waitFor(`document.querySelectorAll('.match .picbtn').length >= 4`, 'picture matching in Build'); await shot('pic-4-build-match');
+    await js(`(async () => { const d = await G.loadDay('w03d1'); G.addToDeck(d.items); for (const it of d.items) G.state.srs[it.id].due = G.today(); for (const id in G.state.srs) if (!id.startsWith('w03d1-')) G.state.srs[id].due = G.today() + 5; G.saveNow(); })()`);
+    await go(''); await go('review'); await waitFor(`document.querySelector('.dock [data-act="primary"]')`, 'review start');
+    await play(`document.querySelectorAll('.pictile.choice').length === 4`, null, 80); await shot('pic-5-review-choice');
+    await js(`document.querySelector('.pictile.choice[data-pic="right"]').click()`);
+    await waitFor(`document.querySelector('.pictile.choice.ok') && document.querySelector('.dock [data-ok="true"]')`, 'the right picture accepted'); await shot('pic-6-review-right');
+    await go('');
+    await js(`(G.importText(${JSON.stringify('__SNAP__')}), 1)`.replace(JSON.stringify('__SNAP__'), JSON.stringify(snap)));
+    ok('pictures: day page, Listen word grid, Say-it cue, Build matching and Review picture choice all show');
+  }
+
   // --- course map, tests, dark theme ---
   await js(`(async () => { G.index.athens = []; await 0; })()`);
   await go('map'); await waitFor(`document.querySelector('.weekhead')`, 'course map'); await shot('map-375-light');

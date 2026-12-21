@@ -290,6 +290,17 @@ for (const dir of ['tests', 'athens']) {
   }
 }
 
+// ---------- pictures ----------
+if (fs.existsSync(P('course', 'pics'))) {
+  for (const f of fs.readdirSync(P('course', 'pics')).filter((x) => x.endsWith('.json')).sort()) {
+    let m; try { m = readJSON(P('course', 'pics', f)); } catch (e) { err('pics/' + f, `not valid JSON: ${e.message}`); continue; }
+    for (const [id, p] of Object.entries(m)) {
+      if (!itemInfo.has(id)) err('pics/' + f, `picture for unknown item ${id}`);
+      if (typeof p !== 'string' || !p || /[A-Za-z\u0370-\u03FF]/.test(p) || [...p].length > 12) err('pics/' + f, `picture for ${id} must be one to three emoji, no letters`);
+    }
+  }
+}
+
 // ---------- 5. completeness (only reported when checking everything) ----------
 if (!only.length) {
   const missing = [];

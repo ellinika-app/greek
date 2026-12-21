@@ -154,13 +154,13 @@
     q.pairs.forEach((p, i) => {
       L[i] = h('button', { type: 'button', 'data-l': i, lang: G.hasGreek(p[0]) ? 'el' : null, onclick: () => { if (sel != null) L[sel].classList.remove('sel'); sel = i; L[i].classList.add('sel'); } }, p[0]);
       const j = rights[i];
-      R[j] = h('button', { type: 'button', 'data-r': j, lang: G.hasGreek(q.pairs[j][1]) ? 'el' : null, onclick: () => tryPair(j) }, q.pairs[j][1]);
+      R[j] = h('button', { type: 'button', 'data-r': j, class: q.pics ? 'picbtn' : null, lang: G.hasGreek(q.pairs[j][1]) ? 'el' : null, onclick: () => tryPair(j) }, q.pics ? G.pic(q.pairs[j][1]) : q.pairs[j][1]);
     });
     q.pairs.forEach((p, i) => grid.append(L[i], R[rights[i]]));
     function tryPair(j) {
       if (sel == null) return;
       if (sel === j) {
-        L[sel].className = 'ok'; R[j].className = 'ok'; L[sel].disabled = R[j].disabled = true;
+        L[sel].className = 'ok'; R[j].classList.add('ok'); L[sel].disabled = R[j].disabled = true;
         if (G.hasGreek(q.pairs[j][0]) && !ctx.exam) G.audio.speak(q.pairs[j][0]);
         sel = null;
         if (--left === 0) { if (!ctx.exam) show(card, feedback(mistakes === 0, mistakes ? 'All matched, after ' + mistakes + (mistakes === 1 ? ' slip.' : ' slips.') : null)); next(ctx, done, result(mistakes === 0)); }
@@ -174,7 +174,9 @@
 
   // Say the Greek for an English cue, then hear the model and mark yourself.
   Q.say = function (ctx, q, done) {
-    const card = ctx.card(pre(ctx), label('Say it in Greek'), h('p', { class: 'cue' }, q.en), q.note ? h('p', { class: 'note' }, q.note) : null);
+    // Pictures of the words this line practises, so the cue is seen as well as read.
+    const pics = [...new Set((q.items || []).map(G.picOf).filter(Boolean))].slice(0, 3);
+    const card = ctx.card(pre(ctx), label('Say it in Greek'), pics.length ? h('div', { class: 'cuepics' }, pics.map((p) => G.pic(p))) : null, h('p', { class: 'cue' }, q.en), q.note ? h('p', { class: 'note' }, q.note) : null);
     const heard = h('p', { class: 'note', hidden: true });
     const rec = recRow();
     if (rec) card.append(rec);

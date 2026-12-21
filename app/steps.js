@@ -90,7 +90,17 @@
         h('span', { class: 'sp', lang: 'el', title: d.speakers[l.s].name }, d.speakers[l.s].name.split(' ').pop()[0]), G.gr(l.el, { tr: ctx.tr, en: l.en, pitch: pitch(l) }))));
       ctx.card(label('Transcript · tap a line to hear it'), h('div', { class: 'box flat' }, lines),
         d.gloss && d.gloss.length ? h('div', { class: 'note' }, d.gloss.map((g) => h('div', null, h('b', { lang: 'el' }, g.el), ' · ' + g.en))) : null);
-      ctx.dock(G.btn([G.icon('play'), 'Play all'], 'quiet', () => G.audio.playLines(d.lines, d.speakers)), primary('Shadow', () => shadow(0)));
+      ctx.dock(G.btn([G.icon('play'), 'Play all'], 'quiet', () => G.audio.playLines(d.lines, d.speakers)), primary(pictured().length >= 3 ? 'Continue' : 'Shadow', pictures));
+    }
+    // Today's new words that have a picture: see it, tap it, hear it. No English needed to follow.
+    function pictured() { return ((ctx.day && ctx.day.items) || []).filter((it) => G.picOf(it.id)); }
+    function pictures() {
+      const list = pictured();
+      if (list.length < 3) return shadow(0);
+      G.audio.stop(); api.progress(0.65);
+      ctx.card(label('Today in pictures · tap to hear'), h('div', { class: 'picgrid' }, list.map((it) => h('button', { class: 'pictile', type: 'button', onclick: () => G.audio.speak(it.say || it.el) },
+        G.pic(G.picOf(it.id)), h('b', { lang: 'el' }, it.el), h('small', null, it.en)))));
+      ctx.dock(primary('Shadow', () => shadow(0)));
     }
     function shadow(k) {
       const idx = d.shadow.filter((i) => d.lines[i]);
@@ -128,7 +138,12 @@
   STEP.sayIt = function (ctx, d, api) {
     G.questions(ctx, d.cues.map((c) => Object.assign({ type: 'say' }, c)), api.progress, api.done, ctx.day.id + ':sayIt');
   };
-  STEP.build = function (ctx, d, api) { G.questions(ctx, d.drills, api.progress, api.done, ctx.day.id + ':build'); };
+  STEP.build = function (ctx, d, api) {
+    // Starts with matching today's words to their pictures, when at least four of them have one.
+    const seen = new Set(), pic = ((ctx.day && ctx.day.items) || []).filter((it) => { const p = G.picOf(it.id); if (!p || seen.has(p)) return false; seen.add(p); return true; }).slice(0, 5);
+    const first = pic.length >= 4 ? [{ type: 'match', q: 'Match each word to its picture.', pics: true, pairs: pic.map((it) => [it.el, G.picOf(it.id)]), items: pic.map((it) => it.id) }] : [];
+    G.questions(ctx, first.concat(d.drills), api.progress, api.done, ctx.day.id + ':build');
+  };
   STEP.test = function (ctx, d, api) {
     G.testFlow(ctx, { id: ctx.day.id + '-test', kind: 'mini', title: d.title, minutes: d.minutes, passPercent: d.passPercent, sections: d.sections }, { progress: api.progress }, api.done);
   };

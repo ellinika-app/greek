@@ -91,6 +91,11 @@ for (const f of listDir('athens')) {
   for (const it of a.items || []) items.push({ id: it.id, el: it.el, en: it.en, type: it.type, day: a.id });
 }
 fs.writeFileSync(P('course', 'index.json'), JSON.stringify(index, null, 1));
+// Pictures: course/pics/*.json map item ids to a picture (one or two emoji). They travel inside items.json.
+const pics = {};
+for (const f of listDir('pics')) Object.assign(pics, readJSON(P('course', 'pics', f)));
+let pictured = 0;
+for (const it of items) if (pics[it.id]) { it.pic = pics[it.id]; pictured++; }
 fs.writeFileSync(P('course', 'items.json'), JSON.stringify(items));
 
 // ---------- precache list and version ----------

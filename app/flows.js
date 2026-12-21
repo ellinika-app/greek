@@ -44,7 +44,30 @@
         G.btn('Got it', 'ok', () => answer(1), { 'data-act': 'good' }),
         easy ? G.btn('Easy', 'quiet', () => answer(2)) : null);
       const lvl = it.passive ? 0 : c.l;
-      if (lvl === 0) {
+      // Three other pictures he has met, each different from this one, for a hear-it-and-tap-the-picture card.
+      const others = () => {
+        const seenPic = new Set([it.pic]), out = [];
+        // Words from the same day first (the hardest to tell apart, so the most useful), then the same week, then the rest of the deck.
+        const pool = G.items.filter((x) => x.pic && (deck[x.id] || x.day === it.day));
+        const near = (x) => (x.day === it.day ? 0 : x.day.slice(0, 3) === it.day.slice(0, 3) ? 1 : 2);
+        for (const x of G.shuffle(pool).sort((a, b) => near(a) - near(b))) { if (!seenPic.has(x.pic)) { seenPic.add(x.pic); out.push(x); } if (out.length === 3) break; }
+        return out;
+      };
+      const wrong = lvl === 0 && it.pic ? others() : [];
+      if (lvl === 0 && wrong.length === 3) {
+        const tiles = G.shuffle([it].concat(wrong));
+        const grid = h('div', { class: 'picgrid' });
+        const again = h('button', { class: 'say', type: 'button', style: 'width:72px;height:72px;align-self:center', 'aria-label': 'Play again', onclick: () => G.audio.speak(say) }, G.icon('speaker'));
+        const card = ctx.card(label('Recognise · hear it, tap the picture'), again, grid);
+        const settle = (ok, chosen) => {
+          [...grid.children].forEach((b, k) => { b.disabled = true; if (tiles[k] === it) b.classList.add('ok'); else if (b === chosen) b.classList.add('bad'); });
+          card.append(h('div', { class: 'box' }, G.gr(it.el, { size: 'l', tr: ctx.tr, say }), h('p', { class: 'lead' }, it.en)));
+          ctx.dock(G.btn('Continue', 'primary', () => answer(ok ? 1 : 0), { 'data-act': 'primary', 'data-ok': String(ok) }));
+        };
+        tiles.forEach((x, k) => grid.append(h('button', { class: 'pictile choice', type: 'button', 'data-opt': k, 'data-pic': x === it ? 'right' : 'wrong', onclick: (e) => settle(x === it, e.currentTarget) }, G.pic(x.pic))));
+        G.audio.speak(say);
+        ctx.dock(G.btn("I don't know", 'quiet', () => settle(false, null), { 'data-act': 'dunno' }));
+      } else if (lvl === 0) {
         const big = h('button', { class: 'say', type: 'button', style: 'width:112px;height:112px', 'aria-label': 'Play again', onclick: () => G.audio.speak(say) }, G.icon('speaker'));
         big.firstChild.style.cssText = 'width:48px;height:48px';
         const card = ctx.card(label('Recognise · what does it mean?'), h('div', { class: 'spacer' }), h('div', { class: 'stagebig' }, big, h('p', { class: 'muted' }, 'Say the meaning aloud.')), h('div', { class: 'spacer' }));
@@ -54,7 +77,7 @@
           gradeDock(true);
         }, { 'data-act': 'primary' }));
       } else if (lvl === 1) {
-        const card = ctx.card(label('Recall · say it in Greek'), h('div', { class: 'spacer' }), h('p', { class: 'h-big' }, it.en), h('div', { class: 'spacer' }));
+        const card = ctx.card(label('Recall · say it in Greek'), h('div', { class: 'spacer' }), it.pic ? h('div', { class: 'cuepics' }, G.pic(it.pic)) : null, h('p', { class: 'h-big' }, it.en), h('div', { class: 'spacer' }));
         ctx.dock(G.btn('Show answer', 'primary', () => {
           card.replaceChildren(label('Recall'), h('div', { class: 'spacer' }), h('p', { class: 'lead muted' }, it.en), h('div', { class: 'box' }, G.gr(it.el, { size: 'xl', tr: ctx.tr, say })), h('div', { class: 'spacer' }));
           G.audio.speak(say);

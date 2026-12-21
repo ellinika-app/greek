@@ -52,6 +52,11 @@
   G.plain = (t) => (t && typeof t === 'object' ? t.en : t) || '';
   // A title or goal: a plain string is English. { el, en } shows the Greek with the English small beneath it.
   G.duo = (t) => (t && typeof t === 'object' ? G.h('span', { class: 'duo' }, G.h('span', { lang: 'el' }, t.el), G.h('span', { class: 'duo-en' }, t.en)) : t || '');
+  // Pictures: an item may carry one (items.json, from course/pics). Shown as a large emoji on a tile.
+  const seg = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter() : null;
+  const count = (p) => (seg ? [...seg.segment(p)].length : Math.max(1, [...p.replace(/[\uFE0F\u200D\u20E3]/g, '')].length));
+  G.picOf = (id) => (G.itemById && G.itemById[id] && G.itemById[id].pic) || null;
+  G.pic = (p, cls) => (p ? G.h('span', { class: 'pic ' + (cls || ''), 'aria-hidden': 'true', 'data-n': Math.min(3, count(p)) }, p) : null);
   G.hasGreek = (s) => /[\u0370-\u03ff]/.test(String(s || ''));
   G.shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 

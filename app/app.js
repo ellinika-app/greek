@@ -117,7 +117,7 @@
     let day = null;
     if (meta.ready) { try { day = await G.loadDay(id); } catch (e) { day = null; } }
     G.page(`Week ${meta.week}, Day ${parseInt(id.slice(4), 10)}`, 'map', dayHero(meta, day, true),
-      day && day.items.length ? h('section', { class: 'panel' }, label(`New today · ${day.items.length}`), h('div', { class: 'chips' }, day.items.map((it) => h('button', { class: 'chip', type: 'button', lang: 'el', title: it.en, onclick: () => { G.audio.speak(it.say || it.el); G.toast(it.en); } }, it.el)))) : null);
+      day && day.items.length ? h('section', { class: 'panel' }, label(`New today · ${day.items.length}`), h('div', { class: 'chips' }, day.items.map((it) => h('button', { class: 'chip', type: 'button', lang: 'el', title: it.en, onclick: () => { G.audio.speak(it.say || it.el); G.toast(it.en); } }, G.pic(G.picOf(it.id), 'in'), it.el)))) : null);
   }
 
   function map() {
