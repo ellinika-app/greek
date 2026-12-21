@@ -1,0 +1,185 @@
+{
+  "id": "w05d6",
+  "week": 5,
+  "day": 6,
+  "kind": "review",
+  "art": "star",
+  "title": "Week 5 review and mini-test",
+  "canDo": "I can tell what I did yesterday and last weekend, and ask others about theirs.",
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 15},
+    "listen": {
+      "minutes": 8,
+      "title": {"el": "Η εβδομάδα μου", "en": "My week"},
+      "setting": "Sunday call with grandma Maria. She wants the whole week, day by day.",
+      "speakers": {"A": {"name": "γιαγιά Μαρία", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, πουλάκι μου! Πώς πέρασες αυτή την εβδομάδα;", "en": "Chris, my sweet! How was your week?"},
+        {"s": "B", "el": "Πολύ ωραία, γιαγιά! Τη Δευτέρα ήπια καφέ με τη θεία Ελένη.", "en": "Very nice, grandma! On Monday I had coffee with aunt Eleni."},
+        {"s": "A", "el": "Και την Τρίτη;", "en": "And on Tuesday?"},
+        {"s": "B", "el": "Την Τρίτη δούλεψα όλη μέρα. Τελείωσα στις εννιά το βράδυ!", "en": "On Tuesday I worked all day. I finished at nine in the evening!"},
+        {"s": "A", "el": "Ωχ, παιδί μου! Έφαγες τίποτα;", "en": "Oh dear, my child! Did you eat anything?"},
+        {"s": "B", "el": "Ναι, ναι! Την Τετάρτη μαγείρεψα, και την Πέμπτη βγήκα με τη Δάφνη.", "en": "Yes, yes! On Wednesday I cooked, and on Thursday I went out with Dafni."},
+        {"s": "A", "el": "Πού πήγατε;", "en": "Where did you go?"},
+        {"s": "B", "el": "Πήγαμε στην Πλάκα. Είδαμε την Ακρόπολη το βράδυ. Ήταν πολύ όμορφη!", "en": "We went to Plaka. We saw the Acropolis at night. It was very beautiful!"},
+        {"s": "A", "el": "Μπράβο! Και χθες; Πού ήσουν; Σε πήρα τηλέφωνο!", "en": "Lovely! And yesterday? Where were you? I called you!"},
+        {"s": "B", "el": "Συγγνώμη, γιαγιά! Χθες ήμουν στον Πειραιά με τον θείο Νίκο. Δεν είχα το τηλέφωνο μαζί μου.", "en": "Sorry, grandma! Yesterday I was in Piraeus with uncle Nikos. I didn't have my phone with me."},
+        {"s": "A", "el": "Εντάξει. Αύριο έλα να φας! Έκανα παστίτσιο.", "en": "All right. Come and eat tomorrow! I've made pastitsio."},
+        {"s": "B", "el": "Βέβαια! Θα έρθω στις δύο.", "en": "Of course! I'll come at two."}
+      ],
+      "gloss": [
+        {"el": "πουλάκι μου", "en": "my little bird: warm, from grandparents"},
+        {"el": "πήγατε", "en": "did you (two) go"},
+        {"el": "είδαμε", "en": "we saw"},
+        {"el": "μαζί μου", "en": "with me"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι έκανε ο Κρις την Τρίτη;", "en": "What did Chris do on Tuesday?"}, "options": ["Μαγείρεψε", "Δούλεψε όλη μέρα", "Βγήκε με τη Δάφνη"], "answer": 1, "items": ["w05d3-01", "w05d3-14"]},
+        {"type": "mc", "q": "Where were Chris and Dafni on Thursday?", "options": ["In Plaka", "In Piraeus", "At grandma's"], "answer": 0, "items": ["w05d2-05", "w05d4-07"]},
+        {"type": "tf", "q": {"el": "Χθες ο Κρις ήταν με τον θείο Νίκο.", "en": "Yesterday Chris was with uncle Nikos."}, "answer": true, "items": ["w05d1-02"]},
+        {"type": "mc", "q": "Why didn't he answer grandma's call?", "options": ["He was asleep", "He didn't have his phone", "He was at work"], "answer": 1, "items": ["w05d1-06"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "test": {
+      "minutes": 22,
+      "title": {"el": "Μικρό τεστ, εβδομάδα 5", "en": "Week 5 mini-test"},
+      "passPercent": 70,
+      "sections": [
+        {
+          "skill": "listening",
+          "title": {"el": "Άκου", "en": "By ear"},
+          "intro": "Dafni tells Chris about her Saturday. Listen (twice at most), then answer.",
+          "speakers": {"A": {"name": "ξαδέρφη Δάφνη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+          "audio": [
+            {"s": "A", "el": "Το Σάββατο ξύπνησα νωρίς, στις εφτά.", "en": "On Saturday I woke up early, at seven."},
+            {"s": "B", "el": "Νωρίς! Γιατί;", "en": "Early! Why?"},
+            {"s": "A", "el": "Γιατί πήγα με τη μαμά μου στη λαϊκή. Αγοράσαμε φρούτα και λαχανικά.", "en": "Because I went to the street market with my mum. We bought fruit and vegetables."},
+            {"s": "B", "el": "Και μετά;", "en": "And then?"},
+            {"s": "A", "el": "Μετά ήπιαμε καφέ στο Παγκράτι. Ύστερα γύρισα σπίτι και κοιμήθηκα δύο ώρες!", "en": "Then we had coffee in Pagrati. Afterwards I went back home and slept for two hours!"},
+            {"s": "B", "el": "Και το βράδυ;", "en": "And in the evening?"},
+            {"s": "A", "el": "Το βράδυ βγήκα με μια φίλη. Φάγαμε σε μια ταβέρνα στο Κουκάκι. Πλήρωσα εγώ: σαράντα ευρώ!", "en": "In the evening I went out with a friend. We ate at a taverna in Koukaki. I paid: forty euros!"},
+            {"s": "B", "el": "Ακριβά! Πώς πέρασες;", "en": "Expensive! Did you have a good time?"},
+            {"s": "A", "el": "Πέρασα πολύ ωραία. Αλλά σήμερα είμαι κουρασμένη!", "en": "I had a great time. But today I'm tired!"}
+          ],
+          "questions": [
+            {"type": "mc", "q": {"el": "Τι ώρα ξύπνησε η Δάφνη;", "en": "What time did Dafni wake up?"}, "options": ["Στις έξι", "Στις εφτά", "Στις οχτώ"], "answer": 1, "items": ["w05d3-10"]},
+            {"type": "mc", "q": "Who did she go to the market with?", "options": ["Her mum", "Chris", "A friend"], "answer": 0, "items": ["w05d2-14", "w05d2-03"]},
+            {"type": "mc", "q": {"el": "Τι αγόρασαν;", "en": "What did they buy?"}, "options": ["Ψάρι και κρέας", "Ψωμί", "Φρούτα και λαχανικά"], "answer": 2, "items": ["w05d3-04", "w03d1-10", "w03d1-09"]},
+            {"type": "tf", "q": "After the coffee she went to the taverna.", "answer": false, "why": "«Ύστερα γύρισα σπίτι και κοιμήθηκα δύο ώρες!»", "items": ["w05d4-01", "w05d4-08", "w05d3-11"]},
+            {"type": "mc", "q": {"el": "Πόσο πλήρωσε στην ταβέρνα;", "en": "How much did she pay at the taverna?"}, "options": ["Σαράντα ευρώ", "Τριάντα ευρώ", "Δεκατέσσερα ευρώ"], "answer": 0, "items": ["w05d3-06"]},
+            {"type": "tf", "q": {"el": "Η Δάφνη πέρασε ωραία.", "en": "Dafni had a nice time."}, "answer": true, "items": ["w05d5-12", "w05d5-13"]}
+          ]
+        },
+        {
+          "skill": "speaking",
+          "title": {"el": "Μίλα", "en": "Out loud"},
+          "intro": "Say it in Greek, then listen and mark yourself. Understandable counts as right.",
+          "questions": [
+            {"type": "say", "en": "Where were you yesterday, grandma?", "el": "Πού ήσουν χθες, γιαγιά;", "items": ["w05d1-08", "w05d1-01"]},
+            {"type": "say", "en": "Yesterday I was at work. I had a lot of work.", "el": "Χθες ήμουν στη δουλειά. Είχα πολλή δουλειά.", "items": ["w05d1-02", "w05d1-06"]},
+            {"type": "say", "en": "On Saturday I went to Plaka with Dafni.", "el": "Το Σάββατο πήγα στην Πλάκα με τη Δάφνη.", "items": ["w05d2-03"]},
+            {"type": "say", "en": "I ate fish and drank wine.", "el": "Έφαγα ψάρι και ήπια κρασί.", "items": ["w05d2-06", "w05d2-07"]},
+            {"type": "say", "en": "I woke up at seven and worked all day.", "el": "Ξύπνησα στις εφτά και δούλεψα όλη μέρα.", "items": ["w05d3-10", "w05d3-01", "w05d3-14"]},
+            {"type": "say", "en": "I bought bread and paid two euros.", "el": "Αγόρασα ψωμί και πλήρωσα δύο ευρώ.", "items": ["w05d3-04", "w05d3-06"]},
+            {"type": "say", "en": "First I cooked, then I read, and in the end I went out.", "el": "Πρώτα μαγείρεψα, μετά διάβασα και στο τέλος βγήκα.", "items": ["w05d4-09", "w05d4-10", "w05d4-02", "w05d4-07"]},
+            {"type": "say", "en": "Did you hear the news? I saw uncle Nikos in Syntagma!", "el": "Έμαθες τα νέα; Είδα τον θείο Νίκο στο Σύνταγμα!", "items": ["w05d5-04", "w05d2-08"]}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": {"el": "Διάβασε", "en": "Read"},
+          "intro": "A page from aunt Eleni's diary. Read it, then answer.",
+          "text": [
+            {"el": "Τρίτη", "en": "Tuesday"},
+            {"el": "Σήμερα ξύπνησα στις έξι. Ήπια καφέ στο μπαλκόνι.", "en": "Today I woke up at six. I drank coffee on the balcony."},
+            {"el": "Μετά πήγα στη γιαγιά Μαρία στην Κυψέλη. Μαγειρέψαμε μαζί γεμιστά.", "en": "Then I went to grandma Maria's in Kypseli. We cooked stuffed vegetables together."},
+            {"el": "Το μεσημέρι ήρθε ο παππούς και φάγαμε όλοι μαζί.", "en": "At midday grandpa came and we all ate together."},
+            {"el": "Το απόγευμα πήρα τηλέφωνο τη Δάφνη. Έχει καινούργια δουλειά!", "en": "In the afternoon I called Dafni. She has a new job!"},
+            {"el": "Το βράδυ γύρισα σπίτι πολύ κουρασμένη, αλλά πέρασα ωραία.", "en": "In the evening I came back home very tired, but I had a nice time."}
+          ],
+          "questions": [
+            {"type": "mc", "q": {"el": "Πού ήπιε καφέ η Ελένη;", "en": "Where did Eleni drink coffee?"}, "options": ["Στην Κυψέλη", "Στο μπαλκόνι", "Στη Δάφνη"], "answer": 1},
+            {"type": "mc", "q": {"el": "Τι μαγείρεψαν;", "en": "What did they cook?"}, "options": ["Γεμιστά", "Παστίτσιο", "Ψάρι"], "answer": 0, "items": ["w05d4-09"]},
+            {"type": "tf", "q": {"el": "Ο παππούς δεν έφαγε μαζί τους.", "en": "Grandpa didn't eat with them."}, "answer": false, "why": "«…ήρθε ο παππούς και φάγαμε όλοι μαζί.»"},
+            {"type": "mc", "q": "Who did Eleni call?", "options": ["Grandpa", "Chris", "Dafni"], "answer": 2, "items": ["w05d4-04"]}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": {"el": "Γράψε", "en": "Write"},
+          "questions": [
+            {"type": "write", "task": "Yesterday in about 40 words: where you were, what you did, ate and bought, in order.", "words": "35-45", "model": {"el": "Χθες πρώτα ξύπνησα στις εφτά και ήπια έναν καφέ. Μετά δούλεψα όλο το πρωί. Το μεσημέρι έφαγα σουβλάκι με έναν φίλο. Ύστερα πήγα στη λαϊκή και αγόρασα φρούτα. Το βράδυ έμεινα σπίτι, διάβασα λίγο και κοιμήθηκα νωρίς. Πέρασα ωραία!", "en": "Yesterday first I woke up at seven and drank a coffee. Then I worked all morning. At midday I ate souvlaki with a friend. Afterwards I went to the street market and bought fruit. In the evening I stayed home, read a bit and went to sleep early. I had a nice day!"}, "checklist": ["Every verb is in the past.", "Order words: πρώτα, μετά, το βράδυ.", "About 40 words.", "Stress marks on every past verb: δούλεψα, αγόρασα."]}
+          ]
+        }
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "γιαγιά Μαρία", "who": "your grandmother, 80, from Kypseli in Athens. Cooks for ten, says παιδί μου and πουλάκι μου, worries that you are too thin."},
+      "setting": "A Sunday phone call. She asks about each day of your week; then you ask about hers.",
+      "goals": [
+        {"el": "Πες κάτι για κάθε μέρα της εβδομάδας.", "en": "Say something about each day of the week."},
+        "Use at least eight different past verbs: ήμουν, πήγα, έφαγα, δούλεψα, βγήκα…",
+        {"el": "Ρώτα τη γιαγιά: «Εσύ τι έκανες;» και «Πώς πέρασες;»", "en": "Ask grandma what she did and how it was."},
+        "React to her news with «Αλήθεια;» or «Κρίμα!»."
+      ],
+      "opener": "Κρις, πουλάκι μου! Πώς πέρασες αυτή την εβδομάδα; Πες μου, από τη Δευτέρα!",
+      "twist": "She tells you she was at the doctor's on Wednesday (nothing serious) and is hurt that you didn't call; apologise and say when you will come."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Tell a relative about your week in the past for two minutes. They stop you each time a past form is wrong; say that sentence again, correctly.",
+      "phrases": [
+        {"el": "Τη Δευτέρα δούλεψα όλη μέρα.", "en": "On Monday I worked all day."},
+        {"el": "Την Τρίτη πήγα στη λαϊκή.", "en": "On Tuesday I went to the street market."},
+        {"el": "Την Τετάρτη είδα τη Δάφνη.", "en": "On Wednesday I saw Dafni."},
+        {"el": "Την Πέμπτη έμεινα σπίτι.", "en": "On Thursday I stayed home."},
+        {"el": "Το Σάββατο πέρασα πολύ ωραία.", "en": "On Saturday I had a really nice time."}
+      ],
+      "relativeNote": {"el": "Θα σου πω σε δύο λεπτά τι έκανα αυτή την εβδομάδα. Σταμάτα με σε κάθε λάθος!", "en": "In two minutes I'll tell you what I did this week. Stop me at every mistake!"},
+      "selfCheck": [
+        {"el": "Δύο λεπτά, μόνο ελληνικά.", "en": "Two minutes, Greek only."},
+        "I said each corrected sentence again.",
+        "I used eight past verbs, or more."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "A 40-word message to your cousin Dafni about your weekend.",
+      "model": {"el": "Γεια σου, Δάφνη! Το Σαββατοκύριακο πέρασα πολύ ωραία. Το Σάββατο ξύπνησα αργά και μετά πήγα στη λαϊκή με τη γιαγιά. Αγόρασα ελιές και πορτοκάλια. Την Κυριακή μαγείρεψα για τη θεία. Εσύ τι έκανες; Πώς πέρασες;", "en": "Hi, Dafni! I had a really nice weekend. On Saturday I woke up late and then went to the street market with grandma. I bought olives and oranges. On Sunday I cooked for our aunt. What did you do? Did you have a good time?"},
+      "checklist": [
+        "About 40 words.",
+        "At least five past verbs.",
+        "A question at the end."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Το Σάββατο του Κρις", "en": "Chris's Saturday"},
+      "text": [
+        {"el": "Σάββατο", "en": "Saturday"},
+        {"el": "Σήμερα ξύπνησα στις εννιά. Ήπια καφέ και έφαγα πρωινό.", "en": "Today I woke up at nine. I drank coffee and had breakfast."},
+        {"el": "Μετά πήρα το μετρό και πήγα στο Σύνταγμα.", "en": "Then I took the metro and went to Syntagma."},
+        {"el": "Είδα τον θείο Νίκο. Μου έδωσε ένα βιβλίο για τα ελληνικά!", "en": "I saw uncle Nikos. He gave me a book about Greek!"},
+        {"el": "Το μεσημέρι έφαγα σουβλάκι στο Μοναστηράκι. Πλήρωσα τρία ευρώ.", "en": "At midday I ate souvlaki in Monastiraki. I paid three euros."},
+        {"el": "Το απόγευμα διάβασα το βιβλίο. Έμαθα δέκα καινούργιες λέξεις!", "en": "In the afternoon I read the book. I learned ten new words!"},
+        {"el": "Το βράδυ βγήκα με τη Δάφνη. Πέρασα πολύ ωραία.", "en": "In the evening I went out with Dafni. I had a really nice time."}
+      ],
+      "gloss": [
+        {"el": "μου έδωσε", "en": "he gave me"},
+        {"el": "ένα βιβλίο", "en": "a book"},
+        {"el": "λέξεις", "en": "words"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πώς πήγε ο Κρις στο Σύνταγμα;", "en": "How did Chris get to Syntagma?"}, "options": ["Με ταξί", "Με το μετρό", "Με τη Δάφνη"], "answer": 1},
+        {"type": "tf", "q": {"el": "Ο θείος Νίκος του έδωσε ένα βιβλίο.", "en": "Uncle Nikos gave him a book."}, "answer": true},
+        {"type": "mc", "q": {"el": "Πόσο πλήρωσε το σουβλάκι;", "en": "How much did he pay for the souvlaki?"}, "options": ["Δέκα ευρώ", "Δύο ευρώ", "Τρία ευρώ"], "answer": 2}
+      ],
+      "retell": "Tell Chris's Saturday aloud from memory, as him, in order. Then tell your own real Saturday the same way. 60 seconds, then 45, then 30."
+    }
+  }
+}

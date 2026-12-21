@@ -1,0 +1,190 @@
+{
+  "id": "w03d1",
+  "week": 3,
+  "day": 1,
+  "kind": "lesson",
+  "art": "cook",
+  "title": "What I like",
+  "canDo": "I can say what I like and don't like, and ask others.",
+  "grammarId": "g-w03d1",
+  "items": [
+    {"id": "w03d1-01", "type": "chunk", "el": "μου αρέσει", "en": "I like (one thing)", "note": "Word for word: it pleases me. The thing liked keeps its article: μου αρέσει το ψάρι."},
+    {"id": "w03d1-02", "type": "chunk", "el": "μου αρέσουν", "en": "I like (several things)", "note": "μου αρέσουν τα φρούτα."},
+    {"id": "w03d1-03", "type": "chunk", "el": "σου αρέσει;", "en": "do you like it?"},
+    {"id": "w03d1-04", "type": "chunk", "el": "δεν μου αρέσει", "en": "I don't like it"},
+    {"id": "w03d1-05", "type": "word", "el": "αγαπάω", "en": "I love", "note": "Mostly for people: Σε αγαπάω, γιαγιά. For food, Greeks usually say μου αρέσει πάρα πολύ."},
+    {"id": "w03d1-06", "type": "word", "el": "το κρέας", "en": "meat", "note": "A το-word that ends in -ας.", "link": "As in pancreas: 'all flesh'."},
+    {"id": "w03d1-07", "type": "word", "el": "το ψάρι", "en": "fish"},
+    {"id": "w03d1-08", "type": "word", "el": "η σαλάτα", "en": "salad"},
+    {"id": "w03d1-09", "type": "word", "el": "τα λαχανικά", "en": "vegetables", "note": "Almost always plural."},
+    {"id": "w03d1-10", "type": "word", "el": "τα φρούτα", "en": "fruit", "note": "Plural in Greek: τα φρούτα είναι φρέσκα."},
+    {"id": "w03d1-11", "type": "word", "el": "το τυρί", "en": "cheese", "note": "Feta is a τυρί: η φέτα."},
+    {"id": "w03d1-12", "type": "word", "el": "το κρασί", "en": "wine"},
+    {"id": "w03d1-13", "type": "word", "el": "το γλυκό", "en": "dessert, something sweet", "note": "τα γλυκά = sweets, desserts."},
+    {"id": "w03d1-14", "type": "chunk", "el": "πάρα πολύ", "en": "very much, a lot", "note": "Stronger than πολύ: Μου αρέσει πάρα πολύ!"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Τι σου αρέσει;", "en": "What do you like?"},
+      "setting": "Grandma Maria's kitchen in Kypseli. She is planning what to cook for you this week.",
+      "speakers": {"A": {"name": "γιαγιά Μαρία", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, αγόρι μου, τι σου αρέσει; Τι να μαγειρέψω;", "en": "Chris, my boy, what do you like? What shall I cook?"},
+        {"s": "B", "el": "Μου αρέσει πάρα πολύ το φαγητό σου, γιαγιά!", "en": "I love your food, grandma!"},
+        {"s": "A", "el": "Μπράβο! Σου αρέσει το ψάρι;", "en": "Good! Do you like fish?"},
+        {"s": "B", "el": "Ναι, μου αρέσει. Και το κρέας.", "en": "Yes, I like it. And meat."},
+        {"s": "A", "el": "Και τα λαχανικά; Σου αρέσουν τα γεμιστά;", "en": "And vegetables? Do you like γεμιστά?"},
+        {"s": "B", "el": "Τα γεμιστά; Τι είναι αυτό;", "en": "Γεμιστά? What's that?"},
+        {"s": "A", "el": "Ντομάτες με ρύζι μέσα! Πάρα πολύ νόστιμα!", "en": "Tomatoes with rice inside! Very tasty!"},
+        {"s": "B", "el": "Α, ναι! Μου αρέσουν!", "en": "Ah, yes! I like them!"},
+        {"s": "A", "el": "Και το τυρί; Η φέτα;", "en": "And cheese? Feta?"},
+        {"s": "B", "el": "Πάρα πολύ! Το γάλα δεν μου αρέσει.", "en": "Very much! Milk I don't like."},
+        {"s": "A", "el": "Δεν πειράζει. Και γλυκό; Σου αρέσει το γαλακτομπούρεκο;", "en": "Never mind. And dessert? Do you like galaktoboureko?"},
+        {"s": "B", "el": "Τι σημαίνει «γαλακτομπούρεκο»;", "en": "What does 'galaktoboureko' mean?"},
+        {"s": "A", "el": "Γλυκό με γάλα! Χα! Αλλά θα σου αρέσει, σίγουρα.", "en": "A sweet made with milk! Ha! But you'll like it, for sure."},
+        {"s": "B", "el": "Εντάξει, γιαγιά. Και λίγο κρασί;", "en": "OK, grandma. And a little wine?"},
+        {"s": "A", "el": "Ναι, και κρασί!", "en": "Yes, wine too!"}
+      ],
+      "gloss": [
+        {"el": "τι να μαγειρέψω;", "en": "what shall I cook?"},
+        {"el": "τα γεμιστά", "en": "stuffed tomatoes and peppers"},
+        {"el": "ντομάτες με ρύζι μέσα", "en": "tomatoes with rice inside"},
+        {"el": "δεν πειράζει", "en": "never mind, no problem"},
+        {"el": "το γαλακτομπούρεκο", "en": "custard pie in filo, made with milk"},
+        {"el": "θα σου αρέσει, σίγουρα", "en": "you'll like it, for sure"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What does Chris think of grandma's food?", "options": ["He likes it very much", "He doesn't like it", "He likes only the salad"], "answer": 0, "items": ["w03d1-14", "w03d1-01"]},
+        {"type": "tf", "q": "Chris doesn't like milk.", "answer": true, "why": "«Το γάλα δεν μου αρέσει.»", "items": ["w03d1-04"]},
+        {"type": "mc", "q": "What are γεμιστά?", "options": ["A sweet", "Fish with rice", "Tomatoes with rice inside"], "answer": 2, "items": ["w03d1-09"]},
+        {"type": "mc", "q": "Why does grandma laugh about the dessert?", "options": ["It is very expensive", "It is made with milk", "Chris is full"], "answer": 1, "items": ["w03d1-13"]},
+        {"type": "mc", "q": "Which does Chris like?", "options": ["Only meat", "Fish and meat", "Neither"], "answer": 1, "items": ["w03d1-06", "w03d1-07"]}
+      ],
+      "shadow": [1, 3, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Μου αρέσει, μου αρέσουν", "en": "I like: one thing, several things"},
+      "explain": "Greek says 'it pleases me': μου αρέσει. The thing you like is the subject, so the verb agrees with it. One thing: μου αρέσει το ψάρι. Several things: μου αρέσουν τα φρούτα. Keep the article. Change μου to σου to ask: σου αρέσει; Put δεν first to say no: δεν μου αρέσει.",
+      "examples": [
+        {"el": "Μου αρέσει πάρα πολύ το τυρί.", "en": "I really like cheese."},
+        {"el": "Σου αρέσουν τα λαχανικά;", "en": "Do you like vegetables?"},
+        {"el": "Δεν μου αρέσει το κρέας.", "en": "I don't like meat."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I like fish.", "el": "Μου αρέσει το ψάρι.", "items": ["w03d1-01", "w03d1-07"]},
+        {"en": "I like fruit.", "el": "Μου αρέσουν τα φρούτα.", "items": ["w03d1-02", "w03d1-10"]},
+        {"en": "Do you like meat, grandma?", "el": "Σου αρέσει το κρέας, γιαγιά;", "items": ["w03d1-03", "w03d1-06"]},
+        {"en": "I don't like wine.", "el": "Δεν μου αρέσει το κρασί.", "items": ["w03d1-04", "w03d1-12"]},
+        {"en": "I like vegetables very much.", "el": "Μου αρέσουν πάρα πολύ τα λαχανικά.", "items": ["w03d1-02", "w03d1-09", "w03d1-14"]},
+        {"en": "Do you like salad?", "el": "Σου αρέσει η σαλάτα;", "items": ["w03d1-03", "w03d1-08"]},
+        {"en": "I really like cheese.", "el": "Μου αρέσει πάρα πολύ το τυρί.", "items": ["w03d1-01", "w03d1-11", "w03d1-14"]},
+        {"en": "Dessert? Yes, very much!", "el": "Γλυκό; Ναι, πάρα πολύ!", "items": ["w03d1-13", "w03d1-14", "w01d1-10"]},
+        {"en": "I love you, grandma!", "el": "Σε αγαπάω, γιαγιά!", "items": ["w03d1-05"], "note": "σε = you, before the verb."},
+        {"en": "Grandpa loves grandma.", "el": "Ο παππούς αγαπάει τη γιαγιά.", "items": ["w03d1-05"]},
+        {"en": "Good morning, grandma! How are you?", "el": "Καλημέρα, γιαγιά! Τι κάνεις;", "items": ["w01d1-03", "w01d1-06"]},
+        {"en": "Very well, thank you. And you?", "el": "Πολύ καλά, ευχαριστώ. Εσύ;", "items": ["w01d1-08", "w01d1-12", "w01d1-09"]},
+        {"en": "Would you like salad, Mrs Soula? (polite)", "el": "Θέλετε σαλάτα, κυρία Σούλα;", "items": ["w02d4-14", "w03d1-08"]},
+        {"en": "How are you, Mrs Soula?", "el": "Τι κάνετε, κυρία Σούλα;", "items": ["w02d4-10"]},
+        {"en": "We have fish and salad.", "el": "Έχουμε ψάρι και σαλάτα.", "items": ["w02d4-13", "w03d1-07", "w03d1-08"]},
+        {"en": "We are eleven at the table!", "el": "Είμαστε έντεκα!", "items": ["w02d4-11", "w02d4-01"]},
+        {"en": "How old is grandpa? Eighty-two.", "el": "Πόσων χρονών είναι ο παππούς; Ογδόντα δύο.", "items": ["w02d4-07", "w02d4-06"]},
+        {"en": "I have a lot of work. I'm a bit tired.", "el": "Έχω πολλή δουλειά. Είμαι λίγο κουρασμένος.", "items": ["w02d2-12", "w02d2-14"]},
+        {"en": "How's work going? It's going well.", "el": "Πώς πάει η δουλειά; Καλά πάει.", "items": ["w02d2-10", "w02d2-11"]},
+        {"en": "I like my work very much.", "el": "Μου αρέσει πάρα πολύ η δουλειά μου.", "items": ["w03d1-01", "w03d1-14", "w02d2-01"]},
+        {"en": "Do you like your work, uncle?", "el": "Σου αρέσει η δουλειά σου, θείε;", "items": ["w03d1-03", "w02d2-01"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Μου ___ τα φρούτα.", "options": ["αρέσει", "αρέσουν", "αγαπάω"], "answer": 1, "why": "Several things: αρέσουν.", "items": ["w03d1-02", "w03d1-10"]},
+        {"type": "gap", "el": "Μου ___ το τυρί.", "options": ["αρέσει", "αρέσουν", "αρέσω"], "answer": 0, "items": ["w03d1-01", "w03d1-11"]},
+        {"type": "gap", "el": "Σου αρέσει ___ σαλάτα;", "options": ["το", "τα", "η"], "answer": 2, "items": ["w03d1-03", "w03d1-08"]},
+        {"type": "order", "en": "I don't like meat.", "tokens": ["Δεν", "μου", "αρέσει", "το", "κρέας."], "items": ["w03d1-04", "w03d1-06"]},
+        {"type": "transform", "q": "Ask grandma the same.", "from": "Μου αρέσει το ψάρι.", "el": "Σου αρέσει το ψάρι;", "items": ["w03d1-03", "w03d1-07"]},
+        {"type": "transform", "q": "Now say it about desserts in general (τα γλυκά).", "from": "Μου αρέσει το γλυκό.", "el": "Μου αρέσουν τα γλυκά.", "items": ["w03d1-02", "w03d1-13"]},
+        {"type": "match", "q": "Match.", "pairs": [["το κρέας", "meat"], ["το ψάρι", "fish"], ["τα λαχανικά", "vegetables"], ["το τυρί", "cheese"], ["το κρασί", "wine"], ["τα φρούτα", "fruit"]], "items": ["w03d1-06", "w03d1-07", "w03d1-09", "w03d1-11", "w03d1-12", "w03d1-10"]},
+        {"type": "mc", "q": "Grandma asks «Σου αρέσει;». You like it a lot:", "options": ["Δεν μου αρέσει.", "Ναι, πάρα πολύ!", "Χόρτασα."], "answer": 1, "items": ["w03d1-14"]},
+        {"type": "mc", "q": "Which is right?", "options": ["Μου αρέσει ψάρι.", "Μου αρέσω το ψάρι.", "Μου αρέσει το ψάρι."], "answer": 2, "why": "The thing liked keeps its article, and the verb agrees with it.", "items": ["w03d1-01"]},
+        {"type": "gap", "el": "Ο παππούς ___ τη γιαγιά.", "en": "Grandpa loves grandma.", "options": ["αγαπάω", "αρέσει", "αγαπάει"], "answer": 2, "items": ["w03d1-05"]},
+        {"type": "gap", "el": "Τι ___, κύριε Στέλιο;", "options": ["κάνετε", "κάνεις", "κάνουμε"], "answer": 0, "why": "εσείς with the man at the kiosk.", "items": ["w02d4-10"]},
+        {"type": "mc", "q": "You hear «εξήντα πέντε»:", "options": ["65", "56", "75"], "answer": 0, "items": ["w02d4-05"]},
+        {"type": "gap", "el": "___, γιαγιά! Τι κάνεις;", "en": "Good morning, grandma! How are you?", "options": ["Καληνύχτα", "Καλησπέρα", "Καλημέρα"], "answer": 2, "items": ["w01d1-03", "w01d1-06"]},
+        {"type": "gap", "el": "Έχω ___ δουλειά σήμερα.", "en": "I have a lot of work today.", "options": ["πολύ", "πολλή", "πάρα"], "answer": 1, "items": ["w02d2-12"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "γιαγιά Μαρία", "who": "your grandmother, 80, from Kypseli in Athens. Cooks for ten, worries that you are too thin, calls you αγόρι μου."},
+      "setting": "Her kitchen. She is planning the week's cooking and wants to know exactly what you like.",
+      "goals": [
+        "Name three foods you like, one of them with μου αρέσουν.",
+        "Say one thing you don't like, kindly.",
+        "Ask what she likes: «Σου αρέσει…;»",
+        "Accept a dessert with «πάρα πολύ»."
+      ],
+      "opener": "Αγόρι μου, τι σου αρέσει; Τι να σου μαγειρέψω;",
+      "twist": "Halfway through she remembers that uncle Nikos doesn't eat fish, and asks you to choose: fish or meat for Sunday lunch, and why."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Find out three foods a relative loves and one they can't stand. Then tell them yours.",
+      "phrases": [
+        {"el": "Τι σου αρέσει;", "en": "What do you like?"},
+        {"el": "Σου αρέσει το ψάρι;", "en": "Do you like fish?"},
+        {"el": "Μου αρέσει πάρα πολύ…", "en": "I really like…"},
+        {"el": "Δεν μου αρέσει…", "en": "I don't like…"},
+        {"el": "Μου αρέσουν τα λαχανικά.", "en": "I like vegetables."}
+      ],
+      "relativeNote": {"el": "Πες μου τι σου αρέσει να τρως. Διόρθωσε το «αρέσει» και το «αρέσουν».", "en": "Tell me what you like to eat. Correct my αρέσει and αρέσουν."},
+      "selfCheck": [
+        "I found three foods they love and one they don't.",
+        "I told them mine.",
+        {"el": "Μου αρέσει, μου αρέσουν: σωστά!", "en": "I used αρέσει and αρέσουν correctly."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text grandma: two foods you like and one you don't.",
+      "model": {"el": "Γιαγιά, μου αρέσει πάρα πολύ το ψάρι. Μου αρέσουν και τα λαχανικά. Δεν μου αρέσει το γάλα!", "en": "Grandma, I really like fish. I like vegetables too. I don't like milk!"},
+      "checklist": [
+        "αρέσει for one thing, αρέσουν for several.",
+        "The article stays: το ψάρι, τα λαχανικά.",
+        "δεν goes before μου."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η λίστα της γιαγιάς", "en": "Grandma's list"},
+      "text": [
+        {"el": "Για την Κυριακή:", "en": "For Sunday:"},
+        {"el": "Ψάρι για τον Κρις. Του αρέσει πάρα πολύ.", "en": "Fish for Chris. He likes it very much."},
+        {"el": "Κρέας για τον Νίκο. Δεν του αρέσει το ψάρι.", "en": "Meat for Nikos. He doesn't like fish."},
+        {"el": "Σαλάτα, λαχανικά και τυρί για όλους.", "en": "Salad, vegetables and cheese for everyone."},
+        {"el": "Φρούτα για τη Δάφνη.", "en": "Fruit for Dafni."},
+        {"el": "Γαλακτομπούρεκο, με λίγο γάλα, για τον Κρις!", "en": "Galaktoboureko, with only a little milk, for Chris!"},
+        {"el": "Κρασί για τον παππού.", "en": "Wine for grandpa."}
+      ],
+      "gloss": [
+        {"el": "για", "en": "for"},
+        {"el": "η Κυριακή", "en": "Sunday"},
+        {"el": "του αρέσει", "en": "he likes it"},
+        {"el": "για όλους", "en": "for everyone"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Who doesn't like fish?", "options": ["Chris", "Nikos", "Dafni"], "answer": 1},
+        {"type": "tf", "q": "The fruit is for grandpa.", "answer": false, "why": "«Φρούτα για τη Δάφνη.»"},
+        {"type": "mc", "q": "Who is the wine for?", "options": ["Grandpa", "Chris", "Dafni"], "answer": 0}
+      ],
+      "retell": "Say grandma's list aloud from memory, with who likes what: 60 seconds, then 45, then 30."
+    }
+  }
+}

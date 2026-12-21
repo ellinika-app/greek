@@ -1,0 +1,297 @@
+{
+  "id": "mock-a2",
+  "kind": "mock",
+  "title": {"el": "Δοκιμαστική εξέταση Α2", "en": "Mock A2 exam"},
+  "intro": {"el": "Τέσσερα μέρη, όπως στην εξέταση για το Α2: κατανόηση γραπτού λόγου (30 λεπτά), κατανόηση προφορικού λόγου (25 λεπτά), παραγωγή γραπτού λόγου (45 λεπτά), παραγωγή προφορικού λόγου (12 λεπτά). Κάθε μέρος έχει 25 μονάδες. Για να περάσεις, χρειάζεσαι 60% σε κάθε μέρος. Χωρίς βιβλία, χωρίς λεξικό, με χρονόμετρο.", "en": "Four papers, as in the A2 exam: reading (30 minutes), listening (25 minutes), writing (45 minutes), speaking (12 minutes). Each paper is worth 25 marks. To pass you need 60% in every paper. No books, no dictionary, with a timer."},
+  "minutes": 112,
+  "passPercent": 60,
+  "sections": [
+    {
+      "skill": "reading",
+      "title": {"el": "Ανάγνωση · Θέμα 1: Αγγελίες", "en": "Reading · Task 1: Small ads"},
+      "intro": {"el": "Χρόνος για όλη την ανάγνωση: 30 λεπτά. Διάβασε τις τέσσερις αγγελίες. Είναι σωστό ή λάθος;", "en": "Time for the whole reading paper: 30 minutes. Read the four small ads. Is each sentence true or false?"},
+      "text": [
+        {"el": "1. Ενοικιάζεται διαμέρισμα 60 τ.μ. στο Παγκράτι, στον τρίτο όροφο, με ασανσέρ. Δύο δωμάτια, κουζίνα και μπάνιο. Πέντε λεπτά από το μετρό. 650 ευρώ τον μήνα. Τηλεφωνήστε μόνο μετά τις πέντε το απόγευμα.", "en": "1. Flat for rent, 60 m², in Pagrati, third floor, with a lift. Two rooms, kitchen and bathroom. Five minutes from the metro. 650 euros a month. Phone only after five in the afternoon."},
+        {"el": "2. Πωλείται ποδήλατο για παιδί δέκα χρονών. Είναι σχεδόν καινούργιο: το αγοράσαμε πέρσι. Μόνο 40 ευρώ. Πωλείται και ένα μικρό γραφείο για παιδικό δωμάτιο, 25 ευρώ. Κυψέλη. Μόνο μηνύματα, παρακαλώ.", "en": "2. For sale: a bike for a ten-year-old child. It's almost new: we bought it last year. Only 40 euros. Also for sale: a small desk for a child's room, 25 euros. Kypseli. Text messages only, please."},
+        {"el": "3. Μαθήματα αγγλικών για παιδιά και μεγάλους, από καθηγήτρια με πολλά χρόνια πείρα. Το πρώτο μάθημα είναι δωρεάν! Πληροφορίες από Δευτέρα μέχρι Παρασκευή, 10:00 με 14:00.", "en": "3. English lessons for children and adults, from a teacher with many years' experience. The first lesson is free! Information Monday to Friday, 10:00 to 14:00."},
+        {"el": "4. Ζητείται σερβιτόρος ή σερβιτόρα για ένα καφέ στο Κουκάκι. Πρωινή δουλειά, από τις 7:00 μέχρι τις 15:00, καθημερινά εκτός από την Κυριακή. Θέλουμε κάποιον που μιλάει και αγγλικά. Ελάτε στο μαγαζί για να μιλήσουμε.", "en": "4. Waiter or waitress wanted for a café in Koukaki. Morning job, from 7:00 to 15:00, every day except Sunday. We want someone who also speaks English. Come to the shop so we can talk."}
+      ],
+      "questions": [
+        {"type": "tf", "q": {"el": "Το διαμέρισμα στο Παγκράτι είναι στον τρίτο όροφο.", "en": "The flat in Pagrati is on the third floor."}, "answer": true, "items": ["w11d4-02", "w11d4-05"]},
+        {"type": "tf", "q": {"el": "Μπορείς να πάρεις τηλέφωνο για το διαμέρισμα το πρωί.", "en": "You can phone about the flat in the morning."}, "answer": false, "why": "«…μόνο μετά τις πέντε το απόγευμα.»"},
+        {"type": "tf", "q": {"el": "Το ποδήλατο είναι πολύ παλιό.", "en": "The bike is very old."}, "answer": false, "why": "«Είναι σχεδόν καινούργιο.»", "items": ["w11d4-03"]},
+        {"type": "tf", "q": {"el": "Για το ποδήλατο, στέλνεις μήνυμα.", "en": "For the bike, you send a text."}, "answer": true},
+        {"type": "tf", "q": {"el": "Το πρώτο μάθημα αγγλικών δεν κοστίζει τίποτα.", "en": "The first English lesson costs nothing."}, "answer": true, "why": "«Το πρώτο μάθημα είναι δωρεάν!»", "items": ["w11d4-10"]},
+        {"type": "tf", "q": {"el": "Μπορείς να ρωτήσεις για τα μαθήματα το Σάββατο.", "en": "You can ask about the lessons on Saturday."}, "answer": false, "why": "«Πληροφορίες από Δευτέρα μέχρι Παρασκευή…»", "items": ["w11d4-14"]},
+        {"type": "tf", "q": {"el": "Η δουλειά στο καφέ είναι το βράδυ.", "en": "The job at the café is in the evening."}, "answer": false, "why": "«Πρωινή δουλειά, από τις 7:00 μέχρι τις 15:00…»", "items": ["w11d4-12", "w11d4-13"]}
+      ]
+    },
+    {
+      "skill": "reading",
+      "title": {"el": "Ανάγνωση · Θέμα 2: Μια μέρα της Σοφίας", "en": "Reading · Task 2: Sofia's day"},
+      "intro": {"el": "Διάβασε την αρχή κάθε πρότασης. Διάλεξε το σωστό τέλος από τα Α έως Θ. Δύο προτάσεις περισσεύουν.", "en": "Read the beginning of each sentence. Choose the right ending from Α to Θ. Two endings are not used."},
+      "text": [
+        {"el": "Α. γιατί η δουλειά της αρχίζει στις οχτώ.", "en": "A. because her work starts at eight."},
+        {"el": "Β. πίνει έναν ελληνικό καφέ στο μπαλκόνι.", "en": "B. she drinks a Greek coffee on the balcony."},
+        {"el": "Γ. επειδή με το αυτοκίνητο κάνει μία ώρα.", "en": "C. because by car it takes an hour."},
+        {"el": "Δ. αλλά σε ένα μικρό καφέ απέναντι.", "en": "D. but at a little café opposite."},
+        {"el": "Ε. πάει μια βόλτα στο πάρκο με μια φίλη της.", "en": "E. she goes for a walk in the park with a friend."},
+        {"el": "Ζ. γι' αυτό πηγαίνει στους γονείς της στο χωριό.", "en": "F. so she goes to her parents in the village."},
+        {"el": "Η. όταν ήταν μικρή.", "en": "G. when she was little."},
+        {"el": "Θ. γιατί το αεροπλάνο είχε καθυστέρηση.", "en": "H. because the plane was delayed."}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Η Σοφία ξυπνάει νωρίς κάθε πρωί,", "en": "Sofia wakes up early every morning,"}, "options": ["αλλά σε ένα μικρό καφέ απέναντι.", "γιατί η δουλειά της αρχίζει στις οχτώ.", "όταν ήταν μικρή.", "πάει μια βόλτα στο πάρκο με μια φίλη της."], "answer": 1},
+        {"type": "mc", "q": {"el": "Πριν φύγει από το σπίτι,", "en": "Before she leaves the house,"}, "options": ["πίνει έναν ελληνικό καφέ στο μπαλκόνι.", "γιατί το αεροπλάνο είχε καθυστέρηση.", "αλλά σε ένα μικρό καφέ απέναντι.", "γι' αυτό πηγαίνει στους γονείς της στο χωριό."], "answer": 0},
+        {"type": "mc", "q": {"el": "Πηγαίνει στη δουλειά με το μετρό,", "en": "She goes to work by metro,"}, "options": ["όταν ήταν μικρή.", "γι' αυτό πηγαίνει στους γονείς της στο χωριό.", "γιατί το αεροπλάνο είχε καθυστέρηση.", "επειδή με το αυτοκίνητο κάνει μία ώρα."], "answer": 3},
+        {"type": "mc", "q": {"el": "Το μεσημέρι δεν τρώει στο γραφείο,", "en": "At midday she doesn't eat at the office,"}, "options": ["όταν ήταν μικρή.", "αλλά σε ένα μικρό καφέ απέναντι.", "γιατί η δουλειά της αρχίζει στις οχτώ.", "γιατί το αεροπλάνο είχε καθυστέρηση."], "answer": 1},
+        {"type": "mc", "q": {"el": "Το απόγευμα, αν δεν βρέχει,", "en": "In the afternoon, if it isn't raining,"}, "options": ["επειδή με το αυτοκίνητο κάνει μία ώρα.", "όταν ήταν μικρή.", "πάει μια βόλτα στο πάρκο με μια φίλη της.", "γι' αυτό πηγαίνει στους γονείς της στο χωριό."], "answer": 2},
+        {"type": "mc", "q": {"el": "Το Σαββατοκύριακο δεν δουλεύει,", "en": "At the weekend she doesn't work,"}, "options": ["γι' αυτό πηγαίνει στους γονείς της στο χωριό.", "γιατί το αεροπλάνο είχε καθυστέρηση.", "γιατί η δουλειά της αρχίζει στις οχτώ.", "όταν ήταν μικρή."], "answer": 0}
+      ]
+    },
+    {
+      "skill": "reading",
+      "title": {"el": "Ανάγνωση · Θέμα 3: Ένα γράμμα από τη Θεσσαλονίκη", "en": "Reading · Task 3: A letter from Thessaloniki"},
+      "intro": {"el": "Διάβασε το γράμμα της Μαρίνας και διάλεξε τη σωστή απάντηση.", "en": "Read Marina's letter and choose the right answer."},
+      "text": [
+        {"el": "Αγαπητή μου Ελπίδα,", "en": "My dear Elpida,"},
+        {"el": "Σου γράφω από τη Θεσσαλονίκη! Είμαι εδώ δύο εβδομάδες, γιατί βρήκα καινούργια δουλειά σε ένα ξενοδοχείο κοντά στη θάλασσα.", "en": "I'm writing to you from Thessaloniki! I've been here two weeks, because I found a new job at a hotel near the sea."},
+        {"el": "Δουλεύω στη ρεσεψιόν από τις τρεις το απόγευμα μέχρι τις έντεκα το βράδυ. Η δουλειά είναι δύσκολη, αλλά οι συνάδελφοι είναι πολύ καλοί.", "en": "I work at reception from three in the afternoon until eleven at night. The work is hard, but my colleagues are very nice."},
+        {"el": "Μένω σε ένα μικρό διαμέρισμα με μια φίλη από το σχολείο. Το πρωί είμαι ελεύθερη, γι' αυτό πηγαίνω για κολύμπι ή περπατάω στην παραλία.", "en": "I live in a small flat with a friend from school. In the morning I'm free, so I go swimming or walk on the beach."},
+        {"el": "Η πόλη είναι πολύ όμορφη και ο κόσμος είναι φιλικός. Το βράδυ, μετά τη δουλειά, τρώμε συχνά σουβλάκια στο λιμάνι.", "en": "The city is very beautiful and the people are friendly. In the evening, after work, we often eat souvlaki at the port."},
+        {"el": "Μου λείπει όμως η Αθήνα, και μου λείπετε όλοι! Τον Αύγουστο θα έρθω για μία εβδομάδα. Θα βρεθούμε για καφέ;", "en": "But I miss Athens, and I miss you all! In August I'll come for a week. Shall we meet for a coffee?"},
+        {"el": "Περιμένω νέα σου!", "en": "I'm waiting for your news!"},
+        {"el": "Φιλιά, Μαρίνα", "en": "Love, Marina"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Γιατί είναι η Μαρίνα στη Θεσσαλονίκη;", "en": "Why is Marina in Thessaloniki?"}, "options": ["Είναι σε διακοπές.", "Μένουν εκεί οι γονείς της.", "Βρήκε καινούργια δουλειά.", "Σπουδάζει εκεί."], "answer": 2},
+        {"type": "mc", "q": {"el": "Πόσο καιρό είναι εκεί;", "en": "How long has she been there?"}, "options": ["Δύο μέρες", "Δύο εβδομάδες", "Δύο μήνες", "Έναν χρόνο"], "answer": 1},
+        {"type": "mc", "q": {"el": "Πότε δουλεύει;", "en": "When does she work?"}, "options": ["Το πρωί", "Όλη μέρα", "Το απόγευμα και το βράδυ", "Μόνο το Σαββατοκύριακο"], "answer": 2},
+        {"type": "mc", "q": {"el": "Τι λέει για τη δουλειά;", "en": "What does she say about the job?"}, "options": ["Είναι δύσκολη, αλλά οι συνάδελφοι είναι καλοί.", "Είναι εύκολη και οι συνάδελφοι είναι καλοί.", "Είναι δύσκολη και δεν της αρέσουν οι συνάδελφοι.", "Είναι εύκολη, αλλά πληρώνει λίγα."], "answer": 0},
+        {"type": "mc", "q": {"el": "Με ποιον μένει;", "en": "Who does she live with?"}, "options": ["Μόνη της", "Με μια συνάδελφο", "Με τους γονείς της", "Με μια φίλη από το σχολείο"], "answer": 3, "items": ["w05d5-06"]},
+        {"type": "mc", "q": {"el": "Τι θα κάνει τον Αύγουστο;", "en": "What will she do in August?"}, "options": ["Θα πάει διακοπές στη θάλασσα.", "Θα έρθει στην Αθήνα και θέλει να δει την Ελπίδα.", "Θα βρει άλλη δουλειά.", "Θα μείνει στη Θεσσαλονίκη."], "answer": 1}
+      ]
+    },
+    {
+      "skill": "reading",
+      "title": {"el": "Ανάγνωση · Θέμα 4: Η λαϊκή του δρόμου μας", "en": "Reading · Task 4: The street market on our road"},
+      "intro": {"el": "Διάβασε το κείμενο. Για κάθε κενό διάλεξε μία λέξη. Οι λέξεις: αλλά · γιατί · δώρο · λαχανικά · πολλά · πολύ · σακούλα · σακούλες · στις. Τρεις λέξεις περισσεύουν.", "en": "Read the text. For each gap choose one word from the bank. Three words are not used."},
+      "text": [
+        {"el": "Κάθε Παρασκευή, στον δρόμο μας έχει λαϊκή. Ξεκινάει (1) ______ εφτά το πρωί και τελειώνει στις δύο το μεσημέρι.", "en": "Every Friday there's a street market on our road. It starts at seven in the morning and finishes at two in the afternoon."},
+        {"el": "Εκεί μπορείς να βρεις φρέσκα φρούτα και (2) ______ σε καλές τιμές. Η λαϊκή είναι πιο φτηνή από το σούπερ μάρκετ, και όλα είναι πιο φρέσκα.", "en": "There you can find fresh fruit and vegetables at good prices. The market is cheaper than the supermarket, and everything is fresher."},
+        {"el": "Εγώ πηγαίνω πάντα νωρίς, (3) ______ στις εννιά έχει πολύ κόσμο.", "en": "I always go early, because at nine it's very crowded."},
+        {"el": "Η λαϊκή είναι κάτι πολύ ελληνικό: οι πωλητές φωνάζουν τις τιμές τους και όλοι μιλάνε δυνατά.", "en": "The street market is something very Greek: the sellers shout their prices and everyone talks loudly."},
+        {"el": "Ο κύριος Θανάσης, που πουλάει ντομάτες, με ξέρει (4) ______ χρόνια. Κάθε φορά μου λέει «Πάρε και δυο ντομάτες, (5) ______!» και δεν παίρνει λεφτά.", "en": "Mr Thanasis, who sells tomatoes, has known me for many years. Every time he says «Take a couple more tomatoes, on the house!» and he won't take any money."},
+        {"el": "Στο τέλος γυρίζω σπίτι με δύο μεγάλες (6) ______, πολύ χαρούμενος!", "en": "In the end I go home with two big bags, very happy!"}
+      ],
+      "questions": [
+        {"type": "gap", "el": "Ξεκινάει ___ εφτά το πρωί.", "options": ["αλλά", "στις", "πολύ", "σακούλα"], "answer": 1},
+        {"type": "gap", "el": "Εκεί μπορείς να βρεις φρέσκα φρούτα και ___ σε καλές τιμές.", "options": ["σακούλα", "δώρο", "λαχανικά", "γιατί"], "answer": 2, "items": ["w03d1-09"]},
+        {"type": "gap", "el": "Εγώ πηγαίνω πάντα νωρίς, ___ στις εννιά έχει πολύ κόσμο.", "options": ["αλλά", "γιατί", "στις", "δώρο"], "answer": 1, "items": ["w02d3-05"]},
+        {"type": "gap", "el": "Με ξέρει ___ χρόνια.", "options": ["πολλά", "πολύ", "λαχανικά", "σακούλες"], "answer": 0, "why": "χρόνια is a neuter plural noun, so πολλά.", "items": ["w06d5-14"]},
+        {"type": "gap", "el": "«Πάρε και δυο ντομάτες, ___!»", "options": ["σακούλα", "αλλά", "δώρο", "στις"], "answer": 2, "items": ["w06d5-12"]},
+        {"type": "gap", "el": "Γυρίζω σπίτι με δύο μεγάλες ___.", "options": ["σακούλα", "λαχανικά", "δώρο", "σακούλες"], "answer": 3, "items": ["w06d5-11"]}
+      ]
+    },
+    {
+      "skill": "listening",
+      "title": {"el": "Ακρόαση · Θέμα 1: Πού είναι;", "en": "Listening · Task 1: Where are they?"},
+      "intro": {"el": "Χρόνος για όλη την ακρόαση: 25 λεπτά. Κάθε κομμάτι ακούγεται δύο φορές. Άκου έξι μικρά κομμάτια. Πού είναι αυτός που μιλάει;", "en": "Time for the whole listening paper: 25 minutes. Each recording plays twice. Listen to six short pieces. Where is the person speaking?"},
+      "questions": [
+        {"type": "mc", "audio": "Καλησπέρα σας. Έχω κάνει κράτηση για δύο νύχτες. Θα ήθελα ένα δωμάτιο με θέα, αν γίνεται.", "q": {"el": "Πού είναι;", "en": "Where is the speaker?"}, "options": ["στο αεροδρόμιο", "στο ξενοδοχείο", "στην ταβέρνα", "στο ταξί"], "answer": 1, "items": ["w10d5-09", "w10d5-07"]},
+        {"type": "mc", "audio": "Μια τυρόπιτα και ένα μισό ψωμί, παρακαλώ. Α, και δύο κουλούρια για τα παιδιά.", "q": {"el": "Πού είναι;", "en": "Where is the speaker?"}, "options": ["στη λαϊκή", "στην ταβέρνα", "στον φούρνο", "στο φαρμακείο"], "answer": 2, "items": ["w03d5-09"]},
+        {"type": "mc", "audio": "Επόμενη στάση: Σύνταγμα. Για την μπλε γραμμή, αλλάξτε στο Σύνταγμα.", "q": {"el": "Πού είναι;", "en": "Where is the speaker?"}, "options": ["στο μετρό", "στο αεροδρόμιο", "στο ταξί", "στο ξενοδοχείο"], "answer": 0, "items": ["w07d5-09", "w07d5-01"]},
+        {"type": "mc", "audio": "Με πονάει ο λαιμός μου από χθες και έχω λίγο πυρετό. Έχετε κάτι για τον λαιμό;", "q": {"el": "Πού είναι;", "en": "Where is the speaker?"}, "options": ["στον φούρνο", "στο ταξί", "στην ταβέρνα", "στο φαρμακείο"], "answer": 3, "items": ["w08d2-04", "w08d2-10", "w08d2-11"]},
+        {"type": "mc", "audio": "Πού πάμε; Στο Παγκράτι; Εντάξει. Από εδώ, με την κίνηση, θα κάνουμε είκοσι λεπτά.", "q": {"el": "Πού είναι;", "en": "Where is the speaker?"}, "options": ["στο μετρό", "στο ταξί", "στη λαϊκή", "στο αεροδρόμιο"], "answer": 1, "items": ["w07d5-03"]},
+        {"type": "mc", "audio": "Ένα ευρώ το κιλό τα πορτοκάλια! Φρέσκα, φρέσκα! Ελάτε, κυρία μου!", "q": {"el": "Πού είναι;", "en": "Where is the speaker?"}, "options": ["στην ταβέρνα", "στο φαρμακείο", "στη λαϊκή", "στον φούρνο"], "answer": 2, "items": ["w03d5-10", "w03d5-02"]}
+      ]
+    },
+    {
+      "skill": "listening",
+      "title": {"el": "Ακρόαση · Θέμα 2: Τι θα κάνουμε το Σάββατο;", "en": "Listening · Task 2: What shall we do on Saturday?"},
+      "intro": {"el": "Η Νίκη και ο Πέτρος είναι φίλοι. Άκου τον διάλογο δύο φορές και διάλεξε τη σωστή απάντηση.", "en": "Niki and Petros are friends. Listen to the dialogue twice and choose the right answer."},
+      "speakers": {"A": {"name": "Νίκη", "voice": "high"}, "B": {"name": "Πέτρος", "voice": "low"}},
+      "audio": [
+        {"s": "A", "el": "Έλα, Πέτρο! Τι κάνεις; Είσαι ελεύθερος το Σάββατο;", "en": "Hi, Petros! How are you? Are you free on Saturday?"},
+        {"s": "B", "el": "Το πρωί δουλεύω, αλλά το απόγευμα είμαι ελεύθερος. Γιατί;", "en": "In the morning I work, but in the afternoon I'm free. Why?"},
+        {"s": "A", "el": "Λέω να πάμε στη θάλασσα, στη Βουλιαγμένη. Θα έρθει και η Ελένη.", "en": "I'm thinking we could go to the sea, to Vouliagmeni. Eleni is coming too."},
+        {"s": "B", "el": "Στη θάλασσα; Το Σάββατο έχει πολύ κόσμο. Τι λες για σινεμά;", "en": "The sea? On Saturday it's packed. How about the cinema?"},
+        {"s": "A", "el": "Όχι, ρε Πέτρο, κάνει τόση ζέστη! Ας πάμε στη θάλασσα, και το βράδυ σινεμά.", "en": "No, come on, Petros, it's so hot! Let's go to the sea, and the cinema in the evening."},
+        {"s": "B", "el": "Εντάξει, σύμφωνοι. Πώς θα πάμε; Με το λεωφορείο;", "en": "OK, deal. How will we get there? By bus?"},
+        {"s": "A", "el": "Όχι, θα πάρω το αυτοκίνητο του αδερφού μου. Θα σε πάρω από το σπίτι σου στις τέσσερις.", "en": "No, I'll take my brother's car. I'll pick you up from your place at four."},
+        {"s": "B", "el": "Τέλεια. Να φέρω κάτι;", "en": "Great. Shall I bring something?"},
+        {"s": "A", "el": "Φέρε νερά και λίγα φρούτα. Εγώ θα φέρω σάντουιτς.", "en": "Bring water and some fruit. I'll bring sandwiches."},
+        {"s": "B", "el": "Ωραία. Και για το σινεμά, ποια ταινία;", "en": "Good. And for the cinema, which film?"},
+        {"s": "A", "el": "Μια ελληνική κωμωδία. Αρχίζει στις εννιά και μισή.", "en": "A Greek comedy. It starts at half past nine."},
+        {"s": "B", "el": "Καλά. Τα λέμε το Σάββατο!", "en": "Fine. See you on Saturday!"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πότε είναι ελεύθερος ο Πέτρος το Σάββατο;", "en": "When is Petros free on Saturday?"}, "options": ["Το πρωί", "Το απόγευμα", "Όλη μέρα"], "answer": 1},
+        {"type": "mc", "q": {"el": "Τι προτείνει ο Πέτρος στην αρχή;", "en": "What does Petros suggest at the start?"}, "options": ["Να πάνε σινεμά", "Να πάνε στη θάλασσα", "Να μείνουν σπίτι"], "answer": 0},
+        {"type": "mc", "q": {"el": "Γιατί η Νίκη θέλει να πάνε στη θάλασσα;", "en": "Why does Niki want to go to the sea?"}, "options": ["Γιατί δεν έχει κόσμο", "Γιατί δεν της αρέσει το σινεμά", "Γιατί κάνει ζέστη"], "answer": 2},
+        {"type": "mc", "q": {"el": "Πώς θα πάνε;", "en": "How will they get there?"}, "options": ["Με το λεωφορείο", "Με το αυτοκίνητο του αδερφού της Νίκης", "Με ταξί"], "answer": 1},
+        {"type": "mc", "q": {"el": "Τι θα φέρει ο Πέτρος;", "en": "What will Petros bring?"}, "options": ["Νερά και φρούτα", "Σάντουιτς", "Τίποτα"], "answer": 0},
+        {"type": "mc", "q": {"el": "Τι ώρα αρχίζει η ταινία;", "en": "What time does the film start?"}, "options": ["Στις τέσσερις", "Στις εννιά", "Στις εννιά και μισή"], "answer": 2}
+      ]
+    },
+    {
+      "skill": "listening",
+      "title": {"el": "Ακρόαση · Θέμα 3: Ο Κώστας και η δουλειά του", "en": "Listening · Task 3: Kostas and his job"},
+      "intro": {"el": "Ο Κώστας μιλάει για τη δουλειά του. Άκου δύο φορές. Είναι σωστό ή λάθος;", "en": "Kostas talks about his job. Listen twice. Is each sentence true or false?"},
+      "speakers": {"A": {"name": "Κώστας", "voice": "low"}},
+      "audio": [
+        {"s": "A", "el": "Γεια σας! Με λένε Κώστα και είμαι μάγειρας σε μια ταβέρνα στην Πλάκα.", "en": "Hello! My name is Kostas and I'm a cook in a taverna in Plaka."},
+        {"s": "A", "el": "Δουλεύω εκεί εδώ και πέντε χρόνια.", "en": "I've been working there for five years."},
+        {"s": "A", "el": "Ξεκινάω κάθε μέρα στις δέκα το πρωί και τελειώνω αργά το βράδυ, γύρω στις έντεκα. Είναι πολλές ώρες, αλλά μου αρέσει πολύ.", "en": "I start every day at ten in the morning and finish late at night, around eleven. It's long hours, but I like it a lot."},
+        {"s": "A", "el": "Το καλοκαίρι έχουμε πολλούς τουρίστες, από την Ιταλία, τη Γαλλία, την Αμερική. Το αγαπημένο τους φαγητό είναι ο μουσακάς.", "en": "In summer we have lots of tourists, from Italy, France, America. Their favourite dish is moussaka."},
+        {"s": "A", "el": "Εγώ όμως προτιμάω τα γεμιστά, γιατί τα έφτιαχνε η μαμά μου κάθε Κυριακή.", "en": "But I prefer stuffed vegetables, because my mum used to make them every Sunday."},
+        {"s": "A", "el": "Η ταβέρνα είναι ανοιχτή κάθε μέρα εκτός από τη Δευτέρα. Τη Δευτέρα ξεκουράζομαι ή πάω στη θάλασσα με τον γιο μου.", "en": "The taverna is open every day except Monday. On Mondays I rest or go to the sea with my son."},
+        {"s": "A", "el": "Του χρόνου θέλω να ανοίξω τη δική μου ταβέρνα, στο νησί μου, στην Κρήτη.", "en": "Next year I want to open my own taverna, on my island, in Crete."}
+      ],
+      "questions": [
+        {"type": "tf", "q": {"el": "Ο Κώστας δουλεύει στην ταβέρνα πέντε χρόνια.", "en": "Kostas has worked at the taverna for five years."}, "answer": true},
+        {"type": "tf", "q": {"el": "Τελειώνει τη δουλειά νωρίς το απόγευμα.", "en": "He finishes work early in the afternoon."}, "answer": false, "why": "«…τελειώνω αργά το βράδυ, γύρω στις έντεκα.»"},
+        {"type": "tf", "q": {"el": "Το καλοκαίρι έρχονται πολλοί τουρίστες.", "en": "In summer many tourists come."}, "answer": true},
+        {"type": "tf", "q": {"el": "Ο Κώστας προτιμάει τον μουσακά.", "en": "Kostas prefers moussaka."}, "answer": false, "why": "«Εγώ όμως προτιμάω τα γεμιστά…»", "items": ["w10d3-09"]},
+        {"type": "tf", "q": {"el": "Η ταβέρνα είναι κλειστή την Κυριακή.", "en": "The taverna is closed on Sunday."}, "answer": false, "why": "«Η ταβέρνα είναι ανοιχτή κάθε μέρα εκτός από τη Δευτέρα.»", "items": ["w11d4-13"]},
+        {"type": "tf", "q": {"el": "Ο Κώστας θέλει να έχει δική του ταβέρνα στην Κρήτη.", "en": "Kostas wants to have his own taverna in Crete."}, "answer": true}
+      ]
+    },
+    {
+      "skill": "listening",
+      "title": {"el": "Ακρόαση · Θέμα 4: Τηλεφώνημα σε μια σχολή", "en": "Listening · Task 4: A call to a language school"},
+      "intro": {"el": "Ο Αλέξης παίρνει τηλέφωνο σε μια σχολή ελληνικών. Άκου δύο φορές και κράτα σημειώσεις. Λίγες λέξεις φτάνουν.", "en": "Alexis phones a Greek language school. Listen twice and take notes. A few words are enough."},
+      "speakers": {"A": {"name": "υπάλληλος", "voice": "high"}, "B": {"name": "Αλέξης", "voice": "low"}},
+      "audio": [
+        {"s": "A", "el": "Καλημέρα σας, η σχολή ελληνικών. Παρακαλώ;", "en": "Good morning, the Greek language school. How can I help?"},
+        {"s": "B", "el": "Καλημέρα σας. Θα ήθελα να ρωτήσω για τα μαθήματα για το επίπεδο Α2.", "en": "Good morning. I'd like to ask about the lessons for level A2."},
+        {"s": "A", "el": "Βέβαια. Το καινούργιο τμήμα ξεκινάει στις δεκαπέντε Οκτωβρίου.", "en": "Of course. The new class starts on the fifteenth of October."},
+        {"s": "B", "el": "Και ποιες μέρες είναι τα μαθήματα;", "en": "And which days are the lessons?"},
+        {"s": "A", "el": "Δευτέρα και Τετάρτη, από τις έξι μέχρι τις οχτώ το απόγευμα.", "en": "Monday and Wednesday, from six to eight in the evening."},
+        {"s": "B", "el": "Πόσο κοστίζει;", "en": "How much does it cost?"},
+        {"s": "A", "el": "Διακόσια ευρώ τον μήνα. Αν πληρώσετε τρεις μήνες μαζί, πεντακόσια πενήντα.", "en": "Two hundred euros a month. If you pay three months together, five hundred and fifty."},
+        {"s": "B", "el": "Ωραία. Και πού είναι η σχολή;", "en": "Good. And where is the school?"},
+        {"s": "A", "el": "Στην οδό Σόλωνος, στον δεύτερο όροφο, κοντά στο μετρό Πανεπιστήμιο.", "en": "On Solonos Street, on the second floor, near Panepistimio metro station."},
+        {"s": "B", "el": "Τι χρειάζομαι για να γραφτώ;", "en": "What do I need to sign up?"},
+        {"s": "A", "el": "Το διαβατήριό σας και μία φωτογραφία. Το βιβλίο το αγοράζετε εδώ, κάνει είκοσι ευρώ.", "en": "Your passport and one photo. You buy the book here; it costs twenty euros."},
+        {"s": "B", "el": "Και ποιος κάνει το μάθημα;", "en": "And who teaches the class?"},
+        {"s": "A", "el": "Η κυρία Αντωνίου. Είναι πολύ καλή καθηγήτρια.", "en": "Mrs Antoniou. She's a very good teacher."},
+        {"s": "B", "el": "Σας ευχαριστώ πολύ. Θα έρθω την Παρασκευή.", "en": "Thank you very much. I'll come on Friday."},
+        {"s": "A", "el": "Παρακαλώ. Καλή σας μέρα!", "en": "You're welcome. Have a good day!"}
+      ],
+      "questions": [
+        {"type": "notes", "q": {"el": "Γράψε σημειώσεις για τα μαθήματα.", "en": "Take notes about the lessons."}, "prompts": [
+          {"q": {"el": "Πότε ξεκινάει το τμήμα;", "en": "When does the class start?"}, "a": "15 Οκτωβρίου (15/10, δεκαπέντε Οκτωβρίου)"},
+          {"q": {"el": "Ποιες μέρες;", "en": "Which days?"}, "a": "Δευτέρα και Τετάρτη"},
+          {"q": {"el": "Τι ώρα;", "en": "What time?"}, "a": "6 με 8 το απόγευμα (6-8, 18:00-20:00)"},
+          {"q": {"el": "Πόσο κοστίζει τον μήνα;", "en": "How much a month?"}, "a": "200 ευρώ (200 €, διακόσια)"},
+          {"q": {"el": "Σε ποιον όροφο είναι η σχολή;", "en": "Which floor is the school on?"}, "a": "στον δεύτερο (2ος, δεύτερος)"},
+          {"q": {"el": "Τι χρειάζεται για να γραφτεί;", "en": "What does he need to sign up?"}, "a": "διαβατήριο και φωτογραφία (και τα δύο)"},
+          {"q": {"el": "Πώς λένε την καθηγήτρια;", "en": "What is the teacher's name?"}, "a": "κυρία Αντωνίου (ένα μικρό λάθος στη γραφή δεν πειράζει)"}
+        ]}
+      ]
+    },
+    {
+      "skill": "writing",
+      "title": {"el": "Γραφή · Μέρος Α: Ένα φιλικό γράμμα", "en": "Writing · Part A: A friendly letter"},
+      "intro": {"el": "Χρόνος για όλη τη γραφή: 45 λεπτά, για δύο κείμενα. Μην γράψεις το δικό σου όνομα: γράψε «Αλέξης», όπως στην εξέταση.", "en": "Time for the whole writing paper: 45 minutes, for two texts. Don't use your own name: sign as «Αλέξης», as in the real exam."},
+      "questions": [
+        {"type": "write", "task": {"el": "Πέρασες ένα Σαββατοκύριακο στο σπίτι ενός φίλου, του Πάνου, στη Θεσσαλονίκη. Γράψε του ένα γράμμα: ευχαρίστησέ τον, πες τι σου άρεσε πιο πολύ και πες του να έρθει κι αυτός σε σένα. Υπόγραψε «Αλέξης».", "en": "You spent a weekend at your friend Panos's home in Thessaloniki. Write him a letter: thank him, say what you liked most, and invite him to come and stay with you. Sign it «Αλέξης»."}, "words": "80-100 λέξεις · 12 μονάδες", "points": 12,
+          "model": {"el": "Αγαπητέ μου Πάνο,\nσου γράφω για να σε ευχαριστήσω για το ωραίο Σαββατοκύριακο στη Θεσσαλονίκη. Πέρασα πάρα πολύ ωραία! Το σπίτι σου είναι πανέμορφο και η μαμά σου μαγειρεύει τέλεια. Αυτό που μου άρεσε πιο πολύ ήταν η βόλτα στη θάλασσα το βράδυ. Επίσης, μου άρεσε πολύ η ταβέρνα κοντά στο λιμάνι. Τώρα πρέπει να έρθεις εσύ σε μένα! Έλα τον Οκτώβριο, γιατί τότε έχω διακοπές. Το σπίτι μου δεν είναι μεγάλο, αλλά έχω ένα δωμάτιο για σένα. Θα σου δείξω την πόλη μου. Τι λες; Περιμένω νέα σου!\nΜε αγάπη,\nΑλέξης", "en": "My dear Panos,\nI'm writing to thank you for the lovely weekend in Thessaloniki. I had a wonderful time! Your house is beautiful and your mum cooks perfectly. What I liked most was the walk by the sea in the evening. I also really liked the taverna near the port. Now you have to come to me! Come in October, because I'm on holiday then. My house isn't big, but I have a room for you. I'll show you my city. What do you think? I'm waiting for your news!\nWith love,\nAlexis"},
+          "checklist": [
+            {"el": "Αρχή και τέλος γράμματος: «Αγαπητέ μου Πάνο», «Με αγάπη» ή «Φιλιά», και το όνομα Αλέξης.", "en": "A letter's opening and closing: «Αγαπητέ μου Πάνο», «Με αγάπη» or «Φιλιά», and the name Αλέξης."},
+            {"el": "Και τα τρία σημεία: ευχαριστώ, τι μου άρεσε, να έρθει σε μένα.", "en": "All three points: thanks, what I liked, an invitation to visit."},
+            {"el": "80 με 100 λέξεις.", "en": "80 to 100 words."},
+            {"el": "Σωστοί χρόνοι: παρελθόν για το Σαββατοκύριακο (πέρασα, μου άρεσε), θα ή να για το μέλλον.", "en": "Right tenses: past for the weekend (πέρασα, μου άρεσε), θα or να for the future."},
+            {"el": "Προτάσεις ενωμένες με και, αλλά, γιατί, επίσης.", "en": "Sentences linked with και, αλλά, γιατί, επίσης."},
+            {"el": "Ένας Έλληνας το καταλαβαίνει όλο με την πρώτη. Λίγοι τόνοι που λείπουν δεν πειράζουν.", "en": "A Greek reader understands all of it at first reading. A few missing stress marks don't matter."}
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "writing",
+      "title": {"el": "Γραφή · Μέρος Β: Ένα επίσημο email", "en": "Writing · Part B: A formal email"},
+      "intro": {"el": "Το δεύτερο κείμενο είναι πιο επίσημο: γράφεις σε κάποιον που δεν ξέρεις, με «εσείς».", "en": "The second text is more formal: you write to someone you don't know, with «εσείς»."},
+      "questions": [
+        {"type": "write", "task": {"el": "Είδες μια αγγελία για μαθήματα ελληνικής κουζίνας σε μια σχολή στην Αθήνα. Γράψε ένα email στη σχολή: πες ποιος είσαι και γιατί σε ενδιαφέρει, και ρώτα για τις μέρες και την ώρα, την τιμή και τι πρέπει να φέρεις. Υπόγραψε «Αλέξης Παππάς».", "en": "You saw an ad for Greek cooking classes at a school in Athens. Write an email to the school: say who you are and why you're interested, and ask about the days and times, the price and what you need to bring. Sign it «Αλέξης Παππάς»."}, "words": "80-100 λέξεις · 13 μονάδες", "points": 13,
+          "model": {"el": "Αγαπητή κυρία,\nείδα την αγγελία σας για τα μαθήματα ελληνικής κουζίνας και θα ήθελα να ρωτήσω μερικά πράγματα. Με λένε Αλέξη Παππά, μένω στην Αθήνα εδώ και λίγους μήνες και μου αρέσει πάρα πολύ το ελληνικό φαγητό. Θα ήθελα να μάθω να μαγειρεύω μουσακά και γεμιστά. Ποιες μέρες και τι ώρα είναι τα μαθήματα; Πόσο κοστίζουν; Πρέπει να φέρω κάτι μαζί μου; Επίσης, υπάρχουν μαθήματα το Σάββατο; Το ρωτάω γιατί τις καθημερινές δουλεύω μέχρι αργά. Σας ευχαριστώ εκ των προτέρων και περιμένω την απάντησή σας.\nΜε εκτίμηση,\nΑλέξης Παππάς", "en": "Dear Madam,\nI saw your ad for the Greek cooking classes and I would like to ask a few things. My name is Alexis Pappas, I have been living in Athens for a few months and I like Greek food very much. I would like to learn to cook moussaka and stuffed vegetables. Which days and at what time are the classes? How much do they cost? Do I need to bring anything with me? Also, are there classes on Saturdays? I ask because on weekdays I work until late. Thank you in advance and I look forward to your reply.\nYours sincerely,\nAlexis Pappas"},
+          "checklist": [
+            {"el": "Επίσημη αρχή και τέλος: «Αγαπητή κυρία» ή «Αγαπητέ κύριε», «Με εκτίμηση», το όνομα.", "en": "Formal opening and closing: «Αγαπητή κυρία» or «Αγαπητέ κύριε», «Με εκτίμηση», the name."},
+            {"el": "Παντού «εσείς»: σας, μπορείτε, την απάντησή σας.", "en": "εσείς throughout: σας, μπορείτε, την απάντησή σας."},
+            {"el": "Είπα ποιος είμαι και γιατί γράφω.", "en": "I said who I am and why I'm writing."},
+            {"el": "Τρεις ερωτήσεις: μέρες και ώρα, τιμή, τι να φέρω.", "en": "Three questions: days and time, price, what to bring."},
+            {"el": "80 με 100 λέξεις, με «θα ήθελα», «επίσης» και ένα «γιατί» ή «αλλά».", "en": "80 to 100 words, with «θα ήθελα», «επίσης» and one «γιατί» or «αλλά»."},
+            {"el": "Ένας Έλληνας το καταλαβαίνει όλο με την πρώτη.", "en": "A Greek reader understands all of it at first reading."}
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "speaking",
+      "title": {"el": "Ομιλία · Μέρος Α: Ερωτήσεις", "en": "Speaking · Part A: Questions about you"},
+      "intro": {"el": "Χρόνος για όλη την ομιλία: περίπου 12 λεπτά. Ο εξεταστής κάνει απλές ερωτήσεις. Απάντησε φωναχτά, με δύο ή τρεις προτάσεις, και πες την αλήθεια για σένα. Το παράδειγμα είναι μόνο ένας τρόπος.", "en": "Time for the whole speaking paper: about 12 minutes. The examiner asks simple questions. Answer aloud with two or three sentences, telling the truth about yourself. The model is just one way to say it."},
+      "questions": [
+        {"type": "speak", "task": {"el": "«Τι δουλειά κάνετε;»", "en": "«What do you do for work?»"}, "seconds": 30, "points": 1,
+          "model": {"el": "Έχω δική μου εταιρεία. Ασχολούμαι με την τεχνητή νοημοσύνη. Δουλεύω και σε μια άλλη εταιρεία.", "en": "I have my own company. I work in artificial intelligence. I also work for another company."},
+          "rubric": [{"el": "Απάντησα αμέσως, με δύο ή τρεις προτάσεις.", "en": "I answered straight away, with two or three sentences."}, {"el": "Σωστός χρόνος.", "en": "Right tense."}, {"el": "Η προφορά μου ήταν καθαρή.", "en": "My pronunciation was clear."}]},
+        {"type": "speak", "task": {"el": "«Τι κάνετε συνήθως το πρωί;»", "en": "«What do you usually do in the morning?»"}, "seconds": 30, "points": 1,
+          "model": {"el": "Συνήθως ξυπνάω στις εφτά. Πίνω έναν καφέ και μετά δουλεύω στον υπολογιστή.", "en": "I usually wake up at seven. I have a coffee and then I work on the computer."},
+          "rubric": [{"el": "Απάντησα αμέσως, με δύο ή τρεις προτάσεις.", "en": "I answered straight away, with two or three sentences."}, {"el": "Σωστός χρόνος: ενεστώτας για κάθε μέρα.", "en": "Right tense: present for every day."}, {"el": "Η προφορά μου ήταν καθαρή.", "en": "My pronunciation was clear."}]},
+        {"type": "speak", "task": {"el": "«Τι κάνατε χθες;»", "en": "«What did you do yesterday?»"}, "seconds": 30, "points": 1,
+          "model": {"el": "Χθες δούλεψα όλη μέρα. Το βράδυ βγήκα για φαγητό με έναν φίλο και μετά γύρισα σπίτι.", "en": "Yesterday I worked all day. In the evening I went out to eat with a friend and then went home."},
+          "rubric": [{"el": "Απάντησα αμέσως, με δύο ή τρεις προτάσεις.", "en": "I answered straight away, with two or three sentences."}, {"el": "Σωστός χρόνος: παρελθόν.", "en": "Right tense: past."}, {"el": "Η προφορά μου ήταν καθαρή.", "en": "My pronunciation was clear."}]},
+        {"type": "speak", "task": {"el": "«Τι σας αρέσει να κάνετε στον ελεύθερο χρόνο σας;»", "en": "«What do you like doing in your free time?»"}, "seconds": 30, "points": 1,
+          "model": {"el": "Μου αρέσει να βλέπω ποδόσφαιρο και να πηγαίνω στο γυμναστήριο. Μου αρέσει και να μαγειρεύω.", "en": "I like watching football and going to the gym. I also like cooking."},
+          "rubric": [{"el": "Απάντησα αμέσως, με δύο ή τρεις προτάσεις.", "en": "I answered straight away, with two or three sentences."}, {"el": "μου αρέσει να + ρήμα, σωστά.", "en": "μου αρέσει να + verb, correctly."}, {"el": "Η προφορά μου ήταν καθαρή.", "en": "My pronunciation was clear."}]},
+        {"type": "speak", "task": {"el": "«Γιατί μαθαίνετε ελληνικά;»", "en": "«Why are you learning Greek?»"}, "seconds": 30, "points": 1,
+          "model": {"el": "Γιατί έχω οικογένεια στην Ελλάδα και θέλω να μιλάω μαζί τους. Μου αρέσει και η γλώσσα.", "en": "Because I have family in Greece and I want to talk with them. I also like the language."},
+          "rubric": [{"el": "Απάντησα αμέσως, με δύο ή τρεις προτάσεις.", "en": "I answered straight away, with two or three sentences."}, {"el": "Έδωσα έναν λόγο με «γιατί».", "en": "I gave a reason with «γιατί»."}, {"el": "Η προφορά μου ήταν καθαρή.", "en": "My pronunciation was clear."}]},
+        {"type": "speak", "task": {"el": "«Ποιο φαγητό σας αρέσει πιο πολύ;»", "en": "«Which food do you like most?»"}, "seconds": 30, "points": 1,
+          "model": {"el": "Μου αρέσουν πολύ τα γεμιστά και ο μουσακάς. Δεν μου αρέσει πολύ το ψάρι.", "en": "I really like stuffed vegetables and moussaka. I don't like fish much."},
+          "rubric": [{"el": "Απάντησα αμέσως, με δύο ή τρεις προτάσεις.", "en": "I answered straight away, with two or three sentences."}, {"el": "μου αρέσει / μου αρέσουν, σωστά.", "en": "μου αρέσει / μου αρέσουν, correctly."}, {"el": "Η προφορά μου ήταν καθαρή.", "en": "My pronunciation was clear."}]},
+        {"type": "speak", "task": {"el": "«Τι καιρό κάνει σήμερα εκεί που είστε;»", "en": "«What's the weather like today where you are?»"}, "seconds": 30, "points": 1,
+          "model": {"el": "Σήμερα κάνει κρύο και βρέχει λίγο. Εγώ προτιμάω το καλοκαίρι!", "en": "Today it's cold and raining a little. I prefer summer!"},
+          "rubric": [{"el": "Απάντησα αμέσως, με δύο ή τρεις προτάσεις.", "en": "I answered straight away, with two or three sentences."}, {"el": "Σωστή φράση για τον καιρό: κάνει κρύο, βρέχει.", "en": "The right weather phrase: κάνει κρύο, βρέχει."}, {"el": "Η προφορά μου ήταν καθαρή.", "en": "My pronunciation was clear."}]},
+        {"type": "speak", "task": {"el": "«Τι θα κάνετε αύριο;»", "en": "«What will you do tomorrow?»"}, "seconds": 30, "points": 1,
+          "model": {"el": "Αύριο θα δουλέψω το πρωί. Το απόγευμα θα πάω στο γυμναστήριο και το βράδυ θα πάρω τηλέφωνο τη γιαγιά μου.", "en": "Tomorrow I'll work in the morning. In the afternoon I'll go to the gym and in the evening I'll call my grandmother."},
+          "rubric": [{"el": "Απάντησα αμέσως, με δύο ή τρεις προτάσεις.", "en": "I answered straight away, with two or three sentences."}, {"el": "Σωστός χρόνος: θα + ρήμα.", "en": "Right tense: θα + verb."}, {"el": "Η προφορά μου ήταν καθαρή.", "en": "My pronunciation was clear."}]}
+      ]
+    },
+    {
+      "skill": "speaking",
+      "title": {"el": "Ομιλία · Μέρος Β: Μίλα ένα λεπτό", "en": "Speaking · Part B: Talk for one minute"},
+      "intro": {"el": "Μίλα ένα λεπτό χωρίς να σταματήσεις. Ο εξεταστής δεν σε διακόπτει.", "en": "Talk for one minute without stopping. The examiner does not interrupt."},
+      "questions": [
+        {"type": "speak", "task": {"el": "Μίλα για μια γιορτή ή ένα τραπέζι με φίλους ή οικογένεια που θυμάσαι: πού ήταν, ποιοι ήταν εκεί, τι φάγατε, τι κάνατε και γιατί σου άρεσε.", "en": "Talk about a celebration or a meal with friends or family that you remember: where it was, who was there, what you ate, what you did, and why you liked it."}, "seconds": 60, "points": 8,
+          "model": {"el": "Πέρσι, τον Δεκέμβριο, κάναμε ένα μεγάλο τραπέζι στο σπίτι ενός φίλου μου για τα γενέθλιά του. Ήμασταν περίπου δεκαπέντε άτομα: φίλοι, συνάδελφοι και η οικογένειά του. Η μαμά του μαγείρεψε παστίτσιο και κοτόπουλο με πατάτες, και εμείς φέραμε κρασί και ένα μεγάλο γλυκό. Φάγαμε, ήπιαμε, είπαμε ιστορίες και στο τέλος χορέψαμε μέχρι τις δύο το πρωί. Μου άρεσε πολύ, γιατί ήμασταν όλοι μαζί και περάσαμε πάρα πολύ ωραία. Ήταν ένα βράδυ που θυμάμαι ακόμα.", "en": "Last year, in December, we had a big dinner at a friend's house for his birthday. We were about fifteen people: friends, colleagues and his family. His mum cooked pastitsio and chicken with potatoes, and we brought wine and a big cake. We ate, drank, told stories and in the end we danced until two in the morning. I liked it a lot, because we were all together and had a wonderful time. It was an evening I still remember."},
+          "rubric": [
+            {"el": "Είπα αυτό που ήθελα να πω.", "en": "I got the message across."},
+            {"el": "Μίλησα ένα λεπτό χωρίς να σταματάω πολύ.", "en": "I kept going for a minute without long silences."},
+            {"el": "Σωστός χρόνος: παρελθόν για αυτό που έγινε.", "en": "Right tense: past for what happened."},
+            {"el": "Ένωσα τις προτάσεις με και, αλλά, γιατί.", "en": "I linked sentences with και, αλλά, γιατί."},
+            {"el": "Η προφορά μου ήταν καθαρή.", "en": "My pronunciation was understandable."}
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "speaking",
+      "title": {"el": "Ομιλία · Μέρος Γ: Παιχνίδι ρόλων", "en": "Speaking · Part C: Role play"},
+      "intro": {"el": "Στην εξέταση μιλάς με έναν άλλον υποψήφιο. Εδώ διάβασε την κάρτα σου (2 λεπτά) και πες τον ρόλο σου φωναχτά. Μετά, στο Talk της ημέρας, την Άννα την παίζει η τεχνητή νοημοσύνη.", "en": "In the exam you talk with another candidate. Here, read your role card (2 minutes) and say your part aloud. Afterwards, in today's Talk step, the voice AI plays Anna."},
+      "questions": [
+        {"type": "speak", "task": {"el": "Κάρτα ρόλου. Εσύ και η Άννα έχετε έναν φίλο, τον Άρη, που έχει γενέθλια την άλλη εβδομάδα. Θέλετε να του κάνετε ένα πάρτι και ένα δώρο. Εσύ θέλεις: το πάρτι στο σπίτι σου, το Σάββατο, και για δώρο ένα ωραίο πουκάμισο. Μίλα με την Άννα και συμφώνησε μαζί της: πού, πότε, τι δώρο, ποιος φέρνει τι.", "en": "Role card. You and Anna have a friend, Aris, whose birthday is next week. You want to give him a party and a present. You want: the party at your place, on Saturday, and a nice shirt as the present. Talk with Anna and agree with her: where, when, which present, who brings what."}, "seconds": 120, "points": 9,
+          "model": {"el": "— Άννα, ο Άρης έχει γενέθλια την άλλη εβδομάδα. Τι λες να του κάνουμε ένα πάρτι;\n— Ωραία ιδέα! Σε μια ταβέρνα, την Παρασκευή;\n— Θα προτιμούσα στο σπίτι μου. Είναι μεγάλο και είναι πιο φτηνό.\n— Εντάξει. Αλλά την Παρασκευή;\n— Την Παρασκευή δουλεύω μέχρι αργά. Γίνεται το Σάββατο;\n— Κανένα πρόβλημα, το Σάββατο. Και για δώρο; Εισιτήρια για συναυλία;\n— Είναι λίγο ακριβά. Ας του πάρουμε ένα ωραίο πουκάμισο.\n— Σύμφωνοι. Εγώ φέρνω το γλυκό.\n— Κι εγώ το φαγητό και το κρασί. Τέλεια!", "en": "— Anna, Aris has his birthday next week. How about we throw him a party?\n— Good idea! At a taverna, on Friday?\n— I'd prefer my place. It's big and it's cheaper.\n— OK. But Friday?\n— On Friday I work until late. Can we do Saturday?\n— No problem, Saturday. And the present? Concert tickets?\n— They're a bit expensive. Let's get him a nice shirt.\n— Agreed. I'll bring the cake.\n— And I'll do the food and the wine. Perfect!"},
+          "rubric": [
+            {"el": "Είπα αυτό που ήθελα να πω.", "en": "I got the message across."},
+            {"el": "Μίλησα χωρίς να σταματάω πολύ.", "en": "I kept going without long silences."},
+            {"el": "Πρότεινα, ρώτησα και απάντησα: θα προτιμούσα, γίνεται να…;, ας…", "en": "I proposed, asked and answered: θα προτιμούσα, γίνεται να…;, ας…"},
+            {"el": "Ένωσα τις προτάσεις με και, αλλά, γιατί.", "en": "I linked sentences with και, αλλά, γιατί."},
+            {"el": "Στο τέλος συμφωνήσαμε σε ένα σχέδιο.", "en": "In the end we agreed on one plan."},
+            {"el": "Η προφορά μου ήταν καθαρή.", "en": "My pronunciation was understandable."}
+          ]
+        }
+      ]
+    }
+  ]
+}

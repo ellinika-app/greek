@@ -1,0 +1,190 @@
+{
+  "id": "w05d4",
+  "week": 5,
+  "day": 4,
+  "kind": "lesson",
+  "art": "story",
+  "title": "First, then, in the end",
+  "canDo": "I can tell my day in order, linking the steps.",
+  "grammarId": "g-w05d4",
+  "items": [
+    {"id": "w05d4-01", "type": "word", "el": "ύστερα", "en": "then, afterwards", "note": "Means the same as μετά; use both so a story doesn't sound like a list."},
+    {"id": "w05d4-02", "type": "chunk", "el": "στο τέλος", "en": "in the end"},
+    {"id": "w05d4-03", "type": "word", "el": "πήρα", "en": "I took, I got", "note": "From παίρνω: πήρα ταξί, πήρα ψωμί."},
+    {"id": "w05d4-04", "type": "chunk", "el": "πήρα τηλέφωνο τη μαμά μου", "en": "I called my mum", "note": "The person you call takes τον / τη(ν): πήρα τηλέφωνο τον παππού."},
+    {"id": "w05d4-05", "type": "word", "el": "έδωσα", "en": "I gave", "note": "From δίνω."},
+    {"id": "w05d4-06", "type": "word", "el": "έβαλα", "en": "I put", "note": "From βάζω."},
+    {"id": "w05d4-07", "type": "word", "el": "βγήκα", "en": "I went out", "note": "From βγαίνω."},
+    {"id": "w05d4-08", "type": "chunk", "el": "γύρισα σπίτι", "en": "I came back home"},
+    {"id": "w05d4-09", "type": "word", "el": "μαγείρεψα", "en": "I cooked", "note": "From μαγειρεύω: ευ + σ = ψ, as in δούλεψα."},
+    {"id": "w05d4-10", "type": "word", "el": "διάβασα", "en": "I read; I studied", "note": "Also for studying: Διάβασα ελληνικά."},
+    {"id": "w05d4-11", "type": "word", "el": "έπαιξα", "en": "I played", "note": "From παίζω."},
+    {"id": "w05d4-12", "type": "word", "el": "το πρωινό", "en": "breakfast", "note": "Also 'the morning one': το πρωί + -νό."},
+    {"id": "w05d4-13", "type": "word", "el": "το μεσημεριανό", "en": "lunch"},
+    {"id": "w05d4-14", "type": "word", "el": "το βραδινό", "en": "dinner"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Και μετά;", "en": "And then?"},
+      "setting": "Grandpa Giorgos wants your yesterday told properly, from morning to night, and keeps asking «Και μετά;».",
+      "speakers": {"A": {"name": "παππούς Γιώργος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Λοιπόν, παλικάρι μου, πες μου. Τι έκανες χθες; Από την αρχή!", "en": "So, my lad, tell me. What did you do yesterday? From the start!"},
+        {"s": "B", "el": "Πρώτα ξύπνησα στις εφτά και έφαγα πρωινό.", "en": "First I woke up at seven and had breakfast."},
+        {"s": "A", "el": "Τι έφαγες για πρωινό;", "en": "What did you have for breakfast?"},
+        {"s": "B", "el": "Ψωμί με τυρί, και ήπια έναν καφέ. Μετά πήρα τηλέφωνο τη μαμά μου.", "en": "Bread with cheese, and I drank a coffee. Then I called my mum."},
+        {"s": "A", "el": "Μπράβο! Και μετά;", "en": "Good! And then?"},
+        {"s": "B", "el": "Ύστερα δούλεψα όλο το πρωί. Το μεσημέρι βγήκα για μεσημεριανό με τη Δάφνη.", "en": "Afterwards I worked all morning. At midday I went out for lunch with Dafni."},
+        {"s": "A", "el": "Και μετά;", "en": "And then?"},
+        {"s": "B", "el": "Μετά πήγα στη λαϊκή, πήρα ντομάτες και γύρισα σπίτι. Το βράδυ μαγείρεψα βραδινό!", "en": "Then I went to the street market, got tomatoes and came back home. In the evening I cooked dinner!"},
+        {"s": "A", "el": "Εσύ; Μαγείρεψες; Τι μαγείρεψες;", "en": "You? You cooked? What did you cook?"},
+        {"s": "B", "el": "Μακαρόνια με ντομάτα. Και έβαλα πολύ τυρί!", "en": "Pasta with tomato. And I put a lot of cheese on!"},
+        {"s": "A", "el": "Χα! Και μετά;", "en": "Ha! And then?"},
+        {"s": "B", "el": "Μετά διάβασα λίγο. Στο τέλος κοιμήθηκα στις δώδεκα.", "en": "Then I read a bit. In the end I went to sleep at twelve."},
+        {"s": "A", "el": "Και μετά;", "en": "And then?"},
+        {"s": "B", "el": "Και μετά τίποτα, παππού! Κοιμήθηκα!", "en": "And then nothing, grandpa! I was asleep!"}
+      ],
+      "gloss": [
+        {"el": "πες μου", "en": "tell me"},
+        {"el": "από την αρχή", "en": "from the start"},
+        {"el": "όλο το πρωί", "en": "all morning"},
+        {"el": "μακαρόνια", "en": "pasta"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι έκανε ο Κρις πρώτα;", "en": "What did Chris do first?"}, "options": ["Πήρε τηλέφωνο τη μαμά του", "Ξύπνησε και έφαγε πρωινό", "Πήγε στη λαϊκή"], "answer": 1, "items": ["w05d4-12", "w05d4-04"]},
+        {"type": "mc", "q": "Who did he have lunch with?", "options": ["Dafni", "His mum", "Grandpa"], "answer": 0, "items": ["w05d4-07", "w05d4-13"]},
+        {"type": "mc", "q": {"el": "Τι μαγείρεψε το βράδυ;", "en": "What did he cook in the evening?"}, "options": ["Ψάρι", "Γεμιστά", "Μακαρόνια με ντομάτα"], "answer": 2, "items": ["w05d4-09", "w05d4-14", "w05d4-06"]},
+        {"type": "tf", "q": "After the market he went back home.", "answer": true, "why": "«…πήρα ντομάτες και γύρισα σπίτι.»", "items": ["w05d4-03", "w05d4-08"]},
+        {"type": "tf", "q": {"el": "Στο τέλος ο Κρις βγήκε.", "en": "In the end Chris went out."}, "answer": false, "why": "«Στο τέλος κοιμήθηκα στις δώδεκα.»", "items": ["w05d4-02", "w05d4-01", "w05d4-10"]}
+      ],
+      "shadow": [1, 3, 5, 7, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Πρώτα, μετά, στο τέλος", "en": "Telling it in order"},
+      "explain": "Tell a day in order with these words at the start of each sentence: πρώτα (first), μετά (then), ύστερα (then, afterwards), στο τέλος (in the end). Swap between μετά and ύστερα so it doesn't sound like a list. Questions and 'not' work as in the present: Πήγες; Δεν πήγα. And «Και μετά;» (and then?) keeps a story going: Greek grandparents say it a lot.",
+      "examples": [
+        {"el": "Πρώτα ήπια καφέ.", "en": "First I drank a coffee."},
+        {"el": "Ύστερα πήγα στη δουλειά.", "en": "Then I went to work."},
+        {"el": "Στο τέλος γύρισα σπίτι.", "en": "In the end I came back home."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "First I had breakfast.", "el": "Πρώτα έφαγα πρωινό.", "items": ["w04d2-14", "w05d4-12", "w05d2-06"]},
+        {"en": "Then I went to work.", "el": "Ύστερα πήγα στη δουλειά.", "items": ["w05d4-01", "w05d2-03"]},
+        {"en": "In the end I came back home.", "el": "Στο τέλος γύρισα σπίτι.", "items": ["w05d4-02", "w05d4-08"]},
+        {"en": "I took a taxi.", "el": "Πήρα ταξί.", "items": ["w05d4-03"]},
+        {"en": "I called my mum.", "el": "Πήρα τηλέφωνο τη μαμά μου.", "items": ["w05d4-04"]},
+        {"en": "I called grandpa.", "el": "Πήρα τηλέφωνο τον παππού.", "items": ["w05d4-04"]},
+        {"en": "I gave the wine to uncle Nikos.", "el": "Έδωσα το κρασί στον θείο Νίκο.", "items": ["w05d4-05", "w03d1-12"]},
+        {"en": "I put sugar in the coffee.", "el": "Έβαλα ζάχαρη στον καφέ.", "items": ["w05d4-06"]},
+        {"en": "I went out with Dafni.", "el": "Βγήκα με τη Δάφνη.", "items": ["w05d4-07"]},
+        {"en": "I cooked dinner.", "el": "Μαγείρεψα βραδινό.", "items": ["w05d4-09", "w05d4-14"]},
+        {"en": "I read a little.", "el": "Διάβασα λίγο.", "items": ["w05d4-10"]},
+        {"en": "I played with the kids.", "el": "Έπαιξα με τα παιδιά.", "items": ["w05d4-11"]},
+        {"en": "What did you have for lunch?", "el": "Τι έφαγες για μεσημεριανό;", "items": ["w05d4-13", "w05d2-06"]},
+        {"en": "Where did you go? Who with?", "el": "Πού πήγες; Με ποιον;", "items": ["w05d2-13", "w05d2-14"]},
+        {"en": "And then?", "el": "Και μετά;", "items": ["w02d3-14"]},
+        {"en": "In the end I didn't do anything.", "el": "Στο τέλος δεν έκανα τίποτα.", "items": ["w05d4-02", "w05d2-12"]},
+        {"en": "I came late, but I came!", "el": "Ήρθα αργά, αλλά ήρθα!", "items": ["w05d2-09", "w04d5-10"]},
+        {"en": "Unfortunately I didn't see grandpa.", "el": "Δυστυχώς δεν είδα τον παππού.", "items": ["w04d5-06", "w05d2-08"]},
+        {"en": "How was it? Great!", "el": "Πώς ήταν; Μια χαρά!", "items": ["w05d1-09", "w04d5-04"]},
+        {"en": "I went out, but it was cold.", "el": "Βγήκα, αλλά έκανε κρύο.", "items": ["w05d4-07", "w04d5-10", "w03d4-14"]},
+        {"en": "The bread was fresh.", "el": "Το ψωμί ήταν φρέσκο.", "items": ["w03d4-06", "w05d1-04"]},
+        {"en": "The taverna was small but beautiful.", "el": "Η ταβέρνα ήταν μικρή, αλλά όμορφη.", "items": ["w03d4-03", "w03d4-11", "w04d5-10"]},
+        {"en": "First I woke up, then I drank coffee, and in the end I went out.", "el": "Πρώτα ξύπνησα, μετά ήπια καφέ και στο τέλος βγήκα.", "items": ["w05d3-10", "w05d2-07", "w05d4-02", "w05d4-07"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "order", "en": "First I had breakfast and then I went to work.", "tokens": ["Πρώτα", "έφαγα", "πρωινό", "και", "μετά", "πήγα", "στη", "δουλειά."], "items": ["w05d4-12", "w05d2-06", "w05d2-03"]},
+        {"type": "gap", "el": "___ τέλος γύρισα σπίτι.", "en": "In the end I came back home.", "options": ["Στο", "Το", "Στη"], "answer": 0, "items": ["w05d4-02", "w05d4-08"]},
+        {"type": "match", "q": "Now and then.", "pairs": [["παίρνω", "πήρα"], ["δίνω", "έδωσα"], ["βάζω", "έβαλα"], ["βγαίνω", "βγήκα"], ["παίζω", "έπαιξα"]], "items": ["w05d4-03", "w05d4-05", "w05d4-06", "w05d4-07", "w05d4-11"]},
+        {"type": "match", "q": "Meals.", "pairs": [["το πρωινό", "breakfast"], ["το μεσημεριανό", "lunch"], ["το βραδινό", "dinner"]], "items": ["w05d4-12", "w05d4-13", "w05d4-14"]},
+        {"type": "transform", "q": {"el": "Πες το για χθες.", "en": "Say it about yesterday."}, "from": "Μαγειρεύω βραδινό.", "el": "Χθες μαγείρεψα βραδινό.", "items": ["w05d4-09", "w05d4-14"]},
+        {"type": "transform", "q": "Say the opposite: you didn't read anything.", "from": "Διάβασα λίγο.", "el": "Δεν διάβασα τίποτα.", "items": ["w05d4-10", "w05d2-11"]},
+        {"type": "gap", "el": "Πήρα τηλέφωνο ___ μαμά μου.", "en": "I called my mum.", "options": ["η", "τη", "στη"], "answer": 1, "items": ["w05d4-04"]},
+        {"type": "mc", "q": "Grandpa asks «Και μετά;». He wants:", "options": ["the time", "the next step", "the price"], "answer": 1, "items": ["w02d3-14", "w05d4-01"]},
+        {"type": "mc", "q": {"el": "«Έπαιξα» σημαίνει:", "en": "«Έπαιξα» means:"}, "options": ["I put", "I gave", "I played"], "answer": 2, "items": ["w05d4-11", "w05d4-06", "w05d4-05"]},
+        {"type": "gap", "el": "Χθες ___ με τη Δάφνη στην Πλάκα.", "en": "Yesterday I went out with Dafni in Plaka.", "options": ["βγήκα", "βγαίνω", "έβαλα"], "answer": 0, "items": ["w05d4-07"]},
+        {"type": "gap", "el": "Ο καφές ήταν ___!", "en": "The coffee was cold!", "options": ["κρύα", "κρύος", "κρύο"], "answer": 1, "why": "ο καφές is masculine: κρύος.", "items": ["w03d4-05"]},
+        {"type": "mc", "q": "You arrive late. You say:", "options": ["Περίμενε!", "Τέλεια!", "Συγγνώμη, άργησα!"], "answer": 2, "items": ["w04d5-12", "w04d5-13", "w04d5-05"]},
+        {"type": "gap", "el": "Πού ___ χθες; Στη λαϊκή;", "en": "Where did you go yesterday? To the market?", "options": ["πήγα", "πήγες", "πας"], "answer": 1, "items": ["w05d2-04"]},
+        {"type": "order", "en": "In the end I didn't do anything.", "tokens": ["Στο", "τέλος", "δεν", "έκανα", "τίποτα."], "items": ["w05d4-02", "w05d2-12"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "παππούς Γιώργος", "who": "your grandfather, 82, from Kypseli in Athens. Speaks fast, tells old stories, calls you παλικάρι μου, proud that you are learning."},
+      "setting": "In his living room in Kypseli. He asks for your yesterday step by step, from breakfast to bed, and keeps saying «Και μετά;».",
+      "goals": [
+        {"el": "Πες τη μέρα σου με τη σειρά: πρώτα, μετά, ύστερα, στο τέλος.", "en": "Tell your day in order: first, then, afterwards, in the end."},
+        "Use at least six different past verbs.",
+        {"el": "Πες τι έφαγες για πρωινό, μεσημεριανό και βραδινό.", "en": "Say what you had for breakfast, lunch and dinner."},
+        "Ask about his yesterday and say «Και μετά;» to him."
+      ],
+      "opener": "Έλα, παλικάρι μου, κάτσε. Πες μου, τι έκανες χθες; Από την αρχή!",
+      "twist": "In the middle he mixes up the order («Πρώτα πήγες στη λαϊκή, ε;»); put him right: «Όχι, παππού, πρώτα…»."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Tell a relative your whole yesterday in order, for one minute, without English. Use πρώτα, μετά, ύστερα and στο τέλος.",
+      "phrases": [
+        {"el": "Πρώτα ξύπνησα και έφαγα πρωινό.", "en": "First I woke up and had breakfast."},
+        {"el": "Μετά πήγα στη δουλειά.", "en": "Then I went to work."},
+        {"el": "Ύστερα πήρα τηλέφωνο τη μαμά μου.", "en": "Afterwards I called my mum."},
+        {"el": "Το βράδυ μαγείρεψα βραδινό.", "en": "In the evening I cooked dinner."},
+        {"el": "Στο τέλος γύρισα σπίτι.", "en": "In the end I came back home."}
+      ],
+      "relativeNote": {"el": "Θα σου πω σε ένα λεπτό τι έκανα χθες, με τη σειρά. Ρώτα «Και μετά;» και στο τέλος διόρθωσέ με.", "en": "In one minute I'll tell you what I did yesterday, in order. Ask 'And then?' and correct me at the end."},
+      "selfCheck": [
+        {"el": "Ένα λεπτό, χωρίς αγγλικά.", "en": "One minute, no English."},
+        "I used πρώτα, μετά, ύστερα and στο τέλος.",
+        "Every step had a past verb."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Yesterday from morning to night in five linked sentences.",
+      "model": {"el": "Χθες πρώτα ξύπνησα στις εφτά και έφαγα πρωινό. Μετά δούλεψα όλο το πρωί. Το μεσημέρι βγήκα με τη Δάφνη για μεσημεριανό. Ύστερα πήγα στη λαϊκή και πήρα ντομάτες. Στο τέλος μαγείρεψα βραδινό και διάβασα λίγο.", "en": "Yesterday first I woke up at seven and had breakfast. Then I worked all morning. At midday I went out with Dafni for lunch. Afterwards I went to the street market and got tomatoes. In the end I cooked dinner and read a bit."},
+      "checklist": [
+        "πρώτα, μετά, ύστερα, στο τέλος: each used once.",
+        "Every verb in the past.",
+        "Stress marks: μαγείρεψα, διάβασα, ύστερα."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η Κυριακή της γιαγιάς", "en": "Grandma's Sunday"},
+      "text": [
+        {"el": "Την Κυριακή ξύπνησα στις έξι.", "en": "On Sunday I woke up at six."},
+        {"el": "Πρώτα πήγα στην εκκλησία.", "en": "First I went to church."},
+        {"el": "Μετά μαγείρεψα: παστίτσιο, σαλάτα και γλυκό.", "en": "Then I cooked: pastitsio, salad and dessert."},
+        {"el": "Το μεσημέρι ήρθε όλη η οικογένεια.", "en": "At midday the whole family came."},
+        {"el": "Έβαλα στον Κρις παστίτσιο δύο φορές!", "en": "I gave Chris pastitsio twice!"},
+        {"el": "Ύστερα ήπιαμε καφέ και ο παππούς έπαιξε τάβλι με τον Νίκο.", "en": "Afterwards we drank coffee and grandpa played backgammon with Nikos."},
+        {"el": "Στο τέλος όλοι έφυγαν και εγώ κοιμήθηκα στον καναπέ!", "en": "In the end everyone left and I fell asleep on the sofa!"}
+      ],
+      "gloss": [
+        {"el": "η εκκλησία", "en": "church"},
+        {"el": "ήπιαμε", "en": "we drank"},
+        {"el": "τάβλι", "en": "backgammon"},
+        {"el": "έφυγαν", "en": "they left"},
+        {"el": "στον καναπέ", "en": "on the sofa"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού πήγε πρώτα η γιαγιά;", "en": "Where did grandma go first?"}, "options": ["Στη λαϊκή", "Στην εκκλησία", "Στον φούρνο"], "answer": 1},
+        {"type": "tf", "q": {"el": "Ο παππούς έπαιξε τάβλι.", "en": "Grandpa played backgammon."}, "answer": true},
+        {"type": "mc", "q": {"el": "Τι έκανε η γιαγιά στο τέλος;", "en": "What did grandma do in the end?"}, "options": ["Κοιμήθηκε", "Μαγείρεψε", "Βγήκε"], "answer": 0}
+      ],
+      "retell": "Tell grandma's Sunday in order, as her: «Πρώτα πήγα…». 60 seconds, then 45, then 30."
+    }
+  }
+}

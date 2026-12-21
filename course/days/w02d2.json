@@ -1,0 +1,209 @@
+{
+  "id": "w02d2",
+  "week": 2,
+  "day": 2,
+  "kind": "lesson",
+  "art": "work",
+  "title": "What I do",
+  "canDo": "I can say what my work is and ask someone about theirs.",
+  "grammarId": "g-w02d2",
+  "items": [
+    {"id": "w02d2-01", "type": "word", "el": "η δουλειά", "en": "work, job", "note": "Also the place: Είμαι στη δουλειά = I'm at work."},
+    {"id": "w02d2-02", "type": "word", "el": "δουλεύω", "en": "I work"},
+    {"id": "w02d2-03", "type": "chunk", "el": "τι δουλειά κάνεις;", "en": "what do you do for work?", "note": "Word for word: what work do you do? The first thing relatives ask."},
+    {"id": "w02d2-04", "type": "word", "el": "κάνω", "en": "I do, I make", "note": "You know it from τι κάνεις; (literally: what are you doing?)."},
+    {"id": "w02d2-05", "type": "word", "el": "έχω", "en": "I have"},
+    {"id": "w02d2-06", "type": "word", "el": "η εταιρεία", "en": "company"},
+    {"id": "w02d2-07", "type": "chunk", "el": "έχω δική μου εταιρεία", "en": "I have my own company", "note": "δική μου = my own."},
+    {"id": "w02d2-08", "type": "chunk", "el": "η τεχνητή νοημοσύνη", "en": "artificial intelligence", "note": "Many Greeks also just say AI, the English way.", "link": "τεχνητή as in technical, technology."},
+    {"id": "w02d2-09", "type": "chunk", "el": "δουλεύω και σε μια εταιρεία", "en": "I also work for a company", "note": "και here means 'also'."},
+    {"id": "w02d2-10", "type": "chunk", "el": "πώς πάει η δουλειά;", "en": "how is work going?"},
+    {"id": "w02d2-11", "type": "chunk", "el": "καλά πάει", "en": "it's going well"},
+    {"id": "w02d2-12", "type": "chunk", "el": "πολλή δουλειά", "en": "a lot of work", "note": "πολλή with an η-word (η δουλειά); πολύ before describing words (πολύ καλά)."},
+    {"id": "w02d2-13", "type": "word", "el": "κουρασμένος", "en": "tired (said by a man)", "note": "A woman says κουρασμένη."},
+    {"id": "w02d2-14", "type": "chunk", "el": "λίγο κουρασμένος", "en": "a bit tired"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Καφές με τον θείο Νίκο", "en": "Coffee with uncle Nikos"},
+      "setting": "Uncle Nikos's balcony in Pagrati. He pours the coffee and asks about your work.",
+      "speakers": {"A": {"name": "θείος Νίκος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις, κάτσε. Θέλεις καφέ;", "en": "Come, Chris, sit down. Do you want coffee?"},
+        {"s": "B", "el": "Ναι, θείε, έναν καφέ χωρίς ζάχαρη, παρακαλώ.", "en": "Yes, uncle, a coffee without sugar, please."},
+        {"s": "A", "el": "Ορίστε. Λοιπόν, πώς πάει η δουλειά;", "en": "Here you are. So, how is work going?"},
+        {"s": "B", "el": "Καλά πάει, ευχαριστώ. Πολλή δουλειά!", "en": "It's going well, thanks. A lot of work!"},
+        {"s": "A", "el": "Και τι δουλειά κάνεις, ακριβώς;", "en": "And what do you do, exactly?"},
+        {"s": "B", "el": "Έχω δική μου εταιρεία. Τεχνητή νοημοσύνη.", "en": "I have my own company. Artificial intelligence."},
+        {"s": "A", "el": "Τεχνητή νοημοσύνη! Μπράβο, παιδί μου. Και δουλεύεις μόνο εκεί;", "en": "Artificial intelligence! Well done, my boy. And do you work only there?"},
+        {"s": "B", "el": "Όχι. Δουλεύω και σε μια εταιρεία.", "en": "No. I also work for a company."},
+        {"s": "A", "el": "Δύο δουλειές! Είσαι κουρασμένος;", "en": "Two jobs! Are you tired?"},
+        {"s": "B", "el": "Λίγο κουρασμένος. Εσύ, θείε; Δουλεύεις;", "en": "A bit tired. And you, uncle? Do you work?"},
+        {"s": "A", "el": "Ναι, λίγο. Δουλεύω σε ένα μαγαζί, με έναν φίλο.", "en": "Yes, a little. I work in a shop, with a friend."},
+        {"s": "B", "el": "Και πώς πάει η δουλειά;", "en": "And how is the work going?"},
+        {"s": "A", "el": "Καλά πάει! Ο φίλος μου δουλεύει, και εγώ πίνω καφέ!", "en": "It's going well! My friend works, and I drink coffee!"},
+        {"s": "B", "el": "Χα! Μπράβο, θείε!", "en": "Ha! Good for you, uncle!"}
+      ],
+      "gloss": [
+        {"el": "λοιπόν", "en": "so, well"},
+        {"el": "ακριβώς", "en": "exactly"},
+        {"el": "μόνο", "en": "only"},
+        {"el": "δουλειές", "en": "jobs"},
+        {"el": "σε ένα μαγαζί, με έναν φίλο", "en": "in a shop, with a friend"},
+        {"el": "πίνω", "en": "I drink"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How is work going for Chris?", "options": ["Badly", "Well, with a lot of work", "He has no work"], "answer": 1, "items": ["w02d2-11", "w02d2-12"]},
+        {"type": "mc", "q": "What does Chris's own company do?", "options": ["Artificial intelligence", "Coffee", "Banking"], "answer": 0, "items": ["w02d2-07", "w02d2-08"]},
+        {"type": "tf", "q": "Chris works only for his own company.", "answer": false, "why": "«Δουλεύω και σε μια εταιρεία.»", "items": ["w02d2-09"]},
+        {"type": "mc", "q": "How does Chris feel?", "options": ["Very hungry", "Very well", "A bit tired"], "answer": 2, "items": ["w02d2-14", "w02d2-13"]},
+        {"type": "tf", "q": "Uncle Nikos works in a shop with a friend.", "answer": true, "why": "«Δουλεύω σε ένα μαγαζί, με έναν φίλο.»", "items": ["w02d2-02"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "letters": {
+      "minutes": 5,
+      "intro": "γ and χ each have two sounds. Before the sounds e and i (written ε, αι, ι, η, υ, ει, οι) they move forward in the mouth and go soft. Everywhere else they stay at the back of the throat.",
+      "cards": [
+        {"g": "γα γο γου", "sound": "gh at the back of the mouth", "word": {"el": "γάλα", "en": "milk"}},
+        {"g": "γε γι γη γει", "sound": "y, as in yes", "word": {"el": "γεια", "en": "hi"}},
+        {"g": "για γιο", "sound": "one quick y sound before the vowel", "hint": "γιαγιά is two syllables: ya-YA.", "word": {"el": "γιαγιά", "en": "grandma"}},
+        {"g": "χα χο χου", "sound": "kh at the back of the mouth", "word": {"el": "χόρτασα", "en": "I'm full"}},
+        {"g": "χε χι χη", "sound": "a soft h, as in huge", "word": {"el": "όχι", "en": "no"}},
+        {"g": "έχω / έχεις", "sound": "the same χ changes inside one verb", "hint": "e-kho, then e-hees.", "word": {"el": "έχεις", "en": "you have"}}
+      ],
+      "readAloud": [
+        {"el": "γάλα", "en": "milk"},
+        {"el": "αγόρι", "en": "boy"},
+        {"el": "γεια", "en": "hi"},
+        {"el": "γιαγιά", "en": "grandma"},
+        {"el": "έχω", "en": "I have"},
+        {"el": "έχεις", "en": "you have"},
+        {"el": "όχι", "en": "no"},
+        {"el": "χέρι", "en": "hand"},
+        {"el": "ζάχαρη", "en": "sugar"},
+        {"el": "τεχνητή", "en": "artificial"}
+      ]
+    },
+    "pattern": {
+      "minutes": 4,
+      "title": "-ω, -εις, -ει: I, you, he or she",
+      "explain": "You know -ω for 'I' and -εις for 'you'. Add -ει for 'he', 'she' or 'it': δουλεύω, δουλεύεις, δουλεύει. The same endings work on έχω, κάνω, μένω, θέλω: έχει, κάνει, μένει, θέλει. With no name in front, the -ει form alone means 'he' or 'she': Δουλεύει πολύ = He works a lot, or She works a lot.",
+      "examples": [
+        {"el": "Δουλεύω σε μια εταιρεία.", "en": "I work for a company."},
+        {"el": "Πού δουλεύεις;", "en": "Where do you work?"},
+        {"el": "Η θεία δεν δουλεύει τώρα.", "en": "Aunt isn't working now."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 10,
+      "cues": [
+        {"en": "What do you do for work?", "el": "Τι δουλειά κάνεις;", "items": ["w02d2-03"]},
+        {"en": "I have my own company.", "el": "Έχω δική μου εταιρεία.", "items": ["w02d2-07"]},
+        {"en": "I work in artificial intelligence.", "el": "Δουλεύω στην τεχνητή νοημοσύνη.", "items": ["w02d2-02", "w02d2-08"], "note": "Like δουλεύω στον τουρισμό (in tourism). Many people just say AI: Δουλεύω στο AI."},
+        {"en": "I also work for a company.", "el": "Δουλεύω και σε μια εταιρεία.", "items": ["w02d2-09"]},
+        {"en": "How is work going?", "el": "Πώς πάει η δουλειά;", "items": ["w02d2-10"]},
+        {"en": "It's going well.", "el": "Καλά πάει.", "items": ["w02d2-11"]},
+        {"en": "I have a lot of work.", "el": "Έχω πολλή δουλειά.", "items": ["w02d2-05", "w02d2-12"]},
+        {"en": "I'm a bit tired.", "el": "Είμαι λίγο κουρασμένος.", "items": ["w02d2-14"]},
+        {"en": "Are you tired, uncle?", "el": "Είσαι κουρασμένος, θείε;", "items": ["w02d2-13", "w01d2-09"], "note": "θείος becomes θείε when you call him."},
+        {"en": "Do you work, auntie?", "el": "Δουλεύεις, θεία;", "items": ["w02d2-02"]},
+        {"en": "Uncle Nikos works a lot.", "el": "Ο θείος Νίκος δουλεύει πολύ.", "items": ["w02d2-02"]},
+        {"en": "Does Dafni have a company?", "el": "Η Δάφνη έχει εταιρεία;", "items": ["w02d2-05", "w02d2-06"]},
+        {"en": "What are you doing now?", "el": "Τι κάνεις τώρα;", "items": ["w02d2-04", "w02d1-13"]},
+        {"en": "I'm tired. A coffee without sugar, please.", "el": "Είμαι κουρασμένος. Έναν καφέ χωρίς ζάχαρη, παρακαλώ.", "items": ["w02d2-13", "w01d3-09", "w01d3-12", "w01d3-08"]},
+        {"en": "Do you want tea with milk?", "el": "Θέλεις τσάι με γάλα;", "items": ["w01d3-02", "w01d3-06", "w01d3-11", "w01d3-07"]},
+        {"en": "I'm hungry and a bit tired.", "el": "Πεινάω και είμαι λίγο κουρασμένος.", "items": ["w01d5-08", "w01d3-13", "w02d2-14"]},
+        {"en": "The food is delicious. A little more, please.", "el": "Το φαγητό είναι νόστιμο. Λίγο ακόμα, παρακαλώ.", "items": ["w01d5-03", "w01d5-05", "w01d5-09"]},
+        {"en": "Come, sit down. How's work?", "el": "Έλα, κάτσε. Πώς πάει η δουλειά;", "items": ["w01d5-01", "w01d5-02", "w02d2-10"]},
+        {"en": "Uncle doesn't want coffee; he wants water.", "el": "Ο θείος δεν θέλει καφέ. Θέλει νερό.", "items": ["w01d3-03", "w01d3-05"]}
+      ]
+    },
+    "build": {
+      "minutes": 8,
+      "drills": [
+        {"type": "gap", "el": "Η θεία ___ πολύ.", "en": "Aunt works a lot.", "options": ["δουλεύω", "δουλεύει", "δουλεύεις"], "answer": 1, "why": "-ει for he or she.", "items": ["w02d2-02"]},
+        {"type": "gap", "el": "Τι δουλειά ___;", "en": "What do you do for work?", "options": ["κάνεις", "κάνω", "κάνει"], "answer": 0, "items": ["w02d2-03", "w02d2-04"]},
+        {"type": "order", "en": "I have my own company.", "tokens": ["Έχω", "δική", "μου", "εταιρεία."], "items": ["w02d2-07"]},
+        {"type": "mc", "q": "Uncle asks «Πώς πάει η δουλειά;». A good answer:", "options": ["Τεχνητή νοημοσύνη.", "Καλά πάει, ευχαριστώ.", "Είμαι από μακριά."], "answer": 1, "items": ["w02d2-10", "w02d2-11"]},
+        {"type": "transform", "q": "Say it about uncle Nikos.", "from": "Έχω πολλή δουλειά.", "el": "Ο θείος Νίκος έχει πολλή δουλειά.", "items": ["w02d2-05", "w02d2-12"]},
+        {"type": "gap", "el": "Έχω ___ δουλειά.", "en": "I have a lot of work.", "options": ["πολύ", "πολλή", "καλά"], "answer": 1, "why": "πολλή with an η-word: η δουλειά.", "items": ["w02d2-12"]},
+        {"type": "match", "q": "Match.", "pairs": [["η δουλειά", "work, job"], ["η εταιρεία", "company"], ["κουρασμένος", "tired"], ["έχω", "I have"], ["κάνω", "I do, I make"]], "items": ["w02d2-01", "w02d2-06", "w02d2-13", "w02d2-05", "w02d2-04"]},
+        {"type": "mc", "q": "Your aunt says she is tired:", "options": ["Είμαι κουρασμένη.", "Είμαι κουρασμένος.", "Είναι κουρασμένος."], "answer": 0, "why": "A woman says κουρασμένη.", "items": ["w02d2-13"]},
+        {"type": "order", "en": "I also work for a company.", "tokens": ["Δουλεύω", "και", "σε", "μια", "εταιρεία."], "items": ["w02d2-09"]},
+        {"type": "transform", "q": "Ask your cousin the same.", "from": "Δουλεύω πολύ.", "el": "Δουλεύεις πολύ;", "items": ["w02d2-02"]},
+        {"type": "mc", "q": "«η τεχνητή νοημοσύνη» is…", "options": ["a tired company", "artificial intelligence", "technical work"], "answer": 1, "items": ["w02d2-08"]},
+        {"type": "gap", "el": "Θέλω τσάι ___ γάλα.", "en": "I want tea with milk.", "options": ["χωρίς", "δεν", "με"], "answer": 2, "items": ["w01d3-11", "w01d3-06", "w01d3-07"]},
+        {"type": "mc", "q": "Grandma offers more food. You're full:", "options": ["Λίγο ακόμα!", "Πεινάω πολύ.", "Όχι, ευχαριστώ, χόρτασα."], "answer": 2, "items": ["w01d5-10", "w01d5-09"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θείος Νίκος", "who": "your uncle, 62, retired from a bank, now helps at a friend's shop. Teases you, loves football and the islands."},
+      "setting": "Coffee on his balcony in Pagrati. He wants to know all about your work.",
+      "goals": [
+        "Tell him you have your own company and also work for a company.",
+        "Say what field you work in.",
+        "Answer how work is going and whether you are tired.",
+        "Ask him the same: «Εσύ; Τι δουλειά κάνεις;»"
+      ],
+      "opener": "Έλα, Κρις, κάτσε. Λοιπόν, τι δουλειά κάνεις;"
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative what work they do or did. Then explain your own work in two Greek sentences: your own company, and the company you also work for.",
+      "phrases": [
+        {"el": "Τι δουλειά κάνεις;", "en": "What do you do for work?"},
+        {"el": "Πώς πάει η δουλειά;", "en": "How is work going?"},
+        {"el": "Έχω δική μου εταιρεία.", "en": "I have my own company."},
+        {"el": "Δουλεύω και σε μια εταιρεία.", "en": "I also work for a company."},
+        {"el": "Δουλεύω στην τεχνητή νοημοσύνη.", "en": "I work in artificial intelligence."}
+      ],
+      "relativeNote": {"el": "Ρώτα με για τη δουλειά μου. Μετά πες μου τι δουλειά κάνεις εσύ, σιγά σιγά.", "en": "Ask me about my work. Then tell me what work you do, slowly."},
+      "selfCheck": [
+        "I asked «Τι δουλειά κάνεις;» and understood the answer.",
+        "I said both work sentences without notes.",
+        {"el": "Μόνο ελληνικά!", "en": "Greek only!"}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text uncle Nikos: say how work is going, that you have a lot of work and are a bit tired.",
+      "model": {"el": "Γεια σου, θείε! Η δουλειά πάει καλά. Έχω πολλή δουλειά και είμαι λίγο κουρασμένος!", "en": "Hi, uncle! Work is going well. I have a lot of work and I'm a bit tired!"},
+      "checklist": [
+        "πολλή δουλειά: πολλή, with an η-word.",
+        "κουρασμένος ends in -ος because you are a man.",
+        "θείε, not θείος, when you call him."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ο θείος Νίκος", "en": "Uncle Nikos"},
+      "text": [
+        {"el": "Είμαι ο θείος Νίκος.", "en": "I'm uncle Nikos."},
+        {"el": "Δεν δουλεύω σε τράπεζα τώρα.", "en": "I don't work at a bank now."},
+        {"el": "Δουλεύω λίγο σε ένα μαγαζί, με έναν φίλο.", "en": "I work a little in a shop, with a friend."},
+        {"el": "Ο φίλος μου έχει πολλή δουλειά. Εγώ όχι!", "en": "My friend has a lot of work. I don't!"},
+        {"el": "Κάνω καφέ και μιλάω με τον κόσμο.", "en": "I make coffee and talk to people."},
+        {"el": "Είμαι λίγο κουρασμένος, αλλά η δουλειά πάει καλά.", "en": "I'm a bit tired, but work is going well."}
+      ],
+      "gloss": [
+        {"el": "τράπεζα", "en": "bank"},
+        {"el": "μαγαζί", "en": "shop"},
+        {"el": "φίλος", "en": "friend"},
+        {"el": "ο κόσμος", "en": "people (literally: the world)"},
+        {"el": "αλλά", "en": "but"}
+      ],
+      "questions": [
+        {"type": "tf", "q": "Nikos still works at a bank.", "answer": false, "why": "«Δεν δουλεύω σε τράπεζα τώρα.»"},
+        {"type": "mc", "q": "Who has a lot of work?", "options": ["Nikos", "His friend", "Chris"], "answer": 1},
+        {"type": "mc", "q": "What does Nikos do at the shop?", "options": ["He cooks", "He sells cars", "He makes coffee and talks to people"], "answer": 2}
+      ],
+      "retell": "Retell Nikos's job aloud, starting «Ο θείος Νίκος…» (δουλεύει, έχει, κάνει): 60 seconds, then 45. Then say your own two work sentences in 15."
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "a12",
+  "group": "Around the city",
+  "title": { "el": "Ένα μικρό πρόβλημα", "en": "A small problem" },
+  "canDo": {
+    "el": "Μπορώ να πω ήρεμα ότι η παραγγελία είναι λάθος και να ρωτήσω για κάτι που έχασα.",
+    "en": "I can calmly say an order is wrong and ask about something I have lost."
+  },
+  "items": [
+    { "id": "a12-01", "type": "chunk", "el": "συγγνώμη, αυτό δεν το παρήγγειλα", "en": "sorry, I didn't order this", "note": "παραγγέλνω, παρήγγειλα: to order. Calm and polite is all it takes." },
+    { "id": "a12-02", "type": "word", "el": "ζήτησα", "en": "I asked for", "note": "ζητάω: to ask for something. ρωτάω is to ask a question.", "ex": { "el": "Ζήτησα φρέντο εσπρέσο, όχι καπουτσίνο.", "en": "I asked for a freddo espresso, not a cappuccino." } },
+    { "id": "a12-03", "type": "chunk", "el": "μπορείτε να μου το κρατήσετε;", "en": "could you keep it for me?", "reg": "polite", "note": "For something found, or something you want to buy later. To a friend: μου το κρατάς;" },
+    { "id": "a12-04", "type": "word", "el": "μήπως", "en": "…by any chance? (softens a question)", "ex": { "el": "Μήπως βρήκατε ένα μαύρο μπουφάν;", "en": "Did you find a black jacket, by any chance?" } },
+    { "id": "a12-05", "type": "word", "el": "άφησα", "en": "I left (something somewhere)", "note": "αφήνω, άφησα. Not 'I went away': that is έφυγα.", "ex": { "el": "Άφησα τα γυαλιά μου στο τραπέζι.", "en": "I left my glasses on the table." } },
+    { "id": "a12-06", "type": "chunk", "el": "δεν το βρίσκω πουθενά", "en": "I can't find it anywhere", "note": "πουθενά: anywhere, nowhere. Plural things: δεν τα βρίσκω πουθενά." },
+    { "id": "a12-07", "type": "word", "el": "το πορτοφόλι", "en": "wallet" },
+    { "id": "a12-08", "type": "word", "el": "τα γυαλιά ηλίου", "en": "sunglasses" },
+    { "id": "a12-09", "type": "chunk", "el": "περάστε να το πάρετε", "en": "come by and pick it up", "reg": "polite", "note": "περνάω: to drop by. Your answer: Θα περάσω το απόγευμα." }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Λάθος καφές και χαμένα γυαλιά", "en": "The wrong coffee and lost glasses" },
+    "setting": {
+      "el": "Ένα καφέ στο Κουκάκι. Η Κατερίνα φέρνει τον καφέ του Κρις.",
+      "en": "A café in Koukaki. Katerina brings Chris his coffee."
+    },
+    "speakers": {
+      "A": { "name": "Κατερίνα", "voice": "high" },
+      "B": { "name": "Κρις", "voice": "low" }
+    },
+    "lines": [
+      { "s": "A", "el": "Ορίστε, ο φρέντο καπουτσίνο σας.", "en": "Here you are, your freddo cappuccino." },
+      { "s": "B", "el": "Συγγνώμη, αυτό δεν το παρήγγειλα. Ζήτησα φρέντο εσπρέσο, σκέτο.", "en": "Sorry, I didn't order this. I asked for a freddo espresso, no sugar." },
+      { "s": "A", "el": "Ωχ, έχετε δίκιο! Σας το αλλάζω αμέσως.", "en": "Oh, you're right! I'll change it for you right away." },
+      { "s": "B", "el": "Δεν πειράζει, κανένα πρόβλημα.", "en": "It doesn't matter, no problem." },
+      { "s": "A", "el": "Ορίστε, φρέντο εσπρέσο σκέτο. Και συγγνώμη για το λάθος!", "en": "Here you are, freddo espresso, no sugar. And sorry for the mistake!" },
+      { "s": "B", "el": "Α, και κάτι άλλο. Μήπως βρήκατε χθες κάτι μαύρα γυαλιά ηλίου;", "en": "Oh, and another thing. Did you find some black sunglasses yesterday, by any chance?" },
+      { "s": "A", "el": "Γυαλιά; Πού τα αφήσατε;", "en": "Glasses? Where did you leave them?" },
+      { "s": "B", "el": "Νομίζω ότι τα άφησα εδώ, σε αυτό το τραπέζι. Τα ψάχνω από χθες και δεν τα βρίσκω πουθενά!", "en": "I think I left them here, at this table. I've been looking for them since yesterday and I can't find them anywhere!" },
+      { "s": "A", "el": "Μισό λεπτό, να ρωτήσω μέσα… Αυτά είναι;", "en": "Just a second, let me ask inside… Are these them?" },
+      { "s": "B", "el": "Ναι, αυτά! Πού ήταν;", "en": "Yes, those! Where were they?" },
+      { "s": "A", "el": "Τα βρήκε ο συνάδελφός μου κάτω από μια καρέκλα.", "en": "My colleague found them under a chair." },
+      { "s": "B", "el": "Τέλεια! Σας ευχαριστώ πολύ.", "en": "Great! Thank you very much." },
+      { "s": "A", "el": "Τίποτα! Καλή συνέχεια!", "en": "Not at all! Have a good day!" }
+    ],
+    "gloss": [
+      { "el": "σας το αλλάζω", "en": "I'll change it for you" },
+      { "el": "κάτι μαύρα γυαλιά", "en": "some black glasses" },
+      { "el": "να ρωτήσω μέσα", "en": "let me ask inside" },
+      { "el": "κάτω από μια καρέκλα", "en": "under a chair" },
+      { "el": "τίποτα!", "en": "not at all, you're welcome" }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": { "el": "Τι ζήτησε ο Κρις;", "en": "What did Chris ask for?" },
+        "options": ["Φρέντο καπουτσίνο", "Φρέντο εσπρέσο σκέτο", "Ελληνικό καφέ"],
+        "answer": 1,
+        "items": ["w03d2-02", "w03d2-03"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Η Κατερίνα αλλάζει τον καφέ αμέσως.", "en": "Katerina changes the coffee right away." },
+        "answer": true
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Τι ψάχνει ο Κρις;", "en": "What is Chris looking for?" },
+        "options": ["Τα κλειδιά του", "Το πορτοφόλι του", "Τα γυαλιά ηλίου του"],
+        "answer": 2,
+        "items": ["a12-08", "a12-06"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Πού τα βρήκαν;", "en": "Where did they find them?" },
+        "options": ["Κάτω από μια καρέκλα", "Στο τραπέζι έξω", "Στο περίπτερο"],
+        "answer": 0,
+        "items": ["w09d4-04"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Ο Κρις τα έχασε σήμερα το πρωί.", "en": "Chris lost them this morning." },
+        "answer": false,
+        "why": "«Τα ψάχνω από χθες!»",
+        "items": ["w06d1-12", "w05d1-01"]
+      }
+    ],
+    "shadow": [1, 3, 5, 7, 9, 11]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Excuse me, I didn't order this.", "el": "Συγγνώμη, αυτό δεν το παρήγγειλα.", "items": ["a12-01", "w01d4-06"] },
+      { "en": "I asked for a beer, not wine.", "el": "Ζήτησα μια μπίρα, όχι κρασί.", "items": ["a12-02", "w03d3-13", "w03d1-12"] },
+      { "en": "I think there's a mistake in the bill.", "el": "Νομίζω ότι ο λογαριασμός έχει ένα λάθος.", "items": ["w09d3-01", "w09d3-06", "w03d2-08"] },
+      { "en": "We had one salad, not two.", "el": "Πήραμε μία σαλάτα, όχι δύο.", "items": ["w05d4-03", "w03d1-08"] },
+      { "en": "Never mind, no problem.", "el": "Δεν πειράζει, κανένα πρόβλημα.", "items": ["w08d5-06", "w12d3-05"] },
+      { "en": "Could you change it? (polite)", "el": "Θα μπορούσατε να το αλλάξετε;", "items": ["w10d3-08"] },
+      { "en": "On the phone, polite: could you keep it for me until tomorrow?", "el": "Μπορείτε να μου το κρατήσετε μέχρι αύριο;", "items": ["a12-03", "w07d4-14", "w02d3-13"] },
+      { "en": "Did you find a black wallet, by any chance?", "el": "Μήπως βρήκατε ένα μαύρο πορτοφόλι;", "items": ["a12-04", "a12-07", "w06d2-14"] },
+      { "en": "I think I left it here, at this table.", "el": "Νομίζω ότι το άφησα εδώ, σε αυτό το τραπέζι.", "items": ["a12-05", "w09d3-01", "w03d3-08"] },
+      { "en": "I can't find my sunglasses anywhere.", "el": "Δεν βρίσκω τα γυαλιά ηλίου μου πουθενά.", "items": ["a12-06", "a12-08", "w06d1-10"] },
+      { "en": "They say «Περάστε να το πάρετε». Say you'll come by this afternoon to get it.", "el": "Θα περάσω να το πάρω το απόγευμα.", "items": ["a12-09", "w06d3-06", "w02d5-07"] },
+      { "en": "To your cousin: I can't find my keys. Have you seen them, by any chance?", "el": "Δεν βρίσκω τα κλειδιά μου. Μήπως τα είδες;", "items": ["w06d1-10", "w06d1-13", "a12-04", "w05d2-08"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": {
+      "name": "Θανάσης",
+      "who": "a waiter at a taverna in Πλάκα, about 40. Busy, friendly, speaks fast with clipped questions («Τι χρώμα;», «Ποιο τραπέζι;»); uses εσείς on the phone.",
+      "address": "εσείς"
+    },
+    "setting": "A phone call. Chris ate at the taverna with his family last night and has left something there: a jacket, a wallet or sunglasses (he chooses). Noise in the background. Thanasis has a box of things guests forgot.",
+    "goals": [
+      { "el": "Πες ποιος είσαι και πότε ήσουν εκεί.", "en": "Say who you are and when you were there." },
+      { "el": "Πες τι άφησες, τι χρώμα έχει και πού το άφησες.", "en": "Say what you left, what colour it is and where you left it." },
+      { "el": "Ζήτα να σου το κρατήσει και κανόνισε πότε θα περάσεις να το πάρεις.", "en": "Ask him to keep it for you and arrange when you'll come by to pick it up." },
+      { "el": "Αν δεν πιάνεις κάτι, πες «Δεν το έπιασα» ή «Πιο σιγά, παρακαλώ».", "en": "If you miss something, say «Δεν το έπιασα» or «Πιο σιγά, παρακαλώ»." }
+    ],
+    "opener": "Ναι, παρακαλώ;",
+    "twist": "He has found something similar but not quite what Chris describes (a black jacket instead of a dark blue one, or a wallet with no name in it), so they must work out whether it is his. Then he says the taverna closes early tonight, so Chris has to come tomorrow at midday instead and ask for him by name."
+  }
+}

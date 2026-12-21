@@ -1,0 +1,194 @@
+{
+  "id": "w08d5",
+  "week": 8,
+  "day": 5,
+  "kind": "lesson",
+  "art": "feelings",
+  "title": {"el": "Πώς νιώθω, τι λέω", "en": "How I feel, how to react"},
+  "canDo": {"el": "Λέω πώς νιώθω, ρωτάω τι έγινε, και λέω κάτι καλό στον άλλον.", "en": "I can say how I feel, ask what happened, and comfort or congratulate someone."},
+  "grammarId": "g-w08d5",
+  "items": [
+    {"id": "w08d5-01", "type": "word", "el": "χαρούμενος", "en": "happy", "note": "A woman: χαρούμενη."},
+    {"id": "w08d5-02", "type": "word", "el": "αγχωμένος", "en": "stressed", "note": "A woman: αγχωμένη. From το άγχος, stress: έχω άγχος."},
+    {"id": "w08d5-03", "type": "word", "el": "έτοιμος", "en": "ready", "note": "A woman: έτοιμη. Είσαι έτοιμος; is the classic 'are you ready (to go)?'"},
+    {"id": "w08d5-04", "type": "word", "el": "σίγουρος", "en": "sure", "note": "A woman: σίγουρη. You know σίγουρα (definitely) from week 4."},
+    {"id": "w08d5-05", "type": "chunk", "el": "έχεις δίκιο", "en": "you're right", "note": "Word for word: 'you have right'. Polite: έχετε δίκιο."},
+    {"id": "w08d5-06", "type": "chunk", "el": "δεν πειράζει", "en": "it doesn't matter, never mind", "note": "The everyday answer to an apology. Not «είναι εντάξει»."},
+    {"id": "w08d5-07", "type": "chunk", "el": "τι έγινε;", "en": "what happened?"},
+    {"id": "w08d5-08", "type": "chunk", "el": "τι έχεις;", "en": "what's wrong? what's the matter?", "note": "Asked when someone looks upset or unwell."},
+    {"id": "w08d5-09", "type": "chunk", "el": "μην στενοχωριέσαι", "en": "don't be upset", "note": "Also spelled στεναχωριέσαι; both are said."},
+    {"id": "w08d5-10", "type": "word", "el": "ηρέμησε", "en": "calm down", "note": "To one person you know. Kinder with a name: Ηρέμησε, Δάφνη."},
+    {"id": "w08d5-11", "type": "word", "el": "συγχαρητήρια", "en": "congratulations", "note": "For a new job, a degree, a result. For a wedding use Να ζήσετε!"},
+    {"id": "w08d5-12", "type": "chunk", "el": "μπράβο σου", "en": "well done, good for you"},
+    {"id": "w08d5-13", "type": "chunk", "el": "όλα θα πάνε καλά", "en": "everything will be fine"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Η Δάφνη έχει άγχος", "en": "Dafni is stressed"},
+      "setting": "A café in Koukaki. Your cousin Dafni started a new job a few months ago.",
+      "speakers": {"A": {"name": "ξαδέρφη Δάφνη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "B", "el": "Έλα, Δάφνη! Τι έχεις;", "en": "Hey, Dafni! What's wrong?"},
+        {"s": "A", "el": "Άσ' τα… Είμαι πολύ αγχωμένη. Η καινούργια δουλειά…", "en": "Don't ask… I'm really stressed. The new job…"},
+        {"s": "B", "el": "Τι έγινε; Πες μου.", "en": "What happened? Tell me."},
+        {"s": "A", "el": "Το αφεντικό μου θέλει μια παρουσίαση για αύριο, και δεν είμαι έτοιμη.", "en": "My boss wants a presentation for tomorrow, and I'm not ready."},
+        {"s": "B", "el": "Ηρέμησε. Τι χρειάζεσαι;", "en": "Calm down. What do you need?"},
+        {"s": "A", "el": "Χρειάζομαι δύο μέρες, όχι μία! Φοβάμαι πολύ.", "en": "I need two days, not one! I'm really scared."},
+        {"s": "B", "el": "Μην στενοχωριέσαι. Είσαι πολύ καλή στη δουλειά σου.", "en": "Don't be upset. You're very good at your job."},
+        {"s": "A", "el": "Δεν είμαι σίγουρη…", "en": "I'm not sure…"},
+        {"s": "B", "el": "Εγώ είμαι σίγουρος. Όλα θα πάνε καλά!", "en": "I'm sure. Everything will be fine!"},
+        {"s": "A", "el": "Έχεις δίκιο. Ευχαριστώ, Κρις. Α, και κάτι άλλο… έχω και καλά νέα!", "en": "You're right. Thanks, Chris. Oh, and something else… I have good news too!"},
+        {"s": "B", "el": "Αλήθεια; Τι έγινε;", "en": "Really? What happened?"},
+        {"s": "A", "el": "Πήρα αύξηση! Από τον άλλο μήνα.", "en": "I got a pay rise! From next month."},
+        {"s": "B", "el": "Συγχαρητήρια! Μπράβο σου!", "en": "Congratulations! Good for you!"},
+        {"s": "A", "el": "Χα χα, ευχαριστώ! Τώρα είμαι πιο χαρούμενη. Πάμε για φαγητό απόψε;", "en": "Haha, thanks! Now I'm happier. Shall we go out to eat tonight?"},
+        {"s": "B", "el": "Απόψε δεν μπορώ, λυπάμαι. Αύριο, μετά την παρουσίαση;", "en": "I can't tonight, sorry. Tomorrow, after the presentation?"},
+        {"s": "A", "el": "Δεν πειράζει. Αύριο, τέλεια! Κερνάω εγώ!", "en": "Never mind. Tomorrow, perfect! My treat!"}
+      ],
+      "gloss": [
+        {"el": "άσ' τα", "en": "don't ask (literally: leave them)"},
+        {"el": "το αφεντικό", "en": "boss"},
+        {"el": "η παρουσίαση", "en": "presentation"},
+        {"el": "η αύξηση", "en": "pay rise"},
+        {"el": "από τον άλλο μήνα", "en": "from next month"},
+        {"el": "κερνάω", "en": "it's on me, my treat"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Γιατί είναι αγχωμένη η Δάφνη;", "en": "Why is Dafni stressed?"}, "options": ["Είναι άρρωστη.", "Έχει παρουσίαση αύριο και δεν είναι έτοιμη.", "Δεν έχει δουλειά."], "answer": 1, "items": ["w08d5-02", "w08d5-03"]},
+        {"type": "mc", "q": "What does Chris say to comfort her?", "options": ["Συγχαρητήρια!", "Δεν πειράζει, άλλη φορά.", "Μην στενοχωριέσαι. Όλα θα πάνε καλά!"], "answer": 2, "items": ["w08d5-09", "w08d5-13"]},
+        {"type": "tf", "q": {"el": "Η Δάφνη είναι σίγουρη ότι είναι καλή στη δουλειά της.", "en": "Dafni is sure she is good at her job."}, "answer": false, "why": "«Δεν είμαι σίγουρη…»", "items": ["w08d5-04"]},
+        {"type": "mc", "q": {"el": "Ποια είναι τα καλά νέα;", "en": "What is the good news?"}, "options": ["Πήρε αύξηση.", "Πάει στο νησί.", "Έχει καινούργιο σπίτι."], "answer": 0, "items": ["w08d5-11"]},
+        {"type": "mc", "q": "When will they go out to eat?", "options": ["Tonight", "At the weekend", "Tomorrow, after the presentation"], "answer": 2, "items": ["w08d5-06"]}
+      ],
+      "shadow": [0, 2, 4, 6, 8, 12, 14]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Χαρούμενος, χαρούμενη", "en": "Feelings agree with who feels them"},
+      "explain": "Feeling words agree with the person. A man is χαρούμενος, αγχωμένος, έτοιμος, σίγουρος; a woman is χαρούμενη, αγχωμένη, έτοιμη, σίγουρη. You know this from κουρασμένος. Many feeling words end in -μένος, for a woman -μένη. Several people: χαρούμενοι (men, or mixed), χαρούμενες (women). About yourself, always the -ος form.",
+      "examples": [
+        {"el": "Είμαι πολύ χαρούμενος σήμερα.", "en": "I'm very happy today."},
+        {"el": "Η Δάφνη είναι αγχωμένη.", "en": "Dafni is stressed."},
+        {"el": "Είσαι έτοιμη, Δάφνη;", "en": "Are you ready, Dafni?"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I'm very happy today.", "el": "Είμαι πολύ χαρούμενος σήμερα.", "items": ["w08d5-01"]},
+        {"en": "I'm a bit stressed.", "el": "Είμαι λίγο αγχωμένος.", "items": ["w08d5-02"]},
+        {"en": "Are you ready, Dafni?", "el": "Είσαι έτοιμη, Δάφνη;", "items": ["w08d5-03"]},
+        {"en": "I'm ready! Let's go.", "el": "Είμαι έτοιμος! Πάμε.", "items": ["w08d5-03", "w04d4-03"]},
+        {"en": "(to Dafni) Are you sure?", "el": "Είσαι σίγουρη;", "items": ["w08d5-04"]},
+        {"en": "You're right.", "el": "Έχεις δίκιο.", "items": ["w08d5-05"]},
+        {"en": "Never mind. Another time.", "el": "Δεν πειράζει. Άλλη φορά.", "items": ["w08d5-06", "w04d5-08"]},
+        {"en": "What happened? Tell me.", "el": "Τι έγινε; Πες μου.", "items": ["w08d5-07", "w07d2-01"]},
+        {"en": "What's wrong, grandma? Are you tired?", "el": "Τι έχεις, γιαγιά; Είσαι κουρασμένη;", "items": ["w08d5-08", "w02d2-13"]},
+        {"en": "Don't be upset. Everything will be fine.", "el": "Μην στενοχωριέσαι. Όλα θα πάνε καλά.", "items": ["w08d5-09", "w08d5-13"]},
+        {"en": "Calm down! It's nothing.", "el": "Ηρέμησε! Δεν είναι τίποτα.", "items": ["w08d5-10", "w05d2-11"]},
+        {"en": "Congratulations! Well done!", "el": "Συγχαρητήρια! Μπράβο σου!", "items": ["w08d5-11", "w08d5-12"]},
+        {"en": "(to Dafni) I'm glad you're happy!", "el": "Χαίρομαι που είσαι χαρούμενη!", "items": ["w08d1-10", "w08d5-01"]},
+        {"en": "I'm afraid. I'm not ready.", "el": "Φοβάμαι. Δεν είμαι έτοιμος.", "items": ["w08d1-06", "w08d5-03"]},
+        {"en": "I'm sorry. What happened?", "el": "Λυπάμαι. Τι έγινε;", "items": ["w08d1-12", "w08d5-07"]},
+        {"en": "When I was little, I was always happy in summer.", "el": "Όταν ήμουν μικρός, ήμουν πάντα χαρούμενος το καλοκαίρι.", "items": ["w08d3-01", "w08d5-01", "w08d3-09"]},
+        {"en": "Back then I wasn't stressed.", "el": "Τότε δεν ήμουν αγχωμένος.", "items": ["w08d3-14", "w08d5-02"]},
+        {"en": "Grandpa used to say: «Everything will be fine».", "el": "Ο παππούς έλεγε: «Όλα θα πάνε καλά».", "items": ["w08d3-06", "w08d5-13"]},
+        {"en": "How much does it cost? It's a present.", "el": "Πόσο κοστίζει; Είναι για δώρο.", "items": ["w06d5-01", "w06d5-13"]},
+        {"en": "Can I pay by card? — (They say no.) — Never mind, I have cash.", "el": "Μπορώ να πληρώσω με κάρτα; — Δεν πειράζει, έχω μετρητά.", "items": ["w06d5-05", "w08d5-06", "w03d2-12"]},
+        {"en": "The receipt, please. And a bag.", "el": "Την απόδειξη, παρακαλώ. Και μια σακούλα.", "items": ["w06d5-03", "w06d5-11"]},
+        {"en": "A present for you! Congratulations on the new job!", "el": "Ένα δώρο για σένα! Συγχαρητήρια για την καινούργια δουλειά!", "items": ["w06d5-12", "w08d5-11", "w03d4-09"]},
+        {"en": "The shop is closed! — Never mind.", "el": "Το μαγαζί είναι κλειστό! — Δεν πειράζει.", "items": ["w06d2-01", "w06d5-07", "w08d5-06"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Η Δάφνη είναι ___.", "en": "Dafni is stressed.", "options": ["αγχωμένος", "αγχωμένη", "αγχωμένο"], "answer": 1, "items": ["w08d5-02"]},
+        {"type": "gap", "el": "Είμαι ___, πάμε!", "en": "I'm ready, let's go!", "options": ["έτοιμη", "έτοιμο", "έτοιμος"], "answer": 2, "why": "Chris is a man: -ος.", "items": ["w08d5-03"]},
+        {"type": "match", "q": "Match what they say with your reaction.", "pairs": [["Πήρα τη δουλειά!", "Συγχαρητήρια!"], ["Άργησα, συγγνώμη.", "Δεν πειράζει."], ["Είμαι άρρωστη.", "Περαστικά!"], ["Η θάλασσα είναι πιο ωραία!", "Έχεις δίκιο!"], ["Έχω άγχος για αύριο.", "Όλα θα πάνε καλά."]], "items": ["w08d5-11", "w08d5-06", "w08d2-14", "w08d5-05", "w08d5-13"]},
+        {"type": "mc", "q": "Your cousin looks sad. You ask:", "options": ["Τι θα πάρετε;", "Τι έχεις;", "Πόσο κοστίζει;"], "answer": 1, "items": ["w08d5-08"]},
+        {"type": "mc", "q": "You hear shouting in the street and want to know what happened:", "options": ["Τι έγινε;", "Τι έχεις;", "Τι λες;"], "answer": 0, "items": ["w08d5-07"]},
+        {"type": "transform", "q": {"el": "Πες το για τη Δάφνη.", "en": "Say it about Dafni."}, "from": "Είμαι χαρούμενος.", "el": "Η Δάφνη είναι χαρούμενη.", "items": ["w08d5-01"]},
+        {"type": "transform", "q": {"el": "Πες το για εμάς.", "en": "Say it for 'we' (you and your uncle)."}, "from": "Είμαι έτοιμος.", "el": "Είμαστε έτοιμοι.", "items": ["w08d5-03"]},
+        {"type": "order", "en": "Don't be upset, everything will be fine.", "tokens": ["Μην", "στενοχωριέσαι,", "όλα", "θα", "πάνε", "καλά."], "items": ["w08d5-09", "w08d5-13"]},
+        {"type": "order", "en": "Calm down, it doesn't matter.", "tokens": ["Ηρέμησε,", "δεν", "πειράζει."], "items": ["w08d5-10", "w08d5-06"]},
+        {"type": "gap", "el": "Όταν ήμουν μικρός, ___ πάντα χαρούμενος.", "en": "When I was little, I was always happy.", "options": ["είμαι", "ήμουν", "θα είμαι"], "answer": 1, "items": ["w08d3-01", "w08d5-01"]},
+        {"type": "gap", "el": "Ο παππούς ___: «Μην στενοχωριέσαι».", "en": "Grandpa used to say: 'Don't be upset'.", "options": ["λέω", "έλεγα", "έλεγε"], "answer": 2, "items": ["w08d3-06", "w08d5-09"]},
+        {"type": "mc", "audio": "Λυπάμαι, δεν είμαι σίγουρη.", "options": ["I'm glad, I'm sure.", "I'm afraid, I'm not ready.", "I'm sorry, I'm not sure."], "answer": 2, "items": ["w08d1-12", "w08d5-04"]},
+        {"type": "gap", "el": "Θέλω να πληρώσω με ___.", "en": "I want to pay by card.", "options": ["κάρτα", "απόδειξη", "σακούλα"], "answer": 0, "items": ["w06d5-05"]},
+        {"type": "mc", "q": "You want proof that you paid. You ask for:", "options": ["τα ρέστα", "τη σακούλα", "την απόδειξη"], "answer": 2, "items": ["w06d5-03", "w06d5-04", "w06d5-11"]},
+        {"type": "gap", "el": "Το φαρμακείο είναι ___ τώρα; Όχι, ανοίγει στις πέντε.", "en": "Is the pharmacy open now? No, it opens at five.", "options": ["ανοιχτό", "κλειστό", "έτοιμο"], "answer": 0, "items": ["w06d5-06", "w06d5-09"]},
+        {"type": "mc", "q": {"el": "Η θεία λέει: «Έχεις δίκιο!». Τι σημαίνει;", "en": "Your aunt says «Έχεις δίκιο!». What does it mean?"}, "options": ["You're wrong!", "You're right!", "You're welcome!"], "answer": 1, "items": ["w08d5-05"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "ξαδέρφη Δάφνη", "who": "your cousin, 30, lives in Koukaki, works in marketing. Talks fast and casually: τέλεια, σοβαρά;, οκ."},
+      "setting": "A café in Koukaki. She has just started a new job and is stressed about a presentation.",
+      "goals": [
+        {"el": "Ρώτα τι έγινε και τι έχει.", "en": "Ask what happened and what's wrong."},
+        {"el": "Πες της να ηρεμήσει, με δύο φράσεις.", "en": "Calm her down with two different phrases."},
+        "Say how you feel today, with one feeling word in the right form.",
+        "React to her good news with «Συγχαρητήρια!» or «Μπράβο σου!»."
+      ],
+      "opener": "Έλα, Κρις… Άσ' τα, είμαι πολύ αγχωμένη.",
+      "twist": "In the middle she gets a message from her boss and panics, then reads it again: it is good news."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative how they really feel today and why. React in Greek to what they say: comfort them, agree with them, or congratulate them.",
+      "phrases": [
+        {"el": "Πώς είσαι σήμερα, στ' αλήθεια;", "en": "How are you today, really?"},
+        {"el": "Τι έχεις; Τι έγινε;", "en": "What's wrong? What happened?"},
+        {"el": "Μην στενοχωριέσαι. Όλα θα πάνε καλά.", "en": "Don't be upset. Everything will be fine."},
+        {"el": "Έχεις δίκιο.", "en": "You're right."},
+        {"el": "Μπράβο σου! Χαίρομαι πολύ.", "en": "Good for you! I'm really glad."}
+      ],
+      "relativeNote": {"el": "Πες μου πώς νιώθεις σήμερα, στ' αλήθεια. Θέλω να μάθω να απαντάω σωστά: διόρθωσέ με.", "en": "Tell me how you really feel today. I want to learn to answer properly: correct me."},
+      "selfCheck": [
+        {"el": "Ρώτησα «Τι έχεις;» ή «Τι έγινε;».", "en": "I asked «Τι έχεις;» or «Τι έγινε;»."},
+        {"el": "Απάντησα με δύο φράσεις από σήμερα.", "en": "I reacted with two phrases from today."},
+        "I used the right ending: -ος for me, -η for a woman."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Στείλε μήνυμα στη Δάφνη. Είναι αγχωμένη για τη δουλειά.", "en": "Text Dafni, who is stressed about work, to support her."},
+      "model": {"el": "Έλα, Δάφνη! Μην στενοχωριέσαι, είσαι πολύ καλή στη δουλειά σου. Ηρέμησε λίγο απόψε. Χρειάζεσαι κάτι; Πες μου! Όλα θα πάνε καλά. Φιλιά!", "en": "Hey, Dafni! Don't be upset, you're very good at your job. Relax a bit tonight. Do you need anything? Tell me! Everything will be fine. Kisses!"},
+      "checklist": [
+        {"el": "Για τη Δάφνη: καλή, αγχωμένη, έτοιμη (-η).", "en": "For Dafni, the woman's ending -η: καλή, αγχωμένη, έτοιμη."},
+        "One comforting phrase and one question.",
+        "Stress marks on στενοχωριέσαι and ηρέμησε."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ένα μήνυμα από τη Δάφνη", "en": "A message from Dafni"},
+      "text": [
+        {"el": "Κρις, τι εβδομάδα!", "en": "Chris, what a week!"},
+        {"el": "Τη Δευτέρα ήμουν πολύ αγχωμένη: είχα την παρουσίαση.", "en": "On Monday I was very stressed: I had the presentation."},
+        {"el": "Την Τρίτη το αφεντικό μου ήταν άρρωστο, και έκανα τη συνάντηση μόνη μου!", "en": "On Tuesday my boss was ill, and I did the meeting on my own!"},
+        {"el": "Την Πέμπτη έκανα ένα λάθος. Ωχ!", "en": "On Thursday I made a mistake. Oops!"},
+        {"el": "Και σήμερα; Το αφεντικό μου είπε: «Μπράβο, Δάφνη!» Είμαι πολύ χαρούμενη.", "en": "And today? My boss said: 'Well done, Dafni!' I'm very happy."},
+        {"el": "Είχες δίκιο: όλα πήγαν καλά! Ευχαριστώ για τα μηνύματα.", "en": "You were right: everything went well! Thanks for the messages."}
+      ],
+      "gloss": [
+        {"el": "το αφεντικό", "en": "boss"},
+        {"el": "η συνάντηση", "en": "meeting"},
+        {"el": "μόνη μου", "en": "on my own (a woman)"},
+        {"el": "το λάθος", "en": "mistake"},
+        {"el": "η παρουσίαση", "en": "presentation"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πώς ήταν η Δάφνη τη Δευτέρα;", "en": "How was Dafni on Monday?"}, "options": ["Χαρούμενη", "Άρρωστη", "Αγχωμένη"], "answer": 2, "items": ["w08d5-02"]},
+        {"type": "tf", "q": {"el": "Την Τρίτη το αφεντικό της ήταν στη δουλειά.", "en": "On Tuesday her boss was at work."}, "answer": false, "why": "«το αφεντικό μου ήταν άρρωστο»"},
+        {"type": "mc", "q": {"el": "Τι λέει στο τέλος;", "en": "What does she say at the end?"}, "options": ["«Είχες δίκιο»", "«Δεν είμαι σίγουρη»", "«Μην στενοχωριέσαι»"], "answer": 0, "items": ["w08d5-05"]}
+      ],
+      "retell": "Tell Dafni's week aloud, day by day, starting «Τη Δευτέρα η Δάφνη ήταν…»: 60 seconds, then 45, then 30."
+    }
+  }
+}

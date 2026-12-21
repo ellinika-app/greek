@@ -1,0 +1,180 @@
+{
+  "id": "w07d6",
+  "week": 7,
+  "day": 6,
+  "kind": "review",
+  "art": "star",
+  "title": "Week 7 review and mini-test",
+  "canDo": "I can find my way across the city and explain the family tree.",
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 15},
+    "listen": {
+      "minutes": 8,
+      "title": "At grandpa's door",
+      "setting": "Chris reaches grandpa's building in Kypseli for his name-day lunch, a gift in hand. The neighbour, κυρία Σούλα, is at the entrance.",
+      "speakers": {"A": {"name": "κυρία Σούλα", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Καλησπέρα. Ποιον ψάχνεις, παιδί μου;", "en": "Good evening. Who are you looking for, dear?"},
+        {"s": "B", "el": "Καλησπέρα σας. Είμαι ο Κρις, ο εγγονός του Γιώργου.", "en": "Good evening. I'm Chris, Giorgos's grandson."},
+        {"s": "A", "el": "Α, ο εγγονός του Γιώργου! Ο γιος της κόρης του; Χάρηκα! Εγώ είμαι η Σούλα, η γειτόνισσα.", "en": "Ah, Giorgos's grandson! His daughter's son? Pleased to meet you! I'm Soula, the neighbour."},
+        {"s": "B", "el": "Χάρηκα, κυρία Σούλα. Σήμερα είναι η γιορτή του παππού!", "en": "Pleased to meet you, Mrs Soula. Today is grandpa's name day!"},
+        {"s": "A", "el": "Το ξέρω! Χρόνια πολλά! Πώς ήρθες; Με το μετρό;", "en": "I know! Many happy returns! How did you come? By metro?"},
+        {"s": "B", "el": "Ναι, με το μετρό, και μετά με τα πόδια. Αλλά χάθηκα δύο φορές!", "en": "Yes, by metro, and then on foot. But I got lost twice!"},
+        {"s": "A", "el": "Ε, η Κυψέλη έχει πολλούς δρόμους. Τι κρατάς εκεί; Δώρο;", "en": "Well, Kypseli has a lot of streets. What are you holding there? A present?"},
+        {"s": "B", "el": "Ναι, είναι για τον παππού. Του πήρα ένα πουκάμισο.", "en": "Yes, it's for grandpa. I got him a shirt."},
+        {"s": "A", "el": "Μπράβο σου! Έλα, μην περιμένεις εδώ. Πάρε το ασανσέρ, τρίτος όροφος.", "en": "Good for you! Come on, don't wait here. Take the lift, third floor."},
+        {"s": "B", "el": "Ευχαριστώ! Πού είναι;", "en": "Thanks! Where is it?"},
+        {"s": "A", "el": "Ευθεία, και στο τέλος δεξιά, δίπλα στη σκάλα.", "en": "Straight on, and at the end on the right, next to the stairs."},
+        {"s": "B", "el": "Σας ευχαριστώ πολύ, κυρία Σούλα!", "en": "Thank you very much, Mrs Soula!"},
+        {"s": "A", "el": "Τίποτα! Και πες στη γιαγιά σου: θα έρθω για γλυκό το απόγευμα!", "en": "Not at all! And tell your grandma: I'll come over for dessert this afternoon!"},
+        {"s": "B", "el": "Θα της το πω! Γεια σας!", "en": "I'll tell her! Goodbye!"}
+      ],
+      "gloss": [
+        {"el": "ψάχνεις", "en": "you're looking for"},
+        {"el": "χάρηκα", "en": "pleased to meet you"},
+        {"el": "η γειτόνισσα", "en": "neighbour (a woman)"},
+        {"el": "κρατάς", "en": "you're holding"},
+        {"el": "το ασανσέρ", "en": "lift, elevator"},
+        {"el": "η σκάλα", "en": "stairs"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Ποια είναι η κυρία Σούλα;", "en": "Who is Mrs Soula?"}, "options": ["Η γειτόνισσα", "Η θεία του Κρις", "Η γιαγιά"], "answer": 0},
+        {"type": "mc", "q": "Why is today special?", "options": ["It's grandma's birthday.", "It's grandpa's name day.", "It's a wedding."], "answer": 1, "items": ["w05d5-11", "w07d3-01"]},
+        {"type": "tf", "q": {"el": "Ο Κρις ήρθε με ταξί.", "en": "Chris came by taxi."}, "answer": false, "why": "«με το μετρό, και μετά με τα πόδια»", "items": ["w07d5-01", "w07d5-10"]},
+        {"type": "mc", "q": {"el": "Τι πήρε ο Κρις στον παππού;", "en": "What did Chris get grandpa?"}, "options": ["Ένα μπουφάν", "Ένα γλυκό", "Ένα πουκάμισο"], "answer": 2, "items": ["w06d2-03"]}
+      ],
+      "shadow": [1, 3, 5, 7, 11, 13]
+    },
+    "test": {
+      "minutes": 22,
+      "title": "Week 7 mini-test",
+      "passPercent": 70,
+      "sections": [
+        {
+          "skill": "listening",
+          "title": "Directions by ear",
+          "intro": {"el": "Άκου τις οδηγίες και διάλεξε τι σημαίνουν.", "en": "Listen to the directions and tap what they mean."},
+          "questions": [
+            {"type": "mc", "audio": "Πηγαίνετε ευθεία και στρίψτε δεξιά στη γωνία.", "options": ["Go straight on and turn right at the corner.", "Go straight on and turn left at the square.", "Turn right, then go back."], "answer": 0, "items": ["w07d4-02", "w07d4-05", "w07d4-03", "w07d4-06"]},
+            {"type": "mc", "audio": "Το φαρμακείο είναι απέναντι από το περίπτερο.", "options": ["The pharmacy is next to the kiosk.", "The pharmacy is opposite the kiosk.", "The pharmacy is behind the kiosk."], "answer": 1, "items": ["w07d4-07", "w07d4-11"]},
+            {"type": "mc", "audio": "Κατεβαίνετε στην επόμενη στάση.", "options": ["The next stop is closed.", "Take the next bus.", "You get off at the next stop."], "answer": 2, "items": ["w07d5-09", "w07d5-08"]},
+            {"type": "mc", "audio": "Πάμε με τα πόδια; Κάνει δέκα λεπτά.", "options": ["Shall we take a taxi? It's ten euros.", "Shall we walk? It takes ten minutes.", "Shall we wait ten minutes?"], "answer": 1, "items": ["w07d5-10", "w07d5-12"]},
+            {"type": "mc", "audio": "Ευθεία μέχρι το φανάρι και μετά αριστερά. Είναι πίσω από την πλατεία.", "options": ["Straight on to the traffic light, then left. It's behind the square.", "Left at the traffic light. It's in front of the square.", "Right at the square, then straight on."], "answer": 0, "items": ["w07d4-12", "w07d4-14", "w07d4-04"]},
+            {"type": "mc", "audio": "Χάθηκα! Μου λες πώς πάω στον σταθμό;", "options": ["I'm late! Will you take me to the station?", "I'm lost! Will you tell me how to get to the station?", "I'm at the station! Where are you?"], "answer": 1, "items": ["w07d4-15", "w07d1-01", "w07d4-01", "w07d5-05"]}
+          ]
+        },
+        {
+          "skill": "speaking",
+          "title": "Out loud",
+          "intro": {"el": "Πες το στα ελληνικά, μετά άκου και βαθμολόγησε.", "en": "Say it in Greek, then listen and mark yourself. Understandable counts as right."},
+          "questions": [
+            {"type": "say", "en": "Tell me, grandma.", "el": "Πες μου, γιαγιά.", "items": ["w07d2-01"]},
+            {"type": "say", "en": "Give me the bread.", "el": "Δώσε μου το ψωμί.", "items": ["w07d2-02"]},
+            {"type": "say", "en": "I gave him the gift.", "el": "Του έδωσα το δώρο.", "items": ["w07d1-03", "w06d5-12"]},
+            {"type": "say", "en": "I sent her a message.", "el": "Της έστειλα μήνυμα.", "items": ["w07d1-04"]},
+            {"type": "say", "en": "I told you, I'm coming!", "el": "Σου είπα, έρχομαι!", "items": ["w07d1-02"]},
+            {"type": "say", "en": "Don't worry, I'm coming by metro.", "el": "Μην ανησυχείς, έρχομαι με το μετρό.", "items": ["w07d2-13", "w07d5-01"]},
+            {"type": "say", "en": "Wait, please. (to two people)", "el": "Περιμένετε, παρακαλώ.", "items": ["w07d2-12"]},
+            {"type": "say", "en": "Will you show me where the stop is?", "el": "Μου δείχνεις πού είναι η στάση;", "items": ["w07d1-10", "w07d5-04"]}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Directions to grandpa's",
+          "intro": {"el": "Διάβασε τις οδηγίες και απάντησε.", "en": "Read the directions and answer."},
+          "text": [
+            {"el": "Από τον σταθμό του μετρό, πήγαινε στην πλατεία.", "en": "From the metro station, go to the square."},
+            {"el": "Στην πλατεία, στρίψε αριστερά.", "en": "At the square, turn left."},
+            {"el": "Πήγαινε ευθεία μέχρι το φαρμακείο.", "en": "Go straight on as far as the pharmacy."},
+            {"el": "Απέναντι από το φαρμακείο έχει έναν φούρνο.", "en": "Opposite the pharmacy there's a bakery."},
+            {"el": "Το σπίτι του παππού είναι δίπλα στο φαρμακείο, στο νούμερο είκοσι.", "en": "Grandpa's house is next to the pharmacy, at number twenty."},
+            {"el": "Από την πλατεία δεν είναι μακριά: πέντε λεπτά με τα πόδια.", "en": "From the square it isn't far: five minutes on foot."}
+          ],
+          "questions": [
+            {"type": "mc", "q": {"el": "Πού στρίβεις αριστερά;", "en": "Where do you turn left?"}, "options": ["Στο φαρμακείο", "Στην πλατεία", "Στον φούρνο"], "answer": 1, "items": ["w07d4-04", "w07d4-09"]},
+            {"type": "mc", "q": "What is opposite the pharmacy?", "options": ["A bakery", "A kiosk", "The metro"], "answer": 0, "items": ["w07d4-11"]},
+            {"type": "tf", "q": {"el": "Το σπίτι του παππού είναι δίπλα στο φαρμακείο.", "en": "Grandpa's house is next to the pharmacy."}, "answer": true, "items": ["w07d3-01", "w07d4-10"]},
+            {"type": "mc", "q": {"el": "Πόση ώρα κάνει με τα πόδια;", "en": "How long does it take on foot?"}, "options": ["Δέκα λεπτά", "Είκοσι λεπτά", "Πέντε λεπτά"], "answer": 2, "items": ["w07d5-12", "w07d5-10"]}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "A short message",
+          "questions": [
+            {"type": "write", "task": "Write about 40 words inviting cousin Dafni to your place and telling her how to get there from Syntagma.", "words": "about 40", "model": {"el": "Δάφνη, έλα σπίτι μου το Σάββατο! Πάρε το μετρό μέχρι το Σύνταγμα. Από την πλατεία, ευθεία μέχρι το περίπτερο. Εκεί στρίψε δεξιά. Το σπίτι μου είναι δίπλα στο φαρμακείο, στο νούμερο δέκα. Τα λέμε!", "en": "Dafni, come over on Saturday! Take the metro to Syntagma. From the square, straight on as far as the kiosk. There, turn right. My place is next to the pharmacy, at number ten. See you!"}, "checklist": ["About 40 words.", "Orders for a friend: πάρε, στρίψε.", "At least two place words: δίπλα στο, απέναντι από, μέχρι.", "How to travel: με το μετρό or με τα πόδια."]}
+          ]
+        }
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "περαστικός, κύριος Μάκης, κυρία Σούλα", "who": "Three people in turn: a passer-by near Syntagma; κύριος Μάκης, a chatty taxi driver; then κυρία Σούλα, grandma's 75-year-old neighbour in Kypseli. You use εσείς with all three.", "address": "εσείς"},
+      "setting": "You cross Athens alone to reach grandpa's name-day lunch in Kypseli, carrying a gift: first on foot, then by taxi, then at the building door.",
+      "goals": [
+        {"el": "Ρώτα τον δρόμο και πες ξανά τις οδηγίες.", "en": "Ask the way and repeat the directions back."},
+        {"el": "Πες στον ταξιτζή πού θέλεις να πας και σταμάτα το ταξί.", "en": "Tell the taxi driver where you want to go, and stop the taxi."},
+        "At the door, explain who you are with του or της (ο εγγονός του Γιώργου).",
+        {"el": "Πες τι πήρες στον παππού: «Του πήρα…».", "en": "Say what you got grandpa: «Του πήρα…»."},
+        "Use one polite order: «Περιμένετε» or «Πείτε μου»."
+      ],
+      "opener": "Ναι; Μπορώ να σας βοηθήσω;",
+      "twist": "At the building, κυρία Σούλα tells you the lunch has moved to θεία Ελένη's in Pagrati; ask her how to get there from Kypseli and how long it takes."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Give a relative directions in Greek to somewhere you both know (a shop, a café, a relative's home). They correct every order: στρίψε, πάρε, πήγαινε.",
+      "phrases": [
+        {"el": "Βγες από το σπίτι και στρίψε αριστερά.", "en": "Go out of the house and turn left."},
+        {"el": "Πήγαινε ευθεία μέχρι την πλατεία.", "en": "Go straight on as far as the square."},
+        {"el": "Είναι απέναντι από τον φούρνο.", "en": "It's opposite the bakery."},
+        {"el": "Πάρε το λεωφορείο και κατέβα στην πλατεία.", "en": "Take the bus and get off at the square."},
+        {"el": "Πόση ώρα κάνει με τα πόδια;", "en": "How long does it take on foot?"}
+      ],
+      "relativeNote": {"el": "Αυτή την εβδομάδα έμαθα να δίνω οδηγίες. Άκου πώς πάμε σε ένα μέρος που ξέρουμε και διόρθωσε κάθε «στρίψε», «πάρε», «πήγαινε».", "en": "This week I learned to give directions. Listen to how I get us somewhere we both know and correct every 'turn', 'take', 'go'."},
+      "selfCheck": [
+        {"el": "Έδωσα οδηγίες σε πέντε βήματα.", "en": "I gave directions in five steps."},
+        {"el": "Είπα δύο λέξεις για θέση: δίπλα, απέναντι, πίσω.", "en": "I used two place words: δίπλα, απέναντι, πίσω."},
+        "They corrected my orders and I repeated each one."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write about 40 words to aunt Voula, who has never been to grandma's flat, telling her how to get there from the metro: the bus, where to get off, and the last part on foot.",
+      "model": {"el": "Θεία Βούλα, από το μετρό πάρε το λεωφορείο για την Κυψέλη. Κατεβαίνεις στην πλατεία. Μετά με τα πόδια: ευθεία, και στη γωνία στρίψε αριστερά. Το σπίτι της γιαγιάς μου είναι δίπλα στο φαρμακείο. Τα λέμε!", "en": "Aunt Voula, from the metro take the bus to Kypseli. You get off at the square. Then on foot: straight on, and at the corner turn left. My grandma's flat is next to the pharmacy. See you!"},
+      "checklist": [
+        {"el": "Περίπου σαράντα λέξεις.", "en": "About 40 words."},
+        "με το λεωφορείο, με τα πόδια.",
+        {"el": "«Της γιαγιάς», με «της».", "en": "της γιαγιάς, with της."}
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Πρόσκληση", "en": "An invitation"},
+      "text": [
+        {"el": "Κρις μου,", "en": "Chris dear,"},
+        {"el": "Την Κυριακή γιορτάζει ο παππούς! Σε περιμένουμε στις δύο, στο σπίτι μας στην Κυψέλη.", "en": "On Sunday it's grandpa's name day! We're expecting you at two, at our house in Kypseli."},
+        {"el": "Έλα με το μετρό, και μετά με το λεωφορείο ή με ταξί.", "en": "Come by metro, and then by bus or taxi."},
+        {"el": "Κατέβα στην πλατεία της Κυψέλης.", "en": "Get off at the Kypseli square."},
+        {"el": "Από την πλατεία, πέντε λεπτά με τα πόδια. Το σπίτι είναι δίπλα στο φαρμακείο.", "en": "From the square, five minutes on foot. The house is next to the pharmacy."},
+        {"el": "Μην φέρεις δώρο! Φέρε μόνο την όρεξή σου!", "en": "Don't bring a gift! Just bring your appetite!"},
+        {"el": "Φιλιά, η γιαγιά", "en": "Love, grandma"}
+      ],
+      "gloss": [
+        {"el": "γιορτάζει", "en": "it's his name day"},
+        {"el": "σε περιμένουμε", "en": "we're expecting you"},
+        {"el": "κατέβα", "en": "get off"},
+        {"el": "μόνο την όρεξή σου", "en": "just your appetite"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Για ποια γιορτή είναι η πρόσκληση;", "en": "What is the invitation for?"}, "options": ["Τα γενέθλια της γιαγιάς", "Τη γιορτή του παππού", "Έναν γάμο"], "answer": 1, "items": ["w07d3-01", "w05d5-11"]},
+        {"type": "mc", "q": {"el": "Τι ώρα;", "en": "What time?"}, "options": ["Στις δύο", "Στη μία", "Στις τρεις"], "answer": 0},
+        {"type": "tf", "q": "Grandma wants Chris to bring a gift.", "answer": false, "why": "«Μην φέρεις δώρο!»", "items": ["w07d2-08"]},
+        {"type": "mc", "q": "How does Chris get from the square to the house?", "options": ["By taxi", "On foot", "By bus"], "answer": 1, "items": ["w07d5-10"]}
+      ],
+      "retell": {"el": "Πες όλο το ταξίδι μέχρι τη γιορτή του παππού: μετρό, λεωφορείο, πόδια, η πόρτα. Ένα λεπτό, μετά 45 δευτερόλεπτα.", "en": "Tell the whole journey to grandpa's name day: metro, bus, on foot, the door. One minute, then 45 seconds."}
+    }
+  }
+}

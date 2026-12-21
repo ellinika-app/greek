@@ -1,0 +1,200 @@
+{
+  "id": "w01d5",
+  "week": 1,
+  "day": 5,
+  "kind": "lesson",
+  "art": "table",
+  "title": "At the table",
+  "canDo": "I can react at a family meal: come and sit, it's delicious, a little more, I'm full, cheers.",
+  "grammarId": "g-w01d5",
+  "items": [
+    {"id": "w01d5-01", "type": "word", "el": "έλα", "en": "come / come on (also: hello on the phone)"},
+    {"id": "w01d5-02", "type": "word", "el": "κάτσε", "en": "sit down"},
+    {"id": "w01d5-03", "type": "word", "el": "το φαγητό", "en": "food, the meal"},
+    {"id": "w01d5-04", "type": "word", "el": "το ψωμί", "en": "bread"},
+    {"id": "w01d5-05", "type": "word", "el": "νόστιμο", "en": "tasty, delicious"},
+    {"id": "w01d5-06", "type": "word", "el": "ωραίο", "en": "nice, lovely"},
+    {"id": "w01d5-07", "type": "word", "el": "πεινάς;", "en": "are you hungry?"},
+    {"id": "w01d5-08", "type": "word", "el": "πεινάω", "en": "I'm hungry", "note": "One verb, not 'I am' + hungry."},
+    {"id": "w01d5-09", "type": "chunk", "el": "λίγο ακόμα", "en": "a little more"},
+    {"id": "w01d5-10", "type": "word", "el": "χόρτασα", "en": "I'm full", "note": "The polite way to stop a Greek host. Expect to say it more than once."},
+    {"id": "w01d5-11", "type": "chunk", "el": "καλή όρεξη", "en": "enjoy your meal", "link": "The same wish as French bon appétit: καλή = good, όρεξη = appetite."},
+    {"id": "w01d5-12", "type": "chunk", "el": "στην υγειά μας", "en": "cheers (to our health)", "link": "υγεία as in 'hygiene'."},
+    {"id": "w01d5-13", "type": "chunk", "el": "έξι, εφτά, οχτώ", "en": "six, seven, eight", "link": "As in hexagon, heptagon, octagon."},
+    {"id": "w01d5-14", "type": "chunk", "el": "εννιά, δέκα", "en": "nine, ten", "link": "δέκα as in 'decade'."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "Sunday lunch",
+      "setting": "Sunday lunch at your grandmother Maria's. She keeps filling your plate.",
+      "speakers": {"A": {"name": "γιαγιά Μαρία", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, αγόρι μου, κάτσε. Πεινάς;", "en": "Come, my boy, sit down. Are you hungry?"},
+        {"s": "B", "el": "Ναι, γιαγιά, πεινάω πολύ!", "en": "Yes, grandma, I'm very hungry!"},
+        {"s": "A", "el": "Ωραία. Ορίστε το φαγητό. Καλή όρεξη!", "en": "Good. Here is the food. Enjoy!"},
+        {"s": "B", "el": "Ευχαριστώ. Μμμ! Είναι πολύ νόστιμο!", "en": "Thank you. Mmm! It's delicious!"},
+        {"s": "A", "el": "Θέλεις ψωμί;", "en": "Do you want bread?"},
+        {"s": "B", "el": "Ναι, λίγο ψωμί, παρακαλώ.", "en": "Yes, a little bread, please."},
+        {"s": "A", "el": "Και λίγο κρασί; Στην υγειά μας!", "en": "And a little wine? Cheers!"},
+        {"s": "B", "el": "Στην υγειά μας, γιαγιά!", "en": "Cheers, grandma!"},
+        {"s": "A", "el": "Φάε, φάε! Θέλεις λίγο ακόμα;", "en": "Eat, eat! Do you want a little more?"},
+        {"s": "B", "el": "Όχι, ευχαριστώ. Χόρτασα!", "en": "No, thank you. I'm full!"},
+        {"s": "A", "el": "Τι χόρτασες; Δεν έφαγες τίποτα! Λίγο ακόμα.", "en": "Full? You've eaten nothing! A little more."},
+        {"s": "B", "el": "Εντάξει, λίγο ακόμα. Είναι πολύ ωραίο.", "en": "OK, a little more. It's very nice."}
+      ],
+      "gloss": [
+        {"el": "ωραία", "en": "good, fine"},
+        {"el": "ορίστε", "en": "here you are"},
+        {"el": "κρασί", "en": "wine"},
+        {"el": "φάε", "en": "eat!"},
+        {"el": "Τι χόρτασες; Δεν έφαγες τίποτα!", "en": "Full? You've eaten nothing! (every Greek grandmother)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How hungry is Chris?", "options": ["Very", "A little", "Not at all"], "answer": 0, "why": "«πεινάω πολύ»", "items": ["w01d5-08"]},
+        {"type": "mc", "q": "What does grandma offer with the food?", "options": ["Tea", "Bread and wine", "Coffee"], "answer": 1, "items": ["w01d5-04"]},
+        {"type": "tf", "q": "Chris says the food is not good.", "answer": false, "why": "«Είναι πολύ νόστιμο!»", "items": ["w01d5-05"]},
+        {"type": "mc", "q": "Chris says «Χόρτασα». What does grandma do?", "options": ["She takes the plate away", "She gets upset", "She gives him more anyway"], "answer": 2, "items": ["w01d5-10", "w01d5-09"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9]
+    },
+    "letters": {
+      "minutes": 5,
+      "intro": "Greek has no single letters for b, d and g, so it writes them with two. Today's pairs finish the reading system.",
+      "cards": [
+        {"g": "μπ", "sound": "b at the start of a word; inside a word b, or a soft mb", "word": {"el": "μπαμπάς", "en": "dad"}},
+        {"g": "ντ", "sound": "d at the start of a word; inside a word d, or a soft nd", "word": {"el": "ντομάτα", "en": "tomato"}},
+        {"g": "γκ", "sound": "g, as in go", "word": {"el": "γκολ", "en": "goal"}},
+        {"g": "γγ", "sound": "ng, as in finger", "hint": "One exception you already know: συγγνώμη is said si-GHNO-mi.", "word": {"el": "φεγγάρι", "en": "moon"}},
+        {"g": "τσ", "sound": "ts, as in cats", "hint": "In τσάι the stress mark sits on α, so α and ι are read apart: tsá-i.", "word": {"el": "τσάι", "en": "tea"}},
+        {"g": "τζ", "sound": "dz, as in kids; in some borrowed words closer to English j", "word": {"el": "τζατζίκι", "en": "tzatziki"}}
+      ],
+      "readAloud": [
+        {"el": "μπαμπάς", "en": "dad"},
+        {"el": "ντομάτα", "en": "tomato"},
+        {"el": "γκολ", "en": "goal"},
+        {"el": "φεγγάρι", "en": "moon"},
+        {"el": "τσάι", "en": "tea"},
+        {"el": "τζατζίκι", "en": "tzatziki"},
+        {"el": "μπίρα", "en": "beer"},
+        {"el": "πέντε", "en": "five"},
+        {"el": "μπράβο", "en": "well done"},
+        {"el": "τσάντα", "en": "bag"}
+      ]
+    },
+    "pattern": {
+      "minutes": 4,
+      "title": "είναι + a describing word",
+      "explain": "To describe something, say είναι and the describing word: Το φαγητό είναι νόστιμο. For το-words the describing word ends in -ο: νόστιμο, ωραίο, καλό. For a thing in front of you, the -ο form is safe: Είναι ωραίο! means 'It's nice!'. The ending changes for ο- and η-words; that comes in week 3. Put πολύ in front to make it stronger: πολύ νόστιμο.",
+      "examples": [
+        {"el": "Το φαγητό είναι νόστιμο.", "en": "The food is delicious."},
+        {"el": "Το ψωμί είναι πολύ ωραίο.", "en": "The bread is very nice."},
+        {"el": "Είναι καλό;", "en": "Is it good?"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 10,
+      "cues": [
+        {"en": "Come, sit down.", "el": "Έλα, κάτσε.", "items": ["w01d5-01", "w01d5-02"]},
+        {"en": "Are you hungry?", "el": "Πεινάς;", "items": ["w01d5-07"]},
+        {"en": "I'm very hungry.", "el": "Πεινάω πολύ.", "items": ["w01d5-08"]},
+        {"en": "The food is delicious.", "el": "Το φαγητό είναι νόστιμο.", "items": ["w01d5-03", "w01d5-05"]},
+        {"en": "It's very nice.", "el": "Είναι πολύ ωραίο.", "items": ["w01d5-06"]},
+        {"en": "A little bread, please.", "el": "Λίγο ψωμί, παρακαλώ.", "items": ["w01d5-04", "w01d3-14", "w01d1-13"]},
+        {"en": "A little more.", "el": "Λίγο ακόμα.", "items": ["w01d5-09"]},
+        {"en": "No, thank you. I'm full.", "el": "Όχι, ευχαριστώ. Χόρτασα.", "items": ["w01d5-10", "w01d1-11", "w01d1-12"]},
+        {"en": "Enjoy your meal!", "el": "Καλή όρεξη!", "items": ["w01d5-11"]},
+        {"en": "Cheers!", "el": "Στην υγειά μας!", "items": ["w01d5-12"]},
+        {"en": "Six, seven, eight.", "el": "Έξι, εφτά, οχτώ.", "items": ["w01d5-13"]},
+        {"en": "Nine, ten.", "el": "Εννιά, δέκα.", "items": ["w01d5-14"]},
+        {"en": "I don't want bread.", "el": "Δεν θέλω ψωμί.", "items": ["w01d3-03", "w01d3-01", "w01d5-04"]},
+        {"en": "Do you want a little more, grandpa?", "el": "Θέλεις λίγο ακόμα, παππού;", "items": ["w01d3-02", "w01d5-09"]},
+        {"en": "A water, please. I'm not hungry.", "el": "Ένα νερό, παρακαλώ. Δεν πεινάω.", "items": ["w01d3-10", "w01d3-03", "w01d5-08"]},
+        {"en": "Good evening! The food is very nice!", "el": "Καλησπέρα! Το φαγητό είναι πολύ ωραίο!", "items": ["w01d1-04", "w01d5-03", "w01d5-06"]},
+        {"en": "Count from six to ten.", "el": "Έξι, εφτά, οχτώ, εννιά, δέκα.", "items": ["w01d5-13", "w01d5-14"]}
+      ]
+    },
+    "build": {
+      "minutes": 8,
+      "drills": [
+        {"type": "mc", "q": "Grandma puts the plate in front of you. She says:", "options": ["Καληνύχτα!", "Καλή όρεξη!", "Στην υγειά μας!"], "answer": 1, "items": ["w01d5-11"]},
+        {"type": "mc", "q": "Everyone raises a glass. You say:", "options": ["Στην υγειά μας!", "Καλή όρεξη!", "Χόρτασα!"], "answer": 0, "items": ["w01d5-12"]},
+        {"type": "order", "en": "The food is very tasty.", "tokens": ["Το", "φαγητό", "είναι", "πολύ", "νόστιμο."], "items": ["w01d5-03", "w01d5-05"]},
+        {"type": "gap", "el": "Όχι, ευχαριστώ. ___!", "en": "No, thank you. I'm full!", "options": ["Πεινάω", "Έλα", "Χόρτασα"], "answer": 2, "items": ["w01d5-10"]},
+        {"type": "gap", "el": "___; Ναι, πεινάω πολύ!", "options": ["Πεινάς", "Πεινάω", "Κάτσε"], "answer": 0, "items": ["w01d5-07", "w01d5-08"]},
+        {"type": "transform", "q": "Grandma offers more. Accept just a bit.", "from": "Θέλεις λίγο ακόμα;", "el": "Ναι, λίγο ακόμα, ευχαριστώ.", "items": ["w01d5-09"]},
+        {"type": "order", "en": "Come, sit. Are you hungry?", "tokens": ["Έλα,", "κάτσε.", "Πεινάς;"], "items": ["w01d5-01", "w01d5-02", "w01d5-07"]},
+        {"type": "match", "q": "Match the numbers.", "pairs": [["έξι", "6"], ["εφτά", "7"], ["οχτώ", "8"], ["εννιά", "9"], ["δέκα", "10"]], "items": ["w01d5-13", "w01d5-14"]},
+        {"type": "gap", "el": "Το ψωμί είναι ___.", "en": "The bread is nice.", "options": ["χόρτασα", "ωραίο", "ακόμα"], "answer": 1, "items": ["w01d5-06", "w01d5-04"]},
+        {"type": "gap", "el": "Θέλω έναν καφέ ___ ζάχαρη.", "en": "I want a coffee without sugar.", "options": ["χωρίς", "δεν", "ένα"], "answer": 0, "items": ["w01d3-12"]},
+        {"type": "transform", "q": "Say you don't want it.", "from": "Θέλω τσάι.", "el": "Δεν θέλω τσάι.", "items": ["w01d3-03", "w01d3-06"]},
+        {"type": "mc", "q": "You arrive for dinner at 8 in the evening. You say:", "options": ["Καληνύχτα σας!", "Καλημέρα σας!", "Καλησπέρα σας!"], "answer": 2, "items": ["w01d1-04"]},
+        {"type": "order", "en": "Thank you, grandma! Good night!", "tokens": ["Ευχαριστώ,", "γιαγιά!", "Καληνύχτα!"], "items": ["w01d1-12", "w01d1-05"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "γιαγιά Μαρία", "who": "your grandmother, 80, from Kypseli in Athens. Cooks for ten, never believes you have eaten enough, calls you αγόρι μου."},
+      "setting": "Sunday lunch at her table. She serves you and keeps offering more.",
+      "goals": [
+        "Say you are hungry and compliment the food twice.",
+        "Ask for bread or water.",
+        "Refuse more food once, then accept «λίγο ακόμα».",
+        "Say «Στην υγειά μας!» and, at the end, «Χόρτασα!»"
+      ],
+      "opener": "Έλα, αγόρι μου, κάτσε. Πεινάς;"
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "At a real meal, or on a call while someone is eating or cooking: compliment the food, accept or refuse more, and say cheers, all in Greek.",
+      "phrases": [
+        {"el": "Είναι πολύ νόστιμο!", "en": "It's delicious!"},
+        {"el": "Λίγο ακόμα, παρακαλώ.", "en": "A little more, please."},
+        {"el": "Όχι, ευχαριστώ, χόρτασα.", "en": "No, thank you, I'm full."},
+        {"el": "Στην υγειά μας!", "en": "Cheers!"},
+        {"el": "Καλή όρεξη!", "en": "Enjoy your meal!"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω τι λέμε στο τραπέζι. Ρώτα με αν πεινάω και αν θέλω λίγο ακόμα, και διόρθωσε την προφορά μου.", "en": "Today I'm learning what we say at the table. Ask me if I'm hungry and if I want a little more, and correct my pronunciation."},
+      "selfCheck": [
+        "I complimented the food in Greek.",
+        "I said «Χόρτασα» or «Λίγο ακόμα» at the right moment.",
+        "I said «Στην υγειά μας» or «Καλή όρεξη»."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text your grandmother after lunch: thank her, say the food is delicious and that you are full.",
+      "model": {"el": "Γιαγιά, ευχαριστώ πολύ! Το φαγητό είναι πολύ νόστιμο. Χόρτασα!", "en": "Grandma, thank you very much! The food is delicious. I'm full!"},
+      "checklist": [
+        "Stress marks on ευχαριστώ, πολύ, φαγητό, νόστιμο, χόρτασα.",
+        "το before φαγητό.",
+        "νόστιμο ends in -ο, to match το φαγητό."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": "Grandma's Sunday menu",
+      "text": [
+        {"el": "Κυριακή", "en": "Sunday"},
+        {"el": "Ψωμί και σαλάτα με ντομάτα", "en": "Bread and salad with tomato"},
+        {"el": "Κοτόπουλο με πατάτες", "en": "Chicken with potatoes"},
+        {"el": "Γλυκό και καφές", "en": "Dessert and coffee"},
+        {"el": "Καλή όρεξη!", "en": "Enjoy your meal!"}
+      ],
+      "gloss": [
+        {"el": "Κυριακή", "en": "Sunday"},
+        {"el": "κοτόπουλο", "en": "chicken"},
+        {"el": "πατάτες", "en": "potatoes"},
+        {"el": "γλυκό", "en": "dessert, something sweet"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What is the main dish?", "options": ["Fish with salad", "Chicken with potatoes", "Pasta"], "answer": 1},
+        {"type": "tf", "q": "The meal ends with coffee.", "answer": true}
+      ],
+      "retell": "From memory, say grandma's menu aloud in 20 seconds. Then ask for three things from it politely, in 20 more."
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "a06",
+  "group": "Eating and drinking",
+  "title": { "el": "Στην ταβέρνα με την οικογένεια", "en": "At the taverna with the family" },
+  "canDo": { "el": "Παραγγέλνω για όλο το τραπέζι, για τη μέση, και ρωτάω τι μας προτείνουν.", "en": "I can order for the whole table, to share, and ask what they recommend." },
+  "items": [
+    { "id": "a06-01", "type": "chunk", "el": "για τη μέση", "en": "to share (for the middle of the table)", "note": "At a taverna most dishes are ordered for the whole table to share." },
+    { "id": "a06-02", "type": "word", "el": "η μερίδα", "en": "portion, a plate of one dish", "ex": { "el": "Δύο μερίδες κοτόπουλο.", "en": "Two portions of chicken." } },
+    { "id": "a06-03", "type": "chunk", "el": "τι μας προτείνετε;", "en": "what do you recommend (to us)?" },
+    { "id": "a06-04", "type": "word", "el": "τα μαγειρευτά", "en": "the dishes of the day (cooked in a pot or the oven)", "note": "Ready dishes such as μουσακάς or γεμιστά. Ask: Τι μαγειρευτά έχετε σήμερα;" },
+    { "id": "a06-05", "type": "chunk", "el": "ένα μισόκιλο κρασί", "en": "half a kilo (about half a litre) of house wine", "note": "House wine is ordered by the κιλό or the μισόκιλο." },
+    { "id": "a06-06", "type": "chunk", "el": "λευκό ή κόκκινο;", "en": "white or red? (wine)", "note": "Waiters say λευκό; for wine you will also hear άσπρο, which is also the word for white clothes." },
+    { "id": "a06-07", "type": "word", "el": "ψητός", "en": "grilled, roasted", "note": "ψητός, ψητή, ψητό: κοτόπουλο ψητό." },
+    { "id": "a06-08", "type": "word", "el": "τηγανητός", "en": "fried", "note": "πατάτες τηγανητές = chips, fries. τα τηγανητά = fried food." },
+    { "id": "a06-09", "type": "word", "el": "ο σερβιτόρος", "en": "waiter", "note": "A waitress is η σερβιτόρα. To call one: Συγγνώμη! or Παρακαλώ!" }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Για τη μέση!", "en": "To share!" },
+    "setting": { "el": "Μια ταβέρνα στον Πειραιά, το μεσημέρι. Όλη η οικογένεια είναι στο τραπέζι. Ο θείος Νίκος και ο Κρις κοιτάνε τον κατάλογο.", "en": "A taverna in Piraeus at lunchtime. The whole family is at the table. Uncle Nikos and Chris look at the menu." },
+    "speakers": { "A": { "name": "θείος Νίκος", "voice": "low" }, "B": { "name": "Κρις", "voice": "mid" } },
+    "lines": [
+      { "s": "A", "el": "Λοιπόν, Κρις, εδώ παραγγέλνουμε για τη μέση, για όλους.", "en": "So, Chris, here we order to share, for everyone." },
+      { "s": "B", "el": "Για τη μέση; Δηλαδή τρώμε όλοι από όλα;", "en": "To share? You mean we all eat a bit of everything?" },
+      { "s": "A", "el": "Ακριβώς! Τι σου αρέσει; Ψάρι, κρέας;", "en": "Exactly! What do you like? Fish, meat?" },
+      { "s": "B", "el": "Μου αρέσουν και τα δύο. Τι λες για μια χωριάτικη;", "en": "I like both. What about a Greek salad?" },
+      { "s": "A", "el": "Σίγουρα. Μια χωριάτικη, ένα τζατζίκι και δύο μερίδες κοτόπουλο ψητό.", "en": "Sure. A Greek salad, a tzatziki and two portions of grilled chicken." },
+      { "s": "B", "el": "Και ψάρι; Η γιαγιά αγαπάει το ψάρι.", "en": "And fish? Grandma loves fish." },
+      { "s": "A", "el": "Σωστά. Θα ρωτήσουμε τι έχουν φρέσκο. Και από τα μαγειρευτά, σήμερα έχουν μουσακά.", "en": "Right. We'll ask what they have fresh. And of the dishes of the day, today they have moussaka." },
+      { "s": "B", "el": "Τέλεια! Έναν μουσακά για μένα… για τη μέση!", "en": "Perfect! A moussaka for me… to share!" },
+      { "s": "A", "el": "Χα! Μπράβο, έμαθες! Κρασί; Ένα μισόκιλο;", "en": "Ha! Well done, you've learned! Wine? Half a kilo?" },
+      { "s": "B", "el": "Ναι. Λευκό ή κόκκινο;", "en": "Yes. White or red?" },
+      { "s": "A", "el": "Με το ψάρι, λευκό. Και πατάτες τηγανητές για τη Δάφνη, τις αγαπάει.", "en": "With fish, white. And chips for Dafni, she loves them." },
+      { "s": "B", "el": "Ωραία. Ποιος θα μιλήσει στον σερβιτόρο;", "en": "Good. Who's going to talk to the waiter?" },
+      { "s": "A", "el": "Εσύ, βέβαια! Στα ελληνικά! Φώναξε τον σερβιτόρο.", "en": "You, of course! In Greek! Call the waiter." },
+      { "s": "B", "el": "Εγώ; Εντάξει… Παρακαλώ!", "en": "Me? OK… Excuse me!" }
+    ],
+    "gloss": [
+      { "el": "παραγγέλνουμε", "en": "we order" },
+      { "el": "ακριβώς", "en": "exactly" },
+      { "el": "η χωριάτικη", "en": "Greek salad" },
+      { "el": "φώναξε", "en": "call (to one person)" }
+    ],
+    "questions": [
+      { "type": "mc", "q": { "el": "Τι σημαίνει «για τη μέση»;", "en": "What does «για τη μέση» mean?" }, "options": ["For one person only", "To share, for everyone", "To take away"], "answer": 1 },
+      { "type": "mc", "q": { "el": "Πόσες μερίδες κοτόπουλο παραγγέλνουν;", "en": "How many portions of chicken do they order?" }, "options": ["Δύο", "Μία", "Τρεις"], "answer": 0 },
+      { "type": "tf", "q": { "el": "Η γιαγιά αγαπάει το ψάρι.", "en": "Grandma loves fish." }, "answer": true, "why": "«Η γιαγιά αγαπάει το ψάρι.»", "items": ["w03d1-07", "w03d1-05"] },
+      { "type": "mc", "q": { "el": "Τι κρασί θα πάρουν;", "en": "What wine will they have?" }, "options": ["Κόκκινο", "Λευκό", "Δεν θα πάρουν κρασί"], "answer": 1, "items": ["w03d1-12"] },
+      { "type": "mc", "q": { "el": "Ποιος θα μιλήσει στον σερβιτόρο;", "en": "Who will talk to the waiter?" }, "options": ["Ο θείος Νίκος", "Η γιαγιά", "Ο Κρις"], "answer": 2 }
+    ],
+    "shadow": [1, 3, 5, 7, 9, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "A table for six, please.", "el": "Ένα τραπέζι για έξι, παρακαλώ.", "items": ["w03d3-09"] },
+      { "en": "What do you recommend today?", "el": "Τι μας προτείνετε σήμερα;", "items": ["a06-03", "w02d3-12"] },
+      { "en": "What dishes of the day do you have?", "el": "Τι μαγειρευτά έχετε σήμερα;", "items": ["a06-04"] },
+      { "en": "Is the fish fresh?", "el": "Είναι φρέσκο το ψάρι;", "items": ["w03d4-06", "w03d1-07"] },
+      { "en": "A Greek salad and a tzatziki, to share.", "el": "Μια χωριάτικη και ένα τζατζίκι, για τη μέση.", "items": ["a06-01"] },
+      { "en": "Two portions of grilled chicken.", "el": "Δύο μερίδες κοτόπουλο ψητό.", "items": ["a06-02", "a06-07"] },
+      { "en": "And chips for everyone.", "el": "Και πατάτες τηγανητές για όλους.", "items": ["a06-08", "w03d3-14"] },
+      { "en": "Half a kilo of white wine, please.", "el": "Ένα μισόκιλο λευκό κρασί, παρακαλώ.", "items": ["a06-05", "a06-06"] },
+      { "en": "Grandma doesn't eat fried food. Do you have something grilled?", "el": "Η γιαγιά δεν τρώει τηγανητά. Έχετε κάτι ψητό;", "items": ["a06-08", "a06-07", "w01d2-03"] },
+      { "en": "Excuse me! Could you bring us some more bread?", "el": "Συγγνώμη! Μας φέρνετε κι άλλο ψωμί;", "items": ["w07d1-08", "w01d5-04"] },
+      { "en": "Uncle, do you want red or white?", "el": "Θείε, θέλεις κόκκινο ή λευκό;", "items": ["a06-06", "w01d3-02"] },
+      { "en": "Excuse me, where is our waiter?", "el": "Συγγνώμη, πού είναι ο σερβιτόρος μας;", "items": ["a06-09", "w02d3-02"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": { "name": "Θανάσης", "who": "a waiter at a busy fish taverna in Piraeus, about 50, fast and good-humoured; uses εσείς with customers.", "address": "εσείς" },
+    "setting": "A family lunch for six at a taverna by the harbour in Piraeus. Uncle Nikos has told Chris to order for the whole table, in Greek.",
+    "goals": [
+      { "el": "Ρώτα τι σας προτείνει και τι μαγειρευτά έχουν.", "en": "Ask what he recommends and what dishes of the day they have." },
+      { "el": "Παράγγειλε για τη μέση: μια σαλάτα, δύο μερίδες, πατάτες.", "en": "Order to share: a salad, two portions, chips." },
+      { "el": "Παράγγειλε κρασί και νερό για το τραπέζι.", "en": "Order wine and water for the table." },
+      "Say that Grandma doesn't eat fried food, and ask for something grilled for her."
+    ],
+    "opener": "Γεια σας! Τι θα πάρετε, παιδιά;",
+    "twist": "After Chris orders fish, the waiter says the fresh fish has just run out; he suggests grilled octopus or a meat dish instead, and adds that the moussaka is the last portion. Chris must change the order and repeat the whole order back to him at the end."
+  }
+}

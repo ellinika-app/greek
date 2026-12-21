@@ -1,0 +1,191 @@
+{
+  "id": "w03d2",
+  "week": 3,
+  "day": 2,
+  "kind": "lesson",
+  "art": "cafe",
+  "title": "A coffee to order",
+  "canDo": "I can order a coffee the Athenian way, ask the price and pay.",
+  "grammarId": "g-w03d2",
+  "items": [
+    {"id": "w03d2-01", "type": "chunk", "el": "θα ήθελα", "en": "I would like", "reg": "polite", "note": "The polite way to order. Θέλω… with παρακαλώ is fine too."},
+    {"id": "w03d2-02", "type": "chunk", "el": "έναν φρέντο εσπρέσο", "en": "a freddo espresso (iced espresso)", "note": "ο φρέντο, so έναν. Espresso shaken with ice: the Athenian coffee, all year round."},
+    {"id": "w03d2-03", "type": "chunk", "el": "σκέτο, μέτριο, γλυκό", "en": "no sugar, medium, sweet (how you take your coffee)", "note": "The sugar goes in when they make it, so they always ask."},
+    {"id": "w03d2-04", "type": "chunk", "el": "τι θα πάρετε;", "en": "what will you have?", "reg": "polite", "note": "What staff ask you. Answer: Θα ήθελα… or Έναν…, παρακαλώ."},
+    {"id": "w03d2-05", "type": "chunk", "el": "κάτι άλλο;", "en": "anything else?"},
+    {"id": "w03d2-06", "type": "chunk", "el": "τίποτα άλλο", "en": "nothing else", "note": "Τίποτα άλλο, ευχαριστώ."},
+    {"id": "w03d2-07", "type": "chunk", "el": "πόσο κάνει;", "en": "how much is it?", "note": "For one thing. For several: πόσο κάνουν; (Day 5)."},
+    {"id": "w03d2-08", "type": "chunk", "el": "τον λογαριασμό, παρακαλώ", "en": "the bill, please", "note": "ο λογαριασμός → τον λογαριασμό: it is the thing you want, even with no verb."},
+    {"id": "w03d2-09", "type": "word", "el": "ορίστε", "en": "here you are", "note": "Also, with a rising voice, «Ορίστε;» = Pardon? / Yes, can I help?"},
+    {"id": "w03d2-10", "type": "word", "el": "ευρώ", "en": "euro, euros", "note": "Never changes: ένα ευρώ, δέκα ευρώ."},
+    {"id": "w03d2-11", "type": "chunk", "el": "με κάρτα", "en": "by card"},
+    {"id": "w03d2-12", "type": "word", "el": "μετρητά", "en": "cash"},
+    {"id": "w03d2-13", "type": "chunk", "el": "ένα λεπτό", "en": "one moment", "note": "Also 'one minute'. λεπτά are also cents."},
+    {"id": "w03d2-14", "type": "chunk", "el": "για εδώ ή πακέτο;", "en": "to have here or to take away?", "note": "Answer with one word: Για εδώ. / Πακέτο."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Στο καφέ", "en": "At the café"},
+      "setting": "A café in Koukaki. Katerina, the barista, is about 25. You use εσείς; she uses εσείς back.",
+      "speakers": {"A": {"name": "Κατερίνα", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Καλημέρα! Τι θα πάρετε;", "en": "Good morning! What will you have?"},
+        {"s": "B", "el": "Καλημέρα σας! Θα ήθελα έναν φρέντο εσπρέσο, παρακαλώ.", "en": "Good morning! I'd like a freddo espresso, please."},
+        {"s": "A", "el": "Σκέτο, μέτριο ή γλυκό;", "en": "No sugar, medium or sweet?"},
+        {"s": "B", "el": "Μέτριο, παρακαλώ.", "en": "Medium, please."},
+        {"s": "A", "el": "Για εδώ ή πακέτο;", "en": "For here or to take away?"},
+        {"s": "B", "el": "Πακέτο.", "en": "To take away."},
+        {"s": "A", "el": "Κάτι άλλο;", "en": "Anything else?"},
+        {"s": "B", "el": "Ναι, και μια τυρόπιτα.", "en": "Yes, and a cheese pie."},
+        {"s": "A", "el": "Η τυρόπιτα; Συγγνώμη, δεν έχουμε άλλη σήμερα. Τελείωσε.", "en": "The cheese pie? Sorry, we have none left today. It's sold out."},
+        {"s": "B", "el": "Α, εντάξει. Τίποτα άλλο, ευχαριστώ. Πόσο κάνει;", "en": "Ah, OK. Nothing else, thanks. How much is it?"},
+        {"s": "A", "el": "Δύο και πενήντα.", "en": "Two fifty."},
+        {"s": "B", "el": "Με κάρτα, παρακαλώ.", "en": "By card, please."},
+        {"s": "A", "el": "Ένα λεπτό… Το μηχάνημα δεν δουλεύει! Έχετε μετρητά;", "en": "One moment… The card machine isn't working! Do you have cash?"},
+        {"s": "B", "el": "Ναι. Ορίστε, τρία ευρώ.", "en": "Yes. Here you are, three euros."},
+        {"s": "A", "el": "Ευχαριστώ! Ορίστε, πενήντα λεπτά ρέστα.", "en": "Thank you! Here you are, fifty cents change."},
+        {"s": "B", "el": "Ευχαριστώ! Γεια σας!", "en": "Thank you! Goodbye!"}
+      ],
+      "gloss": [
+        {"el": "η τυρόπιτα", "en": "cheese pie"},
+        {"el": "δεν έχουμε άλλη", "en": "we have no more"},
+        {"el": "τελείωσε", "en": "it's sold out (literally: it finished)"},
+        {"el": "το μηχάνημα", "en": "the card machine (staff also call it «το POS», said 'pos')"},
+        {"el": "ρέστα", "en": "change (money back)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How does Chris take his freddo?", "options": ["No sugar", "Medium", "Sweet"], "answer": 1, "items": ["w03d2-03", "w03d2-02"]},
+        {"type": "tf", "q": "He has his coffee at the café.", "answer": false, "why": "«Πακέτο.»", "items": ["w03d2-14"]},
+        {"type": "mc", "q": "Why doesn't he get the cheese pie?", "options": ["They have none left today", "It's too expensive", "He's full"], "answer": 0, "items": ["w03d2-05"]},
+        {"type": "mc", "q": "How much is it?", "options": ["€3.00", "€2.50", "€0.50"], "answer": 1, "items": ["w03d2-07", "w03d2-10"]},
+        {"type": "mc", "q": "How does he pay in the end?", "options": ["By card", "He doesn't pay", "Cash"], "answer": 2, "items": ["w03d2-11", "w03d2-12"]}
+      ],
+      "shadow": [1, 3, 5, 9, 11, 13, 15]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Ο καφές, τον καφέ", "en": "The thing you want changes"},
+      "explain": "When a ο-word is the thing you want, order or ask for, it changes: ο becomes τον, ένας becomes έναν, and the final -ς drops. ο καφές → Θέλω έναν καφέ. ο λογαριασμός → Τον λογαριασμό, παρακαλώ. η-words change only the article: η → την, or τη before most consonants: τη σαλάτα. το-words never change: Ένα νερό, παρακαλώ.",
+      "examples": [
+        {"el": "Θα ήθελα έναν φρέντο εσπρέσο.", "en": "I'd like a freddo espresso."},
+        {"el": "Τον λογαριασμό, παρακαλώ.", "en": "The bill, please."},
+        {"el": "Θέλω τη σαλάτα και ένα νερό.", "en": "I want the salad and a water."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I'd like a freddo espresso, please.", "el": "Θα ήθελα έναν φρέντο εσπρέσο, παρακαλώ.", "items": ["w03d2-01", "w03d2-02"]},
+        {"en": "Medium, please.", "el": "Μέτριο, παρακαλώ.", "items": ["w03d2-03"]},
+        {"en": "No sugar.", "el": "Σκέτο.", "items": ["w03d2-03"]},
+        {"en": "What will you have? (as the barista asks)", "el": "Τι θα πάρετε;", "items": ["w03d2-04"]},
+        {"en": "Anything else?", "el": "Κάτι άλλο;", "items": ["w03d2-05"]},
+        {"en": "Nothing else, thank you.", "el": "Τίποτα άλλο, ευχαριστώ.", "items": ["w03d2-06"]},
+        {"en": "How much is it?", "el": "Πόσο κάνει;", "items": ["w03d2-07"]},
+        {"en": "The bill, please.", "el": "Τον λογαριασμό, παρακαλώ.", "items": ["w03d2-08"]},
+        {"en": "Three euros. Here you are.", "el": "Τρία ευρώ. Ορίστε.", "items": ["w03d2-10", "w03d2-09"]},
+        {"en": "By card, please.", "el": "Με κάρτα, παρακαλώ.", "items": ["w03d2-11"]},
+        {"en": "Cash? Yes, here you are.", "el": "Μετρητά; Ναι, ορίστε.", "items": ["w03d2-12", "w03d2-09"]},
+        {"en": "One moment, please.", "el": "Ένα λεπτό, παρακαλώ.", "items": ["w03d2-13"]},
+        {"en": "For here, please.", "el": "Για εδώ, παρακαλώ.", "items": ["w03d2-14"]},
+        {"en": "To take away, please.", "el": "Πακέτο, παρακαλώ.", "items": ["w03d2-14"]},
+        {"en": "Grandpa wants a coffee without sugar.", "el": "Ο παππούς θέλει έναν καφέ χωρίς ζάχαρη.", "items": ["w01d2-04", "w01d3-09", "w01d3-12"]},
+        {"en": "Is your dad here?", "el": "Ο μπαμπάς σου είναι εδώ;", "items": ["w01d2-02", "w01d2-10", "w01d2-14"]},
+        {"en": "Who is it? My uncle!", "el": "Ποιος είναι; Ο θείος μου!", "items": ["w01d2-12", "w01d2-06", "w01d2-13"]},
+        {"en": "What time is it? Half past eight.", "el": "Τι ώρα είναι; Οχτώ και μισή.", "items": ["w02d5-01", "w02d5-04"]},
+        {"en": "A coffee at eleven in the morning?", "el": "Καφέ στις έντεκα το πρωί;", "items": ["w02d5-03", "w02d5-05", "w02d4-01"]},
+        {"en": "What is this? A freddo cappuccino?", "el": "Τι είναι αυτό; Φρέντο καπουτσίνο;", "items": ["w02d3-08"]},
+        {"en": "Do you know where the café is?", "el": "Ξέρεις πού είναι το καφέ;", "items": ["w02d3-11", "w02d3-02"], "note": "το καφέ = the café; ο καφές = the coffee."},
+        {"en": "Coffee? Not today, tomorrow!", "el": "Καφές; Σήμερα όχι, αύριο!", "items": ["w02d3-12", "w02d3-13"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Θα ήθελα ___ φρέντο εσπρέσο.", "options": ["ένας", "έναν", "ένα"], "answer": 1, "why": "ο φρέντο is what you want: έναν.", "items": ["w03d2-01", "w03d2-02"]},
+        {"type": "gap", "el": "___ λογαριασμό, παρακαλώ.", "options": ["Ο", "Το", "Τον"], "answer": 2, "items": ["w03d2-08"]},
+        {"type": "transform", "q": "Order it politely.", "from": "ο καφές", "el": "Θα ήθελα έναν καφέ, παρακαλώ.", "items": ["w03d2-01", "w01d3-09"]},
+        {"type": "mc", "q": "The barista asks «Τι θα πάρετε;». She wants to know…", "options": ["what you will have", "how you will pay", "where you are from"], "answer": 0, "items": ["w03d2-04"]},
+        {"type": "mc", "q": "She asks «Για εδώ ή πακέτο;». You want to take it with you:", "options": ["Για εδώ.", "Πακέτο.", "Μέτριο."], "answer": 1, "items": ["w03d2-14"]},
+        {"type": "order", "en": "Nothing else, thank you.", "tokens": ["Τίποτα", "άλλο,", "ευχαριστώ."], "items": ["w03d2-06"]},
+        {"type": "match", "q": "Match.", "pairs": [["σκέτο", "no sugar"], ["μέτριο", "medium sweet"], ["γλυκό", "sweet"], ["μετρητά", "cash"], ["με κάρτα", "by card"]], "items": ["w03d2-03", "w03d2-12", "w03d2-11"]},
+        {"type": "gap", "el": "___ κάνει; Δύο ευρώ.", "options": ["Πόσο", "Πότε", "Πού"], "answer": 0, "items": ["w03d2-07", "w03d2-10"]},
+        {"type": "mc", "q": "You hand over the money. You say:", "options": ["Ένα λεπτό.", "Κάτι άλλο;", "Ορίστε."], "answer": 2, "items": ["w03d2-09"]},
+        {"type": "mc", "q": "She has to check something first. She says:", "options": ["Ένα λεπτό!", "Τίποτα άλλο.", "Ορίστε."], "answer": 0, "items": ["w03d2-13"]},
+        {"type": "mc", "q": "She asks «Κάτι άλλο;». She means…", "options": ["Is it for here?", "Anything else?", "Cash or card?"], "answer": 1, "items": ["w03d2-05"]},
+        {"type": "order", "en": "What time is it? Half past ten.", "tokens": ["Τι", "ώρα", "είναι;", "Δέκα", "και", "μισή."], "items": ["w02d5-01", "w02d5-04"]},
+        {"type": "gap", "el": "Ξέρεις ___ είναι αυτή; Η θεία μου.", "options": ["ποια", "ποιος", "πού"], "answer": 0, "items": ["w02d3-07", "w02d3-11", "w01d2-05"]},
+        {"type": "gap", "el": "Αυτός είναι ο ___ μου, ο Νίκος.", "options": ["θεία", "θείος", "γιαγιά"], "answer": 1, "items": ["w01d2-06", "w01d2-11"]},
+        {"type": "gap", "el": "Θέλω ___ σαλάτα.", "en": "I want the salad.", "options": ["τη", "τον", "το"], "answer": 0, "why": "η σαλάτα → τη σαλάτα (no ν before σ).", "items": ["w03d1-08"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "Κατερίνα", "who": "a barista in a café in Koukaki, about 25. Quick, friendly, busy at the morning rush.", "address": "εσείς"},
+      "setting": "Her counter at a busy moment. You order, choose how you take it, and pay.",
+      "goals": [
+        "Order a coffee with «Θα ήθελα…» and say how sweet.",
+        "Answer «Για εδώ ή πακέτο;».",
+        "Ask the price and pay.",
+        "Say «Τίποτα άλλο» when she offers more."
+      ],
+      "opener": "Καλημέρα! Τι θα πάρετε;",
+      "twist": "When you pay by card, the card machine is not working: she asks for cash, and you have to count out the money and take the change."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Play café with a relative: they are the waiter. Order two things, say how sweet, ask the price and pay. Then swap roles and take their order.",
+      "phrases": [
+        {"el": "Θα ήθελα έναν φρέντο εσπρέσο, μέτριο.", "en": "I'd like a freddo espresso, medium."},
+        {"el": "Πόσο κάνει;", "en": "How much is it?"},
+        {"el": "Με κάρτα, παρακαλώ.", "en": "By card, please."},
+        {"el": "Τίποτα άλλο, ευχαριστώ.", "en": "Nothing else, thank you."},
+        {"el": "Τον λογαριασμό, παρακαλώ.", "en": "The bill, please."}
+      ],
+      "relativeNote": {"el": "Είσαι ο σερβιτόρος. Ρώτα με «Τι θα πάρετε;» και διόρθωσε το «έναν» και το «τον».", "en": "You're the waiter. Ask me «Τι θα πάρετε;» and correct my έναν and τον."},
+      "selfCheck": [
+        "I ordered two things politely.",
+        "I said έναν and τον where they were needed.",
+        {"el": "Σκέτο, μέτριο ή γλυκό: τα ξέρω!", "en": "I know σκέτο, μέτριο and γλυκό!"}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text cousin Dafni: you are at a café in Koukaki. Does she want a coffee, and how sweet?",
+      "model": {"el": "Έλα, Δάφνη! Είμαι στο καφέ, στο Κουκάκι. Θέλεις έναν φρέντο; Σκέτο, μέτριο ή γλυκό;", "en": "Hey, Dafni! I'm at the café in Koukaki. Do you want a freddo? No sugar, medium or sweet?"},
+      "checklist": [
+        "έναν φρέντο: a ο-word you want, so έναν.",
+        "Questions end with ;",
+        "Έλα is a friendly opener for a cousin."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Τιμές στο καφέ", "en": "The café price board"},
+      "text": [
+        {"el": "Ελληνικός καφές: 2,00 €", "en": "Greek coffee: 2.00"},
+        {"el": "Φρέντο εσπρέσο: 2,50 €", "en": "Freddo espresso: 2.50"},
+        {"el": "Φρέντο καπουτσίνο: 3,00 €", "en": "Freddo cappuccino: 3.00"},
+        {"el": "Τσάι: 2,00 €", "en": "Tea: 2.00"},
+        {"el": "Χυμός πορτοκάλι: 3,50 €", "en": "Orange juice: 3.50"},
+        {"el": "Τυρόπιτα: 2,20 €", "en": "Cheese pie: 2.20"},
+        {"el": "Νερό: 0,50 €", "en": "Water: 0.50"}
+      ],
+      "gloss": [
+        {"el": "ελληνικός καφές", "en": "Greek coffee, boiled in a small pot"},
+        {"el": "χυμός πορτοκάλι", "en": "orange juice"},
+        {"el": "τυρόπιτα", "en": "cheese pie"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How much is a freddo cappuccino?", "options": ["€2.50", "€3.50", "€3.00"], "answer": 2},
+        {"type": "mc", "q": "What costs the same as a Greek coffee?", "options": ["Tea", "Water", "Juice"], "answer": 0},
+        {"type": "tf", "q": "The cheese pie costs more than the juice.", "answer": false}
+      ],
+      "retell": "Order from the board aloud three times, faster each time: a coffee your way, a second thing, then ask the price and pay. 60 seconds, then 45, then 30."
+    }
+  }
+}

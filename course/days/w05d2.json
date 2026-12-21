@@ -1,0 +1,189 @@
+{
+  "id": "w05d2",
+  "week": 5,
+  "day": 2,
+  "kind": "lesson",
+  "art": "coffee",
+  "title": "I went, I ate, I saw",
+  "canDo": "I can say where I went, what I ate and drank, who I saw, and ask 'what did you do?'",
+  "grammarId": "g-w05d2",
+  "items": [
+    {"id": "w05d2-01", "type": "chunk", "el": "τι έκανες χθες;", "en": "what did you do yesterday?", "note": "The question every relative asks."},
+    {"id": "w05d2-02", "type": "word", "el": "έκανα", "en": "I did, I made", "note": "From κάνω. 'We did' drops the first ε: κάναμε."},
+    {"id": "w05d2-03", "type": "word", "el": "πήγα", "en": "I went", "note": "From πάω."},
+    {"id": "w05d2-04", "type": "word", "el": "πήγες;", "en": "did you go?"},
+    {"id": "w05d2-05", "type": "word", "el": "πήγαμε", "en": "we went"},
+    {"id": "w05d2-06", "type": "word", "el": "έφαγα", "en": "I ate", "note": "From τρώω. 'We ate': φάγαμε."},
+    {"id": "w05d2-07", "type": "word", "el": "ήπια", "en": "I drank", "note": "From πίνω; same root as να πιω."},
+    {"id": "w05d2-08", "type": "word", "el": "είδα", "en": "I saw", "note": "Same root as να δω."},
+    {"id": "w05d2-09", "type": "word", "el": "ήρθα", "en": "I came", "note": "Same root as να έρθω."},
+    {"id": "w05d2-10", "type": "word", "el": "είπα", "en": "I said", "note": "The past of λέω (τι λες;)."},
+    {"id": "w05d2-11", "type": "word", "el": "τίποτα", "en": "nothing; anything", "note": "With δεν it means 'anything': Δεν έφαγα τίποτα."},
+    {"id": "w05d2-12", "type": "chunk", "el": "δεν έκανα τίποτα", "en": "I didn't do anything"},
+    {"id": "w05d2-13", "type": "chunk", "el": "πού πήγες;", "en": "where did you go?"},
+    {"id": "w05d2-14", "type": "chunk", "el": "με ποιον;", "en": "with whom?", "note": "About a woman: με ποια;"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Τι έκανες το Σαββατοκύριακο;", "en": "What did you do at the weekend?"},
+      "setting": "Monday coffee at aunt Eleni's. She wants to know everything about your weekend.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Λοιπόν, Κρις; Τι έκανες το Σαββατοκύριακο;", "en": "So, Chris? What did you do at the weekend?"},
+        {"s": "B", "el": "Το Σάββατο πήγα στην Πλάκα.", "en": "On Saturday I went to Plaka."},
+        {"s": "A", "el": "Ωραία! Με ποιον;", "en": "Nice! Who with?"},
+        {"s": "B", "el": "Με τη Δάφνη. Πήγαμε στην Ακρόπολη το πρωί.", "en": "With Dafni. We went to the Acropolis in the morning."},
+        {"s": "A", "el": "Μπράβο! Και τι φάγατε;", "en": "Well done! And what did you eat?"},
+        {"s": "B", "el": "Έφαγα σουβλάκι και ήπια μια μπίρα. Η Δάφνη έφαγε σαλάτα.", "en": "I ate souvlaki and drank a beer. Dafni ate a salad."},
+        {"s": "A", "el": "Μόνο σαλάτα; Αυτό το παιδί δεν τρώει τίποτα!", "en": "Only a salad? That girl doesn't eat a thing!"},
+        {"s": "B", "el": "Ναι. Α, και είδα τον θείο Νίκο στο Μοναστηράκι!", "en": "Yes. Oh, and I saw uncle Nikos in Monastiraki!"},
+        {"s": "A", "el": "Τον Νίκο; Τι έκανε εκεί;", "en": "Nikos? What was he doing there?"},
+        {"s": "B", "el": "Δεν ξέρω! Είπα «Γεια σου, θείε!» Τίποτα!", "en": "I don't know! I said 'Hi, uncle!' and… nothing! (no answer)"},
+        {"s": "A", "el": "Α, ναι! Πήγε να πάρει ένα δώρο. Αύριο έχω τη γιορτή μου!", "en": "Oh, of course! He went to buy a present. Tomorrow is my name day!"},
+        {"s": "B", "el": "Τέλεια! Τι ώρα να έρθω;", "en": "Perfect! What time shall I come?"},
+        {"s": "A", "el": "Έλα στις έξι. Και εσύ, την Κυριακή; Τι έκανες;", "en": "Come at six. And you, on Sunday? What did you do?"},
+        {"s": "B", "el": "Την Κυριακή; Δεν έκανα τίποτα! Ήμουν σπίτι.", "en": "On Sunday? I didn't do anything! I was at home."}
+      ],
+      "gloss": [
+        {"el": "φάγατε", "en": "did you (two) eat"},
+        {"el": "μόνο", "en": "only"},
+        {"el": "αυτό το παιδί", "en": "that girl (lit. that child; for any younger relative)"},
+        {"el": "πήγε να πάρει ένα δώρο", "en": "he went to buy a present"},
+        {"el": "έχω τη γιορτή μου", "en": "it's my name day"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού πήγε ο Κρις το Σάββατο;", "en": "Where did Chris go on Saturday?"}, "options": ["Στο Παγκράτι", "Στην Πλάκα", "Στον Πειραιά"], "answer": 1, "items": ["w05d2-03", "w05d2-13"]},
+        {"type": "mc", "q": "Who did he go with?", "options": ["Dafni", "Uncle Nikos", "Grandma"], "answer": 0, "items": ["w05d2-14", "w05d2-05"]},
+        {"type": "mc", "q": {"el": "Τι έφαγε ο Κρις;", "en": "What did Chris eat?"}, "options": ["Σαλάτα", "Ψάρι", "Σουβλάκι"], "answer": 2, "items": ["w05d2-06", "w05d2-07"]},
+        {"type": "tf", "q": "Uncle Nikos answered Chris in Monastiraki.", "answer": false, "why": "«Είπα «Γεια σου, θείε!» Τίποτα!»", "items": ["w05d2-08", "w05d2-10", "w05d2-11"]},
+        {"type": "tf", "q": {"el": "Την Κυριακή ο Κρις δεν έκανε τίποτα.", "en": "On Sunday Chris didn't do anything."}, "answer": true, "items": ["w05d2-12", "w05d2-01", "w05d2-02"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "πήγα, πήγες, πήγε", "en": "Past endings"},
+      "explain": "Almost every past verb takes one set of endings: πήγα (I went), πήγες (you went), πήγε (he, she went), πήγαμε (we), πήγατε (you, several), πήγαν (they). The most used verbs have their own past form, so learn them as words: τρώω → έφαγα, πίνω → ήπια, λέω → είπα, κάνω → έκανα; είδα and ήρθα share their root with να δω and να έρθω. One trap: the first ε drops in the we-form: έφαγα but φάγαμε, έκανα but κάναμε.",
+      "examples": [
+        {"el": "Χθες πήγαμε στην Πλάκα.", "en": "Yesterday we went to Plaka."},
+        {"el": "Τι έφαγες; Σουβλάκι;", "en": "What did you eat? Souvlaki?"},
+        {"el": "Δεν είδα τον παππού.", "en": "I didn't see grandpa."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "What did you do yesterday?", "el": "Τι έκανες χθες;", "items": ["w05d2-01"]},
+        {"en": "I went to Plaka.", "el": "Πήγα στην Πλάκα.", "items": ["w05d2-03"]},
+        {"en": "Did you go to the street market?", "el": "Πήγες στη λαϊκή;", "items": ["w05d2-04", "w03d5-10"]},
+        {"en": "We went to a taverna.", "el": "Πήγαμε σε μια ταβέρνα.", "items": ["w05d2-05", "w03d3-07"]},
+        {"en": "I ate fish.", "el": "Έφαγα ψάρι.", "items": ["w05d2-06"]},
+        {"en": "I drank a freddo espresso.", "el": "Ήπια έναν φρέντο εσπρέσο.", "items": ["w05d2-07", "w03d2-02"]},
+        {"en": "I saw grandpa.", "el": "Είδα τον παππού.", "items": ["w05d2-08"]},
+        {"en": "I came at eight.", "el": "Ήρθα στις οχτώ.", "items": ["w05d2-09"]},
+        {"en": "I said «thank you».", "el": "Είπα «ευχαριστώ».", "items": ["w05d2-10"]},
+        {"en": "I didn't do anything.", "el": "Δεν έκανα τίποτα.", "items": ["w05d2-12", "w05d2-11"]},
+        {"en": "Where did you go? Who with?", "el": "Πού πήγες; Με ποιον;", "items": ["w05d2-13", "w05d2-14"]},
+        {"en": "I didn't eat anything.", "el": "Δεν έφαγα τίποτα.", "items": ["w05d2-06", "w05d2-11"]},
+        {"en": "I made coffee for grandma.", "el": "Έκανα καφέ για τη γιαγιά.", "items": ["w05d2-02"]},
+        {"en": "What did you say? Slower, please.", "el": "Τι είπες; Πιο σιγά, παρακαλώ.", "items": ["w05d2-10", "w01d4-04"]},
+        {"en": "We went to a café, but it was expensive.", "el": "Πήγαμε σε ένα καφέ, αλλά ήταν ακριβό.", "items": ["w05d2-05", "w04d5-10", "w05d1-04"]},
+        {"en": "I came late, because I had work.", "el": "Ήρθα αργά, επειδή είχα δουλειά.", "items": ["w05d2-09", "w04d5-11", "w05d1-06"]},
+        {"en": "Unfortunately I didn't see Dafni.", "el": "Δυστυχώς δεν είδα τη Δάφνη.", "items": ["w05d2-08", "w04d5-06"]},
+        {"en": "Sorry, I'm late! I'll be there in five minutes.", "el": "Συγγνώμη, άργησα! Φτάνω σε πέντε λεπτά.", "items": ["w04d5-12", "w04d5-14"]},
+        {"en": "Yesterday I went to grandma's, and tomorrow I'll go again.", "el": "Χθες πήγα στη γιαγιά και αύριο θα πάω ξανά.", "items": ["w05d2-03", "w04d3-01", "w01d4-05"]},
+        {"en": "We'll eat together next week.", "el": "Θα φάμε μαζί την άλλη εβδομάδα.", "items": ["w04d3-06", "w04d3-12"]},
+        {"en": "I'd like a coffee, no sugar.", "el": "Θα ήθελα έναν καφέ σκέτο.", "items": ["w03d2-01", "w03d2-03"]},
+        {"en": "How much is it? Three euros?", "el": "Πόσο κάνει; Τρία ευρώ;", "items": ["w03d2-07", "w03d2-10"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Χθες ___ στην Πλάκα.", "en": "Yesterday I went to Plaka.", "options": ["πάω", "πήγα", "θα πάω"], "answer": 1, "items": ["w05d2-03"]},
+        {"type": "gap", "el": "Τι ___ χθες, θεία;", "en": "What did you do yesterday, auntie?", "options": ["έκανες", "έκανα", "κάνεις"], "answer": 0, "items": ["w05d2-01"]},
+        {"type": "match", "q": "Now and then.", "pairs": [["πάω", "πήγα"], ["τρώω", "έφαγα"], ["πίνω", "ήπια"], ["λέω", "είπα"], ["κάνω", "έκανα"]], "items": ["w05d2-03", "w05d2-06", "w05d2-07", "w05d2-10", "w05d2-02"]},
+        {"type": "transform", "q": {"el": "Πες το για χθες.", "en": "Say it about yesterday."}, "from": "Τρώω ψάρι.", "el": "Χθες έφαγα ψάρι.", "items": ["w05d2-06"]},
+        {"type": "transform", "q": "Make it 'we'.", "from": "Πήγα στο Μοναστηράκι.", "el": "Πήγαμε στο Μοναστηράκι.", "items": ["w05d2-05"]},
+        {"type": "order", "en": "I didn't do anything.", "tokens": ["Δεν", "έκανα", "τίποτα."], "items": ["w05d2-12"]},
+        {"type": "mc", "q": "Which one means 'I saw'?", "options": ["ήρθα", "είπα", "είδα"], "answer": 2, "items": ["w05d2-08", "w05d2-09", "w05d2-10"]},
+        {"type": "gap", "el": "Δεν ήπια ___.", "en": "I didn't drink anything.", "options": ["τίποτα", "κάτι", "μαζί"], "answer": 0, "why": "With δεν, 'anything' is τίποτα.", "items": ["w05d2-07", "w05d2-11"]},
+        {"type": "mc", "q": "Your aunt says «Πήγα στην ταβέρνα.» You want to know who with:", "options": ["Πού πήγες;", "Με ποιον;", "Τι έκανες;"], "answer": 1, "items": ["w05d2-14", "w05d2-13"]},
+        {"type": "gap", "el": "Η Δάφνη ___ σαλάτα.", "en": "Dafni ate a salad.", "options": ["έφαγα", "έφαγε", "έφαγες"], "answer": 1, "items": ["w05d2-06"]},
+        {"type": "gap", "el": "Θέλω να έρθω, ___ έχω δουλειά.", "en": "I want to come, but I'm busy.", "options": ["αλλά", "επειδή", "τέλεια"], "answer": 0, "items": ["w04d5-10", "w04d5-07"]},
+        {"type": "mc", "q": "Dafni can't come tonight. You say:", "options": ["Τέλεια!", "Κρίμα! Άλλη φορά.", "Βέβαια!"], "answer": 1, "items": ["w04d5-09", "w04d5-08", "w04d5-05"]},
+        {"type": "gap", "el": "___ θα πάρετε;", "en": "What will you have?", "options": ["Πού", "Πότε", "Τι"], "answer": 2, "items": ["w03d2-04"]},
+        {"type": "order", "en": "We went to Plaka with Dafni.", "tokens": ["Πήγαμε", "στην", "Πλάκα", "με", "τη", "Δάφνη."], "items": ["w05d2-05"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, always offering coffee and food."},
+      "setting": "Monday coffee on her balcony. She wants every detail of your weekend: where you went, who with, what you ate and drank, who you saw.",
+      "goals": [
+        "Say where you went on Saturday and on Sunday.",
+        "Say what you ate and what you drank.",
+        "Say one person you saw.",
+        {"el": "Ρώτα τη θεία: «Εσύ τι έκανες;»", "en": "Ask her what she did."}
+      ],
+      "opener": "Έλα, κάτσε! Λοιπόν, τι έκανες το Σαββατοκύριακο;",
+      "twist": "She has heard from Dafni a different story about your Saturday (a different place); put her right: «Όχι, θεία, πήγαμε…»."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative five questions about their weekend or yesterday: where did you go, who with, what did you eat, what did you drink, who did you see. Then answer the same questions yourself.",
+      "phrases": [
+        {"el": "Τι έκανες χθες;", "en": "What did you do yesterday?"},
+        {"el": "Πού πήγες; Με ποιον;", "en": "Where did you go? Who with?"},
+        {"el": "Τι έφαγες; Τι ήπιες;", "en": "What did you eat? What did you drink?"},
+        {"el": "Ποιον είδες;", "en": "Who did you see?"},
+        {"el": "Χθες πήγα στη λαϊκή.", "en": "Yesterday I went to the street market."},
+        {"el": "Δεν έκανα τίποτα!", "en": "I didn't do anything!"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω «πήγα, έφαγα, ήπια, είδα». Ρώτα με τι έκανα χθες και διόρθωσέ με.", "en": "Today I'm learning 'I went, I ate, I drank, I saw'. Ask me what I did yesterday and correct me."},
+      "selfCheck": [
+        {"el": "Πού; Με ποιον; Τι; Όλα!", "en": "Where? Who with? What? I asked them all."},
+        "I used past forms for the past: πήγα, not πάω.",
+        "I answered their questions too."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Τι έκανες το Σάββατο; Τρεις προτάσεις.", "en": "What you did on Saturday, in three sentences."},
+      "model": {"el": "Το Σάββατο πήγα στη λαϊκή με τη γιαγιά. Μετά ήπια έναν φρέντο εσπρέσο στο Κουκάκι. Το βράδυ έφαγα σουβλάκι με τη Δάφνη.", "en": "On Saturday I went to the street market with grandma. Then I drank a freddo espresso in Koukaki. In the evening I ate souvlaki with Dafni."},
+      "checklist": [
+        "Three different past verbs.",
+        "Where, what and who with: all there.",
+        "με τη / με τον + the person."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Το Σαββατοκύριακο της Δάφνης", "en": "Dafni's weekend"},
+      "text": [
+        {"el": "Το Σάββατο το πρωί πήγα με τον Κρις στην Ακρόπολη.", "en": "On Saturday morning I went to the Acropolis with Chris."},
+        {"el": "Μετά φάγαμε στην Πλάκα. Εγώ έφαγα μόνο σαλάτα!", "en": "Then we ate in Plaka. I only ate a salad!"},
+        {"el": "Το βράδυ είδα ένα έργο στο σινεμά.", "en": "In the evening I saw a film at the cinema."},
+        {"el": "Την Κυριακή πήγα στη γιαγιά.", "en": "On Sunday I went to grandma's."},
+        {"el": "Η γιαγιά είπε: «Φάε, παιδί μου! Είσαι πολύ αδύνατη!»", "en": "Grandma said: 'Eat, my dear! You're too thin!'"},
+        {"el": "Έφαγα γεμιστά, γλυκό… και τώρα δεν θέλω να φάω τίποτα!", "en": "I ate stuffed vegetables, dessert… and now I don't want to eat anything!"}
+      ],
+      "gloss": [
+        {"el": "φάγαμε", "en": "we ate"},
+        {"el": "ένα έργο", "en": "a film"},
+        {"el": "φάε", "en": "eat!"},
+        {"el": "αδύνατη", "en": "thin"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού πήγε η Δάφνη το Σάββατο το πρωί;", "en": "Where did Dafni go on Saturday morning?"}, "options": ["Στην Ακρόπολη", "Στη γιαγιά", "Στο σινεμά"], "answer": 0},
+        {"type": "tf", "q": {"el": "Η Δάφνη έφαγε πολύ στην Πλάκα.", "en": "Dafni ate a lot in Plaka."}, "answer": false, "why": "«Εγώ έφαγα μόνο σαλάτα!»"},
+        {"type": "mc", "q": "What did grandma say?", "options": ["You're late!", "Eat, you're too thin!", "Where were you?"], "answer": 1}
+      ],
+      "retell": "Tell Dafni's weekend aloud from memory as her («Το Σάββατο πήγα…»), then once about her («Η Δάφνη πήγε…»). 60 seconds, then 45, then 30."
+    }
+  }
+}

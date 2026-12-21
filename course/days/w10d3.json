@@ -1,0 +1,190 @@
+{
+  "id": "w10d3",
+  "week": 10,
+  "day": 3,
+  "kind": "lesson",
+  "art": "plan",
+  "title": {"el": "Αν…", "en": "If…"},
+  "canDo": {"el": "Μπορώ να κάνω σχέδια που εξαρτώνται από κάτι και να πω τι θα προτιμούσα.", "en": "I can make plans that depend on something and say what I would prefer."},
+  "grammarId": "g-w10d3",
+  "items": [
+    {"id": "w10d3-01", "type": "chunk", "el": "αν θέλεις", "en": "if you want", "note": "Polite or to several: αν θέλετε."},
+    {"id": "w10d3-02", "type": "chunk", "el": "αν έχεις χρόνο", "en": "if you have time"},
+    {"id": "w10d3-03", "type": "word", "el": "ο χρόνος", "en": "time; year", "note": "Δεν έχω χρόνο = I don't have time. Του χρόνου = next year. Χρόνια πολλά uses the plural."},
+    {"id": "w10d3-04", "type": "chunk", "el": "αν βρέξει", "en": "if it rains", "note": "βρέχει = it's raining; after αν, about later, the one-event form βρέξει."},
+    {"id": "w10d3-05", "type": "chunk", "el": "αν δεν μπορείς", "en": "if you can't", "note": "Usually followed by δεν πειράζει or άλλη φορά."},
+    {"id": "w10d3-06", "type": "chunk", "el": "θα ήταν ωραία", "en": "it would be nice", "note": "θα + ήταν = would be."},
+    {"id": "w10d3-07", "type": "chunk", "el": "θα μπορούσα", "en": "I could", "note": "Offering softly: Θα μπορούσα να έρθω στις δέκα."},
+    {"id": "w10d3-08", "type": "pattern", "el": "θα μπορούσες να…;", "en": "could you…?", "say": "θα μπορούσες να με βοηθήσεις;", "ex": {"el": "Θα μπορούσες να φέρεις το αυτοκίνητο;", "en": "Could you bring the car?"}},
+    {"id": "w10d3-09", "type": "word", "el": "προτιμάω", "en": "I prefer", "note": "An -άω verb. Προτιμάω το τσάι από τον καφέ = I prefer tea to coffee."},
+    {"id": "w10d3-10", "type": "chunk", "el": "θα προτιμούσα", "en": "I would prefer", "note": "The polite way to choose, at a table or in a shop."},
+    {"id": "w10d3-11", "type": "word", "el": "αλλιώς", "en": "otherwise; differently", "note": "You met it in μπορείς να το πεις αλλιώς; Here: Πάμε νωρίς, αλλιώς δεν θα βρούμε τραπέζι."},
+    {"id": "w10d3-12", "type": "chunk", "el": "για κάθε περίπτωση", "en": "just in case", "note": "Word for word 'for every case'."},
+    {"id": "w10d3-13", "type": "chunk", "el": "ό,τι θέλεις", "en": "whatever you want", "note": "The comma in ό,τι tells it apart from ότι (that). Older relatives say it a lot: Ό,τι θέλεις, παιδί μου!"},
+    {"id": "w10d3-14", "type": "chunk", "el": "όπως θέλεις", "en": "as you like", "note": "Leaving the choice to the other person."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Σάββατο στη θάλασσα;", "en": "Saturday at the beach?"},
+      "setting": "Dafni calls Chris to plan a Saturday at the beach. Every plan has an 'if'.",
+      "speakers": {"A": {"name": "Δάφνη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Λοιπόν, το Σάββατο θάλασσα; Τι λες;", "en": "Hi, Chris! So, the beach on Saturday? What do you say?"},
+        {"s": "B", "el": "Θα ήταν ωραία! Πού;", "en": "That would be nice! Where?"},
+        {"s": "A", "el": "Στη Βάρκιζα. Αν μας δώσει ο θείος το αυτοκίνητο, πάμε με αυτό.", "en": "To Varkiza. If uncle gives us the car, we'll go in that."},
+        {"s": "B", "el": "Κι αν δεν μπορεί;", "en": "And if he can't?"},
+        {"s": "A", "el": "Τότε παίρνουμε το λεωφορείο. Είναι λίγο αργό, αλλά εντάξει.", "en": "Then we take the bus. It's a bit slow, but fine."},
+        {"s": "B", "el": "Κι αν βρέξει;", "en": "And if it rains?"},
+        {"s": "A", "el": "Αν βρέξει, θα μείνουμε στην Αθήνα και θα πάμε σινεμά.", "en": "If it rains, we'll stay in Athens and go to the cinema."},
+        {"s": "B", "el": "Θα προτιμούσα να πάμε για φαγητό. Ξέρω μια ωραία ταβέρνα.", "en": "I'd prefer to go for a meal. I know a nice taverna."},
+        {"s": "A", "el": "Όπως θέλεις! Να πούμε και στον θείο να έρθει;", "en": "As you like! Shall we tell uncle to come too?"},
+        {"s": "B", "el": "Ναι, αν έχει χρόνο. Θα του στείλω μήνυμα.", "en": "Yes, if he has time. I'll send him a message."},
+        {"s": "A", "el": "Τέλεια. Φέρε μαγιό και πετσέτα, για κάθε περίπτωση!", "en": "Great. Bring swimming trunks and a towel, just in case!"},
+        {"s": "B", "el": "Εντάξει. Να φέρω και κάτι να φάμε;", "en": "OK. Shall I bring something to eat too?"},
+        {"s": "A", "el": "Ό,τι θέλεις! Θα μπορούσα να περάσω να σε πάρω στις δέκα.", "en": "Whatever you like! I could come by and pick you up at ten."},
+        {"s": "B", "el": "Τέλεια. Αλλιώς, θα βρεθούμε στη στάση.", "en": "Great. Otherwise, we'll meet at the bus stop."}
+      ],
+      "gloss": [
+        {"el": "η Βάρκιζα", "en": "a beach south of Athens"},
+        {"el": "αργό", "en": "slow"},
+        {"el": "το μαγιό", "en": "swimsuit, swimming trunks"},
+        {"el": "η πετσέτα", "en": "towel"},
+        {"el": "να περάσω να σε πάρω", "en": "to come by and pick you up"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Με τι θα πάνε, αν ο θείος δεν μπορεί να δώσει το αυτοκίνητο;", "en": "How will they go if uncle can't give them the car?"}, "options": ["Με ταξί", "Με το λεωφορείο", "Με τα πόδια"], "answer": 1, "items": ["w10d3-05", "w07d5-02"]},
+        {"type": "mc", "q": {"el": "Τι θα κάνουν αν βρέξει, κατά τη Δάφνη;", "en": "What will they do if it rains, according to Dafni?"}, "options": ["Θα μείνουν σπίτι.", "Θα πάνε στη θάλασσα.", "Θα μείνουν στην Αθήνα και θα πάνε σινεμά."], "answer": 2, "items": ["w10d3-04"]},
+        {"type": "tf", "q": {"el": "Ο Κρις θα προτιμούσε σινεμά.", "en": "Chris would prefer the cinema."}, "answer": false, "why": "«Θα προτιμούσα να πάμε για φαγητό.»", "items": ["w10d3-10"]},
+        {"type": "mc", "q": {"el": "Γιατί να φέρει μαγιό ο Κρις;", "en": "Why should Chris bring swimming trunks?"}, "options": ["Γιατί βρέχει", "Για κάθε περίπτωση", "Γιατί το θέλει ο θείος"], "answer": 1, "items": ["w10d3-12"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Αν… θα…", "en": "If… will…; would"},
+      "explain": "αν (if) about the future takes the one-event form, with no θα: αν βρέξει, αν μπορέσεις. The θα goes in the other half: Αν βρέξει, θα μείνουμε σπίτι. For something true now, use the present: Αν έχεις χρόνο, έλα. For 'would', put θα before the 'used to' form: θα ήταν (it would be), θα μπορούσα (I could), θα προτιμούσα (I'd prefer).",
+      "examples": [
+        {"el": "Αν βρέξει, θα μείνουμε σπίτι.", "en": "If it rains, we'll stay at home."},
+        {"el": "Αν έχεις χρόνο, έλα για καφέ.", "en": "If you have time, come for a coffee."},
+        {"el": "Θα προτιμούσα το Σάββατο.", "en": "I'd prefer Saturday."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "If you want, let's go to the beach on Saturday.", "el": "Αν θέλεις, πάμε θάλασσα το Σάββατο.", "items": ["w10d3-01", "w04d1-06"]},
+        {"en": "If you have time, come for a coffee.", "el": "Αν έχεις χρόνο, έλα για καφέ.", "items": ["w10d3-02"]},
+        {"en": "I don't have time today.", "el": "Δεν έχω χρόνο σήμερα.", "items": ["w10d3-03"]},
+        {"en": "If it rains, we'll stay at home.", "el": "Αν βρέξει, θα μείνουμε σπίτι.", "items": ["w10d3-04"]},
+        {"en": "If you can't, never mind.", "el": "Αν δεν μπορείς, δεν πειράζει.", "items": ["w10d3-05", "w08d5-06"]},
+        {"en": "That would be nice!", "el": "Θα ήταν ωραία!", "items": ["w10d3-06"]},
+        {"en": "I could come at ten.", "el": "Θα μπορούσα να έρθω στις δέκα.", "items": ["w10d3-07"]},
+        {"en": "Could you bring the car?", "el": "Θα μπορούσες να φέρεις το αυτοκίνητο;", "items": ["w10d3-08", "w07d5-11"]},
+        {"en": "I prefer the sea.", "el": "Προτιμάω τη θάλασσα.", "items": ["w10d3-09", "w08d4-11"]},
+        {"en": "I'd prefer Sunday.", "el": "Θα προτιμούσα την Κυριακή.", "items": ["w10d3-10", "w04d1-07"]},
+        {"en": "Let's go early, otherwise there'll be a lot of people.", "el": "Πάμε νωρίς, αλλιώς θα έχει πολύ κόσμο.", "items": ["w10d3-11", "w02d5-13"]},
+        {"en": "Bring a jacket, just in case.", "el": "Φέρε ένα μπουφάν, για κάθε περίπτωση.", "items": ["w10d3-12", "w06d2-06"]},
+        {"en": "Whatever you want, it's fine.", "el": "Ό,τι θέλεις, εντάξει.", "items": ["w10d3-13"]},
+        {"en": "As you like!", "el": "Όπως θέλεις!", "items": ["w10d3-14"]},
+        {"en": "If I can't, I'll call you later.", "el": "Αν δεν μπορώ, σε παίρνω αργότερα.", "items": ["w10d1-05", "w10d1-06"]},
+        {"en": "If you don't answer, I'll send you a message.", "el": "Αν δεν απαντήσεις, θα σου στείλω μήνυμα.", "items": ["w10d1-07", "w07d1-06"]},
+        {"en": "Can you talk? It's about Saturday.", "el": "Μπορείς να μιλήσεις; Είναι για το Σάββατο.", "items": ["w10d1-01"]},
+        {"en": "If I have a meeting, I'll come later.", "el": "Αν έχω συνάντηση, θα έρθω αργότερα.", "items": ["w09d4-02", "w10d1-06"]},
+        {"en": "If my colleague can, he'll come too.", "el": "Αν μπορεί ο συνάδελφός μου, θα έρθει κι αυτός.", "items": ["w09d4-04"]},
+        {"en": "I'd prefer not to go to the office on Saturday.", "el": "Θα προτιμούσα να μην πάω στο γραφείο το Σάββατο.", "items": ["w10d3-10", "w09d4-03"]},
+        {"en": "When I was little, we used to go to the sea every summer.", "el": "Όταν ήμουν μικρός, πηγαίναμε στη θάλασσα κάθε καλοκαίρι.", "items": ["w08d3-01", "w08d3-03", "w08d3-10"]},
+        {"en": "Back then we used to eat at a taverna by the sea.", "el": "Τότε τρώγαμε σε μια ταβέρνα δίπλα στη θάλασσα.", "items": ["w08d3-14", "w08d3-05"]},
+        {"en": "It would be nice to go to the village, like in the old days.", "el": "Θα ήταν ωραία να πάμε στο χωριό, όπως παλιά.", "items": ["w10d3-06", "w08d3-12", "w08d3-13"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Αν ___, θα μείνουμε σπίτι.", "en": "If it rains, we'll stay at home.", "options": ["έβρεξε", "βρέξει", "θα βρέξει"], "answer": 1, "why": "After αν, about later: the one-event form, and no θα.", "items": ["w10d3-04"]},
+        {"type": "gap", "el": "Αν βρέξει, ___ σινεμά.", "en": "If it rains, we'll go to the cinema.", "options": ["θα πάμε", "πήγαμε", "πηγαίναμε"], "answer": 0, "items": ["w10d3-04"]},
+        {"type": "transform", "q": {"el": "Πες το πιο ευγενικά, με «θα».", "en": "Say it more softly, with θα."}, "from": "Προτιμάω το Σάββατο.", "el": "Θα προτιμούσα το Σάββατο.", "items": ["w10d3-09", "w10d3-10"]},
+        {"type": "transform", "q": {"el": "Πες το πιο ευγενικά, με «θα».", "en": "Say it more softly, with θα."}, "from": "Μπορώ να έρθω στις δέκα.", "el": "Θα μπορούσα να έρθω στις δέκα.", "items": ["w10d3-07"]},
+        {"type": "order", "en": "If you have time, come for a coffee.", "tokens": ["Αν", "έχεις", "χρόνο,", "έλα", "για", "καφέ."], "items": ["w10d3-02"]},
+        {"type": "match", "q": {"el": "Ένωσε τα δύο μισά.", "en": "Join the two halves."}, "pairs": [["Αν βρέξει,", "θα πάμε σινεμά."], ["Αν έχεις χρόνο,", "έλα για φαγητό."], ["Αν δεν μπορείς,", "δεν πειράζει."], ["Αν θέλεις,", "πάμε μαζί."]], "items": ["w10d3-04", "w10d3-02", "w10d3-05", "w10d3-01"]},
+        {"type": "mc", "q": {"el": "Η Δάφνη ρωτάει: «Ταβέρνα ή σουβλάκι;» Είναι το ίδιο για σένα. Λες:", "en": "Dafni asks: 'Taverna or souvlaki?' You don't mind. You say:"}, "options": ["Αν βρέξει.", "Για κάθε περίπτωση.", "Όπως θέλεις!"], "answer": 2, "items": ["w10d3-14"]},
+        {"type": "gap", "el": "Φέρε νερό, για κάθε ___.", "en": "Bring water, just in case.", "options": ["φορά", "περίπτωση", "χρόνο"], "answer": 1, "items": ["w10d3-12"]},
+        {"type": "mc", "q": {"el": "Ποιο σημαίνει «it would be nice»;", "en": "Which one means 'it would be nice'?"}, "options": ["Ήταν ωραία.", "Θα ήταν ωραία.", "Είναι ωραία."], "answer": 1, "items": ["w10d3-06"]},
+        {"type": "gap", "el": "Πάρε με πριν από τις οχτώ, ___ δεν θα είμαι σπίτι.", "en": "Call me before eight, otherwise I won't be home.", "options": ["όπως", "ό,τι", "αλλιώς"], "answer": 2, "items": ["w10d3-11"]},
+        {"type": "mc", "q": {"el": "Σε ποια πρόταση «ο χρόνος» σημαίνει «year»;", "en": "In which sentence does «ο χρόνος» mean 'year'?"}, "options": ["Δεν έχω χρόνο.", "Αν έχεις χρόνο, έλα.", "Του χρόνου πάμε στην Κέρκυρα."], "answer": 2, "items": ["w10d3-03", "w09d5-12"]},
+        {"type": "gap", "el": "Όταν ήμουν μικρός, ___ στο χωριό κάθε καλοκαίρι.", "options": ["πήγαινα", "θα πάω", "πάω"], "answer": 0, "items": ["w08d3-03", "w08d3-10", "w08d3-01"]},
+        {"type": "order", "en": "I'll call you later, if I can.", "tokens": ["Σε", "παίρνω", "αργότερα,", "αν", "μπορώ."], "items": ["w10d1-05"]},
+        {"type": "gap", "el": "Ο πελάτης ___ να έρθει στο γραφείο αύριο.", "en": "The client could come to the office tomorrow.", "options": ["θα μπορούσα", "θα μπορούσε", "μπορούσες"], "answer": 1, "items": ["w10d3-07", "w09d4-01", "w09d4-03"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "ξαδέρφη Δάφνη", "who": "your cousin, 30, lives in Koukaki, works in marketing. Talks fast and young: έλα ρε, τέλεια, σοβαρά;, οκ."},
+      "setting": "She calls to plan a Saturday at the beach together. Every plan she makes runs into a problem.",
+      "goals": [
+        {"el": "Πρότεινε πού και τι ώρα.", "en": "Suggest where and what time."},
+        {"el": "Σε κάθε πρόβλημα, δώσε άλλη λύση με «αν» ή «αλλιώς».", "en": "For every problem, offer another plan with «αν» or «αλλιώς»."},
+        {"el": "Πες τι θα προτιμούσες: «Θα προτιμούσα…».", "en": "Say what you'd prefer: «Θα προτιμούσα…»."},
+        {"el": "Κλείσε με σχέδιο Α και σχέδιο Β.", "en": "Finish with a plan A and a plan B."}
+      ],
+      "opener": "Έλα ρε, Κρις! Σάββατο θάλασσα; Τι λες;",
+      "twist": "Each plan hits a problem in turn: uncle's car isn't free, then she reads that it may rain on Saturday, then she remembers a family lunch at two. Chris must offer an alternative each time and end with a clear plan A and plan B."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Κάνε ένα πραγματικό σχέδιο με έναν συγγενή, με δύο «αν»: αν βρέξει…, αν δεν μπορείς…", "en": "Make a real plan with a relative that has two conditions: if it rains…, if you can't…"},
+      "phrases": [
+        {"el": "Τι λες, να βρεθούμε την Κυριακή;", "en": "What do you say, shall we meet on Sunday?"},
+        {"el": "Αν κάνει καλό καιρό, πάμε για καφέ έξω.", "en": "If the weather's good, let's go out for a coffee."},
+        {"el": "Αν βρέξει, θα έρθω σπίτι σου.", "en": "If it rains, I'll come to your place."},
+        {"el": "Αν δεν μπορείς, δεν πειράζει, άλλη φορά.", "en": "If you can't, never mind, another time."},
+        {"el": "Θα προτιμούσα το απόγευμα.", "en": "I'd prefer the afternoon."}
+      ],
+      "relativeNote": {"el": "Κανονίζουμε να βρεθούμε για καφέ. Βρες δύο προβλήματα στο σχέδιο και διόρθωσέ με όταν λέω «αν».", "en": "We're arranging to meet for coffee. Find two problems with the plan and correct me when I use 'if'."},
+      "selfCheck": [
+        {"el": "Είπα δύο προτάσεις με «αν».", "en": "I said two sentences with «αν»."},
+        {"el": "Είπα «θα προτιμούσα» μία φορά.", "en": "I said «θα προτιμούσα» once."},
+        {"el": "Κλείσαμε μέρα και ώρα.", "en": "We fixed a day and a time."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text Dafni a plan A and a plan B for Saturday.",
+      "model": {"el": "Γεια σου, Δάφνη! Για το Σάββατο: αν κάνει καλό καιρό, πάμε θάλασσα στις δέκα. Αν βρέξει, θα πάμε για φαγητό στο Κουκάκι. Αν δεν μπορείς, πες μου. Φιλιά!", "en": "Hi, Dafni! About Saturday: if the weather's good, let's go to the beach at ten. If it rains, we'll go for a meal in Koukaki. If you can't, tell me. Kisses!"},
+      "checklist": [
+        "No θα straight after αν: αν βρέξει, not αν θα βρέξει.",
+        "θα in the other half: θα πάμε.",
+        "Plan A and plan B, each with a time or a place."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Το σχέδιο της θείας", "en": "Auntie's plan"},
+      "text": [
+        {"el": "Καλημέρα, παιδιά! Την Κυριακή κάνω τραπέζι στο σπίτι.", "en": "Good morning, everyone! On Sunday I'm having the family over for a meal."},
+        {"el": "Αν κάνει καλό καιρό, θα φάμε στη βεράντα.", "en": "If the weather's good, we'll eat on the balcony."},
+        {"el": "Αν βρέξει, θα φάμε μέσα, στο σαλόνι.", "en": "If it rains, we'll eat inside, in the living room."},
+        {"el": "Η γιαγιά θα φτιάξει γεμιστά. Αν θέλετε κάτι άλλο, πείτε μου.", "en": "Grandma will make stuffed vegetables. If you want something else, tell me."},
+        {"el": "Νίκο, αν έχεις χρόνο, πέρνα από τον φούρνο για ψωμί.", "en": "Nikos, if you have time, stop by the bakery for bread."},
+        {"el": "Θα ήταν ωραία να έρθει και η θεία Βούλα. Δάφνη, θα μπορούσες να την πάρεις τηλέφωνο;", "en": "It would be nice if aunt Voula came too. Dafni, could you call her?"},
+        {"el": "Φιλιά σε όλους!", "en": "Kisses to everyone!"}
+      ],
+      "gloss": [
+        {"el": "κάνω τραπέζι", "en": "I have people over for a meal"},
+        {"el": "η βεράντα", "en": "balcony, terrace"},
+        {"el": "το σαλόνι", "en": "living room"},
+        {"el": "πέρνα από", "en": "stop by"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού θα φάνε αν βρέξει;", "en": "Where will they eat if it rains?"}, "options": ["Στη βεράντα", "Μέσα, στο σαλόνι", "Σε μια ταβέρνα"], "answer": 1, "items": ["w10d3-04"]},
+        {"type": "tf", "q": {"el": "Η γιαγιά θα φτιάξει παστίτσιο.", "en": "Grandma will make pastitsio."}, "answer": false, "why": "Γεμιστά."},
+        {"type": "mc", "q": {"el": "Τι θα κάνει ο Νίκος, αν έχει χρόνο;", "en": "What will Nikos do, if he has time?"}, "options": ["Θα πάρει ψωμί.", "Θα πάρει τη Βούλα τηλέφωνο.", "Θα φέρει κρασί."], "answer": 0, "items": ["w10d3-02"]},
+        {"type": "mc", "q": {"el": "Ποια θα πάρει τηλέφωνο τη θεία Βούλα;", "en": "Who will call aunt Voula?"}, "options": ["Η γιαγιά", "Η θεία Ελένη", "Η Δάφνη"], "answer": 2, "items": ["w10d3-08"]}
+      ],
+      "retell": "Tell auntie's plan in your own words: if the weather is good…, if it rains…, who does what. 60 seconds, then 45, then 30."
+    }
+  }
+}

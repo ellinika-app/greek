@@ -1,0 +1,81 @@
+{
+  "id": "a09",
+  "group": "Around the city",
+  "title": { "el": "Ρωτάω τον δρόμο", "en": "Asking the way" },
+  "canDo": { "el": "Σταματάω κάποιον στον δρόμο, ρωτάω πώς πάω κάπου και καταλαβαίνω την απάντηση.", "en": "I can stop someone in the street, ask the way and follow the answer." },
+  "items": [
+    { "id": "a09-01", "type": "chunk", "el": "με συγχωρείτε", "en": "excuse me (polite, to stop a stranger)", "note": "More polite than συγγνώμη when you stop someone in the street." },
+    { "id": "a09-02", "type": "word", "el": "ψάχνω", "en": "I'm looking for", "ex": { "el": "Ψάχνω αυτή τη διεύθυνση.", "en": "I'm looking for this address." } },
+    { "id": "a09-03", "type": "word", "el": "το φανάρι", "en": "traffic light", "ex": { "el": "Στο φανάρι, δεξιά.", "en": "At the traffic light, right." } },
+    { "id": "a09-04", "type": "word", "el": "το στενό", "en": "side street, narrow street", "note": "το πρώτο στενό αριστερά = the first side street on the left." },
+    { "id": "a09-05", "type": "chunk", "el": "η πρώτη δεξιά, η δεύτερη αριστερά", "en": "the first (street) on the right, the second on the left" },
+    { "id": "a09-06", "type": "chunk", "el": "όλο ευθεία", "en": "keep going straight on" },
+    { "id": "a09-07", "type": "chunk", "el": "κατεβείτε, ανεβείτε", "en": "go down, go up (the street, the stairs; polite)", "note": "Athens has hills: Κατεβείτε την Ερμού = go down Ermou street. You know κατεβαίνω." },
+    { "id": "a09-08", "type": "chunk", "el": "δεν είμαι από εδώ", "en": "I'm not from here", "note": "A common answer from passers-by. Thank them and ask someone else." },
+    { "id": "a09-09", "type": "chunk", "el": "πάτε λάθος", "en": "you're going the wrong way (polite)", "note": "About yourself: Πάω λάθος; = Am I going the wrong way?" }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Στο Μοναστηράκι με τα πόδια", "en": "To Monastiraki on foot" },
+    "setting": { "el": "Πλατεία Συντάγματος, το απόγευμα. Ο Κρις θέλει να πάει με τα πόδια στο Μοναστηράκι. Ρωτάει μια κυρία.", "en": "Syntagma Square, in the afternoon. Chris wants to walk to Monastiraki. He asks a woman passing by." },
+    "speakers": { "A": { "name": "μια κυρία", "voice": "high" }, "B": { "name": "Κρις", "voice": "mid" } },
+    "lines": [
+      { "s": "B", "el": "Με συγχωρείτε, κυρία. Πώς πάω στο Μοναστηράκι;", "en": "Excuse me, madam. How do I get to Monastiraki?" },
+      { "s": "A", "el": "Στο Μοναστηράκι; Εύκολο. Βλέπετε το φανάρι εκεί; Περάστε απέναντι, στην Ερμού.", "en": "To Monastiraki? Easy. Do you see the traffic light there? Cross over to Ermou street." },
+      { "s": "B", "el": "Στο φανάρι, απέναντι. Εντάξει.", "en": "At the light, across. OK." },
+      { "s": "A", "el": "Μετά κατεβείτε την Ερμού, όλο ευθεία. Θα δείτε μια μικρή εκκλησία στη μέση του δρόμου.", "en": "Then go down Ermou, straight on all the way. You'll see a little church in the middle of the street." },
+      { "s": "B", "el": "Μια εκκλησία στη μέση του δρόμου;", "en": "A church in the middle of the street?" },
+      { "s": "A", "el": "Ναι, ναι, θα τη δείτε μπροστά σας. Συνεχίστε ευθεία, και στο τέλος είναι το Μοναστηράκι.", "en": "Yes, yes, you'll see it in front of you. Carry on straight, and at the end is Monastiraki." },
+      { "s": "B", "el": "Ευχαριστώ. Και ψάχνω αυτή τη διεύθυνση. Είναι εκεί κοντά;", "en": "Thank you. And I'm looking for this address. Is it near there?" },
+      { "s": "A", "el": "Για να δω… Ναι. Μετά την εκκλησία, το δεύτερο στενό αριστερά.", "en": "Let me see… Yes. After the church, the second side street on the left." },
+      { "s": "B", "el": "Το δεύτερο στενό αριστερά. Πόση ώρα κάνει με τα πόδια;", "en": "The second side street on the left. How long does it take on foot?" },
+      { "s": "A", "el": "Δέκα λεπτά, το πολύ.", "en": "Ten minutes, at most." },
+      { "s": "B", "el": "Σας ευχαριστώ πολύ!", "en": "Thank you very much!" },
+      { "s": "A", "el": "Τίποτα! Καλή βόλτα!", "en": "Not at all! Enjoy your walk!" }
+    ],
+    "gloss": [
+      { "el": "περάστε απέναντι", "en": "cross over to the other side" },
+      { "el": "στη μέση", "en": "in the middle" },
+      { "el": "συνεχίστε", "en": "carry on (polite)" },
+      { "el": "το πολύ", "en": "at most" },
+      { "el": "τίποτα!", "en": "not at all! (answer to thanks)" }
+    ],
+    "questions": [
+      { "type": "mc", "q": { "el": "Πού περνάει απέναντι ο Κρις;", "en": "Where does Chris cross over?" }, "options": ["Στο φανάρι", "Στη γωνία", "Στο περίπτερο"], "answer": 0, "items": ["w07d4-11"] },
+      { "type": "tf", "q": { "el": "Ο Κρις πρέπει να ανεβεί την Ερμού.", "en": "Chris must go up Ermou." }, "answer": false, "why": "«Μετά κατεβείτε την Ερμού, όλο ευθεία.»", "items": ["w07d4-02"] },
+      { "type": "mc", "q": { "el": "Τι θα δει στη μέση του δρόμου;", "en": "What will he see in the middle of the street?" }, "options": ["Ένα περίπτερο", "Μια πλατεία", "Μια εκκλησία"], "answer": 2, "items": ["w11d1-14"] },
+      { "type": "mc", "q": { "el": "Πού είναι η διεύθυνση που ψάχνει;", "en": "Where is the address he is looking for?" }, "options": ["Το πρώτο στενό δεξιά, πριν από την εκκλησία", "Το δεύτερο στενό αριστερά, μετά την εκκλησία", "Απέναντι από το φανάρι"], "answer": 1, "items": ["w07d4-04"] },
+      { "type": "mc", "audio": "Δεν είμαι από εδώ, συγγνώμη.", "q": { "el": "Ένας περαστικός απαντάει. Τι λέει;", "en": "A passer-by answers. What is he saying?" }, "options": ["I don't have time, sorry.", "I'm not from here, sorry.", "It's very far, sorry."], "answer": 1 }
+    ],
+    "shadow": [0, 2, 4, 6, 8, 10]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Excuse me, how do I get to Plaka?", "el": "Με συγχωρείτε, πώς πάω στην Πλάκα;", "items": ["a09-01", "w07d4-01"] },
+      { "en": "I'm looking for this address.", "el": "Ψάχνω αυτή τη διεύθυνση.", "items": ["a09-02"] },
+      { "en": "Is it far from here? Can I walk there?", "el": "Είναι μακριά από εδώ; Μπορώ να πάω με τα πόδια;", "items": ["w02d1-11", "w07d5-10", "w04d2-02"] },
+      { "en": "Straight on to the traffic light, then right.", "el": "Ευθεία μέχρι το φανάρι, μετά δεξιά.", "items": ["w07d4-02", "w07d4-14", "a09-03", "w07d4-03"] },
+      { "en": "The second side street on the left?", "el": "Το δεύτερο στενό αριστερά;", "items": ["a09-04", "a09-05", "w07d4-04"] },
+      { "en": "So: I go down the street, and then straight on all the way.", "el": "Δηλαδή: κατεβαίνω τον δρόμο, και μετά όλο ευθεία.", "items": ["w09d2-14", "a09-07", "a09-06", "w07d4-08"] },
+      { "en": "Opposite the pharmacy?", "el": "Απέναντι από το φαρμακείο;", "items": ["w07d4-11", "w07d4-07"] },
+      { "en": "Sorry, I didn't catch that. Can you say it another way?", "el": "Συγγνώμη, δεν το έπιασα. Μπορείτε να το πείτε αλλιώς;", "items": ["w10d2-02", "w10d2-03"] },
+      { "en": "I'm lost. Am I going the wrong way?", "el": "Χάθηκα. Πάω λάθος;", "items": ["w07d4-15", "a09-09"] },
+      { "en": "Can you show me on my phone?", "el": "Μου το δείχνετε στο κινητό;", "items": ["w07d1-10", "w10d1-09"] },
+      { "en": "Thank you very much! Have a good day!", "el": "Σας ευχαριστώ πολύ! Καλή σας μέρα!", "items": ["w07d1-12"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": { "name": "κύριος Αντώνης", "who": "an Athenian in his sixties walking through Plaka; helpful but talks quickly and points a lot; uses εσείς with strangers.", "address": "εσείς" },
+    "setting": "A narrow street in Plaka, late afternoon. Chris is trying to reach Monastiraki Square, where the family is waiting for him, and his phone battery has just died.",
+    "goals": [
+      { "el": "Πες «Με συγχωρείτε» και ρώτα τον δρόμο.", "en": "Say «Με συγχωρείτε» and ask the way." },
+      { "el": "Πες ξανά τι σου είπε, για να είσαι σίγουρος.", "en": "Repeat back what he told you, to be sure." },
+      { "el": "Ρώτα πόση ώρα κάνει με τα πόδια.", "en": "Ask how long it takes on foot." },
+      { "el": "Όταν δεν καταλαβαίνεις, ζήτα να το πει αλλιώς.", "en": "When you don't understand, ask him to say it another way." }
+    ],
+    "opener": "Ναι, παρακαλώ;",
+    "twist": "At first he says he is not from here and starts to walk off, then stops: he does know after all. When Chris says which way he has come, the man tells him he has been going the wrong way: he must go back up the street to the traffic light and take the second side street on the left."
+  }
+}

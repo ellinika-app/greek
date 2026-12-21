@@ -1,0 +1,207 @@
+{
+  "id": "w02d5",
+  "week": 2,
+  "day": 5,
+  "kind": "lesson",
+  "art": "clock",
+  "title": "What time, and my day",
+  "canDo": "I can ask and tell the time and say when I do things.",
+  "grammarId": "g-w02d5",
+  "items": [
+    {"id": "w02d5-01", "type": "chunk", "el": "τι ώρα είναι;", "en": "what time is it?", "note": "Answer without στις: Είναι οχτώ. or just Οχτώ."},
+    {"id": "w02d5-02", "type": "word", "el": "η ώρα", "en": "hour, time", "link": "As in hour and horoscope."},
+    {"id": "w02d5-03", "type": "chunk", "el": "στις οχτώ", "en": "at eight", "note": "At one is στη μία. Hours are η-words, so 3 and 4 change: στις τρεις, στις τέσσερις."},
+    {"id": "w02d5-04", "type": "chunk", "el": "και μισή", "en": "half past", "note": "οχτώ και μισή = half past eight."},
+    {"id": "w02d5-05", "type": "word", "el": "το πρωί", "en": "morning, in the morning"},
+    {"id": "w02d5-06", "type": "word", "el": "το μεσημέρι", "en": "midday, at lunchtime", "note": "Roughly 1 to 4 pm: when Greeks eat lunch."},
+    {"id": "w02d5-07", "type": "word", "el": "το απόγευμα", "en": "afternoon", "note": "Roughly 4 to 8 pm."},
+    {"id": "w02d5-08", "type": "word", "el": "το βράδυ", "en": "evening, at night"},
+    {"id": "w02d5-09", "type": "word", "el": "η μέρα", "en": "day", "note": "You know it from καλημέρα: καλή μέρα."},
+    {"id": "w02d5-10", "type": "chunk", "el": "κάθε μέρα", "en": "every day"},
+    {"id": "w02d5-11", "type": "word", "el": "ξυπνάω", "en": "I wake up", "note": "Like μιλάω: ξυπνάω, ξυπνάς, ξυπνάει."},
+    {"id": "w02d5-12", "type": "word", "el": "πάω", "en": "I go", "note": "πάω, πας, πάει. Πάω σπίτι = I'm going home (no στο needed)."},
+    {"id": "w02d5-13", "type": "word", "el": "νωρίς", "en": "early"},
+    {"id": "w02d5-14", "type": "word", "el": "αργά", "en": "late; slowly", "note": "Both: Είναι αργά = It's late. Πιο αργά = later, or more slowly."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Τι ώρα;", "en": "What time?"},
+      "setting": "Aunt Eleni's kitchen in the morning. She plans the day with you.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, τι ώρα ξυπνάς το πρωί;", "en": "Chris, what time do you wake up in the morning?"},
+        {"s": "B", "el": "Κάθε μέρα στις εφτά. Εσύ;", "en": "Every day at seven. And you?"},
+        {"s": "A", "el": "Εγώ ξυπνάω νωρίς, στις έξι. Μετά πάω στη λαϊκή.", "en": "I wake up early, at six. Then I go to the street market."},
+        {"s": "B", "el": "Στις έξι! Πολύ νωρίς!", "en": "At six! Very early!"},
+        {"s": "A", "el": "Ε, ναι. Πότε δουλεύεις εσύ;", "en": "Well, yes. When do you work?"},
+        {"s": "B", "el": "Το πρωί, στις οχτώ και μισή. Και το απόγευμα.", "en": "In the morning, at half past eight. And in the afternoon."},
+        {"s": "A", "el": "Και το μεσημέρι; Φαγητό στις δύο, εντάξει;", "en": "And at midday? Lunch at two, OK?"},
+        {"s": "B", "el": "Εντάξει. Στις δύο είμαι εδώ.", "en": "OK. At two I'm here."},
+        {"s": "A", "el": "Και το βράδυ πάμε στη γιαγιά, στην Κυψέλη.", "en": "And in the evening we're going to grandma's, in Kypseli."},
+        {"s": "B", "el": "Τι ώρα;", "en": "What time?"},
+        {"s": "A", "el": "Στις εννιά. Η γιαγιά τρώει αργά.", "en": "At nine. Grandma eats late."},
+        {"s": "B", "el": "Στις εννιά; Δεν είναι αργά;", "en": "At nine? Isn't that late?"},
+        {"s": "A", "el": "Αργά; Όχι, παιδί μου. Στην Ελλάδα, στις εννιά είναι νωρίς!", "en": "Late? No, my dear. In Greece, nine is early!"},
+        {"s": "B", "el": "Εντάξει! Τι ώρα είναι τώρα;", "en": "OK! What time is it now?"},
+        {"s": "A", "el": "Δέκα και μισή. Άντε, πάμε!", "en": "Half past ten. Come on, let's go!"}
+      ],
+      "gloss": [
+        {"el": "στη λαϊκή", "en": "to the street market"},
+        {"el": "πάμε", "en": "we go; let's go"},
+        {"el": "τρώει", "en": "she eats"},
+        {"el": "άντε", "en": "come on"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What time does Eleni wake up?", "options": ["At seven", "At six", "At eight"], "answer": 1, "items": ["w02d5-11", "w02d5-13"]},
+        {"type": "mc", "q": "When is lunch?", "options": ["At two", "At one", "At nine"], "answer": 0, "items": ["w02d5-06", "w02d5-03"]},
+        {"type": "tf", "q": "Chris works only in the morning.", "answer": false, "why": "«Το πρωί… Και το απόγευμα.»", "items": ["w02d5-05", "w02d5-07"]},
+        {"type": "mc", "q": "Why do they eat at nine in the evening?", "options": ["Eleni works late", "Chris is late", "Grandma eats late"], "answer": 2, "items": ["w02d5-14", "w02d5-08"]},
+        {"type": "mc", "q": "What time is it now?", "options": ["Half past nine", "Two o'clock", "Half past ten"], "answer": 2, "items": ["w02d5-01", "w02d5-04"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "letters": {
+      "minutes": 5,
+      "intro": "Today you read a whole short text. Three things help: pause a little at each comma and longer at each full stop; let the voice rise at ; and fall at the full stop; and read each word in one go, with the voice on its mark.",
+      "cards": [
+        {"g": ",", "sound": "a short pause", "word": {"el": "Το πρωί, στις οχτώ.", "en": "In the morning, at eight."}},
+        {"g": ".", "sound": "the voice falls; a longer pause", "word": {"el": "Ξυπνάω νωρίς.", "en": "I wake up early."}},
+        {"g": ";", "sound": "the voice rises: a question", "word": {"el": "Τι ώρα είναι;", "en": "What time is it?"}},
+        {"g": "!", "sound": "more feeling; the voice still falls", "word": {"el": "Πολύ νωρίς!", "en": "Very early!"}},
+        {"g": "« »", "sound": "Greek quotation marks", "word": {"el": "«Καλημέρα!»", "en": "'Good morning!'"}},
+        {"g": "στις + hour", "sound": "read στις and the hour together, as one word", "word": {"el": "στις οχτώ", "en": "at eight"}}
+      ],
+      "readAloud": [
+        {"el": "Ξυπνάω στις εφτά.", "en": "I wake up at seven."},
+        {"el": "Το πρωί θέλω καφέ, χωρίς ζάχαρη.", "en": "In the morning I want coffee, without sugar."},
+        {"el": "Στις οχτώ και μισή πάω στη δουλειά.", "en": "At half past eight I go to work."},
+        {"el": "Το μεσημέρι, στις δύο, φαγητό!", "en": "At midday, at two, lunch!"},
+        {"el": "Το απόγευμα δουλεύω λίγο.", "en": "In the afternoon I work a little."},
+        {"el": "Το βράδυ είμαι στο σπίτι.", "en": "In the evening I'm at home."},
+        {"el": "Τι ώρα είναι; Έντεκα. Καληνύχτα!", "en": "What time is it? Eleven. Good night!"}
+      ]
+    },
+    "pattern": {
+      "minutes": 4,
+      "title": {"el": "Στις οχτώ", "en": "At eight: στις + the hour"},
+      "explain": "To say at what time, use στις and the number: στις οχτώ, στις δέκα. One o'clock is στη μία. Hours are η-words, so 3 and 4 change: στις τρεις, στις τέσσερις. Half past is και μισή: στις οχτώ και μισή. To answer «Τι ώρα είναι;», drop στις: Είναι οχτώ. Parts of the day take το: το πρωί, το βράδυ.",
+      "examples": [
+        {"el": "Ξυπνάω στις εφτά.", "en": "I wake up at seven."},
+        {"el": "Το φαγητό είναι στη μία και μισή.", "en": "The meal is at half past one."},
+        {"el": "Τι ώρα είναι; Δέκα και μισή.", "en": "What time is it? Half past ten."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 10,
+      "cues": [
+        {"en": "What time is it?", "el": "Τι ώρα είναι;", "items": ["w02d5-01"]},
+        {"en": "It's eight.", "el": "Είναι οχτώ.", "items": ["w02d5-01", "w02d5-02"]},
+        {"en": "At eight.", "el": "Στις οχτώ.", "items": ["w02d5-03"]},
+        {"en": "At half past eight.", "el": "Στις οχτώ και μισή.", "items": ["w02d5-03", "w02d5-04"]},
+        {"en": "At one.", "el": "Στη μία.", "items": ["w02d5-03"], "note": "η ώρα → στη μία."},
+        {"en": "I wake up early.", "el": "Ξυπνάω νωρίς.", "items": ["w02d5-11", "w02d5-13"]},
+        {"en": "What time do you wake up?", "el": "Τι ώρα ξυπνάς;", "items": ["w02d5-11", "w02d5-02"], "note": "ξυπνάω, ξυπνάς: like μιλάω, μιλάς."},
+        {"en": "In the morning I work.", "el": "Το πρωί δουλεύω.", "items": ["w02d5-05", "w02d2-02"]},
+        {"en": "At midday, food!", "el": "Το μεσημέρι, φαγητό!", "items": ["w02d5-06"]},
+        {"en": "In the afternoon I'm at home.", "el": "Το απόγευμα είμαι στο σπίτι.", "items": ["w02d5-07", "w02d1-07"]},
+        {"en": "In the evening I go to grandma's.", "el": "Το βράδυ πάω στη γιαγιά.", "items": ["w02d5-08", "w02d5-12"]},
+        {"en": "Every day at seven.", "el": "Κάθε μέρα στις εφτά.", "items": ["w02d5-10", "w02d5-03"]},
+        {"en": "It's late. Good night!", "el": "Είναι αργά. Καληνύχτα!", "items": ["w02d5-14"]},
+        {"en": "When do you work?", "el": "Πότε δουλεύεις;", "items": ["w02d3-03"]},
+        {"en": "Why early?", "el": "Γιατί νωρίς;", "items": ["w02d3-05", "w02d5-13"]},
+        {"en": "I don't know what time it is.", "el": "Δεν ξέρω τι ώρα είναι.", "items": ["w02d3-10", "w02d5-01"]},
+        {"en": "Tomorrow at ten?", "el": "Αύριο στις δέκα;", "items": ["w02d3-13", "w02d5-03"]},
+        {"en": "Where do you go in the morning?", "el": "Πού πας το πρωί;", "items": ["w02d3-02", "w02d5-12", "w02d5-05"]},
+        {"en": "I'm going home now.", "el": "Τώρα πάω σπίτι.", "items": ["w02d1-13", "w02d5-12", "w02d1-06"]},
+        {"en": "Is Kypseli far?", "el": "Η Κυψέλη είναι μακριά;", "items": ["w02d1-11"]}
+      ]
+    },
+    "build": {
+      "minutes": 8,
+      "drills": [
+        {"type": "gap", "el": "Ξυπνάω ___ εφτά.", "options": ["στη", "στις", "στο"], "answer": 1, "items": ["w02d5-03"]},
+        {"type": "gap", "el": "Το φαγητό είναι ___ μία.", "options": ["στις", "στο", "στη"], "answer": 2, "why": "One o'clock: στη μία.", "items": ["w02d5-03"]},
+        {"type": "match", "q": "Match the parts of the day.", "pairs": [["το πρωί", "morning"], ["το μεσημέρι", "midday"], ["το απόγευμα", "afternoon"], ["το βράδυ", "evening"], ["η μέρα", "day"]], "items": ["w02d5-05", "w02d5-06", "w02d5-07", "w02d5-08", "w02d5-09"]},
+        {"type": "mc", "q": "You hear «οχτώ και μισή». It is:", "options": ["8:00", "8:30", "9:30"], "answer": 1, "items": ["w02d5-04"]},
+        {"type": "order", "en": "What time is it?", "tokens": ["Τι", "ώρα", "είναι;"], "items": ["w02d5-01", "w02d5-02"]},
+        {"type": "transform", "q": "Ask your aunt the same.", "from": "Ξυπνάω στις εφτά.", "el": "Τι ώρα ξυπνάς;", "items": ["w02d5-11", "w02d5-01"]},
+        {"type": "gap", "el": "Δεν ξυπνάω νωρίς. Ξυπνάω ___.", "options": ["αργά", "κάθε", "πρωί"], "answer": 0, "items": ["w02d5-14", "w02d5-13"]},
+        {"type": "mc", "q": "Your grandmother eats at 9 pm. She eats…", "options": ["το πρωί", "το μεσημέρι", "το βράδυ"], "answer": 2, "items": ["w02d5-08"]},
+        {"type": "order", "en": "Every day I go to work.", "tokens": ["Κάθε", "μέρα", "πάω", "στη", "δουλειά."], "items": ["w02d5-10", "w02d5-09", "w02d5-12", "w02d2-01"]},
+        {"type": "gap", "el": "___ είναι το φαγητό; Στις δύο.", "options": ["Πότε", "Πού", "Ποιος"], "answer": 0, "items": ["w02d3-03"]},
+        {"type": "gap", "el": "Ξέρεις ___ μένει ο θείος; Στο Παγκράτι.", "options": ["τι", "πού", "πώς"], "answer": 1, "items": ["w02d3-11", "w02d3-02", "w02d1-03"]},
+        {"type": "mc", "q": "Someone says «Σήμερα όχι. Αύριο.» When?", "options": ["Today", "Tomorrow", "Now"], "answer": 1, "items": ["w02d3-12", "w02d3-13"]},
+        {"type": "transform", "q": "Make it 'every day'.", "from": "Σήμερα πάω στη γιαγιά.", "el": "Κάθε μέρα πάω στη γιαγιά.", "items": ["w02d5-10", "w02d5-12"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, an early riser who plans everyone's day."},
+      "setting": "Her kitchen in the morning. She plans the day with you and compares your routine with hers.",
+      "goals": [
+        "Say when you wake up, work and eat, using στις.",
+        "Ask her «Τι ώρα…;» at least twice.",
+        "Say one thing you do every day.",
+        "Agree a time for dinner at grandma's."
+      ],
+      "opener": "Καλημέρα, αγόρι μου! Τι ώρα ξυπνάς εσύ κάθε μέρα;"
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Tell a relative your day in four sentences with times (morning, midday, afternoon, evening). Then ask what time they wake up and when they eat.",
+      "phrases": [
+        {"el": "Ξυπνάω στις…", "en": "I wake up at…"},
+        {"el": "Το πρωί δουλεύω.", "en": "In the morning I work."},
+        {"el": "Το μεσημέρι, φαγητό στις δύο.", "en": "At midday, lunch at two."},
+        {"el": "Τι ώρα ξυπνάς;", "en": "What time do you wake up?"},
+        {"el": "Πότε είναι το φαγητό;", "en": "When is the meal?"}
+      ],
+      "relativeNote": {"el": "Ρώτα με «Τι ώρα…;» για όλη τη μέρα. Θέλω να λέω σωστά τις ώρες.", "en": "Ask me «What time…?» about the whole day. I want to say the times correctly."},
+      "selfCheck": [
+        "Four sentences, each with a time or a part of the day.",
+        "I said στη μία, and στις for the other hours.",
+        "I understood their times."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write your day in four short lines with times. The times in the model are samples: write your own.",
+      "model": {"el": "Ξυπνάω στις εφτά. Το πρωί, στις οχτώ και μισή, δουλεύω. Το μεσημέρι, στις δύο, φαγητό. Το βράδυ είμαι στο σπίτι.", "en": "I wake up at seven. In the morning, at half past eight, I work. At midday, at two, lunch. In the evening I'm at home."},
+      "checklist": [
+        "στις before the hour, στη before μία.",
+        "Parts of the day with το: το πρωί, το βράδυ.",
+        "Four lines, each with its full stop."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η μέρα της θείας Ελένης", "en": "Aunt Eleni's day"},
+      "text": [
+        {"el": "Η θεία Ελένη ξυπνάει νωρίς, στις έξι.", "en": "Aunt Eleni wakes up early, at six."},
+        {"el": "Το πρωί πίνει καφέ στο μπαλκόνι.", "en": "In the morning she drinks coffee on the balcony."},
+        {"el": "Στις οχτώ πάει στη λαϊκή.", "en": "At eight she goes to the street market."},
+        {"el": "Το μεσημέρι μαγειρεύει για όλη την οικογένεια.", "en": "At midday she cooks for the whole family."},
+        {"el": "Το φαγητό είναι στις δύο.", "en": "Lunch is at two."},
+        {"el": "Το απόγευμα είναι με τη γιαγιά.", "en": "In the afternoon she is with grandma."},
+        {"el": "Το βράδυ, στις έντεκα και μισή: καληνύχτα!", "en": "In the evening, at half past eleven: good night!"}
+      ],
+      "gloss": [
+        {"el": "πίνει", "en": "she drinks"},
+        {"el": "το μπαλκόνι", "en": "the balcony"},
+        {"el": "η λαϊκή", "en": "the street market"},
+        {"el": "μαγειρεύει", "en": "she cooks"},
+        {"el": "για όλη την οικογένεια", "en": "for the whole family"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Where does she have her coffee?", "options": ["In the kitchen", "On the balcony", "At the market"], "answer": 1},
+        {"type": "tf", "q": "Lunch is at one.", "answer": false, "why": "«Το φαγητό είναι στις δύο.»"},
+        {"type": "mc", "q": "What time does she go to bed?", "options": ["11:30", "10:00", "9:30"], "answer": 0}
+      ],
+      "retell": "Retell Eleni's day from memory, starting «Η θεία ξυπνάει…»: 60 seconds, then 45. Then tell your own day in 30."
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "a05",
+  "group": "Eating and drinking",
+  "title": { "el": "Στο καφέ", "en": "At the café" },
+  "canDo": { "el": "Παραγγέλνω καφέ όπως τον θέλω και κάτι να φάω, και καταλαβαίνω τι με ρωτάνε.", "en": "I can order coffee and a bite the way I like them, and understand what the staff ask me." },
+  "items": [
+    { "id": "a05-01", "type": "chunk", "el": "έναν φρέντο καπουτσίνο", "en": "an iced cappuccino (freddo cappuccino)", "note": "ο φρέντο is masculine, like ο καφές. Order it with the sugar: έναν φρέντο καπουτσίνο μέτριο." },
+    { "id": "a05-02", "type": "chunk", "el": "έναν ελληνικό", "en": "a Greek coffee", "note": "Order it with the sugar: έναν ελληνικό σκέτο, μέτριο or γλυκό." },
+    { "id": "a05-03", "type": "word", "el": "το καλαμάκι", "en": "straw (for a drink)", "ex": { "el": "Θέλετε καλαμάκι;", "en": "Would you like a straw?" } },
+    { "id": "a05-04", "type": "word", "el": "ο πάγος", "en": "ice", "ex": { "el": "Με λίγο πάγο, παρακαλώ.", "en": "With a little ice, please." } },
+    { "id": "a05-05", "type": "word", "el": "η παραγγελία", "en": "order (in a café or restaurant)", "ex": { "el": "Να σας πάρω παραγγελία;", "en": "Shall I take your order?" } },
+    { "id": "a05-06", "type": "chunk", "el": "ένα κομμάτι", "en": "a piece, a slice", "ex": { "el": "Ένα κομμάτι κέικ, παρακαλώ.", "en": "A slice of cake, please." } },
+    { "id": "a05-07", "type": "word", "el": "αμέσως", "en": "right away", "note": "Staff say it all the time: Αμέσως! = Coming right up." },
+    { "id": "a05-08", "type": "chunk", "el": "καθίστε όπου θέλετε", "en": "sit wherever you like (polite)", "note": "καθίστε = sit down (polite). To one friend: κάτσε." },
+    { "id": "a05-09", "type": "word", "el": "η βάρδια", "en": "shift (at work)", "ex": { "el": "Τελειώνει η βάρδια μου.", "en": "My shift is ending." } }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Ένας φρέντο στο Κουκάκι", "en": "A freddo in Koukaki" },
+    "setting": { "el": "Ένα μικρό καφέ στο Κουκάκι, το πρωί. Η Κατερίνα δουλεύει εκεί.", "en": "A small café in Koukaki, in the morning. Katerina works there." },
+    "speakers": { "A": { "name": "Κατερίνα", "voice": "high" }, "B": { "name": "Κρις", "voice": "mid" } },
+    "lines": [
+      { "s": "A", "el": "Καλημέρα! Καθίστε όπου θέλετε. Έρχομαι αμέσως.", "en": "Good morning! Sit wherever you like. I'll be right with you." },
+      { "s": "B", "el": "Καλημέρα. Ευχαριστώ.", "en": "Good morning. Thanks." },
+      { "s": "A", "el": "Λοιπόν, να σας πάρω παραγγελία;", "en": "So, shall I take your order?" },
+      { "s": "B", "el": "Ναι. Θα ήθελα έναν φρέντο εσπρέσο σκέτο, με λίγο πάγο.", "en": "Yes. I'd like a freddo espresso, no sugar, with a little ice." },
+      { "s": "A", "el": "Ωραία. Θέλετε καλαμάκι;", "en": "Great. Would you like a straw?" },
+      { "s": "B", "el": "Όχι, ευχαριστώ. Και κάτι να φάω… τι έχετε;", "en": "No, thank you. And something to eat… what do you have?" },
+      { "s": "A", "el": "Έχουμε τυρόπιτα, κρουασάν και κέικ σοκολάτα, σπιτικό.", "en": "We have cheese pie, croissants and chocolate cake, homemade." },
+      { "s": "B", "el": "Ένα κομμάτι κέικ, παρακαλώ.", "en": "A slice of cake, please." },
+      { "s": "A", "el": "Αμέσως! … Ορίστε ο φρέντο σας και το κέικ.", "en": "Right away! … Here's your freddo and the cake." },
+      { "s": "B", "el": "Ευχαριστώ! Α, και ένα νερό, παρακαλώ.", "en": "Thanks! Oh, and a water, please." },
+      { "s": "A", "el": "Βέβαια. … Συγγνώμη, μπορείτε να πληρώσετε τώρα; Τελειώνει η βάρδια μου.", "en": "Of course. … Sorry, could you pay now? My shift is ending." },
+      { "s": "B", "el": "Κανένα πρόβλημα. Πόσο κάνει;", "en": "No problem. How much is it?" },
+      { "s": "A", "el": "Έξι και πενήντα.", "en": "Six fifty." },
+      { "s": "B", "el": "Ορίστε. Με κάρτα, παρακαλώ.", "en": "Here you are. By card, please." }
+    ],
+    "gloss": [
+      { "el": "η τυρόπιτα", "en": "cheese pie" },
+      { "el": "σπιτικό", "en": "homemade" },
+      { "el": "το κέικ σοκολάτα", "en": "chocolate cake" }
+    ],
+    "questions": [
+      { "type": "mc", "q": { "el": "Τι καφέ θέλει ο Κρις;", "en": "What coffee does Chris want?" }, "options": ["Έναν φρέντο καπουτσίνο γλυκό", "Έναν φρέντο εσπρέσο σκέτο", "Έναν ελληνικό μέτριο"], "answer": 1, "items": ["w03d2-02", "w03d2-03"] },
+      { "type": "tf", "q": { "el": "Ο Κρις θέλει καλαμάκι.", "en": "Chris wants a straw." }, "answer": false, "why": "«Όχι, ευχαριστώ.»" },
+      { "type": "mc", "q": { "el": "Τι τρώει ο Κρις;", "en": "What does Chris eat?" }, "options": ["Ένα κομμάτι κέικ", "Μια τυρόπιτα", "Ένα κρουασάν"], "answer": 0, "items": ["w04d2-08"] },
+      { "type": "mc", "q": { "el": "Γιατί πρέπει να πληρώσει τώρα;", "en": "Why does he have to pay now?" }, "options": ["Γιατί κλείνει το καφέ", "Γιατί δεν δουλεύει το μηχάνημα", "Γιατί τελειώνει η βάρδια της Κατερίνας"], "answer": 2, "items": ["w05d3-07"] },
+      { "type": "mc", "audio": "Αμέσως!", "q": { "el": "Τι σημαίνει;", "en": "What does it mean?" }, "options": ["Not now!", "Right away!", "Tomorrow!"], "answer": 1 }
+    ],
+    "shadow": [3, 5, 7, 9, 11, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "A freddo cappuccino, medium sweet, please.", "el": "Έναν φρέντο καπουτσίνο μέτριο, παρακαλώ.", "items": ["a05-01", "w03d2-03"] },
+      { "en": "And a Greek coffee, sweet.", "el": "Και έναν ελληνικό γλυκό.", "items": ["a05-02", "w03d2-03"] },
+      { "en": "With a little ice, please.", "el": "Με λίγο πάγο, παρακαλώ.", "items": ["a05-04", "w01d3-14"] },
+      { "en": "No straw, thanks.", "el": "Χωρίς καλαμάκι, ευχαριστώ.", "items": ["a05-03", "w01d3-12"] },
+      { "en": "Is this table free?", "el": "Είναι ελεύθερο αυτό το τραπέζι;", "items": ["w04d1-13", "w03d3-08"] },
+      { "en": "Do you have something to eat?", "el": "Έχετε κάτι να φάω;", "items": ["w04d2-08"] },
+      { "en": "A slice of cake, for here.", "el": "Ένα κομμάτι κέικ, για εδώ.", "items": ["a05-06", "w03d2-14"] },
+      { "en": "Could you bring me a water?", "el": "Μου φέρνετε ένα νερό;", "items": ["w07d1-08", "w01d3-10"] },
+      { "en": "Two freddo espressos: one no sugar and one medium.", "el": "Δύο φρέντο εσπρέσο: έναν σκέτο και έναν μέτριο.", "items": ["w03d2-02", "w03d2-03"] },
+      { "en": "No problem, I'll pay now. By card.", "el": "Κανένα πρόβλημα, πληρώνω τώρα. Με κάρτα.", "items": ["w12d3-05", "w03d2-11"] },
+      { "en": "Your shift is ending? Have a nice afternoon!", "el": "Τελειώνει η βάρδια σας; Καλό απόγευμα!", "items": ["a05-09", "w02d5-07"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": { "name": "Κατερίνα", "who": "a barista in a small café in Koukaki, 25, quick and friendly; uses εσείς with new customers but may slip into εσύ.", "address": "εσείς" },
+    "setting": "A small neighbourhood café in Koukaki, mid-morning. Chris sits at a table outside.",
+    "goals": [
+      { "el": "Παράγγειλε καφέ όπως τον θέλεις: ζάχαρη, πάγος, καλαμάκι.", "en": "Order a coffee the way you like it: sugar, ice, straw." },
+      { "el": "Ρώτα τι έχουν να φας και πάρε κάτι.", "en": "Ask what there is to eat and have something." },
+      { "el": "Ζήτα κάτι ακόμα: ένα νερό ή τον λογαριασμό.", "en": "Ask for one more thing: a water or the bill." },
+      "If she says something fast, ask her to say it again."
+    ],
+    "opener": "Καλημέρα! Καθίστε όπου θέλετε. Έρχομαι αμέσως.",
+    "twist": "After he orders, she comes back: the coffee machine has just broken down and there will be no coffee for about twenty minutes. She offers a fresh orange juice, a tea or a cold chocolate instead. Chris must decide: wait, change the order, or politely cancel."
+  }
+}

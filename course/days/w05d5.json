@@ -1,0 +1,192 @@
+{
+  "id": "w05d5",
+  "week": 5,
+  "day": 5,
+  "kind": "lesson",
+  "art": "phone",
+  "title": "What's new?",
+  "canDo": "I can ask for and give news, and react to it.",
+  "grammarId": "g-w05d5",
+  "items": [
+    {"id": "w05d5-01", "type": "chunk", "el": "τι νέα;", "en": "what's new?", "note": "Often with it: Τι νέα; Όλα καλά;"},
+    {"id": "w05d5-02", "type": "chunk", "el": "τα ίδια", "en": "same as ever", "note": "The usual answer to Τι νέα;"},
+    {"id": "w05d5-03", "type": "chunk", "el": "όλα καλά", "en": "all good"},
+    {"id": "w05d5-04", "type": "chunk", "el": "έμαθες τα νέα;", "en": "did you hear the news?"},
+    {"id": "w05d5-05", "type": "word", "el": "έμαθα", "en": "I learned, I heard (news)", "note": "From μαθαίνω.", "link": "Same root as 'mathematics'."},
+    {"id": "w05d5-06", "type": "word", "el": "ο φίλος, η φίλη", "en": "friend", "note": "η φίλη μου can be 'my friend' or 'my girlfriend': context tells.", "link": "As in 'philosophy' and '-phile'."},
+    {"id": "w05d5-07", "type": "word", "el": "ο ξάδερφος, η ξαδέρφη", "en": "cousin", "note": "The stress moves: ξάδερφος, ξαδέρφη."},
+    {"id": "w05d5-08", "type": "word", "el": "ο αδερφός, η αδερφή", "en": "brother, sister", "link": "Philadelphia: 'brotherly love', from φίλος + αδελφός."},
+    {"id": "w05d5-09", "type": "word", "el": "γνώρισα", "en": "I met (for the first time)", "note": "Χάρηκα που σε γνώρισα = nice to have met you."},
+    {"id": "w05d5-10", "type": "word", "el": "τα γενέθλια", "en": "birthday", "note": "Always plural. With μου it takes a second stress: τα γενέθλιά μου."},
+    {"id": "w05d5-11", "type": "word", "el": "η γιορτή", "en": "name day; celebration", "note": "Name days matter as much as birthdays. The wish: Χρόνια πολλά!"},
+    {"id": "w05d5-12", "type": "chunk", "el": "πώς πέρασες;", "en": "how was it? did you have a good time?"},
+    {"id": "w05d5-13", "type": "chunk", "el": "πέρασα ωραία", "en": "I had a nice time"},
+    {"id": "w05d5-14", "type": "word", "el": "αλήθεια;", "en": "really?"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Έμαθες τα νέα;", "en": "Did you hear the news?"},
+      "setting": "A long call with aunt Eleni. She has news about half the family, and asks for yours.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Τι νέα;", "en": "Hello, Chris! What's new?"},
+        {"s": "B", "el": "Γεια σου, θεία! Τα ίδια. Όλα καλά. Εσύ;", "en": "Hi, auntie! Same as ever. All good. And you?"},
+        {"s": "A", "el": "Μια χαρά! Έμαθες τα νέα;", "en": "Great! Did you hear the news?"},
+        {"s": "B", "el": "Όχι. Ποια νέα;", "en": "No. What news?"},
+        {"s": "A", "el": "Η Δάφνη έχει καινούργια δουλειά! Σε μια μεγάλη εταιρεία.", "en": "Dafni has a new job! At a big company."},
+        {"s": "B", "el": "Αλήθεια; Τέλεια!", "en": "Really? Perfect!"},
+        {"s": "A", "el": "Ναι! Και την Παρασκευή ήταν τα γενέθλια του θείου σου. Πήγαμε σε μια ταβέρνα.", "en": "Yes! And on Friday it was your uncle's birthday. We went to a taverna."},
+        {"s": "B", "el": "Α, ναι! Το έμαθα. Πώς περάσατε;", "en": "Oh, yes! I heard. Did you have a good time?"},
+        {"s": "A", "el": "Πολύ ωραία! Ήρθε και η Βούλα, η αδερφή του Νίκου. Τη γνώρισες, ε;", "en": "Very nice! Voula came too, Nikos's sister. You've met her, right?"},
+        {"s": "B", "el": "Ναι, τη γνώρισα! Εγώ το Σάββατο βγήκα με έναν φίλο. Πέρασα πολύ ωραία.", "en": "Yes, I've met her! On Saturday I went out with a friend. I had a really nice time."},
+        {"s": "A", "el": "Ωραία! Α, και αύριο έχει γιορτή η κυρία Σούλα, η γειτόνισσα της γιαγιάς.", "en": "Nice! Oh, and tomorrow is Mrs Soula's name day, grandma's neighbour."},
+        {"s": "B", "el": "Αλήθεια; Θα πάρω τηλέφωνο την κυρία Σούλα!", "en": "Really? I'll call Mrs Soula!"},
+        {"s": "A", "el": "Μπράβο, αγόρι μου! Αυτά είναι τα νέα. Τα λέμε!", "en": "Well done, my boy! That's the news. Talk soon!"},
+        {"s": "B", "el": "Τα λέμε, θεία!", "en": "Talk soon, auntie!"}
+      ],
+      "gloss": [
+        {"el": "του θείου σου", "en": "your uncle's"},
+        {"el": "η αδερφή του Νίκου", "en": "Nikos's sister"},
+        {"el": "περάσατε", "en": "you (all) had a good time"},
+        {"el": "τη γνώρισες, ε;", "en": "you've met her, right?"},
+        {"el": "η γειτόνισσα", "en": "the neighbour (a woman)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι νέα έχει η Δάφνη;", "en": "What's Dafni's news?"}, "options": ["Καινούργια δουλειά", "Καινούργιο σπίτι", "Γενέθλια"], "answer": 0, "items": ["w05d5-04", "w05d5-14"]},
+        {"type": "mc", "q": "Where did they go for uncle Nikos's birthday?", "options": ["To grandma's", "To a taverna", "To the village"], "answer": 1, "items": ["w05d5-10"]},
+        {"type": "tf", "q": {"el": "Ο Κρις δεν ξέρει τη Βούλα.", "en": "Chris doesn't know Voula."}, "answer": false, "why": "«Ναι, τη γνώρισα!»", "items": ["w05d5-09", "w05d5-08"]},
+        {"type": "mc", "q": {"el": "Πώς πέρασε ο Κρις το Σάββατο;", "en": "How was Chris's Saturday?"}, "options": ["Δεν έκανε τίποτα", "Πολύ ωραία", "Ήταν κουρασμένος"], "answer": 1, "items": ["w05d5-12", "w05d5-13", "w05d5-06"]},
+        {"type": "mc", "q": "Whose name day is tomorrow?", "options": ["Grandma's", "Dafni's", "Mrs Soula's"], "answer": 2, "items": ["w05d5-11"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Είδα τον θείο", "en": "People after a verb"},
+      "explain": "After a verb, a person changes just like a thing does: ο θείος becomes τον θείο: Είδα τον θείο. Masculine -ος drops its ς: ο Νίκος → Πήρα τηλέφωνο τον Νίκο. Names keep their article: Γνώρισα την Άννα. Feminine words keep their ending and η becomes τη(ν): η φίλη → Είδα τη φίλη μου. The same after σε and με: στον θείο, με τη Δάφνη.",
+      "examples": [
+        {"el": "Είδα τον θείο Νίκο στο Σύνταγμα.", "en": "I saw uncle Nikos in Syntagma."},
+        {"el": "Πήρα τηλέφωνο την ξαδέρφη μου.", "en": "I called my cousin."},
+        {"el": "Χθες γνώρισα τον αδερφό της.", "en": "Yesterday I met her brother."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "What's new?", "el": "Τι νέα;", "items": ["w05d5-01"]},
+        {"en": "Same as ever. All good.", "el": "Τα ίδια. Όλα καλά.", "items": ["w05d5-02", "w05d5-03"]},
+        {"en": "Did you hear the news?", "el": "Έμαθες τα νέα;", "items": ["w05d5-04"]},
+        {"en": "I heard the news yesterday.", "el": "Έμαθα τα νέα χθες.", "items": ["w05d5-05", "w05d1-01"]},
+        {"en": "Really?", "el": "Αλήθεια;", "items": ["w05d5-14"]},
+        {"en": "My friend lives in Athens.", "el": "Ο φίλος μου μένει στην Αθήνα.", "items": ["w05d5-06"]},
+        {"en": "I went out with a (female) friend.", "el": "Βγήκα με μια φίλη.", "items": ["w05d5-06", "w05d4-07"]},
+        {"en": "My cousin Dafni has a new job.", "el": "Η ξαδέρφη μου η Δάφνη έχει καινούργια δουλειά.", "items": ["w05d5-07", "w03d4-09"]},
+        {"en": "Did you see your cousin (a man) at the street market?", "el": "Είδες τον ξάδερφό σου στη λαϊκή;", "items": ["w05d5-07", "w05d2-08", "w03d5-10"]},
+        {"en": "Do you have a brother or a sister?", "el": "Έχεις αδερφό ή αδερφή;", "items": ["w05d5-08"]},
+        {"en": "Did you call your brother?", "el": "Πήρες τηλέφωνο τον αδερφό σου;", "items": ["w05d5-08", "w05d4-04"]},
+        {"en": "Yesterday I met Voula.", "el": "Χθες γνώρισα τη Βούλα.", "items": ["w05d5-09"]},
+        {"en": "When is your birthday?", "el": "Πότε είναι τα γενέθλιά σου;", "items": ["w05d5-10"]},
+        {"en": "Tomorrow is grandma's name day.", "el": "Αύριο έχει γιορτή η γιαγιά.", "items": ["w05d5-11"]},
+        {"en": "Did you have a good time?", "el": "Πώς πέρασες;", "items": ["w05d5-12"]},
+        {"en": "I had a really nice time.", "el": "Πέρασα πολύ ωραία.", "items": ["w05d5-13"]},
+        {"en": "Really? When did you finish?", "el": "Αλήθεια; Πότε τελείωσες;", "items": ["w05d5-14", "w05d3-07"]},
+        {"en": "I waited for Dafni all day!", "el": "Περίμενα τη Δάφνη όλη μέρα!", "items": ["w05d3-13", "w05d3-14"]},
+        {"en": "I asked uncle Nikos.", "el": "Ρώτησα τον θείο Νίκο.", "items": ["w05d3-09"]},
+        {"en": "I bought olives and oil.", "el": "Αγόρασα ελιές και λάδι.", "items": ["w05d3-04", "w03d5-04", "w03d5-05"]},
+        {"en": "How much did you pay for the eggs?", "el": "Πόσο πλήρωσες τα αυγά;", "items": ["w05d3-06", "w03d5-03"]},
+        {"en": "Where were you on the name day? I was at work.", "el": "Πού ήσουν στη γιορτή; Ήμουν στη δουλειά.", "items": ["w05d5-11", "w05d1-08", "w05d1-02"]},
+        {"en": "How was the birthday? It was nice.", "el": "Πώς ήταν τα γενέθλια; Ήταν ωραία.", "items": ["w05d5-10", "w05d1-09", "w05d1-10"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Είδα ___ θείο Νίκο.", "en": "I saw uncle Nikos.", "options": ["ο", "το", "τον"], "answer": 2, "items": ["w05d2-08"]},
+        {"type": "gap", "el": "Πήρα τηλέφωνο ___ φίλη μου.", "en": "I called my friend.", "options": ["τη", "η", "την"], "answer": 0, "why": "η becomes τη(ν); no ν before φ.", "items": ["w05d5-06", "w05d4-04"]},
+        {"type": "transform", "q": {"el": "Ξεκίνα με «Είδα».", "en": "Start with «Είδα»."}, "from": "Ο αδερφός σου είναι εδώ.", "el": "Είδα τον αδερφό σου.", "items": ["w05d5-08", "w05d2-08"]},
+        {"type": "match", "q": "Match the reply.", "pairs": [["Τι νέα;", "Τα ίδια."], ["Πώς πέρασες;", "Πέρασα ωραία!"], ["Έμαθες τα νέα;", "Όχι, ποια νέα;"], ["Η Δάφνη έχει καινούργια δουλειά!", "Αλήθεια;"]], "items": ["w05d5-01", "w05d5-02", "w05d5-12", "w05d5-13", "w05d5-04", "w05d5-14"]},
+        {"type": "mc", "q": "Your aunt has big news. You react:", "options": ["Τα ίδια.", "Αλήθεια;", "Όλα καλά."], "answer": 1, "items": ["w05d5-14", "w05d5-02", "w05d5-03"]},
+        {"type": "gap", "el": "Αύριο είναι τα ___ της Δάφνης.", "en": "Tomorrow is Dafni's birthday.", "options": ["γενέθλια", "γιορτή", "φίλη"], "answer": 0, "why": "τα γενέθλια is always plural.", "items": ["w05d5-10", "w05d5-11"]},
+        {"type": "mc", "q": {"el": "«Γνώρισα» σημαίνει:", "en": "«Γνώρισα» means:"}, "options": ["I learned", "I saw", "I met (for the first time)"], "answer": 2, "items": ["w05d5-09", "w05d5-05"]},
+        {"type": "mc", "q": "Brother and sister:", "options": ["ο ξάδερφος, η ξαδέρφη", "ο αδερφός, η αδερφή", "ο φίλος, η φίλη"], "answer": 1, "items": ["w05d5-08", "w05d5-07", "w05d5-06"]},
+        {"type": "order", "en": "Did you hear the news?", "tokens": ["Έμαθες", "τα", "νέα;"], "items": ["w05d5-04"]},
+        {"type": "gap", "el": "Η Δάφνη είναι η ___ μου.", "en": "Dafni is my cousin.", "options": ["ξαδέρφη", "ξάδερφος", "αδερφός"], "answer": 0, "items": ["w05d5-07"]},
+        {"type": "gap", "el": "Χθες ___ όλη μέρα.", "en": "Yesterday I worked all day.", "options": ["δουλεύω", "δούλεψα", "δουλεύεις"], "answer": 1, "items": ["w05d3-01", "w05d3-14"]},
+        {"type": "transform", "q": {"el": "Πες το για χθες.", "en": "Say it about yesterday."}, "from": "Αγοράζω ένα κιλό ντομάτες.", "el": "Χθες αγόρασα ένα κιλό ντομάτες.", "items": ["w05d3-04", "w03d5-06", "w03d5-01"]},
+        {"type": "gap", "el": "Πόσο ___ οι ελιές;", "options": ["κάνει", "κάνουν", "κάνω"], "answer": 1, "items": ["w03d5-08", "w03d5-04"]},
+        {"type": "mc", "q": {"el": "Πώς πέρασες στα γενέθλια;", "en": "How was the birthday party?"}, "options": ["Πέρασα ωραία!", "Τα ίδια.", "Τι νέα;"], "answer": 0, "items": ["w05d5-13", "w05d5-10", "w05d5-12"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, always offering coffee and food."},
+      "setting": "A long phone call. She shares family news (a birthday, a new job, a visit) and asks for yours.",
+      "goals": [
+        {"el": "Ρώτα «Τι νέα;» και «Πώς πέρασες;».", "en": "Ask «Τι νέα;» and «Πώς πέρασες;»."},
+        "React to every piece of news with one Greek word: Αλήθεια; Τέλεια! Κρίμα! Μπράβο!",
+        "Give one piece of news of your own, in the past: someone you met, saw or called.",
+        "Say who you saw, with τον or τη(ν): «Είδα τον…»."
+      ],
+      "opener": "Έλα, Κρις! Τι νέα; Έμαθες τα νέα;",
+      "twist": "One piece of her news turns out to be wrong: she mixed up two relatives. She corrects herself; ask again who it was."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative for the family news in Greek and react to each piece with a Greek word: Αλήθεια; Τέλεια! Κρίμα! Μπράβο! Then give them one piece of your own news.",
+      "phrases": [
+        {"el": "Τι νέα;", "en": "What's new?"},
+        {"el": "Έμαθες τα νέα;", "en": "Did you hear the news?"},
+        {"el": "Αλήθεια;", "en": "Really?"},
+        {"el": "Τέλεια! Μπράβο!", "en": "Perfect! Well done!"},
+        {"el": "Πώς πέρασες;", "en": "Did you have a good time?"},
+        {"el": "Χθες είδα έναν φίλο.", "en": "Yesterday I saw a friend."}
+      ],
+      "relativeNote": {"el": "Πες μου τα νέα της οικογένειας στα ελληνικά. Εγώ θα πω «Αλήθεια;», «Τέλεια!» ή «Κρίμα!».", "en": "Tell me the family news in Greek. I'll react with «Αλήθεια;», «Τέλεια!» or «Κρίμα!»."},
+      "selfCheck": [
+        {"el": "Ρώτησα «Τι νέα;».", "en": "I asked «Τι νέα;»."},
+        "I reacted to every piece of news in Greek.",
+        "I gave one piece of my own news, in the past.",
+        "τον / τη(ν) before people after a verb."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Ένα μήνυμα: ένα νέο σου και μία ερώτηση.", "en": "A message with one piece of your news and a question about theirs."},
+      "model": {"el": "Γεια σου, θεία! Τι νέα; Χθες είδα τη Δάφνη στο Κουκάκι. Πήγαμε για καφέ και πέρασα πολύ ωραία. Εσύ πώς πέρασες το Σαββατοκύριακο;", "en": "Hi, auntie! What's new? Yesterday I saw Dafni in Koukaki. We went for a coffee and I had a really nice time. How was your weekend?"},
+      "checklist": [
+        "One piece of news in the past.",
+        "τη / τον before the person you saw.",
+        "One question at the end, with ;"
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Τα νέα της θείας Ελένης", "en": "Aunt Eleni's news"},
+      "text": [
+        {"el": "Καλημέρα, παιδιά! Νέα από το Παγκράτι:", "en": "Good morning, everyone! News from Pagrati:"},
+        {"el": "Χθες ήταν τα γενέθλια του Νίκου. Πήγαμε σε μια ταβέρνα στην Πλάκα.", "en": "Yesterday was Nikos's birthday. We went to a taverna in Plaka."},
+        {"el": "Ήρθε και η Βούλα από τον Πειραιά. Περάσαμε πολύ ωραία!", "en": "Voula came too, from Piraeus. We had a great time!"},
+        {"el": "Η Δάφνη έχει καινούργια δουλειά και είναι πολύ χαρούμενη.", "en": "Dafni has a new job and she's very happy."},
+        {"el": "Ο Κρις μιλάει ελληνικά κάθε μέρα. Μπράβο του!", "en": "Chris speaks Greek every day. Good for him!"},
+        {"el": "Και την Κυριακή έχει γιορτή η γιαγιά. Θα φάμε όλοι μαζί!", "en": "And on Sunday it's grandma's name day. We'll all eat together!"},
+        {"el": "Φιλιά, Ελένη", "en": "Love, Eleni"}
+      ],
+      "gloss": [
+        {"el": "περάσαμε", "en": "we had (a nice time)"},
+        {"el": "χαρούμενη", "en": "happy"},
+        {"el": "μπράβο του!", "en": "good for him!"},
+        {"el": "φιλιά", "en": "love (sign-off)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού πήγαν για τα γενέθλια του Νίκου;", "en": "Where did they go for Nikos's birthday?"}, "options": ["Στο σπίτι της γιαγιάς", "Σε μια ταβέρνα στην Πλάκα", "Στον Πειραιά"], "answer": 1},
+        {"type": "tf", "q": {"el": "Η Δάφνη έχει καινούργια δουλειά.", "en": "Dafni has a new job."}, "answer": true},
+        {"type": "mc", "q": "What is happening on Sunday?", "options": ["Dafni's birthday", "A trip to Piraeus", "Grandma's name day"], "answer": 2}
+      ],
+      "retell": "Pass the news on: tell it aloud from memory to grandpa, who missed the message: «Χθες ήταν τα γενέθλια του Νίκου…». 60 seconds, then 45, then 30."
+    }
+  }
+}

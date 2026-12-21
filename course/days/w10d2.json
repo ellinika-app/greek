@@ -1,0 +1,190 @@
+{
+  "id": "w10d2",
+  "week": 10,
+  "day": 2,
+  "kind": "lesson",
+  "art": "surprise",
+  "title": {"el": "Μισό λεπτό, τι εννοείς;", "en": "Wait, what do you mean?"},
+  "canDo": {"el": "Μπορώ να σταματήσω κάποιον, να ρωτήσω τι εννοεί και να αντιδράσω σε νέα που δεν περιμένω.", "en": "I can stop a speaker, check what they mean, ask for other words, and react to surprising news."},
+  "grammarId": "g-w10d2",
+  "items": [
+    {"id": "w10d2-01", "type": "chunk", "el": "τι εννοείς;", "en": "what do you mean?", "note": "Polite: τι εννοείτε;"},
+    {"id": "w10d2-02", "type": "chunk", "el": "δεν το έπιασα", "en": "I didn't catch that", "note": "πιάνω = I catch. The everyday way to say you missed a word or a sentence."},
+    {"id": "w10d2-03", "type": "chunk", "el": "μπορείς να το πεις αλλιώς;", "en": "can you say it another way?", "note": "Better than asking to repeat: you get new, easier words."},
+    {"id": "w10d2-04", "type": "pattern", "el": "πώς λέγεται … στα ελληνικά;", "en": "how do you say … in Greek?", "say": "πώς λέγεται αυτό στα ελληνικά;", "note": "Say the English word in the gap, or point: Πώς λέγεται αυτό στα ελληνικά;", "ex": {"el": "Πώς λέγεται «ship» στα ελληνικά; — Καράβι.", "en": "How do you say 'ship' in Greek? — Καράβι."}},
+    {"id": "w10d2-05", "type": "chunk", "el": "μισό λεπτό", "en": "hang on a second", "note": "Word for word 'half a minute'. Also on the phone: wait, don't hang up."},
+    {"id": "w10d2-06", "type": "chunk", "el": "δεν ξέρω αν", "en": "I don't know if", "ex": {"el": "Δεν ξέρω αν θα έρθει.", "en": "I don't know if he'll come."}},
+    {"id": "w10d2-07", "type": "chunk", "el": "δεν είμαι σίγουρος", "en": "I'm not sure", "note": "A woman says σίγουρη."},
+    {"id": "w10d2-08", "type": "word", "el": "κατάλαβα", "en": "I see, got it", "note": "The past of καταλαβαίνω. Δεν κατάλαβα = I didn't get it."},
+    {"id": "w10d2-09", "type": "word", "el": "ξέχασα", "en": "I forgot", "note": "From ξεχνάω. Ξέχασα το κινητό μου. Ξέχασα να σε πάρω."},
+    {"id": "w10d2-10", "type": "word", "el": "σοβαρά;", "en": "seriously?", "note": "Fine with anyone, of any age."},
+    {"id": "w10d2-11", "type": "chunk", "el": "έλα ρε!", "en": "no way! (between friends)", "reg": "casual", "note": "Recognise it: cousins and friends of a similar age say it to each other in surprise. Not to grandparents, the parents' generation or strangers; there, say Σοβαρά; or Τι λες τώρα!"},
+    {"id": "w10d2-12", "type": "chunk", "el": "τι λες τώρα!", "en": "you don't say!", "reg": "casual", "note": "Warm surprise. Fine with family of any age, including grandparents."},
+    {"id": "w10d2-13", "type": "chunk", "el": "πλάκα κάνεις;", "en": "are you kidding?", "reg": "casual", "note": "η πλάκα = a joke. Between cousins and friends; with older relatives a plain Σοβαρά; is safer."},
+    {"id": "w10d2-14", "type": "word", "el": "ρε", "en": "casual 'hey / man' between friends; never to elders or strangers", "reg": "casual", "passive": true, "note": "Recognise only. Cousins and friends use it all the time (Έλα ρε! Τι λες, ρε;). It can sound rude: never to grandparents, the parents' generation, shop staff or strangers."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Τα νέα του παππού", "en": "Grandpa's news"},
+      "setting": "Lunch at the grandparents' in Kypseli. Grandpa has big news, and he tells it fast.",
+      "speakers": {"A": {"name": "παππούς Γιώργος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, παλικάρι μου, έλα να σου πω τα νέα! Έκλεισα κρουαζιέρα για μένα και τη γιαγιά, τον Σεπτέμβριο!", "en": "Chris, my lad, come and hear the news! I've booked a cruise for grandma and me, in September!"},
+        {"s": "B", "el": "Μισό λεπτό, παππού. Δεν το έπιασα. Τι έκλεισες;", "en": "Hang on a second, grandpa. I didn't catch that. What did you book?"},
+        {"s": "A", "el": "Κρουαζιέρα! Δέκα μέρες με το καράβι, από νησί σε νησί.", "en": "A cruise! Ten days on the ship, from island to island."},
+        {"s": "B", "el": "Α, κατάλαβα! Σοβαρά; Για δέκα μέρες;", "en": "Ah, I see! Seriously? For ten days?"},
+        {"s": "A", "el": "Σοβαρά! Ο γιατρός είπε ότι η θάλασσα κάνει καλό στην πλάτη μου.", "en": "Seriously! The doctor said the sea is good for my back."},
+        {"s": "B", "el": "Τι εννοείς; Πονάει η πλάτη σου;", "en": "What do you mean? Does your back hurt?"},
+        {"s": "A", "el": "Λίγο, μωρέ, τίποτα σοβαρό. Λοιπόν, φεύγουμε από τον Πειραιά και πάμε Σαντορίνη, Κρήτη, Ρόδο…", "en": "A bit, nothing serious. So, we leave from Piraeus and go to Santorini, Crete, Rhodes…"},
+        {"s": "B", "el": "Πιο σιγά, παππού! Μπορείς να το πεις αλλιώς; Τι είναι «κρουαζιέρα»;", "en": "Slower, grandpa! Can you say it another way? What is a «κρουαζιέρα»?"},
+        {"s": "A", "el": "Ταξίδι με μεγάλο καράβι, παιδί μου. Τρως, κοιμάσαι, βλέπεις νησιά.", "en": "A trip on a big ship, my child. You eat, you sleep, you see islands."},
+        {"s": "B", "el": "Κατάλαβα. Πώς λέγεται «ship» στα ελληνικά; Καράβι;", "en": "Got it. How do you say 'ship' in Greek? Καράβι?"},
+        {"s": "A", "el": "Μπράβο! Καράβι ή πλοίο. Ανυπομονώ!", "en": "Well done! Καράβι or πλοίο. I can't wait!"},
+        {"s": "B", "el": "Τι λες τώρα! Και η γιαγιά; Θέλει να πάει;", "en": "You don't say! And grandma? Does she want to go?"},
+        {"s": "A", "el": "Δεν ξέρω αν θέλει, αλλά τα εισιτήρια τα πήρα ήδη!", "en": "I don't know if she wants to, but I've already bought the tickets!"},
+        {"s": "B", "el": "Ξέχασες να τη ρωτήσεις; Δεν είμαι σίγουρος ότι είναι καλή ιδέα, παππού!", "en": "You forgot to ask her? I'm not sure that's a good idea, grandpa!"}
+      ],
+      "gloss": [
+        {"el": "έκλεισα", "en": "I booked"},
+        {"el": "η κρουαζιέρα", "en": "cruise"},
+        {"el": "το καράβι, το πλοίο", "en": "ship"},
+        {"el": "από νησί σε νησί", "en": "from island to island"},
+        {"el": "μωρέ", "en": "oh, well (filler, mostly older speakers)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι έκλεισε ο παππούς;", "en": "What did grandpa book?"}, "options": ["Ένα δωμάτιο σε ξενοδοχείο", "Ένα ταξίδι με καράβι", "Ένα τραπέζι σε ταβέρνα"], "answer": 1, "items": ["w10d2-02"]},
+        {"type": "mc", "q": {"el": "Τι λέει ο Κρις όταν δεν ξέρει τη λέξη «κρουαζιέρα»;", "en": "What does Chris say when he doesn't know the word «κρουαζιέρα»?"}, "options": ["Τι λες τώρα!", "Ανυπομονώ!", "Μπορείς να το πεις αλλιώς;"], "answer": 2, "items": ["w10d2-03"]},
+        {"type": "tf", "q": {"el": "Η γιαγιά ξέρει για το ταξίδι και θέλει να πάει.", "en": "Grandma knows about the trip and wants to go."}, "answer": false, "why": "«Δεν ξέρω αν θέλει»: he bought the tickets without asking her.", "items": ["w10d2-06", "w10d2-09"]},
+        {"type": "mc", "q": {"el": "Ποιος έχει πρόβλημα στην πλάτη;", "en": "Who has a problem with their back?"}, "options": ["Ο παππούς", "Η γιαγιά", "Ο Κρις"], "answer": 0, "items": ["w08d2-05"]},
+        {"type": "mc", "q": {"el": "Αργότερα η Δάφνη γράφει στον Κρις: «Έλα ρε, σοβαρά; Κρουαζιέρα ο παππούς;» Τι κάνει εδώ το «ρε»;", "en": "Later Dafni texts Chris: «Έλα ρε, σοβαρά; Κρουαζιέρα ο παππούς;» What is «ρε» doing here?"}, "options": ["She is angry with Chris.", "Friendly 'man!' between cousins, adding surprise.", "It means 'grandpa'."], "answer": 1, "why": "ρε is casual and friendly between cousins and friends of a similar age.", "items": ["w10d2-14", "w10d2-11"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Δεν ξέρω αν… / Δεν κατάλαβα τι…", "en": "I don't know if… / I didn't get what…"},
+      "explain": "A question can sit inside a sentence, after ξέρω, θυμάμαι, κατάλαβα or πες μου. A yes-or-no question takes αν (if): Έρχεται; → Δεν ξέρω αν έρχεται. Other questions keep their question word, τι, πού, πότε, πώς or ποιος: Τι είπες; → Δεν κατάλαβα τι είπες. The words stay in normal order, and the tense does not change.",
+      "examples": [
+        {"el": "Δεν ξέρω αν θα έρθει.", "en": "I don't know if he'll come."},
+        {"el": "Δεν κατάλαβα τι είπες.", "en": "I didn't get what you said."},
+        {"el": "Πες μου πότε φτάνεις.", "en": "Tell me when you arrive."}
+      ],
+      "link": "French works the same way: je ne sais pas si…, dis-moi quand…"
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "What do you mean?", "el": "Τι εννοείς;", "items": ["w10d2-01"]},
+        {"en": "Sorry, I didn't catch that.", "el": "Συγγνώμη, δεν το έπιασα.", "items": ["w10d2-02", "w01d4-06"]},
+        {"en": "Can you say it another way?", "el": "Μπορείς να το πεις αλλιώς;", "items": ["w10d2-03"]},
+        {"en": "How do you say 'ticket' in Greek?", "el": "Πώς λέγεται «ticket» στα ελληνικά;", "items": ["w10d2-04"], "note": "The answer is εισιτήριο."},
+        {"en": "Hang on a second, grandpa. Slower, please.", "el": "Μισό λεπτό, παππού. Πιο σιγά, παρακαλώ.", "items": ["w10d2-05", "w01d4-04"]},
+        {"en": "I don't know if she wants to go.", "el": "Δεν ξέρω αν θέλει να πάει.", "items": ["w10d2-06"]},
+        {"en": "I'm not sure. I think he's right.", "el": "Δεν είμαι σίγουρος. Νομίζω ότι έχει δίκιο.", "items": ["w10d2-07", "w09d3-01", "w08d5-05"]},
+        {"en": "Ah, I see! Got it.", "el": "Α, κατάλαβα!", "items": ["w10d2-08"]},
+        {"en": "Sorry, I forgot.", "el": "Συγγνώμη, ξέχασα.", "items": ["w10d2-09"]},
+        {"en": "Seriously? For a month?", "el": "Σοβαρά; Για έναν μήνα;", "items": ["w10d2-10", "w09d5-08"]},
+        {"en": "You don't say! Grandma too?", "el": "Τι λες τώρα! Και η γιαγιά;", "items": ["w10d2-12"]},
+        {"en": "Are you kidding? (to your cousin)", "el": "Πλάκα κάνεις;", "items": ["w10d2-13"], "note": "Cousins and friends. To grandpa, Σοβαρά; is safer."},
+        {"en": "I didn't understand what you said.", "el": "Δεν κατάλαβα τι είπες.", "items": ["w10d2-08", "w05d2-10"]},
+        {"en": "Tell me when you're coming to Athens.", "el": "Πες μου πότε έρχεσαι στην Αθήνα.", "items": ["w04d5-02", "w02d1-05"]},
+        {"en": "I don't know if Dafni can come this year.", "el": "Δεν ξέρω αν μπορεί να έρθει η Δάφνη φέτος.", "items": ["w10d2-06", "w09d5-11"]},
+        {"en": "Uncle hopes to go to Corfu next year.", "el": "Ο θείος ελπίζει να πάει στην Κέρκυρα του χρόνου.", "items": ["w09d5-02", "w09d5-12"]},
+        {"en": "I can't wait! When are you leaving? (to both grandparents)", "el": "Ανυπομονώ! Πότε φεύγετε;", "items": ["w09d5-13"]},
+        {"en": "In my opinion, it's a difficult trip.", "el": "Κατά τη γνώμη μου, είναι δύσκολο ταξίδι.", "items": ["w09d3-07", "w09d3-13", "w09d5-06"]},
+        {"en": "About grandpa's cruise: It depends. Probably in September.", "el": "Εξαρτάται. Μάλλον τον Σεπτέμβριο.", "items": ["w09d3-08", "w09d3-09", "w09d5-10"]},
+        {"en": "What do you mean? Does your back hurt?", "el": "Τι εννοείς; Πονάει η πλάτη σου;", "items": ["w10d2-01", "w08d2-05"]},
+        {"en": "Did the doctor say that you're ill?", "el": "Είπε ο γιατρός ότι είσαι άρρωστος;", "items": ["w08d2-13", "w08d2-08"]},
+        {"en": "I don't know if he has a fever.", "el": "Δεν ξέρω αν έχει πυρετό.", "items": ["w10d2-06", "w08d2-10"]},
+        {"en": "Get well soon, grandpa!", "el": "Περαστικά, παππού!", "items": ["w08d2-14"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "mc", "q": {"el": "Ποιος λέει «ρε» σε ποιον; Ποιο είναι σωστό;", "en": "Who says «ρε» to whom? Which one is right?"}, "options": ["Ο Κρις στη γιαγιά του: «Τι κάνεις, ρε γιαγιά;»", "Η Δάφνη στον Κρις: «Έλα ρε, πού είσαι;»", "Ο Κρις στη φαρμακοποιό: «Ρε, έχετε κάτι για τον λαιμό;»"], "answer": 1, "why": "ρε is for cousins and friends of a similar age. Never to grandparents, staff or strangers.", "items": ["w10d2-14", "w10d2-11"]},
+        {"type": "match", "q": {"el": "Αντιδράσεις: ένωσε τα ελληνικά με τα αγγλικά.", "en": "Reactions: match the Greek to the English."}, "pairs": [["σοβαρά;", "seriously?"], ["τι λες τώρα!", "you don't say!"], ["πλάκα κάνεις;", "are you kidding?"], ["έλα ρε!", "no way! (friends only)"], ["κατάλαβα", "I see, got it"]], "items": ["w10d2-10", "w10d2-12", "w10d2-13", "w10d2-11", "w10d2-08"]},
+        {"type": "gap", "el": "Δεν ξέρω ___ θα έρθει η Δάφνη.", "en": "I don't know if Dafni will come.", "options": ["τι", "αν", "πού"], "answer": 1, "items": ["w10d2-06"]},
+        {"type": "gap", "el": "Δεν κατάλαβα ___ είπες.", "en": "I didn't get what you said.", "options": ["αν", "πότε", "τι"], "answer": 2, "items": ["w10d2-08"]},
+        {"type": "transform", "q": {"el": "Βάλε μπροστά «Δεν ξέρω…».", "en": "Start with «Δεν ξέρω…»."}, "from": "Πού μένει ο Νίκος;", "el": "Δεν ξέρω πού μένει ο Νίκος.", "items": ["w02d1-03"]},
+        {"type": "transform", "q": {"el": "Βάλε μπροστά «Δεν ξέρω αν…».", "en": "Start with «Δεν ξέρω αν…»."}, "from": "Θα έρθει η γιαγιά;", "el": "Δεν ξέρω αν θα έρθει η γιαγιά.", "items": ["w10d2-06"]},
+        {"type": "order", "en": "Hang on a second, I didn't catch that.", "tokens": ["Μισό", "λεπτό,", "δεν", "το", "έπιασα."], "items": ["w10d2-05", "w10d2-02"]},
+        {"type": "mc", "q": {"el": "Ο παππούς λέει μια λέξη που δεν ξέρεις. Τι λες;", "en": "Grandpa uses a word you don't know. What do you say?"}, "options": ["Μπορείς να το πεις αλλιώς;", "Τι λες τώρα!", "Περαστικά!"], "answer": 0, "items": ["w10d2-03"]},
+        {"type": "mc", "q": {"el": "Θέλεις τη λέξη για 'bill'. Ρωτάς:", "en": "You want the word for 'bill'. You ask:"}, "options": ["Τι εννοείς «bill»;", "Δεν ξέρω αν «bill».", "Πώς λέγεται «bill» στα ελληνικά;"], "answer": 2, "items": ["w10d2-04"]},
+        {"type": "tf", "q": {"el": "«Δεν το έπιασα» εδώ σημαίνει «δεν το βρήκα».", "en": "«Δεν το έπιασα» here means 'I didn't find it'."}, "answer": false, "why": "In conversation it means 'I didn't catch what you said'.", "items": ["w10d2-02"]},
+        {"type": "mc", "q": {"el": "Η Δάφνη γράφει: «Πήρα τη δουλειά στο Λονδίνο!» Τι απαντάς;", "en": "Dafni texts: 'I got the job in London!' What do you reply?"}, "options": ["Με εκτίμηση.", "Δεν σε ακούω καλά.", "Σοβαρά; Μπράβο σου!"], "answer": 2, "why": "Σοβαρά; works with anyone. Δάφνη may write Έλα ρε! to you; you only need to understand it.", "items": ["w10d2-10", "w08d5-12"]},
+        {"type": "gap", "el": "Νομίζω ___ έχεις δίκιο.", "options": ["αν", "ότι", "τι"], "answer": 1, "items": ["w09d3-01"]},
+        {"type": "gap", "el": "Πονάει ο ___ μου. Έχετε κάτι για τον λαιμό;", "en": "My throat hurts. Do you have something for the throat?", "options": ["λαιμός", "στομάχι", "πόδι"], "answer": 0, "items": ["w08d2-04", "w08d2-11"]},
+        {"type": "order", "en": "I don't know if she'll travel in August.", "tokens": ["Δεν", "ξέρω", "αν", "θα", "ταξιδέψει", "τον", "Αύγουστο."], "items": ["w10d2-06", "w09d5-07", "w09d5-10"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "παππούς Γιώργος", "who": "your grandfather, 82, from Kypseli. Speaks fast, tells long stories, calls you παλικάρι μου; proud you are learning Greek."},
+      "setting": "Coffee at the grandparents' flat. Grandpa has surprising news and tells it fast, with words you don't know. He does not simplify unless you ask.",
+      "goals": [
+        {"el": "Σταμάτα τον τρεις φορές: «Μισό λεπτό», «Τι εννοείς;».", "en": "Stop him three times: «Μισό λεπτό», «Τι εννοείς;»."},
+        {"el": "Ρώτα πώς λέγεται μία λέξη στα ελληνικά.", "en": "Ask how to say one word in Greek."},
+        {"el": "Αντίδρασε στα νέα: «Σοβαρά;», «Τι λες τώρα!».", "en": "React to the news: «Σοβαρά;», «Τι λες τώρα!»."},
+        {"el": "Πες κάτι που δεν ξέρεις: «Δεν ξέρω αν…».", "en": "Say something you don't know: «Δεν ξέρω αν…»."}
+      ],
+      "opener": "Παλικάρι μου, κάτσε, κάτσε! Έχω μεγάλα νέα: πούλησα το αυτοκίνητο και πήρα μηχανάκι!",
+      "twist": "He uses one or two words Chris cannot know yet (μηχανάκι = scooter, κράνος = helmet) and keeps talking fast until Chris stops him. Then he adds a second surprise: grandma doesn't know yet, and Chris must not tell her."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative to tell you some real news fast, as they would to anyone. Interrupt at least three times in Greek to check what they mean, and react to the news.",
+      "phrases": [
+        {"el": "Μισό λεπτό, δεν το έπιασα.", "en": "Hang on a second, I didn't catch that."},
+        {"el": "Τι εννοείς;", "en": "What do you mean?"},
+        {"el": "Μπορείς να το πεις αλλιώς;", "en": "Can you say it another way?"},
+        {"el": "Πώς λέγεται αυτό στα ελληνικά;", "en": "How do you say this in Greek?"},
+        {"el": "Σοβαρά; Τι λες τώρα!", "en": "Seriously? You don't say!"}
+      ],
+      "relativeNote": {"el": "Πες μου τα νέα σου γρήγορα, όπως μιλάς σε όλους. Μην γυρίσεις στα αγγλικά. Όταν σε σταματάω, πες το με άλλα λόγια.", "en": "Tell me some news, fast, the way you talk to everyone. Don't switch to English. When I stop you, say it in other words."},
+      "selfCheck": [
+        {"el": "Σταμάτησα τον συγγενή τρεις φορές στα ελληνικά.", "en": "I stopped my relative three times in Greek."},
+        {"el": "Ρώτησα μία λέξη με «Πώς λέγεται…;».", "en": "I asked for one word with «Πώς λέγεται…;»."},
+        {"el": "Αντέδρασα στα νέα χωρίς αγγλικά.", "en": "I reacted to the news without English."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Dafni texts you: «Άφησα τη δουλειά μου! Ανοίγω δικό μου μπαρ στο Κουκάκι με μια φίλη!» Reply: react, and ask about two things you did not understand or want to know.",
+      "model": {"el": "Τι λες τώρα! Σοβαρά; Μισό λεπτό, δεν κατάλαβα: τι σημαίνει «άφησα»; Και πότε ανοίγει το μπαρ; Μπράβο σου!", "en": "You don't say! Seriously? Hang on, I didn't get it: what does «άφησα» mean? And when does the bar open? Good for you!"},
+      "checklist": [
+        "One reaction first: Σοβαρά; or Τι λες τώρα!",
+        "Two questions, each ending with ;",
+        "No ρε in your own message to a relative older than you."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ποιο δώρο;", "en": "Which present?"},
+      "text": [
+        {"el": "Θεία Ελένη: «Παιδιά, η γιορτή του παππού είναι την Κυριακή. Μην ξεχάσετε το δώρο!»", "en": "Aunt Eleni: 'Everyone, grandpa's name day is on Sunday. Don't forget the present!'"},
+        {"el": "Κρις: «Ποιο δώρο; Τι εννοείς; Δεν ξέρω αν πρέπει να φέρω κάτι.»", "en": "Chris: 'Which present? What do you mean? I don't know if I have to bring something.'"},
+        {"el": "Δάφνη: «Έλα ρε, Κρις! Το είπαμε στο τηλέφωνο!»", "en": "Dafni: 'Come on, Chris! We said it on the phone!'"},
+        {"el": "Κρις: «Μισό λεπτό, δεν θυμάμαι. Μπορείς να το πεις αλλιώς;»", "en": "Chris: 'Hang on, I don't remember. Can you say it another way?'"},
+        {"el": "Δάφνη: «Πήραμε όλοι μαζί ένα καινούργιο κινητό για τον παππού. Βάζεις κι εσύ είκοσι ευρώ.»", "en": "Dafni: 'We all bought grandpa a new mobile together. You chip in twenty euros too.'"},
+        {"el": "Κρις: «Α, κατάλαβα! Τέλεια. Και πού θα βρεθούμε;»", "en": "Chris: 'Ah, got it! Great. And where shall we meet?'"},
+        {"el": "Θεία Ελένη: «Στο σπίτι της γιαγιάς, στις δύο. Φέρε και όρεξη!»", "en": "Aunt Eleni: 'At grandma's, at two. Bring your appetite too!'"}
+      ],
+      "gloss": [
+        {"el": "μην ξεχάσετε", "en": "don't forget (to several people)"},
+        {"el": "το είπαμε", "en": "we talked about it"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι δώρο πήραν για τον παππού;", "en": "What present did they get grandpa?"}, "options": ["Ένα βιβλίο", "Ένα ρολόι", "Ένα κινητό"], "answer": 2, "items": ["w10d1-09"]},
+        {"type": "tf", "q": {"el": "Ο Κρις θυμάται το δώρο.", "en": "Chris remembers the present."}, "answer": false, "why": "«Δεν θυμάμαι.»", "items": ["w08d1-05"]},
+        {"type": "mc", "q": {"el": "Πόσα λεφτά δίνει ο Κρις;", "en": "How much money does Chris give?"}, "options": ["Δέκα ευρώ", "Είκοσι ευρώ", "Πενήντα ευρώ"], "answer": 1},
+        {"type": "mc", "q": {"el": "Η Δάφνη γράφει «Έλα ρε, Κρις!». Πώς ακούγεται;", "en": "Dafni writes «Έλα ρε, Κρις!». How does it sound?"}, "options": ["Very angry", "Friendly and a bit impatient, like a cousin", "Polite, as to a stranger"], "answer": 1, "items": ["w10d2-14", "w10d2-11"]}
+      ],
+      "retell": "Tell the story in your own words: what auntie wrote, what Chris didn't understand, what Dafni explained. 60 seconds, then 45, then 30."
+    }
+  }
+}

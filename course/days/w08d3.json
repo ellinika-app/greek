@@ -1,0 +1,190 @@
+{
+  "id": "w08d3",
+  "week": 8,
+  "day": 3,
+  "kind": "lesson",
+  "art": "village",
+  "title": {"el": "Όταν ήμουν μικρός", "en": "When I was little"},
+  "canDo": {"el": "Λέω πώς ήταν τα πράγματα παλιά και τι έκανα.", "en": "I can say how things used to be and what I used to do."},
+  "grammarId": "g-w08d3",
+  "items": [
+    {"id": "w08d3-01", "type": "chunk", "el": "όταν ήμουν μικρός", "en": "when I was little (said by a man)", "note": "A woman says όταν ήμουν μικρή. To ask: όταν ήσουν μικρός / μικρή;"},
+    {"id": "w08d3-02", "type": "word", "el": "έμενα", "en": "I used to live", "note": "From μένω. Past habit or a long state: Έμενα κοντά στο σχολείο."},
+    {"id": "w08d3-03", "type": "word", "el": "πήγαινα", "en": "I used to go; I was going", "note": "From πηγαίνω. Compare πήγα: I went (once)."},
+    {"id": "w08d3-04", "type": "word", "el": "έπαιζα", "en": "I used to play", "note": "Compare έπαιξα: I played (once)."},
+    {"id": "w08d3-05", "type": "word", "el": "έτρωγα", "en": "I used to eat; I was eating", "note": "Compare έφαγα: I ate (once)."},
+    {"id": "w08d3-06", "type": "word", "el": "έλεγα", "en": "I used to say; I was saying", "note": "Compare είπα: I said (once)."},
+    {"id": "w08d3-07", "type": "word", "el": "ήθελα", "en": "I wanted", "note": "Wanting lasts, so Greek uses this form: Ήθελα να έρθω. You know θα ήθελα (I would like) from week 3."},
+    {"id": "w08d3-08", "type": "word", "el": "μπορούσα", "en": "I could", "ex": {"el": "Τότε δεν μπορούσα να μιλήσω ελληνικά.", "en": "Back then I couldn't speak Greek."}},
+    {"id": "w08d3-09", "type": "word", "el": "το καλοκαίρι", "en": "summer", "note": "Also 'in summer': Το καλοκαίρι πάμε στο χωριό."},
+    {"id": "w08d3-10", "type": "chunk", "el": "κάθε καλοκαίρι", "en": "every summer"},
+    {"id": "w08d3-11", "type": "word", "el": "το σχολείο", "en": "school", "link": "σχολείο and English 'school' come from the same Greek word, σχολή."},
+    {"id": "w08d3-12", "type": "word", "el": "το χωριό", "en": "village", "note": "Πάω στο χωριό = I go to the family village. Most Athenian families have one."},
+    {"id": "w08d3-13", "type": "word", "el": "παλιά", "en": "in the old days", "note": "Also the plural of παλιός: τα παλιά σπίτια."},
+    {"id": "w08d3-14", "type": "word", "el": "τότε", "en": "then, back then"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Τα καλοκαίρια της γιαγιάς", "en": "Grandma's summers"},
+      "setting": "Grandma Maria's kitchen in Kypseli, after lunch. She talks about summers in the village, then asks about your childhood.",
+      "speakers": {"A": {"name": "γιαγιά Μαρία", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Ξέρεις, παιδί μου; Όταν ήμουν μικρή, κάθε καλοκαίρι πηγαίναμε στο χωριό.", "en": "You know, my child? When I was little, every summer we went to the village."},
+        {"s": "B", "el": "Αλήθεια; Και τι κάνατε εκεί;", "en": "Really? And what did you do there?"},
+        {"s": "A", "el": "Παίζαμε όλη μέρα έξω με τα ξαδέρφια μου. Τηλεόραση δεν είχαμε τότε!", "en": "We played outside all day with my cousins. We didn't have a TV back then!"},
+        {"s": "B", "el": "Και τι τρώγατε;", "en": "And what did you eat?"},
+        {"s": "A", "el": "Ό,τι είχαμε: ψωμί, τυρί, ντομάτες από τον κήπο. Ήταν όλα πολύ νόστιμα.", "en": "Whatever we had: bread, cheese, tomatoes from the garden. It was all delicious."},
+        {"s": "B", "el": "Πηγαίνατε συχνά στην Αθήνα;", "en": "Did you go to Athens often?"},
+        {"s": "A", "el": "Όχι, παιδί μου. Ήταν μακριά, και δεν είχαμε αυτοκίνητο. Κι εσύ; Τι έκανες όταν ήσουν μικρός;", "en": "No, my child. It was far, and we didn't have a car. And you? What did you do when you were little?"},
+        {"s": "B", "el": "Όταν ήμουν μικρός, πήγαινα στο σχολείο με τα πόδια. Μετά έπαιζα με τους φίλους μου.", "en": "When I was little, I walked to school. Then I played with my friends."},
+        {"s": "A", "el": "Και έτρωγες καλά; Στις φωτογραφίες ήσουν πολύ αδύνατος!", "en": "And did you eat well? In the photos you were very thin!"},
+        {"s": "B", "el": "Έτρωγα πολύ! Αλλά μόνο μακαρόνια. Λαχανικά δεν ήθελα.", "en": "I ate a lot! But only pasta. I didn't want vegetables."},
+        {"s": "A", "el": "Χα! Κι ο παππούς σου έτσι ήταν. Έλεγε «όχι» σε όλα.", "en": "Ha! Your grandpa was the same. He said 'no' to everything."},
+        {"s": "B", "el": "Γιαγιά, θυμάσαι το σπίτι στο χωριό;", "en": "Grandma, do you remember the house in the village?"},
+        {"s": "A", "el": "Βέβαια το θυμάμαι! Μια μέρα θα πάμε μαζί.", "en": "Of course I remember it! One day we'll go together."},
+        {"s": "B", "el": "Ναι! Θέλω να το δω.", "en": "Yes! I want to see it."}
+      ],
+      "gloss": [
+        {"el": "έξω", "en": "outside"},
+        {"el": "η τηλεόραση", "en": "television"},
+        {"el": "ό,τι είχαμε", "en": "whatever we had"},
+        {"el": "ο κήπος", "en": "garden"},
+        {"el": "αδύνατος", "en": "thin"},
+        {"el": "μόνο", "en": "only"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού πήγαινε η γιαγιά κάθε καλοκαίρι;", "en": "Where did grandma go every summer?"}, "options": ["Στην Αθήνα", "Στο χωριό", "Στο σχολείο"], "answer": 1, "items": ["w08d3-10", "w08d3-12", "w08d3-03"]},
+        {"type": "tf", "q": {"el": "Στο χωριό είχαν τηλεόραση.", "en": "They had a TV in the village."}, "answer": false, "why": "«Τηλεόραση δεν είχαμε τότε!»", "items": ["w08d3-14"]},
+        {"type": "mc", "q": "How did Chris get to school?", "options": ["By bus", "By car", "On foot"], "answer": 2, "items": ["w08d3-11", "w07d5-10"]},
+        {"type": "mc", "q": {"el": "Τι δεν ήθελε ο Κρις;", "en": "What didn't Chris want?"}, "options": ["Λαχανικά", "Μακαρόνια", "Ψωμί"], "answer": 0, "items": ["w08d3-07"]},
+        {"type": "mc", "q": "Who used to say 'no' to everything?", "options": ["Chris", "Grandpa", "Grandma's cousins"], "answer": 1, "items": ["w08d3-06"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Πήγαινα: κάθε καλοκαίρι, παλιά", "en": "The 'used to' past: πήγαινα"},
+      "explain": "For what used to happen again and again, or was going on, Greek takes the first form (the 'always' form) with past endings: πηγαίνω → πήγαινα, μένω → έμενα, παίζω → έπαιζα. The endings are the ones you know from πήγα: -α, -ες, -ε, -αμε, -ατε, -αν. Compare: Κάθε καλοκαίρι πηγαίναμε στο χωριό (again and again). Πέρσι πήγαμε στο χωριό (once). ήθελα and μπορούσα are this form too.",
+      "examples": [
+        {"el": "Όταν ήμουν μικρός, έμενα σε ένα μικρό σπίτι.", "en": "When I was little, I lived in a small house."},
+        {"el": "Κάθε καλοκαίρι πηγαίναμε στο χωριό.", "en": "Every summer we went to the village."},
+        {"el": "Πέρσι πήγα στο χωριό μία φορά.", "en": "Last year I went to the village once."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "When I was little, I lived in a small house.", "el": "Όταν ήμουν μικρός, έμενα σε ένα μικρό σπίτι.", "items": ["w08d3-01", "w08d3-02", "w03d4-03"]},
+        {"en": "Every summer we went to the village.", "el": "Κάθε καλοκαίρι πηγαίναμε στο χωριό.", "items": ["w08d3-10", "w08d3-03", "w08d3-12"]},
+        {"en": "I used to play all day.", "el": "Έπαιζα όλη μέρα.", "items": ["w08d3-04", "w05d3-14"]},
+        {"en": "I used to eat a lot of bread.", "el": "Έτρωγα πολύ ψωμί.", "items": ["w08d3-05", "w01d5-04"]},
+        {"en": "I always said 'no' to vegetables.", "el": "Έλεγα πάντα «όχι» στα λαχανικά.", "items": ["w08d3-06", "w06d4-01", "w03d1-09"]},
+        {"en": "I always wanted to come to Greece.", "el": "Πάντα ήθελα να έρθω στην Ελλάδα.", "items": ["w08d3-07", "w04d2-06", "w02d1-08"]},
+        {"en": "Back then I couldn't speak Greek.", "el": "Τότε δεν μπορούσα να μιλήσω ελληνικά.", "items": ["w08d3-14", "w08d3-08", "w06d3-04"]},
+        {"en": "In the old days we all ate together every evening.", "el": "Παλιά τρώγαμε όλοι μαζί κάθε βράδυ.", "items": ["w08d3-13", "w08d3-05", "w04d4-08"]},
+        {"en": "Did you go to school on foot?", "el": "Πήγαινες στο σχολείο με τα πόδια;", "items": ["w08d3-03", "w08d3-11", "w07d5-10"]},
+        {"en": "My school was opposite a bakery.", "el": "Το σχολείο μου ήταν απέναντι από έναν φούρνο.", "items": ["w08d3-11", "w07d4-11", "w03d5-09"]},
+        {"en": "I lived next to the square.", "el": "Έμενα δίπλα στην πλατεία.", "items": ["w08d3-02", "w07d4-10", "w07d4-09"]},
+        {"en": "Grandma, tell me! What did you eat back then?", "el": "Γιαγιά, πες μου! Τι τρώγατε τότε;", "items": ["w07d2-01", "w08d3-05", "w08d3-14"]},
+        {"en": "Do you remember the village, grandma?", "el": "Θυμάσαι το χωριό, γιαγιά;", "items": ["w08d1-04", "w08d3-12"]},
+        {"en": "I remember the summers.", "el": "Θυμάμαι τα καλοκαίρια.", "items": ["w08d1-03", "w08d3-09"]},
+        {"en": "I'm glad you're telling me.", "el": "Χαίρομαι που μου το λες.", "items": ["w08d1-10"]},
+        {"en": "I usually eat at eight. Back then I ate at six.", "el": "Συνήθως τρώω στις οχτώ. Τότε έτρωγα στις έξι.", "items": ["w06d3-13", "w08d3-14", "w08d3-05"]},
+        {"en": "I want to ask grandma something.", "el": "Θέλω να ρωτήσω κάτι τη γιαγιά.", "items": ["w06d3-05"]},
+        {"en": "I want to see the village once.", "el": "Θέλω να δω το χωριό μια φορά.", "items": ["w06d3-08", "w08d3-12", "w06d3-14"]},
+        {"en": "I'm in a hurry and I don't remember the way.", "el": "Βιάζομαι και δεν θυμάμαι τον δρόμο.", "items": ["w08d1-14", "w08d1-05", "w07d4-08"]},
+        {"en": "(to a stranger) Turn left at the corner.", "el": "Στρίψτε αριστερά στη γωνία.", "items": ["w07d4-05", "w07d4-04", "w07d4-06"]},
+        {"en": "I'll pay! I want to pay.", "el": "Θα πληρώσω εγώ! Θέλω να πληρώσω.", "items": ["w06d3-02"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Όταν ήμουν μικρός, ___ στο χωριό κάθε καλοκαίρι.", "en": "When I was little, I went to the village every summer.", "options": ["πήγα", "πήγαινα", "θα πάω"], "answer": 1, "why": "κάθε καλοκαίρι: again and again.", "items": ["w08d3-03", "w08d3-10"]},
+        {"type": "gap", "el": "Πέρσι ___ στο χωριό μία φορά.", "en": "Last year I went to the village once.", "options": ["πήγα", "πήγαινα", "πηγαίνω"], "answer": 0, "why": "μία φορά: one event.", "items": ["w08d3-03", "w08d3-12"]},
+        {"type": "match", "q": "Match: now → in the old days.", "pairs": [["μένω", "έμενα"], ["πηγαίνω", "πήγαινα"], ["παίζω", "έπαιζα"], ["τρώω", "έτρωγα"], ["λέω", "έλεγα"], ["θέλω", "ήθελα"]], "items": ["w08d3-02", "w08d3-03", "w08d3-04", "w08d3-05", "w08d3-06", "w08d3-07"]},
+        {"type": "transform", "q": {"el": "Πες το για «παλιά».", "en": "Say it about the old days."}, "from": "Η γιαγιά μένει στο χωριό.", "el": "Παλιά η γιαγιά έμενε στο χωριό.", "items": ["w08d3-02", "w08d3-13", "w08d3-12"]},
+        {"type": "transform", "q": {"el": "Πες το για «εμείς».", "en": "Say it for 'we'."}, "from": "Έπαιζα όλη μέρα.", "el": "Παίζαμε όλη μέρα.", "items": ["w08d3-04"]},
+        {"type": "order", "en": "When I was little, I ate a lot.", "tokens": ["Όταν", "ήμουν", "μικρός,", "έτρωγα", "πολύ."], "items": ["w08d3-01", "w08d3-05"]},
+        {"type": "order", "en": "Back then I couldn't come.", "tokens": ["Τότε", "δεν", "μπορούσα", "να", "έρθω."], "items": ["w08d3-14", "w08d3-08"]},
+        {"type": "mc", "q": "Which sentence is about a habit in the past?", "options": ["Χθες έφαγα ψάρι.", "Αύριο θα φάω ψάρι.", "Παλιά έτρωγα ψάρι κάθε Παρασκευή."], "answer": 2, "items": ["w08d3-13", "w08d3-05"]},
+        {"type": "gap", "el": "Κάθε ___ πηγαίναμε στη γιαγιά.", "en": "Every summer we went to grandma's.", "options": ["καλοκαίρι", "σχολείο", "χωριό"], "answer": 0, "items": ["w08d3-09", "w08d3-10"]},
+        {"type": "mc", "audio": "Παλιά δεν μπορούσα να διαβάσω ελληνικά.", "options": ["I can't read Greek yet.", "In the old days I couldn't read Greek.", "I didn't want to read Greek."], "answer": 1, "items": ["w08d3-13", "w08d3-08", "w06d3-12"]},
+        {"type": "gap", "el": "Θέλω να ___ τη γιαγιά για το χωριό.", "en": "I want to ask grandma about the village.", "options": ["ρωτάω", "ρωτήσω", "ρώτησα"], "answer": 1, "why": "One question, once: the second form after να.", "items": ["w06d3-05"]},
+        {"type": "gap", "el": "___ πίνω τον καφέ σκέτο.", "en": "I usually drink my coffee without sugar.", "options": ["Τότε", "Μια φορά", "Συνήθως"], "answer": 2, "items": ["w06d3-13"]},
+        {"type": "gap", "el": "Δεν ___ πού έμενε ο παππούς.", "en": "I don't remember where grandpa used to live.", "options": ["θυμάσαι", "θυμάμαι", "θυμάται"], "answer": 1, "items": ["w08d1-05", "w08d3-02"]},
+        {"type": "mc", "q": {"el": "Η Δάφνη λέει: «Βιάζομαι!». Τι σημαίνει;", "en": "Dafni says «Βιάζομαι!». What does it mean?"}, "options": ["She's afraid.", "She's getting ready.", "She's in a hurry."], "answer": 2, "items": ["w08d1-14"]},
+        {"type": "gap", "el": "Ο φούρνος είναι ___ από το σχολείο.", "en": "The bakery is opposite the school.", "options": ["απέναντι", "δίπλα", "στη γωνία"], "answer": 0, "why": "απέναντι από; δίπλα στο.", "items": ["w07d4-11", "w08d3-11"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "γιαγιά Μαρία", "who": "your grandmother, 80, lives in Kypseli. Cooks for ten, says παιδί μου, loves telling stories about summers in the village."},
+      "setting": "Her kitchen in Kypseli, after lunch. She remembers summers in the village and wants to hear about your childhood: what you did, ate and played.",
+      "goals": [
+        {"el": "Ρώτα τι έκανε κάθε καλοκαίρι.", "en": "Ask what she used to do every summer."},
+        {"el": "Πες τρία πράγματα που έκανες όταν ήσουν μικρός.", "en": "Say three things you used to do when you were little."},
+        "Use πήγαινα, έτρωγα and έπαιζα at least once each.",
+        "Ask one question with «Θυμάσαι…;»."
+      ],
+      "opener": "Έλα, παιδί μου, κάτσε. Ξέρεις τι κάναμε εμείς κάθε καλοκαίρι στο χωριό;",
+      "twist": "She tells one part of the story twice and changes it the second time (first they walked everywhere, now they had a donkey); ask her which is true."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a grandparent or an older relative how life was when they were young: where they lived, what they ate, what they played. Then tell them three things about your own childhood with the 'used to' form.",
+      "phrases": [
+        {"el": "Πού έμενες όταν ήσουν μικρός; (μικρή;)", "en": "Where did you live when you were little? (to a man / to a woman)"},
+        {"el": "Τι τρώγατε τότε;", "en": "What did you eat back then?"},
+        {"el": "Τι παιχνίδια παίζατε;", "en": "What games did you play?"},
+        {"el": "Όταν ήμουν μικρός, έπαιζα…", "en": "When I was little, I used to play…"},
+        {"el": "Κάθε καλοκαίρι πηγαίναμε…", "en": "Every summer we used to go…"}
+      ],
+      "relativeNote": {"el": "Πες μου πώς ήταν η ζωή όταν ήσουν μικρός ή μικρή. Μετά άκου τι έκανα εγώ και διόρθωσε το «πήγαινα, έτρωγα, έπαιζα».", "en": "Tell me what life was like when you were young. Then listen to what I used to do and correct «πήγαινα, έτρωγα, έπαιζα»."},
+      "selfCheck": [
+        {"el": "Έκανα τρεις ερωτήσεις για τότε.", "en": "I asked three questions about back then."},
+        {"el": "Είπα τρία πράγματα για όταν ήμουν μικρός.", "en": "I said three things about when I was little."},
+        "For habits I used the 'used to' form, not the one-event past."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Γράψε τέσσερις γραμμές για τα καλοκαίρια σου όταν ήσουν μικρός.", "en": "Write four lines about your summers when you were little."},
+      "model": {"el": "Όταν ήμουν μικρός, κάθε καλοκαίρι πηγαίναμε στη γιαγιά μου. Έμενα εκεί δύο εβδομάδες. Έπαιζα με τους ξαδέρφους μου όλη μέρα και έτρωγα πολύ παγωτό. Δεν ήθελα να γυρίσω σπίτι!", "en": "When I was little, every summer we went to my grandmother's. I stayed there two weeks. I played with my cousins all day and ate lots of ice cream. I didn't want to go back home!"},
+      "checklist": [
+        {"el": "«Κάθε καλοκαίρι» + πήγαινα, έπαιζα, έτρωγα.", "en": "«Κάθε καλοκαίρι» with the 'used to' form: πήγαινα, έπαιζα, έτρωγα."},
+        "The stress moves back: πηγαίνω → πήγαινα, παίζω → έπαιζα.",
+        "μικρός: the ending for a man."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η γιαγιά θυμάται το χωριό", "en": "Grandma remembers the village"},
+      "text": [
+        {"el": "Όταν ήμουν μικρή, έμενα στο χωριό με τους γονείς μου.", "en": "When I was little, I lived in the village with my parents."},
+        {"el": "Το σπίτι μας ήταν μικρό, αλλά είχε μεγάλη αυλή.", "en": "Our house was small, but it had a big yard."},
+        {"el": "Κάθε πρωί πήγαινα στο σχολείο με τα πόδια. Ήταν μακριά!", "en": "Every morning I walked to school. It was far!"},
+        {"el": "Το απόγευμα βοηθούσα τη μαμά μου στην κουζίνα.", "en": "In the afternoon I helped my mum in the kitchen."},
+        {"el": "Το καλοκαίρι τρώγαμε όλοι μαζί έξω, κάτω από ένα μεγάλο δέντρο.", "en": "In summer we all ate together outside, under a big tree."},
+        {"el": "Δεν είχαμε πολλά, αλλά περνούσαμε ωραία.", "en": "We didn't have much, but we had a good time."}
+      ],
+      "gloss": [
+        {"el": "οι γονείς", "en": "parents"},
+        {"el": "η αυλή", "en": "yard, courtyard"},
+        {"el": "βοηθούσα", "en": "I used to help"},
+        {"el": "κάτω από ένα δέντρο", "en": "under a tree"},
+        {"el": "περνούσαμε ωραία", "en": "we had a good time (again and again)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πώς πήγαινε η γιαγιά στο σχολείο;", "en": "How did grandma get to school?"}, "options": ["Με το λεωφορείο", "Με τα πόδια", "Με το αυτοκίνητο"], "answer": 1, "items": ["w08d3-03", "w08d3-11"]},
+        {"type": "tf", "q": {"el": "Το σπίτι τους ήταν μεγάλο.", "en": "Their house was big."}, "answer": false, "why": "«Το σπίτι μας ήταν μικρό»"},
+        {"type": "mc", "q": {"el": "Πού έτρωγαν το καλοκαίρι;", "en": "Where did they eat in summer?"}, "options": ["Στην κουζίνα", "Στο σχολείο", "Έξω, κάτω από ένα δέντρο"], "answer": 2, "items": ["w08d3-09", "w08d3-05"]}
+      ],
+      "retell": "Tell grandma's story aloud, starting «Όταν ήταν μικρή…»: 60 seconds, then 45, then 30."
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "w04d4",
+  "week": 4,
+  "day": 4,
+  "kind": "lesson",
+  "art": "table",
+  "title": "Let's all eat together",
+  "canDo": "I can suggest a family meal and agree on the day, the time and the place.",
+  "grammarId": "g-w04d4",
+  "items": [
+    {"id": "w04d4-01", "type": "chunk", "el": "τι λες;", "en": "what do you say? what do you think?", "note": "From λέω, I say: λες = you say."},
+    {"id": "w04d4-02", "type": "chunk", "el": "τι λες να φάμε όλοι μαζί;", "en": "how about we all eat together?"},
+    {"id": "w04d4-03", "type": "word", "el": "πάμε;", "en": "shall we go?", "note": "Without the question: Πάμε! = Let's go!"},
+    {"id": "w04d4-04", "type": "chunk", "el": "τι ώρα;", "en": "what time?"},
+    {"id": "w04d4-05", "type": "chunk", "el": "πού θα βρεθούμε;", "en": "where shall we meet?", "note": "Learn it as a whole phrase."},
+    {"id": "w04d4-06", "type": "chunk", "el": "στο σπίτι μου", "en": "at my place"},
+    {"id": "w04d4-07", "type": "chunk", "el": "έλα σπίτι", "en": "come over", "note": "σπίτι with no article means 'home': Πάω σπίτι."},
+    {"id": "w04d4-08", "type": "chunk", "el": "όλοι μαζί", "en": "all together"},
+    {"id": "w04d4-09", "type": "chunk", "el": "να κανονίσουμε", "en": "let's arrange it", "note": "As a question: Να κανονίσουμε κάτι; = Shall we arrange something?"},
+    {"id": "w04d4-10", "type": "chunk", "el": "ωραία ιδέα", "en": "nice idea"},
+    {"id": "w04d4-11", "type": "word", "el": "σύμφωνοι", "en": "agreed", "note": "Closes a plan: Σύμφωνοι!"},
+    {"id": "w04d4-12", "type": "chunk", "el": "θα φέρω", "en": "I'll bring"},
+    {"id": "w04d4-13", "type": "chunk", "el": "τι να φέρω;", "en": "what should I bring?", "note": "Say it every time you are invited; the answer is usually «Τίποτα!», and you bring something anyway."},
+    {"id": "w04d4-14", "type": "chunk", "el": "το Σάββατο το βράδυ", "en": "on Saturday evening", "note": "Day first, then the part of the day, each with its article."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Να κανονίσουμε;", "en": "Shall we arrange something?"},
+      "setting": "You and aunt Eleni plan a family dinner: which day, what time, whose house, who brings what.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "B", "el": "Θεία, να κανονίσουμε κάτι; Τι λες να φάμε όλοι μαζί;", "en": "Auntie, shall we arrange something? How about we all eat together?"},
+        {"s": "A", "el": "Ωραία ιδέα, αγόρι μου! Πότε;", "en": "Nice idea, my boy! When?"},
+        {"s": "B", "el": "Την Παρασκευή το βράδυ;", "en": "Friday evening?"},
+        {"s": "A", "el": "Την Παρασκευή ο θείος δουλεύει στο μαγαζί. Το Σάββατο το βράδυ;", "en": "On Friday your uncle works at the shop. Saturday evening?"},
+        {"s": "B", "el": "Σύμφωνοι, το Σάββατο. Πού θα βρεθούμε; Σε μια ταβέρνα;", "en": "Agreed, Saturday. Where shall we meet? At a taverna?"},
+        {"s": "A", "el": "Όχι, όχι! Ελάτε σπίτι. Στο σπίτι μου, όλοι μαζί.", "en": "No, no! Come over. At my place, all together."},
+        {"s": "B", "el": "Εντάξει. Τι ώρα;", "en": "OK. What time?"},
+        {"s": "A", "el": "Στις οχτώ. Θα κάνω παστίτσιο.", "en": "At eight. I'll make pastitsio."},
+        {"s": "B", "el": "Μμμ! Τι να φέρω; Κρασί;", "en": "Mmm! What should I bring? Wine?"},
+        {"s": "A", "el": "Τίποτα, παιδί μου. Ένα κρασί, άμα θέλεις.", "en": "Nothing, my dear. A bottle of wine, if you like."},
+        {"s": "B", "el": "Θα φέρω κρασί και ένα γλυκό. Να πάρω τηλέφωνο τη γιαγιά;", "en": "I'll bring wine and a dessert. Shall I call grandma?"},
+        {"s": "A", "el": "Ναι, πάρε τη γιαγιά και τον παππού. Εγώ θα πάρω τη Δάφνη.", "en": "Yes, call grandma and grandpa. I'll call Dafni."},
+        {"s": "B", "el": "Ωραία. Το Σάββατο το βράδυ, στις οχτώ, στο σπίτι σου.", "en": "Good. Saturday evening, at eight, at your place."},
+        {"s": "A", "el": "Σύμφωνοι! Άντε, τα λέμε!", "en": "Agreed! Right then, see you!"}
+      ],
+      "gloss": [
+        {"el": "το μαγαζί", "en": "the shop"},
+        {"el": "ελάτε", "en": "come (to several people)"},
+        {"el": "παστίτσιο", "en": "baked pasta with minced meat"},
+        {"el": "άμα θέλεις", "en": "if you like"},
+        {"el": "πάρε", "en": "call (on the phone)"},
+        {"el": "άντε", "en": "right then; come on (casual)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Who suggests the dinner?", "options": ["Eleni", "Chris", "Grandma"], "answer": 1, "items": ["w04d4-02", "w04d4-09"]},
+        {"type": "mc", "q": "Why not Friday?", "options": ["Eleni is tired", "Uncle Nikos works", "Chris is busy"], "answer": 1, "items": ["w04d1-05"]},
+        {"type": "mc", "q": "Where will they eat?", "options": ["At a taverna", "At grandma's", "At Eleni's"], "answer": 2, "items": ["w04d4-05", "w04d4-06", "w04d4-07"]},
+        {"type": "mc", "q": "What time?", "options": ["At eight", "At seven", "At nine"], "answer": 0, "items": ["w04d4-04", "w04d4-14"]},
+        {"type": "tf", "q": "Eleni wants Chris to bring a lot of things.", "answer": false, "why": "«Τίποτα, παιδί μου.»", "items": ["w04d4-13"]},
+        {"type": "mc", "q": "What will Chris bring?", "options": ["Pastitsio", "Wine and a dessert", "Bread"], "answer": 1, "items": ["w04d4-12"]}
+      ],
+      "shadow": [0, 2, 4, 8, 10, 12]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Πάμε; Τι λες να…;", "en": "Suggesting a plan"},
+      "explain": "Three ways to suggest a plan. Πάμε; on its own: Πάμε για καφέ; = Shall we go for a coffee? Τι λες να + a we-form: Τι λες να φάμε μαζί; = How about we eat together? And a question that starts with να asks 'shall I' or 'shall we': Να έρθω στις οχτώ; Τι να φέρω; Say yes with «Ωραία ιδέα!» or close the plan with «Σύμφωνοι!».",
+      "examples": [
+        {"el": "Πάμε για φαγητό;", "en": "Shall we go for something to eat?"},
+        {"el": "Τι λες να έρθεις το Σάββατο;", "en": "How about you come on Saturday?"},
+        {"el": "Να φέρω κρασί;", "en": "Shall I bring wine?"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "What do you say?", "el": "Τι λες;", "items": ["w04d4-01"]},
+        {"en": "How about we all eat together?", "el": "Τι λες να φάμε όλοι μαζί;", "items": ["w04d4-02"]},
+        {"en": "Shall we go?", "el": "Πάμε;", "items": ["w04d4-03"]},
+        {"en": "Shall we go for a coffee?", "el": "Πάμε για καφέ;", "items": ["w04d4-03"]},
+        {"en": "What time?", "el": "Τι ώρα;", "items": ["w04d4-04"]},
+        {"en": "Where shall we meet?", "el": "Πού θα βρεθούμε;", "items": ["w04d4-05"]},
+        {"en": "At my place, at eight.", "el": "Στο σπίτι μου, στις οχτώ.", "items": ["w04d4-06", "w02d5-03"]},
+        {"en": "Come over, auntie!", "el": "Έλα σπίτι, θεία!", "items": ["w04d4-07"]},
+        {"en": "All together!", "el": "Όλοι μαζί!", "items": ["w04d4-08"]},
+        {"en": "Shall we arrange something for Sunday?", "el": "Να κανονίσουμε κάτι για την Κυριακή;", "items": ["w04d4-09", "w04d1-07"]},
+        {"en": "Nice idea!", "el": "Ωραία ιδέα!", "items": ["w04d4-10"]},
+        {"en": "Agreed: Saturday evening.", "el": "Σύμφωνοι: το Σάββατο το βράδυ.", "items": ["w04d4-11", "w04d4-14"]},
+        {"en": "I'll bring wine.", "el": "Θα φέρω κρασί.", "items": ["w04d4-12", "w03d1-12"]},
+        {"en": "What should I bring?", "el": "Τι να φέρω;", "items": ["w04d4-13"]},
+        {"en": "Shall I bring olives and oranges?", "el": "Να φέρω ελιές και πορτοκάλια;", "items": ["w04d4-13", "w03d5-04", "w03d5-02"]},
+        {"en": "I'll bring a kilo of tomatoes from the market.", "el": "Θα φέρω ένα κιλό ντομάτες από τη λαϊκή.", "items": ["w04d4-12", "w03d5-06", "w03d5-01", "w03d5-10"]},
+        {"en": "I can come at nine.", "el": "Μπορώ να έρθω στις εννιά.", "items": ["w04d2-02", "w04d2-06"]},
+        {"en": "Can you come, grandpa?", "el": "Μπορείς να έρθεις, παππού;", "items": ["w04d2-03", "w04d2-06"]},
+        {"en": "First I have to leave work.", "el": "Πρώτα πρέπει να φύγω από τη δουλειά.", "items": ["w04d2-14", "w04d2-05", "w04d2-07"]},
+        {"en": "We are twelve!", "el": "Είμαστε δώδεκα!", "items": ["w02d4-11", "w02d4-01"]},
+        {"en": "Do you all want wine?", "el": "Θέλετε κρασί;", "items": ["w02d4-14", "w03d1-12"]},
+        {"en": "We have bread and salad.", "el": "Έχουμε ψωμί και σαλάτα.", "items": ["w02d4-13", "w01d5-04", "w03d1-08"]},
+        {"en": "Hello everyone! How are you?", "el": "Γεια σας! Τι κάνετε;", "items": ["w01d1-02", "w02d4-10"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "order", "en": "How about we all eat together?", "tokens": ["Τι", "λες", "να", "φάμε", "όλοι", "μαζί;"], "items": ["w04d4-02"]},
+        {"type": "gap", "el": "___ για καφέ;", "en": "Shall we go for a coffee?", "options": ["Πάμε", "Πάω", "Πας"], "answer": 0, "items": ["w04d4-03"]},
+        {"type": "mc", "q": "You want to ask 'where shall we meet?'", "options": ["Τι ώρα;", "Τι να φέρω;", "Πού θα βρεθούμε;"], "answer": 2, "items": ["w04d4-05", "w04d4-04", "w04d4-13"]},
+        {"type": "mc", "q": "Your aunt suggests Saturday at eight. You agree:", "options": ["Σύμφωνοι!", "Τι λες;", "Πού;"], "answer": 0, "items": ["w04d4-11"]},
+        {"type": "mc", "q": "You want to know what to bring:", "options": ["Θα φέρω.", "Πάμε;", "Τι να φέρω;"], "answer": 2, "items": ["w04d4-13", "w04d4-12"]},
+        {"type": "transform", "q": "Turn it into a suggestion with «Τι λες να…;».", "from": "Θα φάμε μαζί.", "el": "Τι λες να φάμε μαζί;", "items": ["w04d4-02", "w04d2-13"]},
+        {"type": "transform", "q": "Answer: say you'll bring wine.", "from": "Τι να φέρω;", "el": "Θα φέρω κρασί.", "items": ["w04d4-12", "w04d4-13"]},
+        {"type": "gap", "el": "Έλα ___, θεία!", "en": "Come over, auntie!", "options": ["σπίτι", "ιδέα", "σύμφωνοι"], "answer": 0, "items": ["w04d4-07"]},
+        {"type": "match", "q": "Match the question and the answer.", "pairs": [["Τι ώρα;", "Στις οχτώ."], ["Πού θα βρεθούμε;", "Στο σπίτι μου."], ["Τι να φέρω;", "Ένα κρασί."], ["Τι λες;", "Ωραία ιδέα!"]], "items": ["w04d4-04", "w04d4-05", "w04d4-06", "w04d4-13", "w04d4-01", "w04d4-10"]},
+        {"type": "gap", "el": "Θα έρθω το Σάββατο ___ βράδυ.", "options": ["στο", "το", "τη"], "answer": 1, "items": ["w04d4-14"]},
+        {"type": "mc", "q": "Which one means 'let's arrange it'?", "options": ["όλοι μαζί", "ωραία ιδέα", "να κανονίσουμε"], "answer": 2, "items": ["w04d4-09", "w04d4-08", "w04d4-10"]},
+        {"type": "gap", "el": "___ δώδεκα στο τραπέζι!", "en": "We are twelve at the table!", "options": ["Είμαστε", "Είστε", "Είμαι"], "answer": 0, "items": ["w02d4-11", "w03d3-08"]},
+        {"type": "mc", "q": "«Θέλετε κρασί;» is said to:", "options": ["one person you know", "several people, or politely", "yourself"], "answer": 1, "items": ["w02d4-14"]},
+        {"type": "order", "en": "I can't come. I have to leave.", "tokens": ["Δεν", "μπορώ", "να", "έρθω.", "Πρέπει", "να", "φύγω."], "items": ["w04d2-04", "w04d2-06", "w04d2-05", "w04d2-07"]},
+        {"type": "gap", "el": "Πόσο κάνουν οι ___;", "options": ["λάδι", "ελιές", "κιλό"], "answer": 1, "items": ["w03d5-04", "w03d5-08"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, always offering coffee and food."},
+      "setting": "Her balcony in Pagrati. You plan a family dinner together: which day, what time, whose house, who brings what.",
+      "goals": [
+        "Suggest the dinner with «Τι λες να…;».",
+        "Agree on the day and the time.",
+        {"el": "Ρώτα «Τι να φέρω;» και πες τι θα φέρεις.", "en": "Ask what to bring and say what you'll bring."},
+        "Close the plan with «Σύμφωνοι!»."
+      ],
+      "opener": "Έλα, αγόρι μου! Κάτσε. Θέλεις έναν καφέ;",
+      "twist": "Once you agree a day, she remembers uncle Nikos works that evening and asks to change the day; then she asks you to bring something specific."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Arrange something real with a relative in Greek: a call, a meal or a coffee. Fix the day and the time, and finish with «Σύμφωνοι!». In person, on a call or by text.",
+      "phrases": [
+        {"el": "Τι λες να πάμε για καφέ;", "en": "How about we go for a coffee?"},
+        {"el": "Ποια μέρα; Το Σάββατο;", "en": "Which day? Saturday?"},
+        {"el": "Τι ώρα; Στις έξι;", "en": "What time? At six?"},
+        {"el": "Πού θα βρεθούμε;", "en": "Where shall we meet?"},
+        {"el": "Τι να φέρω;", "en": "What should I bring?"},
+        {"el": "Σύμφωνοι!", "en": "Agreed!"}
+      ],
+      "relativeNote": {"el": "Θέλω να κανονίσουμε κάτι στα ελληνικά: μέρα, ώρα και μέρος. Μίλα μου μόνο ελληνικά!", "en": "I want us to arrange something in Greek: day, time and place. Speak to me only in Greek!"},
+      "selfCheck": [
+        {"el": "Μέρα, ώρα, μέρος: έτοιμα!", "en": "Day, time, place: all fixed!"},
+        "I made the suggestion myself, with «Τι λες να…;» or «Πάμε;».",
+        "I said what I'll bring, or asked «Τι να φέρω;»."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "A message to the family group: propose a dinner with day, time and place, and ask what everyone thinks.",
+      "model": {"el": "Γεια σας! Τι λέτε να φάμε όλοι μαζί το Σάββατο το βράδυ; Στο σπίτι μου, στις οχτώ. Θα κάνω παστίτσιο!", "en": "Hi everyone! How about we all eat together on Saturday evening? At my place, at eight. I'll make pastitsio!"},
+      "checklist": [
+        "To the whole family: γεια σας and τι λέτε, the plural forms.",
+        "Day, time and place are all there.",
+        "The question ends with ;"
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η οικογένεια στο κινητό", "en": "The family group chat"},
+      "text": [
+        {"el": "Θεία Ελένη: Παιδιά, τι λέτε να φάμε όλοι μαζί την Κυριακή;", "en": "Aunt Eleni: Everyone, how about we all eat together on Sunday?"},
+        {"el": "Δάφνη: Ωραία ιδέα! Τι ώρα;", "en": "Dafni: Nice idea! What time?"},
+        {"el": "Θεία Ελένη: Στις δύο, στο σπίτι μου.", "en": "Aunt Eleni: At two, at my place."},
+        {"el": "Παππούς: Η γιαγιά και εγώ θα έρθουμε νωρίς.", "en": "Grandpa: Grandma and I will come early."},
+        {"el": "Κρις: Σύμφωνοι! Τι να φέρω;", "en": "Chris: Agreed! What should I bring?"},
+        {"el": "Θεία Ελένη: Ψωμί από τον φούρνο, Κρις.", "en": "Aunt Eleni: Bread from the bakery, Chris."},
+        {"el": "Δάφνη: Και εγώ θα φέρω γλυκό!", "en": "Dafni: And I'll bring a dessert!"},
+        {"el": "Θείος Νίκος: Και το κρασί; Το κρασί από μένα!", "en": "Uncle Nikos: And the wine? The wine's on me!"}
+      ],
+      "gloss": [
+        {"el": "παιδιά", "en": "everyone, guys (any age)"},
+        {"el": "θα έρθουμε", "en": "we'll come"},
+        {"el": "από μένα", "en": "from me: 'it's on me'"},
+        {"el": "στο κινητό", "en": "on the mobile phone"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What day is the lunch?", "options": ["Saturday", "Sunday", "Friday"], "answer": 1},
+        {"type": "mc", "q": "What does Chris bring?", "options": ["Wine", "Dessert", "Bread from the bakery"], "answer": 2},
+        {"type": "tf", "q": "Grandpa and grandma will come early.", "answer": true}
+      ],
+      "retell": "Tell the whole plan aloud from memory: which day, what time, where, who brings what. 60 seconds, then 45, then 30."
+    }
+  }
+}

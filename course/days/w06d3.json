@@ -1,0 +1,192 @@
+{
+  "id": "w06d3",
+  "week": 6,
+  "day": 3,
+  "kind": "lesson",
+  "art": "plan",
+  "title": "Two forms for every verb",
+  "canDo": "I can choose between 'do it regularly' and 'do it once' after να and θα.",
+  "grammarId": "g-w06d3",
+  "items": [
+    {"id": "w06d3-01", "type": "pattern", "el": "αγοράζω → να αγοράσω", "en": "buy: in general → once", "say": "αγοράζω, να αγοράσω", "note": "The σ of the past αγόρασα, with the stress where the present has it: να αγοράσω."},
+    {"id": "w06d3-02", "type": "pattern", "el": "πληρώνω → να πληρώσω", "en": "pay", "say": "πληρώνω, να πληρώσω"},
+    {"id": "w06d3-03", "type": "pattern", "el": "δουλεύω → να δουλέψω", "en": "work", "say": "δουλεύω, να δουλέψω", "note": "ευ + σ gives ψ, as in the past δούλεψα."},
+    {"id": "w06d3-04", "type": "pattern", "el": "μιλάω → να μιλήσω", "en": "speak", "say": "μιλάω, να μιλήσω"},
+    {"id": "w06d3-05", "type": "pattern", "el": "ρωτάω → να ρωτήσω", "en": "ask", "say": "ρωτάω, να ρωτήσω"},
+    {"id": "w06d3-06", "type": "pattern", "el": "παίρνω → να πάρω", "en": "take", "say": "παίρνω, να πάρω", "note": "Also 'get, buy, have': θα πάρω έναν καφέ."},
+    {"id": "w06d3-07", "type": "pattern", "el": "δίνω → να δώσω", "en": "give", "say": "δίνω, να δώσω"},
+    {"id": "w06d3-08", "type": "pattern", "el": "βλέπω → να δω", "en": "see", "say": "βλέπω, να δω"},
+    {"id": "w06d3-09", "type": "pattern", "el": "λέω → να πω", "en": "say", "say": "λέω, να πω"},
+    {"id": "w06d3-10", "type": "pattern", "el": "τρώω → να φάω", "en": "eat", "say": "τρώω, να φάω"},
+    {"id": "w06d3-11", "type": "pattern", "el": "πίνω → να πιω", "en": "drink", "say": "πίνω, να πιω"},
+    {"id": "w06d3-12", "type": "pattern", "el": "διαβάζω → να διαβάσω", "en": "read, study", "say": "διαβάζω, να διαβάσω"},
+    {"id": "w06d3-13", "type": "word", "el": "συνήθως", "en": "usually", "note": "A habit word, so the first form follows: συνήθως τρώω στις δύο."},
+    {"id": "w06d3-14", "type": "chunk", "el": "μια φορά", "en": "once, one time", "note": "Two times: δύο φορές."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "Dafni's new life",
+      "setting": "A café in Koukaki. Cousin Dafni tells Chris about her new healthy habits, and then about tonight.",
+      "speakers": {"A": {"name": "ξαδέρφη Δάφνη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα ρε Κρις! Ξέρεις κάτι; Από σήμερα, καινούργια ζωή!", "en": "Hey Chris! You know what? From today, a new life!"},
+        {"s": "B", "el": "Αλήθεια; Τι κάνεις κάθε μέρα;", "en": "Really? What do you do every day?"},
+        {"s": "A", "el": "Κάθε πρωί πίνω νερό και τρώω φρούτα. Θέλω να τρώω καλά.", "en": "Every morning I drink water and eat fruit. I want to eat well."},
+        {"s": "B", "el": "Ωραία! Και καφέ δεν πίνεις;", "en": "Nice! And you don't drink coffee?"},
+        {"s": "A", "el": "Πίνω, αλλά μόνο έναν, το πρωί. Και διαβάζω ισπανικά κάθε βράδυ.", "en": "I do, but only one, in the morning. And I study Spanish every evening."},
+        {"s": "B", "el": "Τέλεια! Εγώ θέλω να διαβάζω ελληνικά κάθε μέρα.", "en": "Great! I want to study Greek every day."},
+        {"s": "A", "el": "Μπράβο σου! Και απόψε; Τι θα κάνεις;", "en": "Good for you! And tonight? What will you do?"},
+        {"s": "B", "el": "Θα διαβάσω λίγο, μετά τίποτα.", "en": "I'll study a bit, then nothing."},
+        {"s": "A", "el": "Όχι, όχι! Απόψε θα φάμε σουβλάκι στο Κουκάκι. Μια φορά δεν πειράζει!", "en": "No, no! Tonight we're eating souvlaki in Koukaki. Once doesn't matter!"},
+        {"s": "B", "el": "Και η καινούργια ζωή;", "en": "And the new life?"},
+        {"s": "A", "el": "Από αύριο! Θα σε πάρω τηλέφωνο στις εννιά. Να πιούμε και μια μπίρα;", "en": "From tomorrow! I'll call you at nine. Shall we have a beer too?"},
+        {"s": "B", "el": "Σίγουρα! Αλλά μία, ε; Αύριο δουλεύω νωρίς.", "en": "Sure! But just one, OK? Tomorrow I work early."},
+        {"s": "A", "el": "Εντάξει, παππούλη! Τα λέμε!", "en": "OK, grandpa! See you!"}
+      ],
+      "gloss": [
+        {"el": "η ζωή", "en": "life"},
+        {"el": "μόνο", "en": "only"},
+        {"el": "τα ισπανικά", "en": "Spanish"},
+        {"el": "δεν πειράζει", "en": "it doesn't matter, it's fine"},
+        {"el": "να πιούμε", "en": "(shall) we drink, once"},
+        {"el": "παππούλη", "en": "grandpa (teasing)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι κάνει η Δάφνη κάθε πρωί;", "en": "What does Dafni do every morning?"}, "options": ["Πίνει νερό και τρώει φρούτα.", "Τρώει σουβλάκι.", "Διαβάζει ισπανικά."], "answer": 0, "items": ["w06d3-10", "w06d3-11"]},
+        {"type": "tf", "q": "Chris wants to study Greek every day.", "answer": true, "why": "«Θέλω να διαβάζω ελληνικά κάθε μέρα.»", "items": ["w06d3-12"]},
+        {"type": "mc", "q": "What are they doing tonight?", "options": ["Studying at home", "Eating souvlaki in Koukaki", "Visiting grandma"], "answer": 1, "items": ["w06d3-14"]},
+        {"type": "mc", "q": "Dafni says «διαβάζω ισπανικά», not «διαβάσω». Why?", "options": ["Because it happened in the past", "Because it is polite", "Because she does it every evening"], "answer": 2, "items": ["w06d3-12"]},
+        {"type": "mc", "q": {"el": "Τι ώρα θα πάρει τηλέφωνο η Δάφνη;", "en": "What time will Dafni call?"}, "options": ["Στις οχτώ", "Στις εννιά", "Στις δέκα"], "answer": 1, "items": ["w06d3-06"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Θα διαβάζω ή θα διαβάσω;", "en": "Two forms: ongoing or once"},
+      "explain": "After να and θα, most verbs have two forms. The first is the present form you know (διαβάζω): use it for habits and things that go on. θέλω να διαβάζω κάθε μέρα. The second is for one whole event: θα διαβάσω απόψε. You already know it from the past: διάβασα → να διαβάσω. Some common verbs change completely: τρώω → να φάω, βλέπω → να δω, λέω → να πω.",
+      "examples": [
+        {"el": "Θέλω να τρώω καλά.", "en": "I want to eat well. (in general)"},
+        {"el": "Θέλω να φάω τώρα.", "en": "I want to eat now. (once)"},
+        {"el": "Θα διαβάζω κάθε μέρα. Απόψε θα διαβάσω λίγο.", "en": "I'll study every day. Tonight I'll study a bit."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I want to buy a shirt.", "el": "Θέλω να αγοράσω ένα πουκάμισο.", "items": ["w06d3-01", "w06d2-03"]},
+        {"en": "I usually buy bread at the bakery.", "el": "Συνήθως αγοράζω ψωμί στον φούρνο.", "items": ["w06d3-01", "w06d3-13", "w03d5-09"]},
+        {"en": "I want to pay now.", "el": "Θέλω να πληρώσω τώρα.", "items": ["w06d3-02"]},
+        {"en": "I usually pay in cash.", "el": "Συνήθως πληρώνω μετρητά.", "items": ["w06d3-02", "w06d3-13", "w03d2-12"]},
+        {"en": "I have to work tomorrow.", "el": "Πρέπει να δουλέψω αύριο.", "items": ["w06d3-03"]},
+        {"en": "I want to speak to grandma today.", "el": "Θέλω να μιλήσω με τη γιαγιά σήμερα.", "items": ["w06d3-04"]},
+        {"en": "Can I ask something?", "el": "Μπορώ να ρωτήσω κάτι;", "items": ["w06d3-05"]},
+        {"en": "I don't know. I'll ask.", "el": "Δεν το ξέρω. Θα ρωτήσω.", "items": ["w06d1-02", "w06d3-05"]},
+        {"en": "I'll have a coffee.", "el": "Θα πάρω έναν καφέ.", "items": ["w06d3-06"]},
+        {"en": "I'll give it to grandpa.", "el": "Θα το δώσω στον παππού.", "items": ["w06d3-07"]},
+        {"en": "I want to see it.", "el": "Θέλω να το δω.", "items": ["w06d3-08"]},
+        {"en": "I'll say it again.", "el": "Θα το πω ξανά.", "items": ["w06d3-09", "w01d4-05"]},
+        {"en": "What shall we eat tonight?", "el": "Τι θα φάμε απόψε;", "items": ["w06d3-10", "w04d3-06"]},
+        {"en": "I want to eat well. (in general)", "el": "Θέλω να τρώω καλά.", "items": ["w06d3-10"]},
+        {"en": "I want to drink a beer.", "el": "Θέλω να πιω μια μπίρα.", "items": ["w06d3-11", "w03d3-13"]},
+        {"en": "I'll study tonight.", "el": "Θα διαβάσω απόψε.", "items": ["w06d3-12", "w04d1-12"]},
+        {"en": "I want to study Greek every day.", "el": "Θέλω να διαβάζω ελληνικά κάθε μέρα.", "items": ["w06d3-12", "w02d5-10"]},
+        {"en": "Once, not every day.", "el": "Μια φορά, όχι κάθε μέρα.", "items": ["w06d3-14", "w02d5-10"]},
+        {"en": "I'll come, for sure.", "el": "Θα έρθω, σίγουρα.", "items": ["w04d3-02", "w04d3-14"]},
+        {"en": "I'll call you in a little while.", "el": "Θα σε πάρω τηλέφωνο σε λίγο.", "items": ["w04d3-08", "w04d3-11"]},
+        {"en": "See you tomorrow.", "el": "Τα λέμε αύριο.", "items": ["w04d3-10"]},
+        {"en": "The phone? I put it on the table.", "el": "Το τηλέφωνο; Το έβαλα στο τραπέζι.", "items": ["w05d4-06"]},
+        {"en": "I cooked and then I studied.", "el": "Μαγείρεψα και ύστερα διάβασα.", "items": ["w05d4-09", "w05d4-01", "w05d4-10"]},
+        {"en": "The keys? I found them!", "el": "Τα κλειδιά; Τα βρήκα!", "items": ["w06d1-13", "w06d1-11"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Θέλω να ___ καλά κάθε μέρα.", "en": "I want to eat well every day.", "options": ["φάω", "τρώω"], "answer": 1, "why": "κάθε μέρα: a habit, so the first form.", "items": ["w06d3-10"]},
+        {"type": "gap", "el": "Απόψε θα ___ σουβλάκι.", "en": "Tonight I'll eat souvlaki.", "options": ["φάω", "τρώω"], "answer": 0, "why": "απόψε: once, so the second form.", "items": ["w06d3-10"]},
+        {"type": "gap", "el": "Συνήθως ___ με κάρτα.", "en": "I usually pay by card.", "options": ["πληρώσω", "πλήρωσα", "πληρώνω"], "answer": 2, "items": ["w06d3-02", "w06d3-13", "w03d2-11"]},
+        {"type": "gap", "el": "Θα ___ ελληνικά κάθε βράδυ.", "en": "I'll study Greek every evening.", "options": ["διαβάσω", "διαβάζω"], "answer": 1, "items": ["w06d3-12"]},
+        {"type": "gap", "el": "Μπορώ να ___ κάτι;", "en": "Can I ask something?", "options": ["ρωτήσω", "ρωτάω", "ρώτησα"], "answer": 0, "items": ["w06d3-05"]},
+        {"type": "match", "q": "Match each verb with its second form.", "pairs": [["βλέπω", "να δω"], ["λέω", "να πω"], ["παίρνω", "να πάρω"], ["δίνω", "να δώσω"], ["πίνω", "να πιω"]], "items": ["w06d3-08", "w06d3-09", "w06d3-06", "w06d3-07", "w06d3-11"]},
+        {"type": "match", "q": "And these.", "pairs": [["αγοράζω", "να αγοράσω"], ["δουλεύω", "να δουλέψω"], ["μιλάω", "να μιλήσω"], ["τρώω", "να φάω"]], "items": ["w06d3-01", "w06d3-03", "w06d3-04", "w06d3-10"]},
+        {"type": "mc", "q": "«Θα σε πάρω τηλέφωνο αύριο.» Why πάρω, not παίρνω?", "options": ["One call, once", "A call every day", "It is the past"], "answer": 0, "items": ["w06d3-06", "w04d3-08"]},
+        {"type": "transform", "q": "Make it one time: tonight.", "from": "Διαβάζω κάθε βράδυ.", "el": "Θα διαβάσω απόψε.", "items": ["w06d3-12", "w04d1-12"]},
+        {"type": "transform", "q": "Make it a habit: every day.", "from": "Θα μιλήσω με τη γιαγιά αύριο.", "el": "Θα μιλάω με τη γιαγιά κάθε μέρα.", "items": ["w06d3-04", "w02d5-10"]},
+        {"type": "order", "en": "I want to see it.", "tokens": ["Θέλω", "να", "το", "δω."], "items": ["w06d3-08"]},
+        {"type": "order", "en": "I'll come tomorrow, for sure.", "tokens": ["Θα", "έρθω", "αύριο,", "σίγουρα."], "items": ["w04d3-02", "w04d3-14"]},
+        {"type": "mc", "q": {"el": "Τι σημαίνει «μια φορά»;", "en": "What does «μια φορά» mean?"}, "options": ["once", "always", "usually"], "answer": 0, "items": ["w06d3-14"]},
+        {"type": "gap", "el": "Τα κλειδιά; ___ βρήκα!", "options": ["Το", "Τα", "Τον"], "answer": 1, "items": ["w06d1-11", "w06d1-13"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "ξαδέρφη Δάφνη", "who": "your cousin, 30, lives in Koukaki and works in marketing. Fast, funny, younger register: έλα ρε, τέλεια, σοβαρά;"},
+      "setting": "A café in Koukaki. She describes her new healthy habits, then tries to drag you out tonight.",
+      "goals": [
+        {"el": "Πες δύο πράγματα που θέλεις να κάνεις κάθε μέρα.", "en": "Say two things you want to do every day (first form)."},
+        "Say two things you will do once, tonight or tomorrow (second form).",
+        "Ask about one of her habits with «συνήθως».",
+        {"el": "Πες ναι ή όχι για απόψε, με έναν λόγο.", "en": "Say yes or no to tonight, with a reason."}
+      ],
+      "opener": "Έλα ρε Κρις! Ξέρεις κάτι; Από σήμερα, καινούργια ζωή!",
+      "twist": "Halfway through she admits she skipped her Spanish every evening this week, and asks what you will do to study Greek every day."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Tell a relative two things you want to do every day while you learn Greek, and two things you want to do once this week. Ask them to check the verb form each time.",
+      "phrases": [
+        {"el": "Θέλω να διαβάζω ελληνικά κάθε μέρα.", "en": "I want to study Greek every day."},
+        {"el": "Θέλω να μιλάω ελληνικά με την οικογένεια.", "en": "I want to speak Greek with the family (always)."},
+        {"el": "Αυτή την εβδομάδα θέλω να δω τη γιαγιά.", "en": "This week I want to see grandma."},
+        {"el": "Το Σάββατο θέλω να φάω μουσακά!", "en": "On Saturday I want to eat moussaka! (once)"},
+        {"el": "Εσύ, συνήθως τι κάνεις το πρωί;", "en": "And you, what do you usually do in the morning?"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω «να διαβάζω» και «να διαβάσω». Άκου τι λέω και διόρθωσε το ρήμα όταν κάνω λάθος.", "en": "Today I'm learning «να διαβάζω» and «να διαβάσω». Listen and correct the verb when I get it wrong."},
+      "selfCheck": [
+        {"el": "Είπα δύο πράγματα για κάθε μέρα.", "en": "I said two things for every day."},
+        {"el": "Είπα δύο πράγματα που θα κάνω μια φορά.", "en": "I said two things I will do once."},
+        "They corrected at least one verb, and I repeated it."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write two lines: what you will do every day in Athens, and what you will do on the first evening.",
+      "model": {"el": "Στην Αθήνα θα πίνω φρέντο εσπρέσο κάθε πρωί και θα μιλάω ελληνικά κάθε μέρα. Το πρώτο βράδυ θα φάω σουβλάκι με τη Δάφνη.", "en": "In Athens I'll drink a freddo espresso every morning and speak Greek every day. On the first evening I'll eat souvlaki with Dafni."},
+      "checklist": [
+        "Every day: first form (θα πίνω, θα μιλάω).",
+        "Once: second form (θα φάω).",
+        {"el": "Τόνος σε κάθε λέξη με δύο συλλαβές.", "en": "A stress mark on every word of two or more syllables."}
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η Δάφνη για τη νέα χρονιά", "en": "Dafni's resolutions for the new year"},
+      "text": [
+        {"el": "Για τη νέα χρονιά:", "en": "For the new year:"},
+        {"el": "Θα τρώω πιο πολλά λαχανικά.", "en": "I'll eat more vegetables."},
+        {"el": "Θα περπατάω κάθε πρωί.", "en": "I'll walk every morning."},
+        {"el": "Θα διαβάζω ισπανικά κάθε βράδυ.", "en": "I'll study Spanish every evening."},
+        {"el": "Θα πίνω καφέ μόνο το πρωί.", "en": "I'll drink coffee only in the morning."},
+        {"el": "Και μια φορά, τον Μάιο, θα πάω στην Κέρκυρα με τους φίλους μου!", "en": "And once, in May, I'll go to Corfu with my friends!"},
+        {"el": "Αυτή τη φορά θα τα καταφέρω!", "en": "This time I'll manage it!"}
+      ],
+      "gloss": [
+        {"el": "η νέα χρονιά", "en": "the new year"},
+        {"el": "περπατάω", "en": "I walk"},
+        {"el": "μόνο", "en": "only"},
+        {"el": "τον Μάιο", "en": "in May"},
+        {"el": "θα τα καταφέρω", "en": "I'll manage it"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πότε θα πίνει καφέ η Δάφνη;", "en": "When will Dafni drink coffee?"}, "options": ["Κάθε βράδυ", "Μόνο το πρωί", "Το μεσημέρι"], "answer": 1, "items": ["w06d3-11"]},
+        {"type": "tf", "q": "She will go to Corfu every month.", "answer": false, "why": "«μια φορά, τον Μάιο»: once, in May.", "items": ["w06d3-14"]},
+        {"type": "mc", "q": "Which plan is a one-off?", "options": ["Spanish every evening", "Walking every morning", "The trip to Corfu"], "answer": 2, "items": ["w06d3-14"]}
+      ],
+      "retell": "Say Dafni's four habits and her one-off plan. Then your own: two habits and one plan. 60 seconds, then 45, then 30."
+    }
+  }
+}

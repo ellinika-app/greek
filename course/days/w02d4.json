@@ -1,0 +1,211 @@
+{
+  "id": "w02d4",
+  "week": 2,
+  "day": 4,
+  "kind": "lesson",
+  "art": "numbers",
+  "title": "Numbers, age, and the polite 'you'",
+  "canDo": "I can use numbers to 100, say my age, and speak politely to a stranger.",
+  "grammarId": "g-w02d4",
+  "items": [
+    {"id": "w02d4-01", "type": "chunk", "el": "έντεκα, δώδεκα", "en": "eleven, twelve", "link": "δώδεκα as in dodecagon, a twelve-sided shape."},
+    {"id": "w02d4-02", "type": "pattern", "el": "δεκατρία, δεκατέσσερα… δεκαεννιά", "say": "δεκατρία, δεκατέσσερα, δεκαπέντε, δεκαέξι, δεκαεφτά, δεκαοχτώ, δεκαεννιά", "en": "thirteen, fourteen… nineteen (δέκα + number)", "note": "δέκα and the number, said as one word: δεκαπέντε, δεκαοχτώ."},
+    {"id": "w02d4-03", "type": "word", "el": "είκοσι", "en": "twenty"},
+    {"id": "w02d4-04", "type": "chunk", "el": "τριάντα, σαράντα, πενήντα", "en": "thirty, forty, fifty", "note": "Then add the unit, with no 'and': τριάντα πέντε (35), σαράντα δύο (42)."},
+    {"id": "w02d4-05", "type": "chunk", "el": "εξήντα, εβδομήντα", "en": "sixty, seventy"},
+    {"id": "w02d4-06", "type": "chunk", "el": "ογδόντα, ενενήντα, εκατό", "en": "eighty, ninety, a hundred"},
+    {"id": "w02d4-07", "type": "chunk", "el": "πόσων χρονών είσαι;", "en": "how old are you?", "note": "Polite: Πόσων χρονών είστε; Fine with family; with older strangers, wait until they bring it up."},
+    {"id": "w02d4-08", "type": "pattern", "el": "είμαι … χρονών", "say": "είμαι τριάντα χρονών", "en": "I am … years old (say your own age)", "note": "Ages ending in 1, 3 or 4 change: είκοσι ενός, τριάντα τριών, σαράντα τεσσάρων χρονών."},
+    {"id": "w02d4-09", "type": "word", "el": "το τηλέφωνο", "en": "phone; phone number", "note": "Το τηλέφωνό σου; = Your number? (with two stress marks before σου)."},
+    {"id": "w02d4-10", "type": "chunk", "el": "τι κάνετε;", "en": "how are you? (polite, or to several)", "reg": "polite"},
+    {"id": "w02d4-11", "type": "word", "el": "είμαστε", "en": "we are"},
+    {"id": "w02d4-12", "type": "word", "el": "είστε", "en": "you are (polite, or several)"},
+    {"id": "w02d4-13", "type": "word", "el": "έχουμε", "en": "we have"},
+    {"id": "w02d4-14", "type": "word", "el": "θέλετε;", "en": "do you want? (polite, or several)"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Στο περίπτερο", "en": "At the kiosk"},
+      "setting": "A kiosk in Pagrati. Mr Stelios, who runs it, likes a chat. You use εσείς with him, and he with you.",
+      "speakers": {"A": {"name": "κύριος Στέλιος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Καλημέρα σας! Ορίστε;", "en": "Good morning! Yes, what can I get you?"},
+        {"s": "B", "el": "Καλημέρα σας! Ένα νερό, παρακαλώ. Τι κάνετε;", "en": "Good morning! A water, please. How are you?"},
+        {"s": "A", "el": "Καλά, ευχαριστώ! Εσείς; Δεν είστε από εδώ, ε;", "en": "Fine, thanks! And you? You're not from here, are you?"},
+        {"s": "B", "el": "Όχι, από μακριά. Η θεία μου μένει εδώ, στο Παγκράτι.", "en": "No, from far away. My aunt lives here, in Pagrati."},
+        {"s": "A", "el": "Α, ωραία! Και πόσες μέρες είστε στην Αθήνα;", "en": "Ah, nice! And how many days are you in Athens?"},
+        {"s": "B", "el": "Δώδεκα.", "en": "Twelve."},
+        {"s": "A", "el": "Δώδεκα! Και πόσων χρονών είστε; Είκοσι πέντε;", "en": "Twelve! And how old are you? Twenty-five?"},
+        {"s": "B", "el": "Χα! Ευχαριστώ! Εσείς, κύριε Στέλιο; Πόσων χρονών είστε;", "en": "Ha! Thank you! And you, Mr Stelios? How old are you?"},
+        {"s": "A", "el": "Εγώ; Εβδομήντα δύο! Και έχουμε το περίπτερο πενήντα χρόνια, εγώ και η γυναίκα μου.", "en": "Me? Seventy-two! And we've had the kiosk for fifty years, my wife and I."},
+        {"s": "B", "el": "Πενήντα χρόνια! Μπράβο σας!", "en": "Fifty years! Good for you!"},
+        {"s": "A", "el": "Συγγνώμη, το τηλέφωνο… Λοιπόν, θέλετε και κάτι άλλο;", "en": "Sorry, the phone… So, do you want anything else?"},
+        {"s": "B", "el": "Όχι, ευχαριστώ. Πόσο είναι;", "en": "No, thank you. How much is it?"},
+        {"s": "A", "el": "Πενήντα λεπτά.", "en": "Fifty cents."},
+        {"s": "B", "el": "Ορίστε. Ευχαριστώ, γεια σας!", "en": "Here you are. Thank you, goodbye!"}
+      ],
+      "gloss": [
+        {"el": "πόσες μέρες", "en": "how many days"},
+        {"el": "το περίπτερο", "en": "the kiosk"},
+        {"el": "χρόνια", "en": "years"},
+        {"el": "η γυναίκα μου", "en": "my wife"},
+        {"el": "κάτι άλλο", "en": "something else"},
+        {"el": "λεπτά", "en": "cents (also: minutes)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What does Chris buy?", "options": ["A coffee", "A water", "A phone card"], "answer": 1, "items": ["w01d3-10"]},
+        {"type": "mc", "q": "How many days is Chris in Athens?", "options": ["12", "20", "2"], "answer": 0, "items": ["w02d4-01"]},
+        {"type": "mc", "q": "How old is Mr Stelios?", "options": ["62", "82", "72"], "answer": 2, "items": ["w02d4-05"]},
+        {"type": "tf", "q": "Chris tells him his age.", "answer": false, "why": "He laughs and asks back: «Εσείς, κύριε Στέλιο; Πόσων χρονών είστε;»", "items": ["w02d4-07", "w02d4-12"]},
+        {"type": "mc", "q": "For how long have they had the kiosk?", "options": ["15 years", "50 years", "5 years"], "answer": 1, "items": ["w02d4-04", "w02d4-13"]}
+      ],
+      "shadow": [1, 3, 7, 9, 11, 13]
+    },
+    "letters": {
+      "minutes": 5,
+      "intro": "Numbers are written in digits but read in words. Read big numbers in two pieces, tens then units, with no 'and': 35 is τριάντα πέντε. Prices use a comma: 2,50 € is δύο και πενήντα, 'two and fifty'.",
+      "cards": [
+        {"g": "11 12", "sound": "έντεκα, δώδεκα", "word": {"el": "έντεκα", "en": "eleven"}},
+        {"g": "13 – 19", "sound": "δέκα + the number, as one word", "hint": "δεκατρία, δεκαπέντε, δεκαοχτώ.", "word": {"el": "δεκαπέντε", "en": "fifteen"}},
+        {"g": "20 30 40 50", "sound": "είκοσι, τριάντα, σαράντα, πενήντα", "word": {"el": "τριάντα", "en": "thirty"}},
+        {"g": "60 70 80 90", "sound": "εξήντα, εβδομήντα, ογδόντα, ενενήντα", "hint": "-ντα works like English -ty.", "word": {"el": "ογδόντα", "en": "eighty"}},
+        {"g": "42 = 40 + 2", "sound": "σαράντα δύο: two words, no 'and'", "word": {"el": "σαράντα δύο", "en": "forty-two"}},
+        {"g": "2,50 €", "sound": "δύο και πενήντα: euros, then cents", "hint": "Under one euro, say the cents: 0,50 € is πενήντα λεπτά.", "word": {"el": "δύο και πενήντα", "en": "2.50 euros"}}
+      ],
+      "readAloud": [
+        {"el": "έντεκα", "en": "11"},
+        {"el": "δώδεκα", "en": "12"},
+        {"el": "δεκαεννιά", "en": "19"},
+        {"el": "είκοσι πέντε", "en": "25"},
+        {"el": "σαράντα δύο", "en": "42"},
+        {"el": "εξήντα εφτά", "en": "67"},
+        {"el": "ογδόντα οχτώ", "en": "88"},
+        {"el": "ενενήντα εννιά", "en": "99"},
+        {"el": "εκατό", "en": "100"},
+        {"el": "ένα και πενήντα", "en": "1,50 €"},
+        {"el": "πενήντα λεπτά", "en": "0,50 €"}
+      ]
+    },
+    "pattern": {
+      "minutes": 4,
+      "title": {"el": "Εμείς, εσείς, αυτοί", "en": "We, you (polite or several), they"},
+      "explain": "Three more endings: -ουμε we, -ετε you, -ουν they: έχουμε, έχετε, έχουν; θέλουμε, θέλετε, θέλουν. είμαι goes είμαστε, είστε, είναι. The -ετε form is also the polite 'you' to one person: Τι κάνετε; Θέλετε κάτι; Use it with shop staff, drivers and older people you don't know. Family always gets εσύ: Τι κάνεις, γιαγιά;",
+      "examples": [
+        {"el": "Τι κάνετε, κύριε Στέλιο;", "en": "How are you, Mr Stelios?"},
+        {"el": "Είμαστε εδώ, στο σπίτι.", "en": "We're here, at home."},
+        {"el": "Θέλετε νερό;", "en": "Would you like water?"}
+      ],
+      "link": "Like French vous: plural, and polite to one person."
+    },
+    "sayIt": {
+      "minutes": 10,
+      "cues": [
+        {"en": "Eleven, twelve.", "el": "Έντεκα, δώδεκα.", "items": ["w02d4-01"]},
+        {"en": "Count from thirteen to nineteen.", "el": "Δεκατρία, δεκατέσσερα, δεκαπέντε, δεκαέξι, δεκαεφτά, δεκαοχτώ, δεκαεννιά.", "items": ["w02d4-02"]},
+        {"en": "Twenty, thirty, forty, fifty.", "el": "Είκοσι, τριάντα, σαράντα, πενήντα.", "items": ["w02d4-03", "w02d4-04"]},
+        {"en": "Sixty, seventy, eighty, ninety, a hundred.", "el": "Εξήντα, εβδομήντα, ογδόντα, ενενήντα, εκατό.", "items": ["w02d4-05", "w02d4-06"]},
+        {"en": "How old are you, grandpa?", "el": "Πόσων χρονών είσαι, παππού;", "items": ["w02d4-07"]},
+        {"en": "Grandpa is eighty-two.", "el": "Ο παππούς είναι ογδόντα δύο χρονών.", "items": ["w02d4-06", "w02d4-08"]},
+        {"en": "I'm thirty-five. (A sample: then say your own age aloud.)", "el": "Είμαι τριάντα πέντε χρονών.", "items": ["w02d4-04", "w02d4-08"]},
+        {"en": "Grandma is eighty.", "el": "Η γιαγιά είναι ογδόντα χρονών.", "items": ["w02d4-06", "w02d4-08"]},
+        {"en": "How are you, Mr Stelios?", "el": "Τι κάνετε, κύριε Στέλιο;", "items": ["w02d4-10"], "note": "κύριος → κύριε, Στέλιος → Στέλιο when you call him."},
+        {"en": "Would you like water? (polite)", "el": "Θέλετε νερό;", "items": ["w02d4-14"]},
+        {"en": "We're at home.", "el": "Είμαστε στο σπίτι.", "items": ["w02d4-11", "w02d1-07"]},
+        {"en": "Are you Greek? (polite, to a man)", "el": "Είστε Έλληνας;", "items": ["w02d4-12", "w02d1-14"]},
+        {"en": "We have a lot of work.", "el": "Έχουμε πολλή δουλειά.", "items": ["w02d4-13", "w02d2-12"]},
+        {"en": "Where is the phone?", "el": "Πού είναι το τηλέφωνο;", "items": ["w02d4-09", "w02d3-02"]},
+        {"en": "What do you do for work? (polite)", "el": "Τι δουλειά κάνετε;", "items": ["w02d2-03", "w02d4-10"]},
+        {"en": "I work a lot. I'm a bit tired.", "el": "Δουλεύω πολύ. Είμαι λίγο κουρασμένος.", "items": ["w02d2-02", "w02d2-14"]},
+        {"en": "Do you have your own company? (polite)", "el": "Έχετε δική σας εταιρεία;", "items": ["w02d2-07", "w02d2-06"]},
+        {"en": "Enjoy your meal, Mr Stelios!", "el": "Καλή όρεξη, κύριε Στέλιο!", "items": ["w01d5-11"]},
+        {"en": "The food is delicious, thank you! (from all of us)", "el": "Το φαγητό είναι νόστιμο, ευχαριστούμε!", "items": ["w01d5-03", "w01d5-05"], "note": "ευχαριστούμε: we thank you."}
+      ]
+    },
+    "build": {
+      "minutes": 8,
+      "drills": [
+        {"type": "match", "q": "Match the numbers.", "pairs": [["έντεκα", "11"], ["δεκαπέντε", "15"], ["είκοσι", "20"], ["σαράντα", "40"], ["εβδομήντα", "70"], ["εκατό", "100"]], "items": ["w02d4-01", "w02d4-02", "w02d4-03", "w02d4-04", "w02d4-05", "w02d4-06"]},
+        {"type": "gap", "el": "Τι ___, κυρία Άννα;", "en": "How are you, Mrs Anna? (the pharmacist)", "options": ["κάνεις", "κάνω", "κάνετε"], "answer": 2, "why": "εσείς with a pharmacist you don't know well.", "items": ["w02d4-10"]},
+        {"type": "gap", "el": "Εμείς ___ στο σπίτι.", "options": ["είναι", "είστε", "είμαστε"], "answer": 2, "items": ["w02d4-11"]},
+        {"type": "gap", "el": "Εσείς ___ από την Αθήνα;", "options": ["είστε", "είμαστε", "είσαι"], "answer": 0, "items": ["w02d4-12"]},
+        {"type": "transform", "q": "Say it politely, to an older stranger.", "from": "Θέλεις καφέ;", "el": "Θέλετε καφέ;", "items": ["w02d4-14"]},
+        {"type": "transform", "q": "Now say it for 'we'.", "from": "Έχω πολλή δουλειά.", "el": "Έχουμε πολλή δουλειά.", "items": ["w02d4-13", "w02d2-12"]},
+        {"type": "order", "en": "How old are you?", "tokens": ["Πόσων", "χρονών", "είσαι;"], "items": ["w02d4-07"]},
+        {"type": "mc", "q": "Your grandfather is 82. You say:", "options": ["Ο παππούς είναι εβδομήντα δύο χρονών.", "Ο παππούς είναι ογδόντα δύο χρονών.", "Ο παππούς είναι δώδεκα χρονών."], "answer": 1, "items": ["w02d4-06", "w02d4-08"]},
+        {"type": "mc", "q": "You hear «εξήντα». The number is:", "options": ["60", "16", "70"], "answer": 0, "items": ["w02d4-05"]},
+        {"type": "mc", "q": "You want to call your aunt. You need:", "options": ["το ψωμί", "το σπίτι", "το τηλέφωνο"], "answer": 2, "items": ["w02d4-09"]},
+        {"type": "gap", "el": "Ο θείος Νίκος ___ πολύ.", "en": "Uncle Nikos works a lot.", "options": ["δουλεύει", "δουλεύω", "δουλεύουμε"], "answer": 0, "items": ["w02d2-02"]},
+        {"type": "mc", "q": "Mr Stelios asks «Πώς πάει η δουλειά;». You say:", "options": ["Είμαι εξήντα.", "Δεν πεινάω.", "Καλά πάει, ευχαριστώ."], "answer": 2, "items": ["w02d2-10", "w02d2-11"]},
+        {"type": "gap", "el": "Λίγο ___, παρακαλώ.", "en": "A little more, please.", "options": ["όρεξη", "ακόμα", "χόρτασα"], "answer": 1, "items": ["w01d5-09"]},
+        {"type": "mc", "q": "The food is great. You say:", "options": ["Καληνύχτα!", "Είναι πολύ νόστιμο!", "Δεκαεννιά!"], "answer": 1, "items": ["w01d5-05"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "κύριος Στέλιος", "who": "runs a kiosk in Pagrati, 72. Chatty, curious, proud that he and his wife have had the kiosk for fifty years.", "address": "εσείς"},
+      "setting": "His kiosk. You buy a water and he starts a chat.",
+      "goals": [
+        "Use εσείς with him all the way: «Τι κάνετε;», «Εσείς;».",
+        "Say how many days you are staying, as a number.",
+        "Answer «Πόσων χρονών είστε;» your way, and ask him back.",
+        "Repeat a phone number he gives you, digit by digit."
+      ],
+      "opener": "Καλημέρα σας! Ορίστε;"
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask an older relative their age and their phone number in Greek (they may laugh). Then say your age with χρονών and your number, digit by digit.",
+      "phrases": [
+        {"el": "Πόσων χρονών είσαι;", "en": "How old are you?"},
+        {"el": "Είμαι … χρονών.", "en": "I'm … years old."},
+        {"el": "Το τηλέφωνό σου;", "en": "Your phone number?"},
+        {"el": "Έξι, εννιά, δύο…", "en": "Six, nine, two… (digit by digit)"},
+        {"el": "Πιο σιγά, παρακαλώ. Ξανά;", "en": "Slower, please. Again?"}
+      ],
+      "relativeNote": {"el": "Πες μου το τηλέφωνό σου, ένα ένα τα νούμερα, και διόρθωσέ με.", "en": "Tell me your phone number, one digit at a time, and correct me."},
+      "selfCheck": [
+        "I asked an age and understood the number.",
+        "I said a phone number digit by digit, with no English.",
+        "I said my age with χρονών."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write your phone number and your age in Greek words, the way you would say them. The number and age in the model are samples.",
+      "model": {"el": "Το τηλέφωνό μου: έξι, εννιά, τέσσερα, πέντε… Είμαι τριάντα οχτώ χρονών.", "en": "My phone: six, nine, four, five… I'm thirty-eight. (Samples: write your own.)"},
+      "checklist": [
+        "The number in words, digit by digit.",
+        "χρονών after the age; ages ending in 1, 3 or 4 change (ενός, τριών, τεσσάρων).",
+        "τηλέφωνό μου has two stress marks."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Τιμές στο περίπτερο", "en": "Prices at the kiosk"},
+      "text": [
+        {"el": "Νερό: 0,50 €", "en": "Water: 50 cents"},
+        {"el": "Γάλα: 1,30 €", "en": "Milk: 1.30"},
+        {"el": "Κρύο τσάι: 1,80 €", "en": "Iced tea: 1.80"},
+        {"el": "Τσίχλες: 1,20 €", "en": "Chewing gum: 1.20"},
+        {"el": "Εφημερίδα: 1,50 €", "en": "Newspaper: 1.50"},
+        {"el": "Κάρτα για το κινητό: 10 €", "en": "Mobile top-up card: 10 euros"}
+      ],
+      "gloss": [
+        {"el": "κρύο τσάι", "en": "iced tea"},
+        {"el": "τσίχλες", "en": "chewing gum"},
+        {"el": "εφημερίδα", "en": "newspaper"},
+        {"el": "κάρτα για το κινητό", "en": "top-up card for the mobile"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How much is the water?", "options": ["1,50 €", "0,50 €", "1,30 €"], "answer": 1},
+        {"type": "mc", "q": "Mr Stelios says «ένα και τριάντα». What are you buying?", "options": ["The milk", "The newspaper", "The gum"], "answer": 0},
+        {"type": "tf", "q": "The top-up card is the most expensive thing.", "answer": true}
+      ],
+      "retell": "Read the price list aloud with the prices in words: 60 seconds, then 45. Then ask Mr Stelios politely for two things and what they cost, in 20."
+    }
+  }
+}

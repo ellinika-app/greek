@@ -1,0 +1,189 @@
+{
+  "id": "w04d1",
+  "week": 4,
+  "day": 1,
+  "kind": "lesson",
+  "art": "calendar",
+  "title": "The days of the week",
+  "canDo": "I can name the days and say on which day something happens.",
+  "grammarId": "g-w04d1",
+  "items": [
+    {"id": "w04d1-01", "type": "word", "el": "η Δευτέρα", "en": "Monday", "note": "Literally 'second' (day): Greek counts the week from Sunday."},
+    {"id": "w04d1-02", "type": "word", "el": "η Τρίτη", "en": "Tuesday", "note": "'Third' (day)."},
+    {"id": "w04d1-03", "type": "word", "el": "η Τετάρτη", "en": "Wednesday", "note": "'Fourth' (day)."},
+    {"id": "w04d1-04", "type": "word", "el": "η Πέμπτη", "en": "Thursday", "note": "'Fifth' (day): πέντε = five."},
+    {"id": "w04d1-05", "type": "word", "el": "η Παρασκευή", "en": "Friday", "note": "Literally 'preparation'."},
+    {"id": "w04d1-06", "type": "word", "el": "το Σάββατο", "en": "Saturday", "note": "The only neuter day: το Σάββατο.", "link": "Sabbath"},
+    {"id": "w04d1-07", "type": "word", "el": "η Κυριακή", "en": "Sunday", "note": "'The Lord's day'.", "link": "English 'church' comes from the same Greek word."},
+    {"id": "w04d1-08", "type": "word", "el": "το Σαββατοκύριακο", "en": "weekend", "note": "Σάββατο + Κυριακή in one word."},
+    {"id": "w04d1-09", "type": "word", "el": "η εβδομάδα", "en": "week", "note": "From εφτά: a set of seven days.", "link": "French hebdomadaire (weekly) has the same root."},
+    {"id": "w04d1-10", "type": "chunk", "el": "τι μέρα είναι σήμερα;", "en": "what day is it today?", "note": "Answer with no article: Σήμερα είναι Τρίτη."},
+    {"id": "w04d1-11", "type": "word", "el": "μεθαύριο", "en": "the day after tomorrow", "note": "μετά + αύριο."},
+    {"id": "w04d1-12", "type": "word", "el": "απόψε", "en": "tonight"},
+    {"id": "w04d1-13", "type": "word", "el": "ελεύθερος", "en": "free (not busy)", "note": "A woman says ελεύθερη.", "ex": {"el": "Είσαι ελεύθερη το Σάββατο;", "en": "Are you free on Saturday? (to a woman)"}}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Τι μέρα είναι σήμερα;", "en": "What day is it today?"},
+      "setting": "Aunt Eleni's kitchen in Pagrati. She goes through her week on the wall calendar to find a free day for you.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Λοιπόν, Κρις. Τι μέρα είναι σήμερα; Τρίτη;", "en": "So, Chris. What day is it today? Tuesday?"},
+        {"s": "B", "el": "Όχι, θεία. Σήμερα είναι Δευτέρα.", "en": "No, auntie. Today is Monday."},
+        {"s": "A", "el": "Α, ναι. Αύριο πάω στη γιαγιά. Μεθαύριο, την Τετάρτη, πάω στη λαϊκή.", "en": "Ah, yes. Tomorrow I go to grandma's. The day after tomorrow, Wednesday, I go to the street market."},
+        {"s": "B", "el": "Και την Πέμπτη; Είσαι ελεύθερη;", "en": "And on Thursday? Are you free?"},
+        {"s": "A", "el": "Όχι. Κάθε Πέμπτη πάω στον Πειραιά, στη Βούλα. Εσύ; Πότε είσαι ελεύθερος;", "en": "No. Every Thursday I go to Piraeus, to Voula's. And you? When are you free?"},
+        {"s": "B", "el": "Δουλεύω κάθε μέρα το πρωί. Το απόγευμα είμαι ελεύθερος.", "en": "I work every day in the morning. In the afternoon I'm free."},
+        {"s": "A", "el": "Ωραία. Την Παρασκευή το απόγευμα; Έλα για καφέ!", "en": "Good. Friday afternoon? Come for a coffee!"},
+        {"s": "B", "el": "Την Παρασκευή δουλεύω και το απόγευμα. Το Σαββατοκύριακο;", "en": "On Friday I work in the afternoon too. The weekend?"},
+        {"s": "A", "el": "Το Σάββατο είμαστε στο χωριό. Την Κυριακή είμαι ελεύθερη!", "en": "On Saturday we're in the village. On Sunday I'm free!"},
+        {"s": "B", "el": "Την Κυριακή, λοιπόν! Το μεσημέρι;", "en": "Sunday, then! At midday?"},
+        {"s": "A", "el": "Ναι, την Κυριακή το μεσημέρι, εδώ στο σπίτι. Και απόψε; Τι κάνεις απόψε;", "en": "Yes, Sunday at midday, here at home. And tonight? What are you doing tonight?"},
+        {"s": "B", "el": "Απόψε είμαι λίγο κουρασμένος. Μένω σπίτι.", "en": "Tonight I'm a bit tired. I'm staying home."},
+        {"s": "A", "el": "Καλά κάνεις, αγόρι μου. Κυριακή, λοιπόν!", "en": "Good for you, my boy. Sunday, then!"}
+      ],
+      "gloss": [
+        {"el": "λοιπόν", "en": "so, well; then"},
+        {"el": "στη γιαγιά", "en": "to grandma's (house)"},
+        {"el": "στη Βούλα", "en": "to Voula's"},
+        {"el": "έλα για καφέ", "en": "come for a coffee"},
+        {"el": "στο χωριό", "en": "in the village"},
+        {"el": "καλά κάνεις", "en": "good idea, you're right to"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What day is it today?", "options": ["Tuesday", "Monday", "Thursday"], "answer": 1, "items": ["w04d1-10", "w04d1-01"]},
+        {"type": "mc", "q": "When does Eleni go to the street market?", "options": ["The day after tomorrow", "Tomorrow", "On Sunday"], "answer": 0, "why": "«Μεθαύριο, την Τετάρτη, πάω στη λαϊκή.»", "items": ["w04d1-11", "w04d1-03"]},
+        {"type": "mc", "q": "Where is Eleni every Thursday?", "options": ["At the market", "At home", "In Piraeus"], "answer": 2, "items": ["w04d1-04"]},
+        {"type": "tf", "q": "Chris is free on Friday afternoon.", "answer": false, "why": "«Την Παρασκευή δουλεύω και το απόγευμα.»", "items": ["w04d1-05", "w04d1-13"]},
+        {"type": "mc", "q": "When do they meet in the end?", "options": ["Saturday evening", "Sunday at midday", "Friday afternoon"], "answer": 1, "items": ["w04d1-07", "w04d1-08", "w04d1-06"]},
+        {"type": "mc", "q": "What does Chris do tonight?", "options": ["He goes for a coffee", "He goes to the village", "He stays at home"], "answer": 2, "items": ["w04d1-12"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Τη Δευτέρα, το Σάββατο", "en": "On Monday, on Saturday"},
+      "explain": "Greek has no word for 'on' with days: put the article in front, in its after-a-verb form. η Δευτέρα becomes τη Δευτέρα; the ν stays before a vowel and before κ, π, τ: την Τρίτη, την Πέμπτη, την Κυριακή. The one neuter day stays το Σάββατο. Every Monday is κάθε Δευτέρα, with no article, and so is the answer to 'what day is it': Σήμερα είναι Τρίτη.",
+      "examples": [
+        {"el": "Τη Δευτέρα δουλεύω.", "en": "On Monday I work."},
+        {"el": "Το Σάββατο είμαι ελεύθερος.", "en": "On Saturday I'm free."},
+        {"el": "Κάθε Κυριακή τρώμε στη γιαγιά.", "en": "Every Sunday we eat at grandma's."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Monday, Tuesday, Wednesday.", "el": "Δευτέρα, Τρίτη, Τετάρτη.", "items": ["w04d1-01", "w04d1-02", "w04d1-03"]},
+        {"en": "Thursday, Friday.", "el": "Πέμπτη, Παρασκευή.", "items": ["w04d1-04", "w04d1-05"]},
+        {"en": "Saturday and Sunday.", "el": "Σάββατο και Κυριακή.", "items": ["w04d1-06", "w04d1-07"]},
+        {"en": "What day is it today?", "el": "Τι μέρα είναι σήμερα;", "items": ["w04d1-10"]},
+        {"en": "Today is Wednesday.", "el": "Σήμερα είναι Τετάρτη.", "items": ["w04d1-03"]},
+        {"en": "On Monday I work.", "el": "Τη Δευτέρα δουλεύω.", "items": ["w04d1-01"]},
+        {"en": "On Saturday I'm free.", "el": "Το Σάββατο είμαι ελεύθερος.", "items": ["w04d1-06", "w04d1-13"]},
+        {"en": "Are you free on Friday, auntie?", "el": "Είσαι ελεύθερη την Παρασκευή, θεία;", "items": ["w04d1-05", "w04d1-13"]},
+        {"en": "I'm free on Tuesday and Thursday.", "el": "Είμαι ελεύθερος την Τρίτη και την Πέμπτη.", "items": ["w04d1-13", "w04d1-02", "w04d1-04"]},
+        {"en": "Every Sunday we eat at grandma's.", "el": "Κάθε Κυριακή τρώμε στη γιαγιά.", "items": ["w04d1-07"]},
+        {"en": "What are you doing tonight?", "el": "Τι κάνεις απόψε;", "items": ["w04d1-12", "w01d1-06"]},
+        {"en": "Tonight I'm staying home.", "el": "Απόψε μένω σπίτι.", "items": ["w04d1-12", "w02d1-03", "w02d1-06"]},
+        {"en": "The day after tomorrow I'm in Athens.", "el": "Μεθαύριο είμαι στην Αθήνα.", "items": ["w04d1-11", "w02d1-05"]},
+        {"en": "What are you doing at the weekend?", "el": "Τι κάνεις το Σαββατοκύριακο;", "items": ["w04d1-08"]},
+        {"en": "This week I'm working a lot.", "el": "Αυτή την εβδομάδα δουλεύω πολύ.", "items": ["w04d1-09"]},
+        {"en": "On Thursday it's cold.", "el": "Την Πέμπτη κάνει κρύο.", "items": ["w04d1-04", "w03d4-14"]},
+        {"en": "On Saturday it's hot.", "el": "Το Σάββατο κάνει ζέστη.", "items": ["w04d1-06", "w03d4-13"]},
+        {"en": "On Sunday the weather is good.", "el": "Την Κυριακή ο καιρός είναι καλός.", "items": ["w04d1-07", "w03d4-12", "w03d4-01"]},
+        {"en": "Every Friday I drink a freddo espresso in Koukaki.", "el": "Κάθε Παρασκευή πίνω έναν φρέντο εσπρέσο στο Κουκάκι.", "items": ["w04d1-05", "w03d2-02"]},
+        {"en": "(In a café on Sunday) The bill, please. By card.", "el": "Τον λογαριασμό, παρακαλώ. Με κάρτα.", "items": ["w03d2-08", "w03d2-11"]},
+        {"en": "Where do you live? Near here?", "el": "Πού μένεις; Κοντά;", "items": ["w02d1-04", "w02d1-10"]},
+        {"en": "On Monday I have a lot of work.", "el": "Τη Δευτέρα έχω πολλή δουλειά.", "items": ["w04d1-01", "w02d2-12"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "___ Δευτέρα δουλεύω.", "en": "On Monday I work.", "options": ["Τη", "Η", "Στη"], "answer": 0, "why": "'On Monday' is τη Δευτέρα: there is no word for 'on'.", "items": ["w04d1-01"]},
+        {"type": "gap", "el": "___ Σάββατο είμαι ελεύθερος.", "options": ["Την", "Τον", "Το"], "answer": 2, "why": "Σάββατο is the only neuter day.", "items": ["w04d1-06", "w04d1-13"]},
+        {"type": "gap", "el": "Είσαι ___ την Κυριακή, θεία;", "options": ["ελεύθερος", "ελεύθερη", "ελεύθερο"], "answer": 1, "why": "θεία is a woman: ελεύθερη.", "items": ["w04d1-13", "w04d1-07"]},
+        {"type": "order", "en": "What day is it today?", "tokens": ["Τι", "μέρα", "είναι", "σήμερα;"], "items": ["w04d1-10"]},
+        {"type": "match", "q": "Match the days.", "pairs": [["Δευτέρα", "Monday"], ["Τρίτη", "Tuesday"], ["Τετάρτη", "Wednesday"], ["Πέμπτη", "Thursday"], ["Παρασκευή", "Friday"]], "items": ["w04d1-01", "w04d1-02", "w04d1-03", "w04d1-04", "w04d1-05"]},
+        {"type": "mc", "q": "Today is Monday. «Μεθαύριο» is:", "options": ["Wednesday", "Tuesday", "Sunday"], "answer": 0, "items": ["w04d1-11", "w04d1-03"]},
+        {"type": "mc", "q": "Saturday and Sunday in one word:", "options": ["η εβδομάδα", "απόψε", "το Σαββατοκύριακο"], "answer": 2, "items": ["w04d1-08", "w04d1-09"]},
+        {"type": "transform", "q": "Say it for every week, not just this one.", "from": "Την Κυριακή τρώμε στη γιαγιά.", "el": "Κάθε Κυριακή τρώμε στη γιαγιά.", "items": ["w04d1-07"]},
+        {"type": "transform", "q": {"el": "Ρώτα τη θεία.", "en": "Ask your aunt."}, "from": "Είμαι ελεύθερος το Σάββατο.", "el": "Είσαι ελεύθερη το Σάββατο;", "items": ["w04d1-13", "w04d1-06"]},
+        {"type": "mc", "q": "Which day takes «το», not «η»?", "options": ["Κυριακή", "Παρασκευή", "Σάββατο", "Τετάρτη"], "answer": 2, "items": ["w04d1-06"]},
+        {"type": "order", "en": "Tonight I'm staying home.", "tokens": ["Απόψε", "μένω", "σπίτι."], "items": ["w04d1-12", "w02d1-03"]},
+        {"type": "gap", "el": "Την Πέμπτη κάνει ___. Κρυώνω!", "options": ["ζέστη", "καιρό", "κρύο"], "answer": 2, "items": ["w04d1-04", "w03d4-14", "w03d4-15"]},
+        {"type": "gap", "el": "Θα ήθελα έναν φρέντο εσπρέσο ___, παρακαλώ.", "en": "I'd like a freddo espresso with no sugar, please.", "options": ["σκέτο", "ελεύθερο", "κρύο"], "answer": 0, "items": ["w03d2-01", "w03d2-02", "w03d2-03"]},
+        {"type": "mc", "q": "The barista asks «Για εδώ ή πακέτο;». You are taking it with you:", "options": ["Για εδώ.", "Πακέτο, παρακαλώ.", "Με κάρτα."], "answer": 1, "items": ["w03d2-14"]},
+        {"type": "gap", "el": "Μένω ___ Αθήνα.", "options": ["στην", "στη", "στον"], "answer": 0, "why": "ν stays before a vowel: στην Αθήνα.", "items": ["w02d1-05", "w02d1-03"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, always offering coffee and food."},
+      "setting": "Her kitchen, in front of the calendar on the wall. She asks what you do each day this week and tells you her fixed habits.",
+      "goals": [
+        "Say what you do on three different days, with τη / την / το.",
+        "Ask her what she does on two days: «Τι κάνεις την Πέμπτη;»",
+        {"el": "Πες πότε είσαι ελεύθερος.", "en": "Say when you are free."},
+        "Agree on one day for a coffee together."
+      ],
+      "opener": "Έλα, Κρις, κάτσε. Λοιπόν, τι κάνεις αυτή την εβδομάδα;",
+      "twist": "When you pick a day, she remembers that on that day she goes to Piraeus every week, and asks for another day."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative, in person, on a call or by voice note, what they do on three different days of the week. Repeat each answer back with its day: «Α, την Τετάρτη πας στη λαϊκή!»",
+      "phrases": [
+        {"el": "Τι κάνεις τη Δευτέρα;", "en": "What do you do on Monday?"},
+        {"el": "Και την Πέμπτη;", "en": "And on Thursday?"},
+        {"el": "Είσαι ελεύθερη το Σάββατο;", "en": "Are you free on Saturday? (to a woman; to a man: ελεύθερος)"},
+        {"el": "Κάθε Κυριακή;", "en": "Every Sunday?"},
+        {"el": "Τι μέρα είναι σήμερα;", "en": "What day is it today?"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω τις μέρες της εβδομάδας. Θα σε ρωτήσω τι κάνεις κάποιες μέρες. Απάντησέ μου και διόρθωσέ με.", "en": "Today I'm learning the days of the week. I'll ask you what you do on some days. Answer me and correct me."},
+      "selfCheck": [
+        {"el": "Ξέρω τις εφτά μέρες.", "en": "I know all seven days."},
+        "I put τη / την / το before each day.",
+        "I repeated each answer back with its day."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Your week in four lines: a day and what you do. Use your real week; the model is only an example.",
+      "model": {"el": "Τη Δευτέρα και την Τρίτη δουλεύω. Την Τετάρτη πάω στη λαϊκή. Την Παρασκευή το βράδυ είμαι ελεύθερος. Την Κυριακή τρώμε στη γιαγιά.", "en": "On Monday and Tuesday I work. On Wednesday I go to the street market. On Friday evening I'm free. On Sunday we eat at grandma's."},
+      "checklist": [
+        "τη before Δευτέρα; την before Τρίτη, Τετάρτη, Πέμπτη, Παρασκευή, Κυριακή; το Σάββατο.",
+        "Days start with a capital letter.",
+        "Stress marks on every day: Δευτέρα, Τρίτη, Παρασκευή."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η εβδομάδα της θείας Ελένης", "en": "Aunt Eleni's week"},
+      "text": [
+        {"el": "Τη Δευτέρα είμαι ελεύθερη.", "en": "On Monday I'm free."},
+        {"el": "Την Τρίτη πάω στη γιαγιά Μαρία, στην Κυψέλη.", "en": "On Tuesday I go to grandma Maria's, in Kypseli."},
+        {"el": "Την Τετάρτη πάω στη λαϊκή.", "en": "On Wednesday I go to the street market."},
+        {"el": "Κάθε Πέμπτη πάω στον Πειραιά, στη Βούλα.", "en": "Every Thursday I go to Piraeus, to Voula's."},
+        {"el": "Την Παρασκευή το βράδυ πάμε με τον Νίκο σε μια ταβέρνα.", "en": "On Friday evening Nikos and I go to a taverna."},
+        {"el": "Το Σάββατο είμαστε στο χωριό.", "en": "On Saturday we're in the village."},
+        {"el": "Την Κυριακή το μεσημέρι τρώμε όλοι στο σπίτι μου.", "en": "On Sunday at midday we all eat at my place."}
+      ],
+      "gloss": [
+        {"el": "πάμε με τον Νίκο", "en": "Nikos and I go"},
+        {"el": "στο χωριό", "en": "in the village"},
+        {"el": "όλοι", "en": "all of us, everyone"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Which day does Eleni have nothing planned?", "options": ["Monday", "Wednesday", "Saturday"], "answer": 0},
+        {"type": "tf", "q": "She goes to the street market on Wednesday.", "answer": true},
+        {"type": "mc", "q": "Where is the family on Sunday at midday?", "options": ["In the village", "At a taverna", "At Eleni's"], "answer": 2}
+      ],
+      "retell": "Tell Eleni's week aloud from memory, day by day, as if you were her: «Τη Δευτέρα είμαι ελεύθερη…». 60 seconds, then 45, then 30."
+    }
+  }
+}

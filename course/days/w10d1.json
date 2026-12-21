@@ -1,0 +1,184 @@
+{
+  "id": "w10d1",
+  "week": 10,
+  "day": 1,
+  "kind": "lesson",
+  "art": "phone",
+  "title": {"el": "Στο τηλέφωνο", "en": "On the phone"},
+  "canDo": {"el": "Μπορώ να κάνω ένα τηλεφώνημα από την αρχή ως το τέλος, ακόμα και με κακό σήμα.", "en": "I can run a phone call from start to finish, even on a bad line."},
+  "grammarId": "g-w10d1",
+  "items": [
+    {"id": "w10d1-01", "type": "chunk", "el": "μπορείς να μιλήσεις;", "en": "can you talk?", "note": "The first thing to ask when you call. Polite: μπορείτε να μιλήσετε;"},
+    {"id": "w10d1-02", "type": "chunk", "el": "σε ενοχλώ;", "en": "am I disturbing you?", "note": "Polite: σας ενοχλώ; The usual answer is «Όχι, όχι, πες μου».", "link": "Like French «je te dérange?»"},
+    {"id": "w10d1-03", "type": "chunk", "el": "δεν σε ακούω καλά", "en": "I can't hear you well"},
+    {"id": "w10d1-04", "type": "word", "el": "κόβεσαι", "en": "you're breaking up (on the phone)", "note": "Word for word 'you are being cut'. Also: κόβεται = the line is breaking up."},
+    {"id": "w10d1-05", "type": "chunk", "el": "σε παίρνω αργότερα", "en": "I'll call you later", "note": "Greeks use the present for a promise this close: σε παίρνω = I'll call you."},
+    {"id": "w10d1-06", "type": "word", "el": "αργότερα", "en": "later", "note": "From αργά (late): αργά → αργότερα, like 'late → later'."},
+    {"id": "w10d1-07", "type": "word", "el": "απαντάω", "en": "I answer", "note": "An -άω verb: απαντάς, απαντάει. Past: απάντησα. 'To answer the phone' is απαντάω στο τηλέφωνο."},
+    {"id": "w10d1-08", "type": "chunk", "el": "δεν απάντησες", "en": "you didn't answer"},
+    {"id": "w10d1-09", "type": "word", "el": "το κινητό", "en": "mobile phone", "note": "Also means 'mobile number': Έχεις το κινητό μου; = Do you have my number?"},
+    {"id": "w10d1-10", "type": "chunk", "el": "στείλε μου μήνυμα", "en": "send me a message", "note": "στείλε is the command form of στέλνω. Polite: στείλτε μου μήνυμα."},
+    {"id": "w10d1-11", "type": "chunk", "el": "θα τα πούμε", "en": "we'll talk", "note": "The future of τα λέμε. Both close a call."},
+    {"id": "w10d1-12", "type": "word", "el": "φιλιά", "en": "kisses (ending a call or message)", "note": "Normal between family of any age, men included."},
+    {"id": "w10d1-13", "type": "word", "el": "χαιρετίσματα", "en": "regards, say hello from me", "note": "Χαιρετίσματα στη θεία! = Say hello to auntie from me."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Κακό σήμα", "en": "A bad line"},
+      "setting": "Chris calls aunt Eleni on her mobile. The signal is bad.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "B", "el": "Έλα, θεία! Ο Κρις είμαι. Σε ενοχλώ; Μπορείς να μιλήσεις;", "en": "Hi, auntie! It's Chris. Am I disturbing you? Can you talk?"},
+        {"s": "A", "el": "Έλα, αγόρι μου! Όχι, δεν με ενοχλείς. Πες μου.", "en": "Hi, my boy! No, you're not disturbing me. Tell me."},
+        {"s": "B", "el": "Σε πήρα χθες το βράδυ, αλλά δεν απάντησες.", "en": "I called you last night, but you didn't answer."},
+        {"s": "A", "el": "Α, συγγνώμη! Ήμουν στη γιαγιά και δεν άκουσα το κινητό.", "en": "Oh, sorry! I was at grandma's and didn't hear my mobile."},
+        {"s": "B", "el": "Δεν πειράζει. Λοιπόν, να σου πω, για την Κυριακή…", "en": "Never mind. So, listen, about Sunday…"},
+        {"s": "A", "el": "Τι; Κρις; Δεν σε ακούω καλά. Κόβεσαι!", "en": "What? Chris? I can't hear you well. You're breaking up!"},
+        {"s": "B", "el": "Με ακούς τώρα;", "en": "Can you hear me now?"},
+        {"s": "A", "el": "Τώρα ναι. Κοίτα, βιάζομαι λίγο. Ετοιμάζομαι να πάω στον γιατρό.", "en": "Now yes. Look, I'm in a bit of a hurry. I'm getting ready to go to the doctor."},
+        {"s": "B", "el": "Εντάξει, θεία. Σε παίρνω αργότερα. Στις έξι;", "en": "OK, auntie. I'll call you later. At six?"},
+        {"s": "A", "el": "Στις έξι είμαι σπίτι. Αλλιώς, στείλε μου μήνυμα.", "en": "At six I'm home. Otherwise, send me a message."},
+        {"s": "B", "el": "Εντάξει. Χαιρετίσματα στον θείο!", "en": "OK. Say hello to uncle from me!"},
+        {"s": "A", "el": "Θα του τα πω. Φιλιά, αγόρι μου! Θα τα πούμε.", "en": "I'll pass it on. Kisses, my boy! We'll talk."},
+        {"s": "B", "el": "Φιλιά, θεία! Γεια!", "en": "Kisses, auntie! Bye!"}
+      ],
+      "gloss": [
+        {"el": "δεν με ενοχλείς", "en": "you're not disturbing me"},
+        {"el": "ήμουν στη γιαγιά", "en": "I was at grandma's"},
+        {"el": "δεν άκουσα", "en": "I didn't hear"},
+        {"el": "αλλιώς", "en": "otherwise"},
+        {"el": "θα του τα πω", "en": "I'll tell him, I'll pass it on"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Γιατί δεν απάντησε η θεία χθες;", "en": "Why didn't auntie answer yesterday?"}, "options": ["Κοιμόταν.", "Ήταν στη γιαγιά και δεν άκουσε το κινητό.", "Δεν είχε το κινητό της."], "answer": 1, "items": ["w10d1-08", "w10d1-09"]},
+        {"type": "tf", "q": {"el": "Η θεία ακούει τον Κρις καλά όλη την ώρα.", "en": "Auntie hears Chris well the whole time."}, "answer": false, "why": "«Δεν σε ακούω καλά. Κόβεσαι!»", "items": ["w10d1-03", "w10d1-04"]},
+        {"type": "mc", "q": {"el": "Πότε θα μιλήσουν πάλι;", "en": "When will they talk again?"}, "options": ["Αύριο το πρωί", "Την Κυριακή", "Στις έξι"], "answer": 2, "items": ["w10d1-05", "w10d1-06"]},
+        {"type": "mc", "q": {"el": "Τι σημαίνει «Χαιρετίσματα στον θείο»;", "en": "What does «Χαιρετίσματα στον θείο» mean?"}, "options": ["Call uncle later.", "Uncle says hello.", "Say hello to uncle from me."], "answer": 2, "items": ["w10d1-13"]},
+        {"type": "mc", "q": {"el": "Πώς κλείνει η θεία το τηλεφώνημα;", "en": "How does auntie close the call?"}, "options": ["Με εκτίμηση.", "Φιλιά! Θα τα πούμε.", "Καλή όρεξη!"], "answer": 1, "items": ["w10d1-12", "w10d1-11"]}
+      ],
+      "shadow": [0, 2, 6, 8, 10, 12]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Ζητάω ευγενικά", "en": "Asking nicely"},
+      "explain": "To ask someone to do something, use μπορείς να + the one-event form: Μπορείς να μιλήσεις; Μπορείς να με πάρεις; To sound softer, put θα before μπορούσες, the 'used to' form you know from μπορούσα. Θα μπορούσες is like English 'could you'; to a stranger it is θα μπορούσατε. On the phone, with older relatives and with strangers, the softer form is always safe.",
+      "examples": [
+        {"el": "Μπορείς να μιλήσεις τώρα;", "en": "Can you talk now?"},
+        {"el": "Θα μπορούσες να με πάρεις αργότερα;", "en": "Could you call me later?"},
+        {"el": "Θα μπορούσατε να μιλάτε λίγο πιο σιγά;", "en": "Could you speak a little more slowly? (polite)"}
+      ],
+      "link": "The same softening as English can → could, French peux-tu → pourrais-tu."
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Hi, auntie, it's Chris. Am I disturbing you?", "el": "Έλα, θεία, ο Κρις είμαι. Σε ενοχλώ;", "items": ["w10d1-02"]},
+        {"en": "Can you talk now?", "el": "Μπορείς να μιλήσεις τώρα;", "items": ["w10d1-01", "w02d1-13"]},
+        {"en": "I can't hear you well. You're breaking up.", "el": "Δεν σε ακούω καλά. Κόβεσαι.", "items": ["w10d1-03", "w10d1-04"]},
+        {"en": "I'll call you later.", "el": "Σε παίρνω αργότερα.", "items": ["w10d1-05"]},
+        {"en": "I called you yesterday, but you didn't answer.", "el": "Σε πήρα χθες, αλλά δεν απάντησες.", "items": ["w10d1-08", "w05d1-01", "w04d5-10"]},
+        {"en": "Why don't you answer your mobile?", "el": "Γιατί δεν απαντάς στο κινητό;", "items": ["w10d1-07", "w10d1-09"]},
+        {"en": "Send me a message when you can.", "el": "Στείλε μου μήνυμα όταν μπορείς.", "items": ["w10d1-10", "w09d2-01"]},
+        {"en": "We'll talk later. Kisses!", "el": "Θα τα πούμε αργότερα. Φιλιά!", "items": ["w10d1-11", "w10d1-06", "w10d1-12"]},
+        {"en": "Say hello to grandma from me!", "el": "Χαιρετίσματα στη γιαγιά!", "items": ["w10d1-13"]},
+        {"en": "Could you call me later? (softer, to your aunt)", "el": "Θα μπορούσες να με πάρεις αργότερα;", "items": ["w10d1-06"]},
+        {"en": "Could you speak a little more slowly? (polite, to a stranger)", "el": "Θα μπορούσατε να μιλάτε λίγο πιο σιγά;", "items": ["w01d4-04"]},
+        {"en": "I'm in a hurry. I'll call you later.", "el": "Βιάζομαι. Σε παίρνω αργότερα.", "items": ["w08d1-14", "w10d1-05"]},
+        {"en": "I'm getting ready for a meeting. Can you talk later?", "el": "Ετοιμάζομαι για μια συνάντηση. Μπορείς να μιλήσεις αργότερα;", "items": ["w08d1-13", "w09d4-02", "w10d1-01"]},
+        {"en": "I'm at the office. Send me a message.", "el": "Είμαι στο γραφείο. Στείλε μου μήνυμα.", "items": ["w09d4-03", "w10d1-10"]},
+        {"en": "My boss is calling me. I'll call you later.", "el": "Με παίρνει τηλέφωνο το αφεντικό μου. Σε παίρνω αργότερα.", "items": ["w09d4-05", "w10d1-05"]},
+        {"en": "While I was talking with a client, you called me.", "el": "Ενώ μιλούσα με έναν πελάτη, με πήρες.", "items": ["w09d2-02", "w09d4-01"]},
+        {"en": "Do you have my mobile number?", "el": "Έχεις το κινητό μου;", "items": ["w10d1-09"], "note": "το κινητό also means the number."},
+        {"en": "I don't remember. I'm sorry.", "el": "Δεν θυμάμαι. Λυπάμαι.", "items": ["w08d1-05", "w08d1-12"]},
+        {"en": "I'm glad you called!", "el": "Χαίρομαι που με πήρες!", "items": ["w08d1-10"]},
+        {"en": "In the end she answered.", "el": "Τελικά απάντησε.", "items": ["w09d2-04", "w10d1-07"]},
+        {"en": "I've just called you.", "el": "Μόλις σε πήρα.", "items": ["w09d2-08"]},
+        {"en": "So, when can you talk?", "el": "Λοιπόν, πότε μπορείς να μιλήσεις;", "items": ["w09d2-05", "w10d1-01"]},
+        {"en": "That's why I'm calling: we have a meeting tomorrow. (to a colleague)", "el": "Γι' αυτό σε παίρνω: έχουμε συνάντηση αύριο.", "items": ["w09d2-06", "w09d4-02"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Δεν σε ___ καλά. Κόβεσαι.", "en": "I can't hear you well. You're breaking up.", "options": ["ακούω", "ακούς", "βλέπω"], "answer": 0, "items": ["w10d1-03", "w10d1-04"]},
+        {"type": "order", "en": "Can you talk now?", "tokens": ["Μπορείς", "να", "μιλήσεις", "τώρα;"], "items": ["w10d1-01"]},
+        {"type": "mc", "q": {"el": "Η θεία λέει: «Κόβεσαι!» Τι εννοεί;", "en": "Auntie says «Κόβεσαι!» What does she mean?"}, "options": ["You're late.", "You're tired.", "You're breaking up."], "answer": 2, "items": ["w10d1-04"]},
+        {"type": "transform", "q": {"el": "Πες το πιο ευγενικά.", "en": "Say it more softly."}, "from": "Μπορείς να με πάρεις αργότερα;", "el": "Θα μπορούσες να με πάρεις αργότερα;", "items": ["w10d1-06"]},
+        {"type": "transform", "q": {"el": "Τώρα σε έναν ξένο (εσείς).", "en": "Now to a stranger (εσείς)."}, "from": "Μπορείς να μιλάς πιο σιγά;", "el": "Θα μπορούσατε να μιλάτε πιο σιγά;", "items": ["w01d4-04"]},
+        {"type": "match", "q": {"el": "Ένωσε τα ελληνικά με τα αγγλικά.", "en": "Match the Greek to the English."}, "pairs": [["κόβεσαι", "you're breaking up"], ["σε ενοχλώ;", "am I disturbing you?"], ["χαιρετίσματα", "say hello from me"], ["θα τα πούμε", "we'll talk"], ["στείλε μου μήνυμα", "send me a message"]], "items": ["w10d1-04", "w10d1-02", "w10d1-13", "w10d1-11", "w10d1-10"]},
+        {"type": "gap", "el": "Βιάζομαι. Σε παίρνω ___.", "options": ["χθες", "αργότερα", "πέρσι"], "answer": 1, "items": ["w08d1-14", "w10d1-05", "w10d1-06"]},
+        {"type": "mc", "q": {"el": "Η θεία δεν απάντησε. Ποιο μήνυμα της στέλνεις;", "en": "Auntie didn't answer. Which message do you send her?"}, "options": ["Δεν σε ακούω καλά.", "Με εκτίμηση, Κρις.", "Σε πήρα, αλλά δεν απάντησες. Πάρε με όταν μπορείς."], "answer": 2, "items": ["w10d1-08"]},
+        {"type": "gap", "el": "___ ήμουν σε συνάντηση, με πήρε η θεία.", "en": "While I was in a meeting, auntie called me.", "options": ["Ενώ", "Γι' αυτό", "Σχεδόν"], "answer": 0, "items": ["w09d2-02", "w09d4-02"]},
+        {"type": "order", "en": "I'm at the office, that's why I didn't answer.", "tokens": ["Είμαι", "στο", "γραφείο,", "γι' αυτό", "δεν", "απάντησα."], "items": ["w09d4-03", "w09d2-06", "w10d1-07"]},
+        {"type": "gap", "el": "Μιλάω με το ___ μου. Σε παίρνω σε λίγο.", "en": "I'm talking with my boss. I'll call you in a bit.", "options": ["κινητό", "μήνυμα", "αφεντικό"], "answer": 2, "items": ["w09d4-05"]},
+        {"type": "gap", "el": "Τι ___; Να σου φέρω κάτι;", "en": "What do you need? Shall I bring you something?", "options": ["χρειάζεσαι", "χρειάζομαι", "κάθεσαι"], "answer": 0, "items": ["w08d1-08"]},
+        {"type": "tf", "q": {"el": "«Φιλιά» το λέμε μόνο στη μαμά μας.", "en": "We say «Φιλιά» only to our mum."}, "answer": false, "why": "Greeks close calls and messages with Φιλιά! to all family and friends, men included.", "items": ["w10d1-12"]},
+        {"type": "mc", "q": {"el": "Στη ρεσεψιόν ενός ξενοδοχείου (εσείς): «Could you call me later?»", "en": "At a hotel reception (εσείς): 'Could you call me later?'"}, "options": ["Πάρε με αργότερα!", "Θα μπορούσατε να με πάρετε αργότερα;", "Θα μπορούσες να με πάρεις αργότερα;"], "answer": 1, "items": ["w10d1-06"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, always offering coffee and food; calls you αγόρι μου."},
+      "setting": "You call her on her mobile. The line is bad, and she is busy.",
+      "goals": [
+        {"el": "Ρώτα αν σε ακούει και αν μπορεί να μιλήσει.", "en": "Ask if she can hear you and if she can talk."},
+        {"el": "Πες της ότι δεν την ακούς καλά.", "en": "Tell her you can't hear her well."},
+        {"el": "Κανόνισε να την πάρεις αργότερα. Πότε;", "en": "Arrange to call her later. When?"},
+        {"el": "Κλείσε με χαιρετίσματα και φιλιά.", "en": "Close warmly: regards and kisses."}
+      ],
+      "opener": "Ναι; Κρις; Έλα, αγόρι μου! Μ' ακούς;",
+      "twist": "After a minute the line keeps cutting out and she hangs up by mistake. When Chris calls back, she is busy cooking for the grandparents and can only talk for one minute, so he must arrange a time to call her later and close the call properly."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Make a real phone call to a relative at a time that suits them. Run the opening and the closing entirely in Greek; the middle can be as short as you like.",
+      "phrases": [
+        {"el": "Έλα, ο Κρις είμαι! Σε ενοχλώ;", "en": "Hi, it's Chris! Am I disturbing you?"},
+        {"el": "Μπορείς να μιλήσεις τώρα;", "en": "Can you talk now?"},
+        {"el": "Δεν σε ακούω καλά. Κόβεσαι.", "en": "I can't hear you well. You're breaking up."},
+        {"el": "Σε παίρνω αργότερα.", "en": "I'll call you later."},
+        {"el": "Χαιρετίσματα σε όλους! Φιλιά!", "en": "Say hello to everyone! Kisses!"},
+        {"el": "Θα τα πούμε!", "en": "We'll talk!"}
+      ],
+      "relativeNote": {"el": "Σε παίρνω για εξάσκηση. Άκου πώς ξεκινάω και πώς κλείνω το τηλεφώνημα, και διόρθωσέ με στο τέλος.", "en": "I'm calling to practise. Listen to how I open and close the call, and correct me at the end."},
+      "selfCheck": [
+        {"el": "Ξεκίνησα το τηλεφώνημα στα ελληνικά.", "en": "I opened the call in Greek."},
+        {"el": "Ρώτησα «Σε ενοχλώ;» ή «Μπορείς να μιλήσεις;».", "en": "I asked «Σε ενοχλώ;» or «Μπορείς να μιλήσεις;»."},
+        {"el": "Έκλεισα με χαιρετίσματα και φιλιά, χωρίς αγγλικά.", "en": "I closed with regards and kisses, with no English."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text a relative: you called, they didn't answer, they should call you when they can.",
+      "model": {"el": "Γεια σου, θεία! Σε πήρα το πρωί, αλλά δεν απάντησες. Πάρε με όταν μπορείς, ή στείλε μου μήνυμα. Φιλιά!", "en": "Hi, auntie! I called you this morning, but you didn't answer. Call me when you can, or send me a message. Kisses!"},
+      "checklist": [
+        "Start: Γεια σου + name, with a comma before the name.",
+        "«δεν απάντησες»: δεν goes straight before the verb.",
+        "End with Φιλιά! or Θα τα πούμε!"
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Τρία φωνητικά μηνύματα", "en": "Three voicemails"},
+      "text": [
+        {"el": "1. «Κρις, ο θείος Νίκος είμαι. Σε πήρα δύο φορές, αλλά δεν απάντησες. Πάρε με όταν μπορείς.»", "en": "1. 'Chris, it's uncle Nikos. I called you twice, but you didn't answer. Call me when you can.'"},
+        {"el": "2. «Γεια σου, Κρις! Η Δάφνη είμαι. Πάμε για καφέ αύριο; Στείλε μου μήνυμα. Φιλιά!»", "en": "2. 'Hi, Chris! It's Dafni. Shall we go for coffee tomorrow? Send me a message. Kisses!'"},
+        {"el": "3. «Παιδί μου, η γιαγιά είμαι. Δεν ξέρω πώς δουλεύει αυτό το κινητό… Έλα για φαγητό την Κυριακή. Χαιρετίσματα στη θεία!»", "en": "3. 'My child, it's grandma. I don't know how this mobile works… Come for lunch on Sunday. Say hello to auntie!'"}
+      ],
+      "gloss": [
+        {"el": "φωνητικό μήνυμα", "en": "voicemail, voice note"},
+        {"el": "πώς δουλεύει", "en": "how it works"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Ποιος πήρε δύο φορές;", "en": "Who called twice?"}, "options": ["Η γιαγιά", "Ο θείος Νίκος", "Η Δάφνη"], "answer": 1, "items": ["w10d1-08"]},
+        {"type": "mc", "q": {"el": "Τι θέλει η Δάφνη;", "en": "What does Dafni want?"}, "options": ["Να πάνε για καφέ αύριο", "Να φάνε την Κυριακή", "Να της στείλει φωτογραφίες"], "answer": 0, "items": ["w10d1-10"]},
+        {"type": "tf", "q": {"el": "Η γιαγιά ξέρει καλά πώς δουλεύει το κινητό.", "en": "Grandma knows well how the mobile works."}, "answer": false, "why": "«Δεν ξέρω πώς δουλεύει αυτό το κινητό…»", "items": ["w10d1-09"]}
+      ],
+      "retell": "Say the three messages from memory: who called and what each one wants. 60 seconds, then 45, then 30."
+    }
+  }
+}

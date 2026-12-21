@@ -1,0 +1,198 @@
+{
+  "id": "w09d5",
+  "week": 9,
+  "day": 5,
+  "kind": "lesson",
+  "art": "plane",
+  "title": {"el": "Σχέδια για το ταξίδι", "en": "Hopes and plans for the trip"},
+  "canDo": {"el": "Λέω τι σκοπεύω, τι ελπίζω και τι θα ήθελα να κάνω, και τι θα γίνει όταν έρθω.", "en": "I can talk about what I intend, hope and would like to do, and what will happen when I arrive."},
+  "grammarId": "g-w09d5",
+  "items": [
+    {"id": "w09d5-01", "type": "chunk", "el": "σκοπεύω να", "en": "I intend to", "ex": {"el": "Σκοπεύω να μείνω τρεις εβδομάδες.", "en": "I intend to stay three weeks."}},
+    {"id": "w09d5-02", "type": "chunk", "el": "ελπίζω να", "en": "I hope to", "note": "Also ελπίζω να + someone else: Ελπίζω να κάνει καλό καιρό."},
+    {"id": "w09d5-03", "type": "chunk", "el": "θα ήθελα να", "en": "I would like to", "note": "You know θα ήθελα from the café; add να + a verb."},
+    {"id": "w09d5-04", "type": "chunk", "el": "όταν έρθω στην Αθήνα", "en": "when I come to Athens", "note": "No θα after όταν: όταν έρθω, never όταν θα έρθω."},
+    {"id": "w09d5-05", "type": "chunk", "el": "αν μπορέσω", "en": "if I can", "note": "The one-time form of μπορώ, as after να."},
+    {"id": "w09d5-06", "type": "word", "el": "το ταξίδι", "en": "trip, journey", "note": "Καλό ταξίδι! = Have a good trip!"},
+    {"id": "w09d5-07", "type": "word", "el": "ταξιδεύω", "en": "I travel"},
+    {"id": "w09d5-08", "type": "word", "el": "ο μήνας", "en": "month", "note": "αυτόν τον μήνα = this month; τον άλλο μήνα = next month."},
+    {"id": "w09d5-09", "type": "chunk", "el": "Ιανουάριος, Φεβρουάριος … Δεκέμβριος", "say": "Ιανουάριος, Φεβρουάριος, Μάρτιος, Απρίλιος, Μάιος, Ιούνιος, Ιούλιος, Αύγουστος, Σεπτέμβριος, Οκτώβριος, Νοέμβριος, Δεκέμβριος", "en": "January, February … December (all ο-words)", "note": "Μάρτιος, Απρίλιος, Μάιος, Ιούνιος, Ιούλιος, Αύγουστος, Σεπτέμβριος, Οκτώβριος, Νοέμβριος. Older relatives often say Γενάρης, Φλεβάρης, Μάρτης, Μάης."},
+    {"id": "w09d5-10", "type": "pattern", "el": "τον + month: τον Μάρτιο, τον Αύγουστο", "say": "τον Μάρτιο, τον Αύγουστο", "en": "in + month: in March, in August", "note": "Like τη Δευτέρα: no word for 'in'. Older people: τον Μάρτη, τον Μάη."},
+    {"id": "w09d5-11", "type": "word", "el": "φέτος", "en": "this year", "note": "One word. Last year: πέρσι. Next year: του χρόνου."},
+    {"id": "w09d5-12", "type": "chunk", "el": "του χρόνου", "en": "next year", "note": "Also a wish: «Και του χρόνου!» = and again next year!"},
+    {"id": "w09d5-13", "type": "word", "el": "ανυπομονώ", "en": "I can't wait", "note": "Ανυπομονώ να σε δω! = I can't wait to see you!"},
+    {"id": "w09d5-14", "type": "word", "el": "οι διακοπές", "en": "holidays, vacation", "note": "Always plural. Πάω διακοπές = I go on holiday."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Πότε έρχεσαι;", "en": "When are you coming?"},
+      "setting": "A video call with Aunt Eleni. She wants to know everything about the trip.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Λοιπόν, πες μου για το ταξίδι. Πότε έρχεσαι;", "en": "Hi, Chris! So, tell me about the trip. When are you coming?"},
+        {"s": "B", "el": "Γεια σου, θεία! Πριν από τον γάμο, βέβαια. Ανυπομονώ!", "en": "Hi, auntie! Before the wedding, of course. I can't wait!"},
+        {"s": "A", "el": "Κι εμείς! Και πόσο θα μείνεις;", "en": "Nor can we! And how long will you stay?"},
+        {"s": "B", "el": "Σκοπεύω να μείνω τρεις εβδομάδες. Αν μπορέσω, και περισσότερο.", "en": "I intend to stay three weeks. If I can, longer."},
+        {"s": "A", "el": "Τέλεια! Και τι θα ήθελες να κάνεις;", "en": "Perfect! And what would you like to do?"},
+        {"s": "B", "el": "Θα ήθελα να δω όλη την οικογένεια, βέβαια. Και ελπίζω να πάω σε ένα νησί για λίγες μέρες.", "en": "I'd like to see the whole family, of course. And I hope to go to an island for a few days."},
+        {"s": "A", "el": "Σε ποιο νησί; Πώς θα πας; Με το αεροπλάνο;", "en": "Which island? How will you go? By plane?"},
+        {"s": "B", "el": "Δεν ξέρω ακόμα. Μάλλον με το πλοίο. Μου είπαν ότι είναι πιο ωραίο.", "en": "I don't know yet. Probably by boat. They told me it's nicer."},
+        {"s": "A", "el": "Ωραία. Αλλά όταν έρθεις στην Αθήνα, θα μείνεις σ' εμάς! Δεν θέλω ξενοδοχεία!", "en": "Good. But when you come to Athens, you'll stay with us! No hotels!"},
+        {"s": "B", "el": "Ευχαριστώ, θεία! Όταν έρθω, θα σε πάρω τηλέφωνο από το αεροδρόμιο.", "en": "Thank you, auntie! When I arrive, I'll call you from the airport."},
+        {"s": "A", "el": "Όχι, όχι! Θα έρθει ο θείος να σε πάρει, με το αυτοκίνητο.", "en": "No, no! Your uncle will come and pick you up, in the car."},
+        {"s": "B", "el": "Σίγουρα; Μπορώ να πάρω το μετρό. Είναι εύκολο.", "en": "Are you sure? I can take the metro. It's easy."},
+        {"s": "A", "el": "Αποκλείεται! Το ταξίδι είναι μεγάλο, θα είσαι κουρασμένος.", "en": "Out of the question! It's a long journey, you'll be tired."},
+        {"s": "B", "el": "Εντάξει, εντάξει! Και του χρόνου, θα ήθελα να έρθετε εσείς σε μένα.", "en": "OK, OK! And next year, I'd like you to come to me."},
+        {"s": "A", "el": "Ωραία ιδέα! Αλλά πρώτα ο γάμος! Θα είναι τέλειες διακοπές.", "en": "Lovely idea! But first, the wedding! It'll be a perfect holiday."},
+        {"s": "B", "el": "Ανυπομονώ, θεία!", "en": "I can't wait, auntie!"}
+      ],
+      "gloss": [
+        {"el": "θα μείνεις", "en": "you'll stay"},
+        {"el": "το πλοίο", "en": "ship, ferry"},
+        {"el": "σ' εμάς", "en": "at our place, with us"},
+        {"el": "το αεροδρόμιο", "en": "airport"},
+        {"el": "να σε πάρει", "en": "to pick you up"},
+        {"el": "αποκλείεται", "en": "no way, out of the question"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πότε έρχεται ο Κρις;", "en": "When is Chris coming?"}, "options": ["Μετά τον γάμο", "Πριν από τον γάμο", "Δεν ξέρει ακόμα"], "answer": 1, "items": ["w09d5-06"]},
+        {"type": "mc", "q": {"el": "Πόσο σκοπεύει να μείνει;", "en": "How long does he intend to stay?"}, "options": ["Τρεις εβδομάδες", "Μία εβδομάδα", "Τρεις μήνες"], "answer": 0, "items": ["w09d5-01", "w09d5-08"]},
+        {"type": "tf", "q": {"el": "Ο Κρις θα πάει στο νησί με το αεροπλάνο.", "en": "Chris will go to the island by plane."}, "answer": false, "why": "«Μάλλον με το πλοίο.»", "items": ["w09d5-02"]},
+        {"type": "mc", "q": {"el": "Τι θέλει η θεία;", "en": "What does his aunt want?"}, "options": ["Να μείνει ο Κρις σε ξενοδοχείο.", "Να πάρει ο Κρις το μετρό.", "Να μείνει ο Κρις σε αυτούς."], "answer": 2, "items": ["w09d5-04"]},
+        {"type": "mc", "q": {"el": "Τι θα ήθελε ο Κρις του χρόνου;", "en": "What would Chris like next year?"}, "options": ["Να έρθουν η θεία και ο θείος σε αυτόν.", "Να πάει ξανά στο νησί.", "Να μείνει έναν μήνα."], "answer": 0, "items": ["w09d5-03", "w09d5-12"]}
+      ],
+      "shadow": [1, 3, 5, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Όταν έρθω, θα σε πάρω", "en": "When and if, about the future"},
+      "explain": "About the future, όταν (when) and αν (if) take the second form, the one you use after να, and never θα: όταν έρθω, αν μπορέσω. θα goes only in the other half of the sentence: Όταν έρθω, θα σε πάρω τηλέφωνο. Αν μπορέσω, θα πάω στο νησί. The halves can swap: Θα σε πάρω όταν έρθω.",
+      "examples": [
+        {"el": "Όταν έρθω στην Αθήνα, θα σε πάρω τηλέφωνο.", "en": "When I come to Athens, I'll call you."},
+        {"el": "Αν μπορέσω, θα μείνω περισσότερο.", "en": "If I can, I'll stay longer."},
+        {"el": "Θα πάμε στη θάλασσα όταν κάνει ζέστη.", "en": "We'll go to the sea when it's hot."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I intend to stay three weeks.", "el": "Σκοπεύω να μείνω τρεις εβδομάδες.", "items": ["w09d5-01", "w04d1-09"]},
+        {"en": "I hope to see the whole family.", "el": "Ελπίζω να δω όλη την οικογένεια.", "items": ["w09d5-02", "w01d2-08"]},
+        {"en": "I'd like to go to an island.", "el": "Θα ήθελα να πάω σε ένα νησί.", "items": ["w09d5-03", "w08d4-13"]},
+        {"en": "When I come to Athens, I'll call you.", "el": "Όταν έρθω στην Αθήνα, θα σε πάρω τηλέφωνο.", "items": ["w09d5-04", "w04d3-08"]},
+        {"en": "If I can, I'll come on Saturday.", "el": "Αν μπορέσω, θα έρθω το Σάββατο.", "items": ["w09d5-05", "w04d3-02", "w04d1-06"]},
+        {"en": "How was the trip? — Long!", "el": "Πώς ήταν το ταξίδι; — Μεγάλο!", "items": ["w09d5-06", "w05d1-09"]},
+        {"en": "I travel a lot for work.", "el": "Ταξιδεύω πολύ για δουλειά.", "items": ["w09d5-07"]},
+        {"en": "This month I have a lot of work.", "el": "Αυτόν τον μήνα έχω πολλή δουλειά.", "items": ["w09d5-08", "w02d2-12"]},
+        {"en": "Say the months from January to June.", "el": "Ιανουάριος, Φεβρουάριος, Μάρτιος, Απρίλιος, Μάιος, Ιούνιος.", "items": ["w09d5-09"]},
+        {"en": "Now from July to December.", "el": "Ιούλιος, Αύγουστος, Σεπτέμβριος, Οκτώβριος, Νοέμβριος, Δεκέμβριος.", "items": ["w09d5-09"]},
+        {"en": "In August it's very hot in Athens.", "el": "Τον Αύγουστο κάνει πολλή ζέστη στην Αθήνα.", "items": ["w09d5-10", "w03d4-13"]},
+        {"en": "In March it sometimes rains.", "el": "Τον Μάρτιο βρέχει μερικές φορές.", "items": ["w09d5-10", "w08d4-09", "w06d4-04"]},
+        {"en": "This year we're going to the village!", "el": "Φέτος πάμε στο χωριό!", "items": ["w09d5-11", "w08d3-12"]},
+        {"en": "Next year we'll go to the islands.", "el": "Του χρόνου θα πάμε στα νησιά.", "items": ["w09d5-12", "w08d4-13"]},
+        {"en": "I can't wait! — Me too!", "el": "Ανυπομονώ! — Κι εγώ!", "items": ["w09d5-13"]},
+        {"en": "Where are you going on holiday?", "el": "Πού πας διακοπές;", "items": ["w09d5-14"]},
+        {"en": "I think the trip by metro is easy.", "el": "Νομίζω ότι το ταξίδι με το μετρό είναι εύκολο.", "items": ["w09d3-01", "w09d5-06", "w07d5-01", "w09d3-14"]},
+        {"en": "It depends on the month.", "el": "Εξαρτάται από τον μήνα.", "items": ["w09d3-08", "w09d5-08"]},
+        {"en": "She'll probably come in September.", "el": "Μάλλον θα έρθει τον Σεπτέμβριο.", "items": ["w09d3-09", "w09d5-10"]},
+        {"en": "Grandpa was born in January.", "el": "Ο παππούς γεννήθηκε τον Ιανουάριο.", "items": ["w09d1-01", "w09d5-10"]},
+        {"en": "We met up in August.", "el": "Βρεθήκαμε τον Αύγουστο.", "items": ["w09d1-11", "w09d5-10"]},
+        {"en": "Last year I rested a lot on holiday.", "el": "Πέρσι στις διακοπές ξεκουράστηκα πολύ.", "items": ["w05d1-12", "w09d5-14", "w09d1-13"]},
+        {"en": "When I come, I'll take the metro.", "el": "Όταν έρθω, θα πάρω το μετρό.", "items": ["w09d5-04", "w07d5-01"]},
+        {"en": "A ticket to Piraeus, please. How long does it take?", "el": "Ένα εισιτήριο για τον Πειραιά, παρακαλώ. Πόση ώρα κάνει;", "items": ["w07d5-07", "w07d5-12"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Όταν ___ στην Αθήνα, θα σε πάρω τηλέφωνο.", "en": "When I come to Athens, I'll call you.", "options": ["θα έρθω", "έρθω", "έρχομαι"], "answer": 1, "why": "No θα after όταν about the future.", "items": ["w09d5-04"]},
+        {"type": "gap", "el": "Αν ___, θα έρθω το Σάββατο.", "en": "If I can, I'll come on Saturday.", "options": ["θα μπορέσω", "μπορούσα", "μπορέσω"], "answer": 2, "items": ["w09d5-05"]},
+        {"type": "gap", "el": "___ να μείνω τρεις εβδομάδες.", "en": "I intend to stay three weeks.", "options": ["Σκοπεύω", "Ταξιδεύω", "Ανυπομονώ"], "answer": 0, "items": ["w09d5-01"]},
+        {"type": "match", "q": {"el": "Οι μήνες και ο αριθμός τους.", "en": "Match each month with its number."}, "pairs": [["Ιανουάριος", "1"], ["Μάρτιος", "3"], ["Μάιος", "5"], ["Αύγουστος", "8"], ["Οκτώβριος", "10"], ["Δεκέμβριος", "12"]], "items": ["w09d5-09"]},
+        {"type": "gap", "el": "___ Αύγουστο πάμε στο νησί.", "en": "In August we go to the island.", "options": ["Το", "Τον", "Στον"], "answer": 1, "why": "In + month: τον.", "items": ["w09d5-10"]},
+        {"type": "mc", "q": {"el": "«Του χρόνου» σημαίνει…", "en": "«Του χρόνου» means…"}, "options": ["last year", "this year", "next year"], "answer": 2, "items": ["w09d5-12", "w09d5-11"]},
+        {"type": "mc", "q": "Dafni says «Φέτος δεν πάω διακοπές». She means:", "options": ["This year I'm not going on holiday.", "Next year I'm not going on holiday.", "I never go on holiday."], "answer": 0, "items": ["w09d5-11", "w09d5-14"]},
+        {"type": "transform", "q": {"el": "Ξεκίνα με «Όταν έρθω».", "en": "Start with «Όταν έρθω»."}, "from": "Θα σε πάρω τηλέφωνο.", "el": "Όταν έρθω, θα σε πάρω τηλέφωνο.", "items": ["w09d5-04"]},
+        {"type": "transform", "q": {"el": "Πες το πιο ευγενικά, με «θα ήθελα».", "en": "Say it more softly, with «θα ήθελα»."}, "from": "Θέλω να πάω στη θάλασσα.", "el": "Θα ήθελα να πάω στη θάλασσα.", "items": ["w09d5-03"]},
+        {"type": "order", "en": "I hope to see you tomorrow.", "tokens": ["Ελπίζω", "να", "σε", "δω", "αύριο."], "items": ["w09d5-02", "w02d3-13"]},
+        {"type": "order", "en": "I can't wait for the holidays!", "tokens": ["Ανυπομονώ", "για", "τις", "διακοπές!"], "items": ["w09d5-13", "w09d5-14"]},
+        {"type": "gap", "el": "Νομίζω ___ το ταξίδι είναι μεγάλο.", "en": "I think the journey is long.", "options": ["που", "ότι", "αν"], "answer": 1, "items": ["w09d3-01", "w09d5-06"]},
+        {"type": "gap", "el": "Ο παππούς ___ τον Ιανουάριο.", "en": "Grandpa was born in January.", "options": ["γεννήθηκε", "γεννήθηκα", "γεννηθήκαμε"], "answer": 0, "items": ["w09d1-01", "w09d5-10"]},
+        {"type": "mc", "audio": "Ένα εισιτήριο για τον Πειραιά, παρακαλώ.", "options": ["Where is Piraeus, please?", "A ticket to Piraeus, please.", "How long to Piraeus?"], "answer": 1, "items": ["w07d5-07"]},
+        {"type": "mc", "q": {"el": "Θέλεις να μάθεις πόση ώρα είναι το ταξίδι. Τι ρωτάς;", "en": "You want to know how long the journey takes. What do you ask?"}, "options": ["Πού κατεβαίνω;", "Πόσο κάνει;", "Πόση ώρα κάνει;"], "answer": 2, "items": ["w07d5-12", "w07d5-08"]},
+        {"type": "gap", "el": "Αθήνα ή νησί; ___ από τον μήνα.", "en": "Athens or an island? It depends on the month.", "options": ["Εξαρτάται", "Μάλλον", "Διαφωνώ"], "answer": 0, "items": ["w09d3-08", "w09d5-08"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, lives in Pagrati. Warm, talkative, already planning your visit in detail."},
+      "setting": "A video call. She wants every detail of the trip: when you arrive, how long you stay, what you hope to do, and the wedding. Give your real plans.",
+      "goals": [
+        {"el": "Πες πότε έρχεσαι και πόσο θα μείνεις.", "en": "Say when you're coming and how long you'll stay."},
+        {"el": "Πες δύο πράγματα που ελπίζεις να κάνεις.", "en": "Say two things you hope to do."},
+        "Make one sentence with «όταν έρθω…» and one with «αν μπορέσω…».",
+        "Say you can't wait, and ask what she would like to do with you."
+      ],
+      "opener": "Έλα, Κρις! Λοιπόν, πες μου για το ταξίδι. Πότε έρχεσαι;",
+      "twist": "She has already planned your whole first week, with a big lunch every day; negotiate one free day for rest or a trip."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Πες σε έναν συγγενή τα σχέδιά σου για το ταξίδι και ρώτα τι θέλει να κάνετε μαζί.", "en": "Tell a relative your real plans for the trip in Greek, and ask what they would like to do with you."},
+      "phrases": [
+        {"el": "Όταν έρθω στην Αθήνα, …", "en": "When I come to Athens, …"},
+        {"el": "Σκοπεύω να μείνω…", "en": "I intend to stay…"},
+        {"el": "Ελπίζω να…", "en": "I hope to…"},
+        {"el": "Τι θα ήθελες να κάνουμε μαζί;", "en": "What would you like us to do together?"},
+        {"el": "Ανυπομονώ!", "en": "I can't wait!"}
+      ],
+      "relativeNote": {"el": "Θα σου πω τα σχέδιά μου για το ταξίδι. Πες μου κι εσύ τι θέλεις να κάνουμε μαζί. Διόρθωσε το «όταν έρθω» και το «αν μπορέσω».", "en": "I'll tell you my plans for the trip. Tell me what you'd like us to do together. Correct «όταν έρθω» and «αν μπορέσω»."},
+      "selfCheck": [
+        {"el": "Είπα πότε έρχομαι και πόσο μένω.", "en": "I said when I'm coming and how long I'm staying."},
+        {"el": "Είπα «όταν έρθω» χωρίς «θα».", "en": "I said «όταν έρθω» with no θα."},
+        "I asked what they would like to do with me."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Γράψε 50 λέξεις για τα σχέδιά σου για το ταξίδι.", "en": "Write 50 words about your plans for the trip."},
+      "model": {"el": "Γεια σου, θεία! Έρχομαι στην Αθήνα για τον γάμο. Σκοπεύω να μείνω τρεις εβδομάδες. Όταν έρθω, θα ήθελα να δω όλη την οικογένεια. Αν μπορέσω, θα πάω και σε ένα νησί για λίγες μέρες. Ελπίζω να κάνει καλό καιρό! Ανυπομονώ! Φιλιά, ο Κρις", "en": "Hi, auntie! I'm coming to Athens for the wedding. I intend to stay three weeks. When I arrive, I'd like to see the whole family. If I can, I'll also go to an island for a few days. I hope the weather is good! I can't wait! Kisses, Chris"},
+      "checklist": [
+        {"el": "Περίπου 50 λέξεις.", "en": "About 50 words."},
+        "όταν έρθω, αν μπορέσω: no θα in that half.",
+        "One of σκοπεύω να, ελπίζω να, θα ήθελα να.",
+        "Put in your real plans; the model's are only examples."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Το πρόγραμμα της θείας", "en": "Aunt Eleni's plan for your first week"},
+      "text": [
+        {"el": "Κρις μου, να το πρόγραμμα για την πρώτη εβδομάδα:", "en": "Dear Chris, here's the plan for the first week:"},
+        {"el": "Δευτέρα: όταν φτάσεις, ξεκούραση! Το βράδυ τρώμε στο σπίτι, μόνο εμείς.", "en": "Monday: when you arrive, rest! In the evening we eat at home, just us."},
+        {"el": "Τρίτη: πρωί στη γιαγιά και στον παππού, στην Κυψέλη. Μεσημεριανό εκεί, βέβαια.", "en": "Tuesday: morning at grandma and grandpa's, in Kypseli. Lunch there, of course."},
+        {"el": "Τετάρτη: η Δάφνη θέλει να σε πάει για καφέ στο Κουκάκι.", "en": "Wednesday: Dafni wants to take you for a coffee in Koukaki."},
+        {"el": "Πέμπτη: Ακρόπολη νωρίς το πρωί, πριν έχει πολύ κόσμο!", "en": "Thursday: the Acropolis early in the morning, before it gets crowded!"},
+        {"el": "Παρασκευή: ελεύθερη μέρα. Αν θέλεις, ξεκουράσου!", "en": "Friday: a free day. If you like, rest!"},
+        {"el": "Σάββατο: μεγάλο τραπέζι στο σπίτι, με όλη την οικογένεια. Ανυπομονώ!", "en": "Saturday: a big family meal at home, with the whole family. I can't wait!"}
+      ],
+      "gloss": [
+        {"el": "να το", "en": "here it is"},
+        {"el": "η ξεκούραση", "en": "rest"},
+        {"el": "να σε πάει", "en": "to take you"},
+        {"el": "πριν έχει πολύ κόσμο", "en": "before it gets crowded"},
+        {"el": "ξεκουράσου", "en": "rest! (to one person)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πότε πάει ο Κρις στη γιαγιά;", "en": "When does Chris go to grandma's?"}, "options": ["Τη Δευτέρα", "Την Τρίτη", "Την Παρασκευή"], "answer": 1, "items": ["w04d1-02"]},
+        {"type": "tf", "q": {"el": "Την Παρασκευή ο Κρις έχει ελεύθερη μέρα.", "en": "On Friday Chris has a free day."}, "answer": true, "items": ["w04d1-13", "w04d1-05"]},
+        {"type": "mc", "q": {"el": "Γιατί πάνε στην Ακρόπολη το πρωί;", "en": "Why do they go to the Acropolis in the morning?"}, "options": ["Γιατί η Δάφνη έχει δουλειά.", "Γιατί ο θείος βιάζεται.", "Γιατί μετά έχει πολύ κόσμο."], "answer": 2}
+      ],
+      "retell": "Tell aunt Eleni's plan aloud, day by day: 60 seconds, then 45, then 30."
+    }
+  }
+}

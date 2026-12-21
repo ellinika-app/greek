@@ -1,0 +1,83 @@
+{
+  "id": "a03",
+  "group": "Arriving",
+  "title": { "el": "Στο μετρό", "en": "On the metro" },
+  "canDo": { "el": "Παίρνω εισιτήριο, ρωτάω ποια γραμμή παίρνω και πού κατεβαίνω.", "en": "I can get a ticket, ask which line to take and where to get off." },
+  "items": [
+    { "id": "a03-01", "type": "word", "el": "η γραμμή", "en": "line (metro, bus); also a phone line", "note": "In speech the metro lines go by colour: η μπλε, η κόκκινη, η πράσινη γραμμή." },
+    { "id": "a03-02", "type": "chunk", "el": "προς Πειραιά", "en": "towards Piraeus (the direction of a train)", "note": "A train is named by its last stop: προς + that stop. Look for it on the signs." },
+    { "id": "a03-03", "type": "chunk", "el": "αλλάζω στο Σύνταγμα", "en": "I change (lines) at Syntagma", "note": "αλλάζω = I change. Πρέπει να αλλάξω; = Do I have to change?" },
+    { "id": "a03-04", "type": "chunk", "el": "ακυρώνω το εισιτήριο", "en": "I validate the ticket", "passive": true, "note": "What staff and signs say (Ακυρώστε το εισιτήριο). Same verb as ακυρώθηκε: you 'cancel' the ticket in the machine. In everyday talk people also say χτυπάω το εισιτήριο." },
+    { "id": "a03-05", "type": "word", "el": "το τρένο", "en": "train" },
+    { "id": "a03-06", "type": "word", "el": "περνάει", "en": "it comes by (a train, a bus)", "ex": { "el": "Κάθε πότε περνάει;", "en": "How often does it come?" } },
+    { "id": "a03-07", "type": "word", "el": "γεμάτος", "en": "full, packed", "note": "γεμάτος, γεμάτη, γεμάτο: Το τρένο είναι γεμάτο." },
+    { "id": "a03-08", "type": "word", "el": "η αποβάθρα", "en": "platform", "note": "On signs and in announcements, and in speech: στην απέναντι αποβάθρα = on the opposite platform." },
+    { "id": "a03-09", "type": "word", "el": "κατευθείαν", "en": "directly, straight there", "ex": { "el": "Πάει κατευθείαν;", "en": "Does it go direct?" } }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Ένα εισιτήριο για το Κουκάκι", "en": "A ticket to Koukaki" },
+    "setting": { "el": "Σταθμός Σύνταγμα, το πρωί. Ο Κρις θέλει να πάει στο Κουκάκι, στη Δάφνη.", "en": "Syntagma station, in the morning. Chris wants to go to Koukaki, to see Dafni." },
+    "speakers": { "A": { "name": "υπάλληλος", "voice": "high" }, "B": { "name": "Κρις", "voice": "mid" } },
+    "lines": [
+      { "s": "B", "el": "Καλημέρα σας. Θέλω να πάω στο Κουκάκι. Ένα εισιτήριο, παρακαλώ.", "en": "Good morning. I want to go to Koukaki. One ticket, please." },
+      { "s": "A", "el": "Καλημέρα. Ορίστε. Μην ξεχάσετε να το ακυρώσετε στο μηχάνημα, πριν πάτε στην αποβάθρα.", "en": "Good morning. Here you are. Don't forget to validate it in the machine before you go to the platform." },
+      { "s": "B", "el": "Εντάξει. Ποια γραμμή πάει στο Κουκάκι;", "en": "OK. Which line goes to Koukaki?" },
+      { "s": "A", "el": "Η κόκκινη. Κατεβαίνετε στη Συγγρού-Φιξ.", "en": "The red one. You get off at Syngrou-Fix." },
+      { "s": "B", "el": "Πιο σιγά, παρακαλώ. Πού κατεβαίνω;", "en": "Slower, please. Where do I get off?" },
+      { "s": "A", "el": "Συγγρού… Φιξ. Συγγρού-Φιξ.", "en": "Syngrou… Fix. Syngrou-Fix." },
+      { "s": "B", "el": "Πρέπει να αλλάξω;", "en": "Do I have to change?" },
+      { "s": "A", "el": "Όχι, όχι. Πάει κατευθείαν.", "en": "No, no. It goes direct." },
+      { "s": "B", "el": "Ωραία. Και κάθε πότε περνάει το τρένο;", "en": "Great. And how often does the train come?" },
+      { "s": "A", "el": "Κάθε λίγα λεπτά. Αλλά τώρα το πρωί θα είναι γεμάτο!", "en": "Every few minutes. But now, in the morning, it'll be packed!" },
+      { "s": "B", "el": "Δεν πειράζει. Πού είναι η κόκκινη γραμμή;", "en": "Never mind. Where is the red line?" },
+      { "s": "A", "el": "Ακολουθήστε τις πινακίδες. Θα τη βρείτε εύκολα.", "en": "Follow the signs. You'll find it easily." },
+      { "s": "B", "el": "Σας ευχαριστώ πολύ!", "en": "Thank you very much!" },
+      { "s": "A", "el": "Παρακαλώ. Καλή σας μέρα!", "en": "You're welcome. Have a good day!" }
+    ],
+    "gloss": [
+      { "el": "μην ξεχάσετε", "en": "don't forget (polite)" },
+      { "el": "Συγγρού-Φιξ", "en": "Syngrou-Fix: a station name" },
+      { "el": "ακολουθήστε τις πινακίδες", "en": "follow the signs" },
+      { "el": "καλή σας μέρα", "en": "have a good day (polite)" }
+    ],
+    "questions": [
+      { "type": "mc", "q": { "el": "Ποια γραμμή παίρνει ο Κρις;", "en": "Which line does Chris take?" }, "options": ["Την μπλε", "Την κόκκινη", "Την πράσινη"], "answer": 1, "items": ["w07d5-01"] },
+      { "type": "mc", "q": { "el": "Πού κατεβαίνει;", "en": "Where does he get off?" }, "options": ["Στο Σύνταγμα", "Στην Ακρόπολη", "Στη Συγγρού-Φιξ"], "answer": 2, "items": ["w07d5-08"] },
+      { "type": "tf", "q": { "el": "Ο Κρις πρέπει να αλλάξει γραμμή.", "en": "Chris has to change lines." }, "answer": false, "why": "«Όχι, όχι. Πάει κατευθείαν.»", "items": ["w04d2-05"] },
+      { "type": "mc", "q": { "el": "Τι πρέπει να κάνει με το εισιτήριο;", "en": "What must he do with the ticket?" }, "options": ["Να το ακυρώσει στο μηχάνημα", "Να το δώσει στην υπάλληλο", "Να το κρατήσει στο κινητό"], "answer": 0, "items": ["w07d5-06"] },
+      { "type": "tf", "q": { "el": "Ο Κρις πρώτα πάει στην αποβάθρα και μετά ακυρώνει το εισιτήριο.", "en": "Chris goes to the platform first and validates the ticket afterwards." }, "answer": false, "why": "«…πριν πάτε στην αποβάθρα.» First the machine, then the platform." },
+      { "type": "mc", "audio": "Θα είναι γεμάτο!", "q": { "el": "Τι σημαίνει;", "en": "What does it mean?" }, "options": ["It'll be closed!", "It'll be packed!", "It'll be late!"], "answer": 1 }
+    ],
+    "shadow": [0, 2, 4, 6, 8, 10]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "A ticket to Koukaki, please.", "el": "Ένα εισιτήριο για το Κουκάκι, παρακαλώ.", "items": ["w07d5-07"] },
+      { "en": "Which line do I take for Monastiraki?", "el": "Ποια γραμμή παίρνω για το Μοναστηράκι;", "items": ["a03-01", "w06d3-06"] },
+      { "en": "Do I have to change? Or does it go direct?", "el": "Πρέπει να αλλάξω; Ή πάει κατευθείαν;", "items": ["a03-03", "a03-09", "w04d2-05"] },
+      { "en": "Excuse me, is this the way for Piraeus? (on the platform)", "el": "Συγγνώμη, από εδώ για Πειραιά;", "items": ["w01d4-06", "w02d1-09"] },
+      { "en": "Is this the train towards Piraeus?", "el": "Αυτό είναι το τρένο προς Πειραιά;", "items": ["a03-05", "a03-02"] },
+      { "en": "How often does the train come?", "el": "Κάθε πότε περνάει το τρένο;", "items": ["a03-06", "w06d4-05", "a03-05"] },
+      { "en": "Where do I get off for the Acropolis?", "el": "Πού κατεβαίνω για την Ακρόπολη;", "items": ["w07d5-08"] },
+      { "en": "Is the next stop Syntagma?", "el": "Η επόμενη στάση είναι το Σύνταγμα;", "items": ["w07d5-09"] },
+      { "en": "The train is packed! I'll wait for the next one.", "el": "Το τρένο είναι γεμάτο! Θα περιμένω το επόμενο.", "items": ["a03-07", "a03-05"] },
+      { "en": "Excuse me, are you getting off? (at the door)", "el": "Συγγνώμη, κατεβαίνετε;", "items": ["w01d4-06", "w07d5-08"] },
+      { "en": "I'm getting off at the next one.", "el": "Κατεβαίνω στην επόμενη.", "items": ["w07d5-09"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": { "name": "κυρία Λίτσα", "who": "an Athenian woman of about 70 sitting next to Chris on the metro; friendly and curious, and uses εσείς with a stranger.", "address": "εσείς" },
+    "setting": "A carriage on the Athens metro, mid-morning. Chris is on his way to Koukaki (station Syngrou-Fix) to meet his cousin Dafni.",
+    "goals": [
+      { "el": "Ρώτα αν το τρένο πάει στη Συγγρού-Φιξ.", "en": "Ask if the train goes to Syngrou-Fix." },
+      { "el": "Ρώτα πόσες στάσεις είναι ακόμα.", "en": "Ask how many stops there are still to go." },
+      { "el": "Απάντησε στις ερωτήσεις της: από πού είσαι, τι κάνεις στην Αθήνα.", "en": "Answer her questions: where you're from, what you're doing in Athens." },
+      { "el": "Όταν μάθεις ότι πας λάθος, ρώτα τι πρέπει να κάνεις τώρα.", "en": "When you learn you're going the wrong way, ask what you should do now." }
+    ],
+    "opener": "Συγγνώμη, είναι ελεύθερη αυτή η θέση;",
+    "twist": "After a few turns she asks where he is going and realises this train is going the other way, away from Koukaki. He must get off at the next stop, go to the platform on the other side and come back. She explains quickly; he must check he has understood."
+  }
+}

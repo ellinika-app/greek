@@ -1,0 +1,126 @@
+{
+  "id": "a14",
+  "group": "Corfu",
+  "title": { "el": "Στο καράβι και στην άφιξη", "en": "On the ferry and arriving" },
+  "canDo": {
+    "el": "Μπορώ να βρω το κυλικείο, να πω ότι ζαλίζομαι, να καταλάβω μια ανακοίνωση και να ξέρω πότε κατεβαίνουμε στο αυτοκίνητο.",
+    "en": "I can find the snack bar, say I feel seasick, understand an announcement and know when to go down to the car."
+  },
+  "items": [
+    { "id": "a14-01", "type": "word", "el": "το κατάστρωμα", "en": "deck (of a ship)" },
+    { "id": "a14-02", "type": "word", "el": "το κυλικείο", "en": "snack bar (on a ferry)" },
+    { "id": "a14-03", "type": "word", "el": "ζαλίζομαι", "en": "I feel dizzy; I feel seasick", "note": "Like βιάζομαι. Past: ζαλίστηκα." },
+    { "id": "a14-04", "type": "chunk", "el": "έχει κύμα", "en": "the sea is rough", "note": "Also: έχει αέρα, it's windy." },
+    { "id": "a14-05", "type": "word", "el": "οι επιβάτες", "en": "passengers", "note": "One: ο επιβάτης." },
+    { "id": "a14-06", "type": "word", "el": "το γκαράζ", "en": "car deck (on a ferry); garage" },
+    { "id": "a14-07", "type": "chunk", "el": "παρακαλούνται οι επιβάτες…", "en": "passengers are requested… (announcements)", "say": "παρακαλούνται οι επιβάτες", "reg": "formal", "note": "Listen for what comes next: να κατέβουν στο γκαράζ, go down to the car deck." },
+    { "id": "a14-08", "type": "chunk", "el": "η άφιξη, η αναχώρηση", "en": "arrival, departure", "note": "On boards and tickets: ΑΦΙΞΗ, ΑΝΑΧΩΡΗΣΗ." }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Φτάνουμε!", "en": "We're arriving!" },
+    "setting": {
+      "el": "Στο καράβι για την Κέρκυρα. Η θεία Ελένη κάθεται μέσα. Ο θείος Νίκος θέλει να βγει έξω με τον Κρις.",
+      "en": "On the ferry to Corfu. Aunt Eleni is sitting inside. Uncle Nikos wants to go outside with Chris."
+    },
+    "speakers": {
+      "A": { "name": "θείος Νίκος", "voice": "low" },
+      "B": { "name": "Κρις", "voice": "mid" }
+    },
+    "lines": [
+      { "s": "A", "el": "Έλα, Κρις, πάμε στο κατάστρωμα; Να δούμε τη θάλασσα.", "en": "Come on, Chris, shall we go out on deck? To see the sea." },
+      { "s": "B", "el": "Πάμε. Αλλά πρώτα θέλω έναν καφέ. Πού είναι το κυλικείο;", "en": "Let's go. But first I want a coffee. Where's the snack bar?" },
+      { "s": "A", "el": "Μέσα, αριστερά. Πάρε κι εμένα έναν ελληνικό, μέτριο!", "en": "Inside, on the left. Get me a Greek coffee too, medium sweet!" },
+      { "s": "B", "el": "Εντάξει. Θείε, η θεία πού είναι;", "en": "OK. Uncle, where's aunt?" },
+      { "s": "A", "el": "Κάθεται μέσα. Ζαλίζεται λίγο. Έχει κύμα σήμερα.", "en": "She's sitting inside. She feels a bit seasick. The sea is rough today." },
+      { "s": "B", "el": "Ωχ! Θέλει κάτι; Νερό;", "en": "Oh dear! Does she want anything? Water?" },
+      { "s": "A", "el": "Όχι, θα της περάσει. Έξω, στον αέρα, είναι καλύτερα.", "en": "No, it'll pass. Outside, in the fresh air, it's better." },
+      { "s": "B", "el": "Πόση ώρα κάνει μέχρι την Κέρκυρα;", "en": "How long does it take to Corfu?" },
+      { "s": "A", "el": "Περίπου μιάμιση ώρα. Κοίτα, να το νησί!", "en": "About an hour and a half. Look, there's the island!" },
+      { "s": "B", "el": "Τι ωραίο! Και αυτή η πόλη, είναι η Κέρκυρα;", "en": "How lovely! And that town, is that Corfu?" },
+      { "s": "A", "el": "Ναι, η παλιά πόλη. Άκου, ανακοίνωση: «Παρακαλούνται οι επιβάτες με αυτοκίνητο να κατέβουν στο γκαράζ.»", "en": "Yes, the old town. Listen, an announcement: «Passengers with cars are requested to go down to the car deck.»" },
+      { "s": "B", "el": "Δηλαδή εμείς; Τώρα; Και ο καφές;", "en": "You mean us? Now? And the coffee?" },
+      { "s": "A", "el": "Πάρ' τον μαζί! Πάμε να βρούμε τη θεία.", "en": "Take it with you! Let's go and find your aunt." },
+      { "s": "B", "el": "Πάμε! Πρώτα η θεία, μετά το αυτοκίνητο.", "en": "Let's go! First aunt, then the car." }
+    ],
+    "gloss": [
+      { "el": "θα της περάσει", "en": "she'll get over it" },
+      { "el": "στον αέρα", "en": "in the fresh air" },
+      { "el": "μιάμιση ώρα", "en": "an hour and a half" },
+      { "el": "να το νησί", "en": "there's the island" },
+      { "el": "να κατέβουν", "en": "to go down" },
+      { "el": "πάρ' τον μαζί", "en": "take it with you" }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": { "el": "Πού είναι το κυλικείο;", "en": "Where is the snack bar?" },
+        "options": ["Μέσα, αριστερά", "Μέσα, δεξιά", "Έξω, στο κατάστρωμα"],
+        "answer": 0,
+        "items": ["a14-02", "w07d4-04"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Τι έχει η θεία;", "en": "What's wrong with aunt?" },
+        "options": ["Πονάει το κεφάλι της.", "Ζαλίζεται.", "Πεινάει."],
+        "answer": 1,
+        "items": ["a14-03"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Σήμερα η θάλασσα είναι ήσυχη.", "en": "The sea is calm today." },
+        "answer": false,
+        "why": "«Έχει κύμα σήμερα.»",
+        "items": ["a14-04", "w08d4-11"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Πόση ώρα κάνει μέχρι την Κέρκυρα;", "en": "How long does it take to Corfu?" },
+        "options": ["Μισή ώρα", "Τρεις ώρες", "Περίπου μιάμιση ώρα"],
+        "answer": 2,
+        "items": ["w07d5-12", "w09d2-13"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Η ανακοίνωση λέει ότι οι επιβάτες με αυτοκίνητο πρέπει να κατέβουν στο γκαράζ.", "en": "The announcement says passengers with cars must go down to the car deck." },
+        "answer": true,
+        "items": ["a14-07", "a14-06", "w11d4-06"]
+      }
+    ],
+    "shadow": [1, 3, 5, 7, 9, 11, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Shall we go out on deck?", "el": "Πάμε στο κατάστρωμα;", "items": ["a14-01", "w04d4-03"] },
+      { "en": "Excuse me, where is the snack bar?", "el": "Συγγνώμη, πού είναι το κυλικείο;", "items": ["a14-02", "w01d4-06"] },
+      { "en": "One Greek coffee, medium sweet, and two waters, please.", "el": "Έναν ελληνικό μέτριο και δύο νερά, παρακαλώ.", "items": ["w03d2-03", "w01d3-10"] },
+      { "en": "I feel a bit seasick. The sea is rough today.", "el": "Ζαλίζομαι λίγο. Έχει κύμα σήμερα.", "items": ["a14-03", "a14-04", "w01d3-14"] },
+      { "en": "To your aunt: don't worry, it'll pass.", "el": "Μην ανησυχείς, θεία, θα σου περάσει.", "items": ["w07d2-13", "w01d2-05"] },
+      { "en": "How long does it take to Corfu?", "el": "Πόση ώρα κάνει μέχρι την Κέρκυρα;", "items": ["w07d5-12", "w07d4-14"] },
+      { "en": "Did you hear the announcement? We have to go down to the car deck.", "el": "Άκουσες την ανακοίνωση; Πρέπει να κατεβούμε στο γκαράζ.", "items": ["w11d4-06", "a14-06", "w04d2-05"] },
+      { "en": "Lots of passengers are going down now.", "el": "Πολλοί επιβάτες κατεβαίνουν τώρα.", "items": ["a14-05", "w06d5-14", "w02d1-13"] },
+      { "en": "Reading the board: what time is the departure? And the arrival?", "el": "Τι ώρα είναι η αναχώρηση; Και η άφιξη;", "items": ["a14-08", "w04d4-04"] },
+      { "en": "I'm in a hurry. To take away, please.", "el": "Βιάζομαι. Πακέτο, παρακαλώ.", "items": ["w08d1-14", "w03d2-14"] },
+      { "en": "The sea is rough. Shall we sit here?", "el": "Έχει κύμα. Να καθίσουμε εδώ;", "items": ["a14-04", "w08d1-01", "w01d2-14"] },
+      { "en": "We've arrived! Corfu is gorgeous!", "el": "Φτάσαμε! Η Κέρκυρα είναι πανέμορφη!", "items": ["w12d2-03", "w11d2-09"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": {
+      "name": "Γιάννης",
+      "who": "works at the snack bar on the ferry to Κέρκυρα, about 30. Fast and friendly with a queue behind you; uses εσείς and short questions («Τι θα πάρετε;», «Κάτι άλλο;», «Για εδώ ή πακέτο;»).",
+      "address": "εσείς"
+    },
+    "setting": "The ferry from Ηγουμενίτσα to Κέρκυρα. Chris queues at the snack bar to buy coffees, water and something to eat for himself, θεία Ελένη (who feels seasick) and θείος Νίκος. He also wants to know how long until arrival and how to get down to the car deck.",
+    "goals": [
+      { "el": "Παράγγειλε για τρία άτομα: καφέδες, νερό, κάτι να φάμε.", "en": "Order for three: coffees, water, something to eat." },
+      { "el": "Πες ότι η θεία σου ζαλίζεται και ρώτα αν έχουν κάτι για εκείνη.", "en": "Say your aunt feels seasick and ask if they have something for her." },
+      { "el": "Ρώτα πόση ώρα κάνει ακόμα και από πού πάτε στο γκαράζ.", "en": "Ask how much longer it takes and how you get to the car deck." },
+      { "el": "Πλήρωσε και πες ευχαριστώ.", "en": "Pay and say thank you." }
+    ],
+    "opener": "Ναι, παρακαλώ; Τι θα πάρετε;",
+    "twist": "While Chris is ordering, an announcement asks passengers with cars to go down to the car deck. He must change the order to take-away and pay quickly, and then the card machine stops working («Το μηχάνημα δεν δουλεύει, μόνο μετρητά»), so he has to pay in cash."
+  }
+}

@@ -1,0 +1,1243 @@
+{
+  "$comment": "Schema for one day file in course/days/. Checked by scripts/validate.js, which supports: type, properties, required, additionalProperties, items, enum, const, minItems, maxItems, minLength, pattern, minimum, maximum, oneOf, $ref to #/$defs.",
+  "type": "object",
+  "required": [
+    "id",
+    "week",
+    "day",
+    "kind",
+    "title",
+    "canDo",
+    "items",
+    "sessionA",
+    "sessionB"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^w(0[1-9]|1[0-2])d[1-6]$"
+    },
+    "week": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "day": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 6
+    },
+    "kind": {
+      "enum": [
+        "lesson",
+        "review"
+      ]
+    },
+    "title": {
+      "$ref": "#/$defs/text"
+    },
+    "canDo": {
+      "$ref": "#/$defs/text"
+    },
+    "grammarId": {
+      "type": "string",
+      "pattern": "^g-w[0-9]{2}d[1-6]$"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    },
+    "sessionA": {
+      "type": "object",
+      "required": [
+        "review"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "diagnostic": {
+          "$ref": "#/$defs/testRef"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "letters": {
+          "$ref": "#/$defs/letters"
+        },
+        "listen": {
+          "$ref": "#/$defs/listen"
+        },
+        "pattern": {
+          "$ref": "#/$defs/pattern"
+        },
+        "sayIt": {
+          "$ref": "#/$defs/sayIt"
+        },
+        "build": {
+          "$ref": "#/$defs/build"
+        },
+        "test": {
+          "$ref": "#/$defs/test"
+        },
+        "exam": {
+          "$ref": "#/$defs/testRef"
+        }
+      },
+      "$comment": "Order in the app: diagnostic, review, letters, listen, pattern, sayIt, build, test, exam."
+    },
+    "sessionB": {
+      "type": "object",
+      "required": [],
+      "additionalProperties": false,
+      "properties": {
+        "talk": {
+          "$ref": "#/$defs/talk"
+        },
+        "mission": {
+          "$ref": "#/$defs/mission"
+        },
+        "write": {
+          "$ref": "#/$defs/write"
+        },
+        "read": {
+          "$ref": "#/$defs/read"
+        },
+        "exam": {
+          "$ref": "#/$defs/testRef"
+        }
+      },
+      "$comment": "A lesson day has talk, mission, write and read (the validator enforces this for kind lesson). Exam days may replace some with exam."
+    },
+    "art": {
+      "enum": [
+        "door",
+        "family",
+        "coffee",
+        "phone",
+        "table",
+        "home",
+        "work",
+        "question",
+        "numbers",
+        "clock",
+        "food",
+        "cafe",
+        "taverna",
+        "weather",
+        "market",
+        "calendar",
+        "plan",
+        "message",
+        "yesterday",
+        "story",
+        "shopping",
+        "clothes",
+        "gift",
+        "repeat",
+        "cook",
+        "directions",
+        "metro",
+        "taxi",
+        "pharmacy",
+        "village",
+        "sea",
+        "feelings",
+        "opinion",
+        "plane",
+        "surprise",
+        "hotel",
+        "wedding",
+        "glass",
+        "sport",
+        "sign",
+        "letter",
+        "ferry",
+        "exam",
+        "star"
+      ],
+      "$comment": "The illustration for the day's scene, shown on the day card and the Listen step. Pick the closest."
+    }
+  },
+  "$defs": {
+    "text": {
+      "$comment": "Instruction text. A plain string is English. An object shows Greek first with English behind a tap; use it more each week (Greek share of instructions: 10% in week 1, 70% in week 12).",
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "required": [
+            "el",
+            "en"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "el": {
+              "type": "string",
+              "minLength": 1
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "pair": {
+      "type": "object",
+      "required": [
+        "el",
+        "en"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "el": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(w[0-9]{2}d[1-6]|a[0-9]{2})-[0-9]{2}$"
+      }
+    },
+    "minutes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 60
+    },
+    "item": {
+      "$comment": "One thing to learn, scheduled for spaced review. id = day id + two-digit position, in the same order as the syllabus. say = audio text when it differs from el. reg is required for anything that is not neutral.",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "el",
+        "en"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^w[0-9]{2}d[1-6]-[0-9]{2}$"
+        },
+        "type": {
+          "enum": [
+            "word",
+            "chunk",
+            "pattern"
+          ]
+        },
+        "el": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "say": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string"
+        },
+        "reg": {
+          "enum": [
+            "neutral",
+            "casual",
+            "polite",
+            "formal",
+            "vulgar"
+          ]
+        },
+        "passive": {
+          "type": "boolean",
+          "$comment": "true = recognise only, never asked for in production (all vulgar items)."
+        },
+        "link": {
+          "type": "string",
+          "$comment": "A real English or French link."
+        },
+        "ex": {
+          "$ref": "#/$defs/pair"
+        }
+      }
+    },
+    "testRef": {
+      "$comment": "Runs a test file from course/tests inline. skills limits it to some sections (the mock exam is split over two days).",
+      "type": "object",
+      "required": [
+        "minutes",
+        "test"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        },
+        "test": {
+          "type": "string"
+        },
+        "skills": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "listening",
+              "speaking",
+              "reading",
+              "writing",
+              "letters"
+            ]
+          }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "minutes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        }
+      }
+    },
+    "letters": {
+      "type": "object",
+      "required": [
+        "minutes",
+        "intro",
+        "cards",
+        "readAloud"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        },
+        "intro": {
+          "$ref": "#/$defs/text"
+        },
+        "cards": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "required": [
+              "g",
+              "sound",
+              "word"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "g": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sound": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hint": {
+                "type": "string"
+              },
+              "word": {
+                "$ref": "#/$defs/pair"
+              }
+            }
+          }
+        },
+        "readAloud": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 12,
+          "items": {
+            "$ref": "#/$defs/pair"
+          }
+        }
+      }
+    },
+    "line": {
+      "type": "object",
+      "required": [
+        "s",
+        "el",
+        "en"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "s": {
+          "enum": [
+            "A",
+            "B"
+          ]
+        },
+        "el": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "listen": {
+      "type": "object",
+      "required": [
+        "minutes",
+        "title",
+        "setting",
+        "speakers",
+        "lines",
+        "questions",
+        "shadow"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "setting": {
+          "$ref": "#/$defs/text"
+        },
+        "speakers": {
+          "type": "object",
+          "required": [
+            "A",
+            "B"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "A": {
+              "$ref": "#/$defs/speaker"
+            },
+            "B": {
+              "$ref": "#/$defs/speaker"
+            }
+          }
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 24,
+          "items": {
+            "$ref": "#/$defs/line"
+          }
+        },
+        "gloss": {
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/$defs/pair"
+          }
+        },
+        "questions": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/$defs/question"
+          }
+        },
+        "shadow": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 8,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "speaker": {
+      "type": "object",
+      "required": [
+        "name",
+        "voice"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "voice": {
+          "enum": [
+            "low",
+            "mid",
+            "high"
+          ]
+        }
+      }
+    },
+    "pattern": {
+      "type": "object",
+      "required": [
+        "minutes",
+        "title",
+        "explain",
+        "examples"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "explain": {
+          "type": "string",
+          "minLength": 1,
+          "$comment": "English, at most 80 words."
+        },
+        "examples": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/pair"
+          }
+        },
+        "link": {
+          "type": "string"
+        }
+      }
+    },
+    "sayIt": {
+      "type": "object",
+      "required": [
+        "minutes",
+        "cues"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        },
+        "cues": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 26,
+          "items": {
+            "type": "object",
+            "required": [
+              "en",
+              "el",
+              "items"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "el": {
+                "type": "string",
+                "minLength": 1
+              },
+              "items": {
+                "$ref": "#/$defs/ids"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "build": {
+      "type": "object",
+      "required": [
+        "minutes",
+        "drills"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        },
+        "drills": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 20,
+          "items": {
+            "$ref": "#/$defs/question"
+          }
+        }
+      }
+    },
+    "test": {
+      "type": "object",
+      "required": [
+        "minutes",
+        "title",
+        "sections"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "passPercent": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "skill",
+              "title",
+              "questions"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "skill": {
+                "enum": [
+                  "listening",
+                  "speaking",
+                  "reading",
+                  "writing",
+                  "letters"
+                ]
+              },
+              "title": {
+                "$ref": "#/$defs/text"
+              },
+              "intro": {
+                "$ref": "#/$defs/text"
+              },
+              "text": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/pair"
+                },
+                "$comment": "A reading text the questions refer to."
+              },
+              "audio": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/line"
+                },
+                "$comment": "A recording the questions refer to; played twice at most, transcript hidden until marked."
+              },
+              "speakers": {
+                "type": "object"
+              },
+              "questions": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/question"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "question": {
+      "$comment": "One question or drill. Every type may carry items (ids it practises) so the result feeds spaced review. Types marked self are graded by the learner after seeing or hearing the answer.",
+      "oneOf": [
+        {
+          "$comment": "mc: pick one. audio = Greek text that is played instead of shown.",
+          "type": "object",
+          "required": [
+            "type",
+            "options",
+            "answer"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "mc"
+            },
+            "q": {
+              "$ref": "#/$defs/text"
+            },
+            "audio": {
+              "type": "string"
+            },
+            "options": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "answer": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "why": {
+              "type": "string"
+            },
+            "items": {
+              "$ref": "#/$defs/ids"
+            }
+          }
+        },
+        {
+          "$comment": "tf: true or false.",
+          "type": "object",
+          "required": [
+            "type",
+            "q",
+            "answer"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "tf"
+            },
+            "q": {
+              "$ref": "#/$defs/text"
+            },
+            "audio": {
+              "type": "string"
+            },
+            "answer": {
+              "type": "boolean"
+            },
+            "why": {
+              "type": "string"
+            },
+            "items": {
+              "$ref": "#/$defs/ids"
+            }
+          }
+        },
+        {
+          "$comment": "gap: el contains ___ once; pick the option that fills it.",
+          "type": "object",
+          "required": [
+            "type",
+            "el",
+            "options",
+            "answer"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "gap"
+            },
+            "q": {
+              "$ref": "#/$defs/text"
+            },
+            "el": {
+              "type": "string",
+              "pattern": "___"
+            },
+            "en": {
+              "type": "string"
+            },
+            "options": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "answer": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "why": {
+              "type": "string"
+            },
+            "items": {
+              "$ref": "#/$defs/ids"
+            }
+          }
+        },
+        {
+          "$comment": "order: tokens are given in the correct order; the app shuffles them.",
+          "type": "object",
+          "required": [
+            "type",
+            "en",
+            "tokens"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "order"
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tokens": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 9,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "extra": {
+              "type": "array",
+              "maxItems": 3,
+              "items": {
+                "type": "string"
+              }
+            },
+            "items": {
+              "$ref": "#/$defs/ids"
+            }
+          }
+        },
+        {
+          "$comment": "match: pair each left with its right; the app shuffles the right side.",
+          "type": "object",
+          "required": [
+            "type",
+            "pairs"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "match"
+            },
+            "q": {
+              "$ref": "#/$defs/text"
+            },
+            "pairs": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 6,
+              "items": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "items": {
+              "$ref": "#/$defs/ids"
+            }
+          }
+        },
+        {
+          "$comment": "say (self): English cue, say the Greek aloud, then hear the model.",
+          "type": "object",
+          "required": [
+            "type",
+            "en",
+            "el"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "say"
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "el": {
+              "type": "string",
+              "minLength": 1
+            },
+            "note": {
+              "type": "string"
+            },
+            "items": {
+              "$ref": "#/$defs/ids"
+            }
+          }
+        },
+        {
+          "$comment": "transform (self): change the Greek sentence as told, aloud, then see the answer.",
+          "type": "object",
+          "required": [
+            "type",
+            "q",
+            "from",
+            "el"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "transform"
+            },
+            "q": {
+              "$ref": "#/$defs/text"
+            },
+            "from": {
+              "type": "string",
+              "minLength": 1
+            },
+            "el": {
+              "type": "string",
+              "minLength": 1
+            },
+            "en": {
+              "type": "string"
+            },
+            "items": {
+              "$ref": "#/$defs/ids"
+            }
+          }
+        },
+        {
+          "$comment": "readAloud (self): read the Greek aloud, then hear it.",
+          "type": "object",
+          "required": [
+            "type",
+            "el",
+            "en"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "readAloud"
+            },
+            "el": {
+              "type": "string",
+              "minLength": 1
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "items": {
+              "$ref": "#/$defs/ids"
+            }
+          }
+        },
+        {
+          "$comment": "notes (self): listen and note short answers, then check against the key.",
+          "type": "object",
+          "required": [
+            "type",
+            "prompts"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "notes"
+            },
+            "q": {
+              "$ref": "#/$defs/text"
+            },
+            "audio": {
+              "type": "string"
+            },
+            "prompts": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "required": [
+                  "q",
+                  "a"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "q": {
+                    "$ref": "#/$defs/text"
+                  },
+                  "a": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "$comment": "write (self): write a short text, then compare with the model and tick the checklist.",
+          "type": "object",
+          "required": [
+            "type",
+            "task",
+            "model",
+            "checklist"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "write"
+            },
+            "task": {
+              "$ref": "#/$defs/text"
+            },
+            "words": {
+              "type": "string"
+            },
+            "model": {
+              "$ref": "#/$defs/pair"
+            },
+            "checklist": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 6,
+              "items": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "points": {
+              "type": "integer"
+            }
+          }
+        },
+        {
+          "$comment": "speak (self): a longer speaking task (monologue or role play) marked against a rubric.",
+          "type": "object",
+          "required": [
+            "type",
+            "task",
+            "rubric"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "speak"
+            },
+            "task": {
+              "$ref": "#/$defs/text"
+            },
+            "seconds": {
+              "type": "integer"
+            },
+            "model": {
+              "$ref": "#/$defs/pair"
+            },
+            "rubric": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 6,
+              "items": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "points": {
+              "type": "integer"
+            }
+          }
+        }
+      ]
+    },
+    "talk": {
+      "$comment": "Data for the voice-AI role play. The app builds the pasted prompt from this plus the list of items learned so far, so write only the scenario here.",
+      "type": "object",
+      "required": [
+        "minutes",
+        "character",
+        "setting",
+        "goals",
+        "opener"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        },
+        "voiceTest": {
+          "type": "boolean"
+        },
+        "character": {
+          "type": "object",
+          "required": [
+            "name",
+            "who"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "who": {
+              "type": "string",
+              "minLength": 1
+            },
+            "address": {
+              "enum": [
+                "εσύ",
+                "εσείς"
+              ],
+              "$comment": "How Κρις addresses this character. Default εσύ."
+            }
+          }
+        },
+        "setting": {
+          "type": "string",
+          "minLength": 1
+        },
+        "goals": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "opener": {
+          "type": "string",
+          "minLength": 1,
+          "$comment": "The character's first line, in Greek."
+        },
+        "twist": {
+          "type": "string",
+          "$comment": "From week 3: one small surprise the character introduces."
+        }
+      }
+    },
+    "mission": {
+      "type": "object",
+      "required": [
+        "minutes",
+        "task",
+        "phrases",
+        "relativeNote",
+        "selfCheck"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        },
+        "task": {
+          "$ref": "#/$defs/text"
+        },
+        "phrases": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 7,
+          "items": {
+            "$ref": "#/$defs/pair"
+          }
+        },
+        "relativeNote": {
+          "$ref": "#/$defs/pair",
+          "$comment": "One line in Greek the relative reads: what to correct today."
+        },
+        "selfCheck": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      }
+    },
+    "write": {
+      "type": "object",
+      "required": [
+        "minutes",
+        "task",
+        "model",
+        "checklist"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        },
+        "task": {
+          "$ref": "#/$defs/text"
+        },
+        "model": {
+          "$ref": "#/$defs/pair"
+        },
+        "checklist": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      }
+    },
+    "read": {
+      "type": "object",
+      "required": [
+        "minutes",
+        "title",
+        "text",
+        "questions",
+        "retell"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "minutes": {
+          "$ref": "#/$defs/minutes"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "text": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/pair"
+          }
+        },
+        "gloss": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/pair"
+          }
+        },
+        "questions": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/question"
+          }
+        },
+        "retell": {
+          "$ref": "#/$defs/text",
+          "$comment": "The fluency task that ends the day: retell the text aloud against a short timer. Old material only."
+        }
+      }
+    }
+  }
+}

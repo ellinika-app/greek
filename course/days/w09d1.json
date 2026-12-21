@@ -1,0 +1,197 @@
+{
+  "id": "w09d1",
+  "week": 9,
+  "day": 1,
+  "kind": "lesson",
+  "art": "story",
+  "title": {"el": "Γεννήθηκα, μεγάλωσα, γνωριστήκαμε", "en": "I was born, I grew up, we met"},
+  "canDo": {"el": "Λέω την ιστορία μου σε λίγες προτάσεις και καταλαβαίνω την ιστορία του άλλου.", "en": "I can give my life story in a few sentences and understand someone else's."},
+  "grammarId": "g-w09d1",
+  "items": [
+    {"id": "w09d1-01", "type": "word", "el": "γεννήθηκα", "en": "I was born", "note": "Πού γεννήθηκες; = Where were you born? Γεννήθηκα σε… / στην… / στον…"},
+    {"id": "w09d1-02", "type": "word", "el": "μεγάλωσα", "en": "I grew up", "note": "From μεγάλος: I got big. A regular past, not -θηκα."},
+    {"id": "w09d1-03", "type": "word", "el": "παντρεύτηκε", "en": "he / she got married", "note": "We got married: παντρευτήκαμε. Married (describing): παντρεμένος, παντρεμένη."},
+    {"id": "w09d1-04", "type": "word", "el": "χάρηκα", "en": "I was glad; nice to meet you", "note": "Said on being introduced, or at the end of a first meeting. Χάρηκα που… = I was glad that…"},
+    {"id": "w09d1-05", "type": "chunk", "el": "χάρηκα πολύ", "en": "very nice to meet you"},
+    {"id": "w09d1-06", "type": "word", "el": "θυμήθηκα", "en": "I remembered", "note": "The moment it comes back to you: Α, θυμήθηκα!"},
+    {"id": "w09d1-07", "type": "word", "el": "σκέφτηκα", "en": "I thought", "note": "Note -τηκα here, not -θηκα."},
+    {"id": "w09d1-08", "type": "word", "el": "κάθισα", "en": "I sat; I stayed", "note": "Κάθισα δύο ώρες = I stayed two hours. From κάθομαι."},
+    {"id": "w09d1-09", "type": "word", "el": "σηκώθηκα", "en": "I got up"},
+    {"id": "w09d1-10", "type": "word", "el": "φοβήθηκα", "en": "I got scared"},
+    {"id": "w09d1-11", "type": "word", "el": "βρεθήκαμε", "en": "we met up", "note": "For friends and family meeting up. Meeting someone for the first time is γνώρισα."},
+    {"id": "w09d1-12", "type": "word", "el": "χαθήκαμε", "en": "we lost touch; long time no see", "note": "«Χαθήκαμε!» on meeting someone after a long time. You know χάθηκα (I'm lost)."},
+    {"id": "w09d1-13", "type": "word", "el": "ξεκουράστηκα", "en": "I rested"},
+    {"id": "w09d1-14", "type": "word", "el": "ετοιμάστηκα", "en": "I got ready", "note": "From ετοιμάζομαι: the ζ becomes στ."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Πώς γνώρισα τη γιαγιά", "en": "How I met grandma"},
+      "setting": "Grandpa Giorgos's living room in Kypseli. He tells how he met grandma, then wants your story.",
+      "speakers": {"A": {"name": "παππούς Γιώργος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Κάτσε, παλικάρι μου. Θέλεις να σου πω πώς γνώρισα τη γιαγιά σου;", "en": "Sit down, my lad. Do you want me to tell you how I met your grandmother?"},
+        {"s": "B", "el": "Ναι, παππού! Πες μου. Πού γεννήθηκες;", "en": "Yes, grandpa! Tell me. Where were you born?"},
+        {"s": "A", "el": "Γεννήθηκα στο χωριό. Αλλά μεγάλωσα εδώ, στην Κυψέλη.", "en": "I was born in the village. But I grew up here, in Kypseli."},
+        {"s": "B", "el": "Και τη γιαγιά; Πού τη γνώρισες;", "en": "And grandma? Where did you meet her?"},
+        {"s": "A", "el": "Σε έναν γάμο! Η ξαδέρφη της παντρεύτηκε εκείνο το καλοκαίρι.", "en": "At a wedding! Her cousin got married that summer."},
+        {"s": "B", "el": "Και τι έγινε;", "en": "And what happened?"},
+        {"s": "A", "el": "Την είδα και φοβήθηκα! Ήταν πολύ όμορφη. Δεν ήξερα τι να πω.", "en": "I saw her and got scared! She was very beautiful. I didn't know what to say."},
+        {"s": "B", "el": "Χα! Και μετά;", "en": "Ha! And then?"},
+        {"s": "A", "el": "Μετά σκέφτηκα: «Γιώργο, τώρα ή ποτέ!» Σηκώθηκα και πήγα να της μιλήσω.", "en": "Then I thought: 'Giorgos, now or never!' I got up and went to talk to her."},
+        {"s": "B", "el": "Μπράβο σου, παππού! Τι της είπες;", "en": "Good for you, grandpa! What did you say to her?"},
+        {"s": "A", "el": "«Καλησπέρα σας. Χορεύετε;» Και αυτή είπε «ναι».", "en": "'Good evening. Would you like to dance?' And she said 'yes'."},
+        {"s": "B", "el": "Και μετά βρεθήκατε ξανά;", "en": "And then did you meet up again?"},
+        {"s": "A", "el": "Βρεθήκαμε την άλλη μέρα, και την άλλη… Μετά από έναν χρόνο παντρευτήκαμε!", "en": "We met the next day, and the next… A year later we got married!"},
+        {"s": "B", "el": "Τι ωραία ιστορία! Χάρηκα πολύ που μου την είπες.", "en": "What a lovely story! I'm really glad you told me."},
+        {"s": "A", "el": "Τώρα σειρά σου! Πού γεννήθηκες, πού μεγάλωσες; Όλα!", "en": "Now your turn! Where were you born, where did you grow up? Everything!"},
+        {"s": "B", "el": "Εντάξει! Αλλά μου φέρνεις πρώτα ένα νερό;", "en": "OK! But will you bring me a water first?"}
+      ],
+      "gloss": [
+        {"el": "εκείνο το καλοκαίρι", "en": "that summer"},
+        {"el": "δεν ήξερα", "en": "I didn't know"},
+        {"el": "χορεύετε;", "en": "would you like to dance? (polite)"},
+        {"el": "μετά από έναν χρόνο", "en": "a year later"},
+        {"el": "παντρευτήκαμε", "en": "we got married"},
+        {"el": "σειρά σου", "en": "your turn"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού μεγάλωσε ο παππούς;", "en": "Where did grandpa grow up?"}, "options": ["Στο χωριό", "Στην Κυψέλη", "Στον Πειραιά"], "answer": 1, "items": ["w09d1-02"]},
+        {"type": "mc", "q": {"el": "Πού γνώρισε τη γιαγιά;", "en": "Where did he meet grandma?"}, "options": ["Σε μια ταβέρνα", "Στο σχολείο", "Σε έναν γάμο"], "answer": 2, "items": ["w09d1-03", "w06d2-07"]},
+        {"type": "tf", "q": {"el": "Όταν είδε τη γιαγιά, ο παππούς φοβήθηκε.", "en": "When he saw grandma, grandpa got scared."}, "answer": true, "why": "«Την είδα και φοβήθηκα!»", "items": ["w09d1-10"]},
+        {"type": "mc", "q": {"el": "Τι της είπε πρώτα;", "en": "What did he say to her first?"}, "options": ["«Καλησπέρα σας. Χορεύετε;»", "«Πώς σε λένε;»", "«Θέλεις καφέ;»"], "answer": 0},
+        {"type": "mc", "q": {"el": "Πότε παντρεύτηκαν;", "en": "When did they get married?"}, "options": ["Την άλλη μέρα", "Το ίδιο καλοκαίρι", "Μετά από έναν χρόνο"], "answer": 2}
+      ],
+      "shadow": [1, 3, 9, 11, 13, 15]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Σηκώθηκα, φοβήθηκα: -θηκα", "en": "The past of -μαι verbs: -θηκα"},
+      "explain": "The -μαι verbs have their own one-event past, ending in -θηκα (sometimes -τηκα or -στηκα): κοιμάμαι → κοιμήθηκα, θυμάμαι → θυμήθηκα, σκέφτομαι → σκέφτηκα, ετοιμάζομαι → ετοιμάστηκα. Endings: -ηκα, -ηκες, -ηκε, -ήκαμε, -ήκατε, -ηκαν. In 'we' and 'you all' the stress moves forward: βρεθήκαμε, χαθήκαμε. You already know two: κοιμήθηκα and χάθηκα.",
+      "examples": [
+        {"el": "Χθες σηκώθηκα στις εφτά.", "en": "Yesterday I got up at seven."},
+        {"el": "Η ξαδέρφη μου παντρεύτηκε πέρσι.", "en": "My cousin got married last year."},
+        {"el": "Πού είσαι; Χαθήκαμε!", "en": "Where have you been? Long time no see!"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Example: 'I was born in Australia.' Then say your own.", "el": "Γεννήθηκα στην Αυστραλία.", "items": ["w09d1-01"], "note": "Other examples: στην Κύπρο, στον Καναδά, στη Γαλλία. Say your real one aloud."},
+        {"en": "Example: 'I grew up in a big city.' Then say your own.", "el": "Μεγάλωσα σε μια μεγάλη πόλη.", "items": ["w09d1-02", "w08d4-14"]},
+        {"en": "Where were you born, grandpa?", "el": "Πού γεννήθηκες, παππού;", "items": ["w09d1-01"]},
+        {"en": "Where did you grow up?", "el": "Πού μεγάλωσες;", "items": ["w09d1-02"]},
+        {"en": "My cousin got married last year.", "el": "Η ξαδέρφη μου παντρεύτηκε πέρσι.", "items": ["w09d1-03", "w05d5-07", "w05d1-12"]},
+        {"en": "(at the end of a first meeting) Very nice to meet you!", "el": "Χάρηκα πολύ!", "items": ["w09d1-05"]},
+        {"en": "I was glad you called me.", "el": "Χάρηκα που με πήρες τηλέφωνο.", "items": ["w09d1-04", "w05d4-04"]},
+        {"en": "I remember now! Her name is Rena.", "el": "Θυμήθηκα! Τη λένε Ρένα.", "items": ["w09d1-06", "w06d1-08"]},
+        {"en": "I thought: now or never!", "el": "Σκέφτηκα: τώρα ή ποτέ!", "items": ["w09d1-07", "w02d1-13", "w06d4-02"]},
+        {"en": "I sat next to grandma.", "el": "Κάθισα δίπλα στη γιαγιά.", "items": ["w09d1-08", "w07d4-10"]},
+        {"en": "I got up at seven. It was sunny.", "el": "Σηκώθηκα στις εφτά. Είχε ήλιο.", "items": ["w09d1-09", "w08d4-10"]},
+        {"en": "I got scared! It was raining hard.", "el": "Φοβήθηκα! Έβρεχε πολύ.", "items": ["w09d1-10", "w08d4-09"]},
+        {"en": "We met up in the square.", "el": "Βρεθήκαμε στην πλατεία.", "items": ["w09d1-11", "w07d4-09"]},
+        {"en": "Long time no see! How are you?", "el": "Χαθήκαμε! Τι κάνεις;", "items": ["w09d1-12"]},
+        {"en": "On Sunday I rested.", "el": "Την Κυριακή ξεκουράστηκα.", "items": ["w09d1-13", "w04d1-07"]},
+        {"en": "I got ready in five minutes.", "el": "Ετοιμάστηκα σε πέντε λεπτά.", "items": ["w09d1-14"]},
+        {"en": "Yesterday I was ill. Today I'm better.", "el": "Χθες ήμουν άρρωστος. Σήμερα είμαι καλύτερα.", "items": ["w08d2-08", "w08d4-02"], "note": "With είμαι, 'better' is καλύτερα."},
+        {"en": "My back was hurting, and I sat down.", "el": "Πονούσε η πλάτη μου και κάθισα.", "items": ["w08d2-05", "w09d1-08"]},
+        {"en": "I sent her a message: «Get well soon!»", "el": "Της έστειλα μήνυμα: «Περαστικά!»", "items": ["w07d1-04", "w08d2-14"]},
+        {"en": "What did he tell you? — He told me about the wedding.", "el": "Τι σου είπε; — Μου είπε για τον γάμο.", "items": ["w07d1-13", "w06d2-07"]},
+        {"en": "Will you show me the photos?", "el": "Μου δείχνεις τις φωτογραφίες;", "items": ["w07d1-10"]},
+        {"en": "They told us: «The island is nicer».", "el": "Μας είπαν: «Το νησί είναι πιο ωραίο».", "items": ["w07d1-11", "w08d4-13", "w08d4-01"]},
+        {"en": "(to several people) Thank you very much!", "el": "Σας ευχαριστώ πολύ!", "items": ["w07d1-12"]},
+        {"en": "(at the pharmacy) Do you have something for a fever?", "el": "Έχετε κάτι για τον πυρετό;", "items": ["w08d2-11", "w08d2-10"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "match", "q": {"el": "Τώρα και χθες.", "en": "Match the present with the one-event past."}, "pairs": [["κάθομαι", "κάθισα"], ["φοβάμαι", "φοβήθηκα"], ["θυμάμαι", "θυμήθηκα"], ["σκέφτομαι", "σκέφτηκα"], ["ετοιμάζομαι", "ετοιμάστηκα"], ["κοιμάμαι", "κοιμήθηκα"]], "items": ["w09d1-08", "w09d1-10", "w09d1-06", "w09d1-07", "w09d1-14", "w05d3-11"]},
+        {"type": "gap", "el": "Χθες ___ στις εφτά.", "en": "Yesterday I got up at seven.", "options": ["σηκώθηκα", "σηκώνομαι", "θα σηκωθώ"], "answer": 0, "items": ["w09d1-09"]},
+        {"type": "gap", "el": "Ο παππούς ___ στο χωριό.", "en": "Grandpa was born in the village.", "options": ["γεννήθηκα", "γεννήθηκε", "γεννηθήκαμε"], "answer": 1, "items": ["w09d1-01"]},
+        {"type": "gap", "el": "Εγώ και η Δάφνη ___ στο Κουκάκι.", "en": "Dafni and I met up in Koukaki.", "options": ["βρέθηκα", "βρέθηκε", "βρεθήκαμε"], "answer": 2, "why": "Two people: 'we', -ήκαμε.", "items": ["w09d1-11"]},
+        {"type": "transform", "q": {"el": "Πες το για χθες.", "en": "Say it about yesterday."}, "from": "Σήμερα ξεκουράζομαι.", "el": "Χθες ξεκουράστηκα.", "items": ["w09d1-13"]},
+        {"type": "transform", "q": {"el": "Ρώτα τη γιαγιά.", "en": "Ask grandma where she was born."}, "from": "Γεννήθηκα στο χωριό.", "el": "Πού γεννήθηκες, γιαγιά;", "items": ["w09d1-01"]},
+        {"type": "order", "en": "Very nice to meet you, Mrs Rena!", "tokens": ["Χάρηκα", "πολύ,", "κυρία", "Ρένα!"], "items": ["w09d1-05"]},
+        {"type": "order", "en": "Long time no see! Where are you?", "tokens": ["Χαθήκαμε!", "Πού", "είσαι;"], "items": ["w09d1-12"]},
+        {"type": "mc", "q": "You meet an old friend you haven't seen for a year:", "options": ["Χάθηκα!", "Χαθήκαμε!", "Χαίρω πολύ!"], "answer": 1, "why": "χάθηκα = I'm lost; χαίρω πολύ is for a first meeting.", "items": ["w09d1-12", "w07d4-15", "w08d1-11"]},
+        {"type": "mc", "q": {"el": "Ο Κρις λέει «Σκέφτηκα…». Τι σημαίνει;", "en": "Chris says «Σκέφτηκα…». What does it mean?"}, "options": ["I'm thinking…", "I remembered…", "I thought…"], "answer": 2, "items": ["w09d1-07"]},
+        {"type": "gap", "el": "Το νησί είναι ___ από την πόλη.", "en": "The island is nicer than the city.", "options": ["πιο ωραίο", "πιο ωραία", "πολύ ωραίο"], "answer": 0, "items": ["w08d4-01", "w08d4-13", "w08d4-14"]},
+        {"type": "mc", "audio": "Τι έχεις; Πονάει το στομάχι σου;", "options": ["What's wrong? Does your stomach hurt?", "Are you ill? Do you have a fever?", "Are you hungry? Is your stomach empty?"], "answer": 0, "items": ["w08d2-03", "w08d2-01"]},
+        {"type": "gap", "el": "Της ___ μήνυμα χθες.", "en": "I sent her a message yesterday.", "options": ["στέλνω", "έστειλα", "στείλε"], "answer": 1, "items": ["w07d1-04", "w07d1-05"]},
+        {"type": "gap", "el": "___ δείχνεις τη φωτογραφία; — Ναι, ορίστε.", "en": "Will you show me the photo? — Yes, here.", "options": ["Με", "Εμένα", "Μου"], "answer": 2, "items": ["w07d1-10"]},
+        {"type": "mc", "q": {"el": "Βρέχει πολύ. Τι λες;", "en": "It's pouring. What do you say?"}, "options": ["Τι ωραίος καιρός!", "Ο καιρός είναι χειρότερος σήμερα.", "Έχει ήλιο!"], "answer": 1, "items": ["w08d4-03", "w08d4-09"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "παππούς Γιώργος", "who": "your grandfather, 82, lives in Kypseli. Speaks fast, tells old stories, calls you παλικάρι μου, proud that you are learning."},
+      "setting": "His living room in Kypseli. He tells how he met grandma at a wedding, then wants your story: where you were born, where you grew up, what you studied.",
+      "goals": [
+        {"el": "Ρώτα πού γεννήθηκε και πού μεγάλωσε.", "en": "Ask where he was born and where he grew up."},
+        {"el": "Πες πού γεννήθηκες και πού μεγάλωσες.", "en": "Say where you were born and grew up (your real answer)."},
+        "Use three different -θηκα verbs.",
+        "When he asks what you studied, answer in one simple sentence, or ask him for the word."
+      ],
+      "opener": "Κάτσε, παλικάρι μου. Θέλεις να σου πω πώς γνώρισα τη γιαγιά σου;",
+      "twist": "Grandma calls from the kitchen and corrects him: it wasn't a wedding, it was a name day. Ask them who is right."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Ρώτα έναν συγγενή πού γεννήθηκε, πού μεγάλωσε και πώς γνώρισε τον άντρα της ή τη γυναίκα του. Μετά πες τη δική σου ιστορία.", "en": "Ask a relative where they were born, where they grew up and how they met their partner. Then tell your own story."},
+      "phrases": [
+        {"el": "Πού γεννήθηκες;", "en": "Where were you born?"},
+        {"el": "Πού μεγάλωσες;", "en": "Where did you grow up?"},
+        {"el": "Πώς γνωριστήκατε;", "en": "How did you two meet?"},
+        {"el": "Πότε παντρευτήκατε;", "en": "When did you get married?"},
+        {"el": "Γεννήθηκα σε… και μεγάλωσα σε…", "en": "I was born in… and I grew up in…"}
+      ],
+      "relativeNote": {"el": "Πες μου πού γεννήθηκες, πού μεγάλωσες και πώς γνωριστήκατε. Μετά άκου τη δική μου ιστορία και διόρθωσε τα ρήματα σε -θηκα.", "en": "Tell me where you were born, where you grew up and how you two met. Then listen to my story and correct the -θηκα verbs."},
+      "selfCheck": [
+        {"el": "Έκανα τρεις ερωτήσεις.", "en": "I asked three questions."},
+        {"el": "Είπα πού γεννήθηκα και πού μεγάλωσα.", "en": "I said where I was born and where I grew up."},
+        "I ended with «Χάρηκα πολύ που μου το είπες»."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Η ιστορία σου σε πέντε προτάσεις.", "en": "Your life story in five sentences."},
+      "model": {"el": "Γεννήθηκα σε μια μεγάλη πόλη και μεγάλωσα κοντά στη θάλασσα. Όταν ήμουν μικρός, έπαιζα πολύ έξω. Μετά δούλεψα σε μια εταιρεία. Τώρα έχω δική μου εταιρεία και δουλεύω και σε μια εταιρεία. Και μαθαίνω ελληνικά!", "en": "I was born in a big city and grew up near the sea. When I was little, I played outside a lot. Then I worked for a company. Now I have my own company and I also work for a company. And I'm learning Greek!"},
+      "checklist": [
+        {"el": "Πέντε προτάσεις.", "en": "Five sentences."},
+        "Put in your own real places; the model's are only examples.",
+        "Stress on the third syllable from the end: γεννήθηκα, μεγάλωσα.",
+        "At least one 'used to' verb (έπαιζα, έμενα)."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η ιστορία της γιαγιάς", "en": "Grandma's version"},
+      "text": [
+        {"el": "Η γιαγιά λέει την ιστορία αλλιώς:", "en": "Grandma tells the story differently:"},
+        {"el": "«Ήταν η γιορτή της ξαδέρφης μου, όχι γάμος!", "en": "'It was my cousin's name day, not a wedding!"},
+        {"el": "Ο Γιώργος καθόταν σε μια γωνία και δεν μιλούσε σε κανέναν.", "en": "Giorgos was sitting in a corner and wasn't talking to anyone."},
+        {"el": "Εγώ σηκώθηκα και του έφερα ένα γλυκό.", "en": "I got up and brought him a sweet."},
+        {"el": "Αυτός κοκκίνισε και είπε: “Χάρηκα πολύ!”", "en": "He blushed and said: “Very nice to meet you!”"},
+        {"el": "Βρεθήκαμε ξανά την Κυριακή, στην πλατεία.", "en": "We met again on Sunday, in the square."},
+        {"el": "Ε, και μετά… παντρευτήκαμε! Αλλά τον χορό τον θυμάται μόνο αυτός.»", "en": "Well, and then… we got married! But only he remembers the dance.'"}
+      ],
+      "gloss": [
+        {"el": "αλλιώς", "en": "differently"},
+        {"el": "καθόταν", "en": "he was sitting"},
+        {"el": "σε κανέναν", "en": "to anyone"},
+        {"el": "κοκκίνισε", "en": "he blushed (went red)"},
+        {"el": "ο χορός", "en": "dance"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού γνωρίστηκαν, κατά τη γιαγιά;", "en": "Where did they meet, according to grandma?"}, "options": ["Σε έναν γάμο", "Σε μια γιορτή", "Στην πλατεία"], "answer": 1, "items": ["w05d5-11"]},
+        {"type": "tf", "q": {"el": "Ο παππούς σηκώθηκε και της έφερε ένα γλυκό.", "en": "Grandpa got up and brought her a sweet."}, "answer": false, "why": "«Εγώ σηκώθηκα και του έφερα ένα γλυκό.» It was grandma.", "items": ["w09d1-09"]},
+        {"type": "mc", "q": {"el": "Πού βρέθηκαν ξανά;", "en": "Where did they meet again?"}, "options": ["Στην πλατεία", "Στο σχολείο", "Στο χωριό"], "answer": 0, "items": ["w09d1-11"]}
+      ],
+      "retell": "Tell both versions aloud, grandpa's and grandma's: 60 seconds, then 45, then 30."
+    }
+  }
+}

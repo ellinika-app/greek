@@ -1,0 +1,192 @@
+{
+  "id": "w01d3",
+  "week": 1,
+  "day": 3,
+  "kind": "lesson",
+  "art": "coffee",
+  "title": "Do you want a coffee?",
+  "canDo": "I can say what I want and don't want, and ask someone what they want.",
+  "grammarId": "g-w01d3",
+  "items": [
+    {"id": "w01d3-01", "type": "word", "el": "θέλω", "en": "I want"},
+    {"id": "w01d3-02", "type": "word", "el": "θέλεις;", "en": "do you want?"},
+    {"id": "w01d3-03", "type": "word", "el": "δεν", "en": "not (before the verb)"},
+    {"id": "w01d3-04", "type": "word", "el": "ο καφές", "en": "coffee"},
+    {"id": "w01d3-05", "type": "word", "el": "το νερό", "en": "water"},
+    {"id": "w01d3-06", "type": "word", "el": "το τσάι", "en": "tea"},
+    {"id": "w01d3-07", "type": "word", "el": "το γάλα", "en": "milk", "link": "As in 'galaxy', the Milky Way."},
+    {"id": "w01d3-08", "type": "word", "el": "η ζάχαρη", "en": "sugar"},
+    {"id": "w01d3-09", "type": "chunk", "el": "έναν καφέ, παρακαλώ", "en": "a coffee, please", "note": "ο καφές becomes έναν καφέ when it is the thing you want. Explained in week 3; for now learn it whole."},
+    {"id": "w01d3-10", "type": "chunk", "el": "ένα νερό", "en": "a water"},
+    {"id": "w01d3-11", "type": "word", "el": "με", "en": "with"},
+    {"id": "w01d3-12", "type": "word", "el": "χωρίς", "en": "without"},
+    {"id": "w01d3-13", "type": "word", "el": "και", "en": "and"},
+    {"id": "w01d3-14", "type": "word", "el": "λίγο", "en": "a little"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "In the kitchen",
+      "setting": "Your aunt Eleni sits you down in her kitchen and starts offering things.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Κάτσε, Κρις. Θέλεις καφέ;", "en": "Sit down, Chris. Do you want coffee?"},
+        {"s": "B", "el": "Ναι, θέλω. Ευχαριστώ, θεία.", "en": "Yes, I do. Thanks, auntie."},
+        {"s": "A", "el": "Με ζάχαρη;", "en": "With sugar?"},
+        {"s": "B", "el": "Όχι, χωρίς ζάχαρη. Με λίγο γάλα, παρακαλώ.", "en": "No, without sugar. With a little milk, please."},
+        {"s": "A", "el": "Εντάξει. Και ένα νερό;", "en": "OK. And a water?"},
+        {"s": "B", "el": "Ναι, και ένα νερό, παρακαλώ.", "en": "Yes, and a water, please."},
+        {"s": "A", "el": "Θέλεις και ένα γλυκό;", "en": "Do you want something sweet too?"},
+        {"s": "B", "el": "Όχι, ευχαριστώ. Δεν θέλω.", "en": "No, thank you. I don't."},
+        {"s": "A", "el": "Λίγο! Είναι πολύ καλό.", "en": "A little! It's very good."},
+        {"s": "B", "el": "Εντάξει, θεία. Λίγο.", "en": "OK, auntie. A little."},
+        {"s": "A", "el": "Μπράβο! Ορίστε ο καφές σου.", "en": "Good! Here is your coffee."}
+      ],
+      "gloss": [
+        {"el": "κάτσε", "en": "sit down"},
+        {"el": "εντάξει", "en": "OK"},
+        {"el": "ένα γλυκό", "en": "something sweet"},
+        {"el": "καλό", "en": "good"},
+        {"el": "ορίστε", "en": "here you are"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How does Chris take his coffee?", "options": ["With sugar, no milk", "No sugar, a little milk", "Black"], "answer": 1, "why": "«χωρίς ζάχαρη, με λίγο γάλα»", "items": ["w01d3-12", "w01d3-11"]},
+        {"type": "tf", "q": "He also wants a water.", "answer": true, "items": ["w01d3-10"]},
+        {"type": "mc", "q": "What does he refuse at first?", "options": ["The coffee", "The water", "The sweet"], "answer": 2, "why": "«Δεν θέλω.»", "items": ["w01d3-03"]},
+        {"type": "mc", "q": "What happens in the end?", "options": ["He takes a little", "He takes nothing", "He leaves"], "answer": 0, "items": ["w01d3-14"]}
+      ],
+      "shadow": [1, 3, 5, 7]
+    },
+    "letters": {
+      "minutes": 5,
+      "intro": "Six more, and then you have the whole alphabet. Two traps: β is v, and χ is not x.",
+      "cards": [
+        {"g": "Β β", "sound": "v", "hint": "Trap: looks like b. It is v.", "word": {"el": "βιβλίο", "en": "book"}},
+        {"g": "Φ φ", "sound": "f", "word": {"el": "φίλος", "en": "friend"}},
+        {"g": "Χ χ", "sound": "kh at the back of the mouth; softer before e and i, like the h in 'huge'", "hint": "Trap: looks like x.", "word": {"el": "χαρά", "en": "joy"}},
+        {"g": "Ζ ζ", "sound": "z", "word": {"el": "ζάχαρη", "en": "sugar"}},
+        {"g": "Ξ ξ", "sound": "ks, as in taxi", "word": {"el": "ταξί", "en": "taxi"}},
+        {"g": "Ψ ψ", "sound": "ps, as in lips", "word": {"el": "ψωμί", "en": "bread"}}
+      ],
+      "readAloud": [
+        {"el": "βιβλίο", "en": "book"},
+        {"el": "φίλος", "en": "friend"},
+        {"el": "χαρά", "en": "joy"},
+        {"el": "ζάχαρη", "en": "sugar"},
+        {"el": "ταξί", "en": "taxi"},
+        {"el": "ψωμί", "en": "bread"},
+        {"el": "όχι", "en": "no"},
+        {"el": "καφές", "en": "coffee"},
+        {"el": "φέτα", "en": "feta"},
+        {"el": "χέρι", "en": "hand"}
+      ]
+    },
+    "pattern": {
+      "minutes": 4,
+      "title": "δεν, and how to ask",
+      "explain": "To say 'not', put δεν in front of the verb: θέλω, δεν θέλω. Nothing else changes. To ask a yes-or-no question, nothing changes either: say the same words and let your voice rise at the end. In writing, the Greek question mark looks like a semicolon: Θέλεις καφέ; There is no helping word like the English 'do'.",
+      "examples": [
+        {"el": "Θέλω νερό.", "en": "I want water."},
+        {"el": "Δεν θέλω ζάχαρη.", "en": "I don't want sugar."},
+        {"el": "Θέλεις τσάι;", "en": "Do you want tea?"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 10,
+      "cues": [
+        {"en": "I want a coffee.", "el": "Θέλω έναν καφέ.", "items": ["w01d3-01", "w01d3-09"]},
+        {"en": "A coffee, please.", "el": "Έναν καφέ, παρακαλώ.", "items": ["w01d3-09", "w01d1-13"]},
+        {"en": "Do you want water?", "el": "Θέλεις νερό;", "items": ["w01d3-02", "w01d3-05"]},
+        {"en": "I don't want sugar.", "el": "Δεν θέλω ζάχαρη.", "items": ["w01d3-03", "w01d3-01", "w01d3-08"]},
+        {"en": "With milk.", "el": "Με γάλα.", "items": ["w01d3-11", "w01d3-07"]},
+        {"en": "Without sugar.", "el": "Χωρίς ζάχαρη.", "items": ["w01d3-12", "w01d3-08"]},
+        {"en": "A water, please.", "el": "Ένα νερό, παρακαλώ.", "items": ["w01d3-10", "w01d1-13"]},
+        {"en": "Tea with a little milk.", "el": "Τσάι με λίγο γάλα.", "items": ["w01d3-06", "w01d3-11", "w01d3-14", "w01d3-07"]},
+        {"en": "A coffee and a water, please.", "el": "Έναν καφέ και ένα νερό, παρακαλώ.", "items": ["w01d3-09", "w01d3-13", "w01d3-10"]},
+        {"en": "No, thank you. I don't want any.", "el": "Όχι, ευχαριστώ. Δεν θέλω.", "items": ["w01d1-11", "w01d1-12", "w01d3-03"]},
+        {"en": "Do you want coffee, grandma?", "el": "Θέλεις καφέ, γιαγιά;", "items": ["w01d3-02", "w01d3-04", "w01d2-03"]},
+        {"en": "Yes, please. A little.", "el": "Ναι, παρακαλώ. Λίγο.", "items": ["w01d1-10", "w01d1-13", "w01d3-14"]},
+        {"en": "Good morning! A coffee without sugar, please.", "el": "Καλημέρα! Έναν καφέ χωρίς ζάχαρη, παρακαλώ.", "items": ["w01d1-03", "w01d3-09", "w01d3-12"]},
+        {"en": "The coffee is here.", "el": "Ο καφές είναι εδώ.", "items": ["w01d3-04", "w01d2-10", "w01d2-14"]}
+      ]
+    },
+    "build": {
+      "minutes": 8,
+      "drills": [
+        {"type": "order", "en": "I don't want tea.", "tokens": ["Δεν", "θέλω", "τσάι."], "items": ["w01d3-03", "w01d3-06"]},
+        {"type": "gap", "el": "___ θέλω ζάχαρη.", "en": "I don't want sugar.", "options": ["Με", "Δεν", "Και"], "answer": 1, "items": ["w01d3-03"]},
+        {"type": "gap", "el": "Έναν καφέ ___ γάλα, παρακαλώ.", "en": "A coffee with milk, please.", "options": ["με", "δεν", "εσύ"], "answer": 0, "items": ["w01d3-11"]},
+        {"type": "transform", "q": "Say the opposite.", "from": "Θέλω νερό.", "el": "Δεν θέλω νερό.", "items": ["w01d3-03", "w01d3-05"]},
+        {"type": "transform", "q": "Turn it into a question for your aunt.", "from": "Θέλω καφέ.", "el": "Θέλεις καφέ;", "items": ["w01d3-02"]},
+        {"type": "mc", "q": "Your aunt asks «Θέλεις τσάι;» You don't. You say:", "options": ["Ναι, παρακαλώ.", "Καληνύχτα.", "Όχι, ευχαριστώ."], "answer": 2, "items": ["w01d1-11", "w01d1-12"]},
+        {"type": "order", "en": "A coffee and a water, please.", "tokens": ["Έναν", "καφέ", "και", "ένα", "νερό,", "παρακαλώ."], "items": ["w01d3-09", "w01d3-13", "w01d3-10"]},
+        {"type": "match", "q": "Match the drinks.", "pairs": [["ο καφές", "coffee"], ["το νερό", "water"], ["το τσάι", "tea"], ["το γάλα", "milk"], ["η ζάχαρη", "sugar"]], "items": ["w01d3-04", "w01d3-05", "w01d3-06", "w01d3-07", "w01d3-08"]},
+        {"type": "mc", "q": "You drink your coffee black. You say:", "options": ["Με ζάχαρη και γάλα.", "Χωρίς ζάχαρη, χωρίς γάλα.", "Λίγο γάλα."], "answer": 1, "items": ["w01d3-12"]},
+        {"type": "mc", "q": "Your aunt hands you the coffee. You say:", "options": ["Ευχαριστώ!", "Παρακαλώ!", "Τι κάνεις;"], "answer": 0, "items": ["w01d1-12"]},
+        {"type": "gap", "el": "Θέλω ___ γάλα.", "en": "I want a little milk.", "options": ["δεν", "εδώ", "λίγο"], "answer": 2, "items": ["w01d3-14"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, never takes the first 'no' when she offers food or drink."},
+      "setting": "Her kitchen. She offers coffee, water, tea and something sweet, and keeps offering.",
+      "goals": [
+        "Accept one drink and say how you take it, with με or χωρίς.",
+        "Refuse one thing with «Όχι, ευχαριστώ, δεν θέλω».",
+        "Ask her what she wants: «Εσύ; Θέλεις…;»"
+      ],
+      "opener": "Κάτσε, αγόρι μου. Θέλεις καφέ;"
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Offer a relative a drink in Greek and take their order, including how they take it. Then tell them what you want. On a call, play it as a game.",
+      "phrases": [
+        {"el": "Θέλεις καφέ;", "en": "Do you want coffee?"},
+        {"el": "Με ζάχαρη;", "en": "With sugar?"},
+        {"el": "Θέλω έναν καφέ χωρίς ζάχαρη.", "en": "I want a coffee without sugar."},
+        {"el": "Ένα νερό, παρακαλώ.", "en": "A water, please."}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω το «θέλω» και το «δεν θέλω». Ρώτα με τι θέλω να πιω και διόρθωσέ με.", "en": "Today I'm learning 'I want' and 'I don't want'. Ask me what I want to drink and correct me."},
+      "selfCheck": [
+        "My voice rose at the end of «Θέλεις…;»",
+        "I said how I take my coffee with με or χωρίς.",
+        "I used «δεν θέλω» at least once."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text your aunt: say good morning, ask if she wants coffee, and say what you want.",
+      "model": {"el": "Καλημέρα, θεία! Θέλεις καφέ; Θέλω έναν καφέ χωρίς ζάχαρη.", "en": "Good morning, auntie! Do you want coffee? I want a coffee without sugar."},
+      "checklist": [
+        "The question ends with ;",
+        "Stress marks on θέλεις, καφέ, ζάχαρη.",
+        "έναν before καφέ."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": "A note in the kitchen",
+      "text": [
+        {"el": "Καλημέρα, Κρις!", "en": "Good morning, Chris!"},
+        {"el": "Ο καφές και το γάλα είναι εδώ.", "en": "The coffee and the milk are here."},
+        {"el": "Δεν έχω ζάχαρη.", "en": "I have no sugar."},
+        {"el": "Θέλεις τσάι; Είναι εδώ.", "en": "Do you want tea? It's here."},
+        {"el": "Καλή μέρα!", "en": "Have a good day!"},
+        {"el": "Η θεία σου", "en": "Your aunt"}
+      ],
+      "gloss": [
+        {"el": "έχω", "en": "I have"},
+        {"el": "καλή μέρα", "en": "have a good day"},
+        {"el": "σου", "en": "your"}
+      ],
+      "questions": [
+        {"type": "tf", "q": "There is sugar in the kitchen.", "answer": false, "why": "«Δεν έχω ζάχαρη.»"},
+        {"type": "mc", "q": "What is there besides coffee?", "options": ["Milk and tea", "Sugar and bread", "Only water"], "answer": 0}
+      ],
+      "retell": "From memory, say aloud what is in the kitchen and what is missing, in 30 seconds. Then offer the same things to an imaginary guest in 20."
+    }
+  }
+}

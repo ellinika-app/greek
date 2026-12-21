@@ -1,0 +1,81 @@
+{
+  "id": "a04",
+  "group": "Arriving",
+  "title": { "el": "Στο σπίτι της θείας", "en": "Arriving at the family home" },
+  "canDo": { "el": "Λέω γεια στην οικογένεια, μιλάω για το ταξίδι και ζητάω ό,τι χρειάζομαι στο σπίτι.", "en": "I can greet the family, talk about the journey and ask for what I need in the house." },
+  "items": [
+    { "id": "a04-01", "type": "chunk", "el": "καλώς τον!", "en": "welcome! (said about him as he walks in)", "note": "The hosts say it; to a woman: Καλώς την! Your reply: Καλώς σε βρήκα! (to one) or Καλώς σας βρήκα! (to all)." },
+    { "id": "a04-02", "type": "chunk", "el": "έλα μέσα", "en": "come in", "note": "μέσα = inside. Polite or to several: Ελάτε μέσα." },
+    { "id": "a04-03", "type": "chunk", "el": "για να σε δω!", "en": "let me have a look at you!", "note": "What an aunt or grandmother says at the door, holding you at arm's length." },
+    { "id": "a04-04", "type": "word", "el": "αδυνάτισες", "en": "you've lost weight", "note": "From an older relative this is a worry, not a compliment: the answer is food. Reply: Όχι, τρώω καλά!" },
+    { "id": "a04-05", "type": "chunk", "el": "κάνε σαν το σπίτι σου", "en": "make yourself at home" },
+    { "id": "a04-06", "type": "word", "el": "το μπάνιο", "en": "bathroom; a shower or bath; a swim", "ex": { "el": "Θέλεις να κάνεις ένα μπάνιο;", "en": "Do you want to have a shower?" }, "note": "κάνω μπάνιο = I have a shower or a bath; at the beach, I go for a swim." },
+    { "id": "a04-07", "type": "word", "el": "η πετσέτα", "en": "towel" },
+    { "id": "a04-08", "type": "word", "el": "ο κωδικός", "en": "password, code (wifi, door)", "ex": { "el": "Ποιος είναι ο κωδικός για το ίντερνετ;", "en": "What's the wifi password?" }, "note": "Everyone understands το ίντερνετ here; younger people also say wifi, pronounced as in English." },
+    { "id": "a04-09", "type": "chunk", "el": "είμαι πτώμα", "en": "I'm dead tired", "reg": "casual", "passive": true, "note": "Literally 'I'm a corpse'. Family and friends say it; you will hear Θα είσαι πτώμα! For you, κουρασμένος is enough." },
+    { "id": "a04-10", "type": "word", "el": "ξεκουράσου", "en": "have a rest", "note": "From ξεκουράζομαι, said to you. Answer: Ναι, θα ξεκουραστώ λίγο." }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Καλώς τον!", "en": "Welcome!" },
+    "setting": { "el": "Παγκράτι, το βράδυ. Ο Κρις φτάνει με τη βαλίτσα στο σπίτι της θείας Ελένης.", "en": "Pagrati, in the evening. Chris arrives with his suitcase at Aunt Eleni's flat." },
+    "speakers": { "A": { "name": "θεία Ελένη", "voice": "high" }, "B": { "name": "Κρις", "voice": "mid" } },
+    "lines": [
+      { "s": "A", "el": "Καλώς τον! Καλώς τον! Έλα μέσα, αγόρι μου!", "en": "Welcome! Welcome! Come in, my boy!" },
+      { "s": "B", "el": "Καλώς σε βρήκα, θεία! Μου έλειψες πολύ!", "en": "So good to be here, aunt! I missed you so much!" },
+      { "s": "A", "el": "Κι εσύ μου έλειψες, παιδί μου! Για να σε δω… Αδυνάτισες! Δεν τρως;", "en": "I missed you too, dear! Let me look at you… You've lost weight! Aren't you eating?" },
+      { "s": "B", "el": "Τρώω, θεία, τρώω! Πού να βάλω τη βαλίτσα;", "en": "I eat, aunt, I eat! Where shall I put the suitcase?" },
+      { "s": "A", "el": "Στο δωμάτιό σου, εκεί, δεξιά. Πώς ήταν το ταξίδι; Θα είσαι πτώμα!", "en": "In your room, there, on the right. How was the trip? You must be dead tired!" },
+      { "s": "B", "el": "Λίγο κουρασμένος, αλλά καλά. Η πτήση είχε μία ώρα καθυστέρηση.", "en": "A bit tired, but fine. The flight was an hour late." },
+      { "s": "A", "el": "Αχ, κρίμα. Λοιπόν, κάνε σαν το σπίτι σου. Θέλεις να κάνεις ένα μπάνιο;", "en": "Oh, what a pity. Now, make yourself at home. Do you want to have a shower?" },
+      { "s": "B", "el": "Ναι, ευχαριστώ. Μου δίνεις μια πετσέτα;", "en": "Yes, thanks. Can you give me a towel?" },
+      { "s": "A", "el": "Είναι ήδη στο κρεβάτι σου. Τι άλλο χρειάζεσαι;", "en": "It's already on your bed. What else do you need?" },
+      { "s": "B", "el": "Α, και κάτι άλλο: ποιος είναι ο κωδικός για το ίντερνετ;", "en": "Oh, and another thing: what's the wifi password?" },
+      { "s": "A", "el": "Ωχ, δεν τον θυμάμαι! Ο θείος σου τον ξέρει. Θα σου τον πει όταν έρθει.", "en": "Oh dear, I can't remember it! Your uncle knows it. He'll tell you when he gets here." },
+      { "s": "B", "el": "Δεν πειράζει. Πότε έρχεται;", "en": "Never mind. When is he coming?" },
+      { "s": "A", "el": "Στις οχτώ. Πεινάς; Μαγείρεψα γεμιστά. Φάε πρώτα, και μετά ξεκουράσου.", "en": "At eight. Are you hungry? I've made stuffed vegetables. Eat first, and then have a rest." },
+      { "s": "B", "el": "Τέλεια! Πεινάω πολύ.", "en": "Perfect! I'm very hungry." }
+    ],
+    "gloss": [
+      { "el": "το κρεβάτι", "en": "bed" },
+      { "el": "τα γεμιστά", "en": "tomatoes and peppers stuffed with rice" }
+    ],
+    "questions": [
+      { "type": "mc", "audio": "Καλώς τον!", "q": { "el": "Τι απαντάει ο Κρις;", "en": "What does Chris answer?" }, "options": ["Καλώς σε βρήκα!", "Καλή όρεξη!", "Χρόνια πολλά!"], "answer": 0, "items": ["w12d2-05"] },
+      { "type": "tf", "q": { "el": "Η θεία λέει ότι ο Κρις αδυνάτισε.", "en": "Aunt says Chris has lost weight." }, "answer": true, "why": "«Αδυνάτισες! Δεν τρως;»" },
+      { "type": "mc", "q": { "el": "Τι λέει ο Κρις για την πτήση;", "en": "What does Chris say about the flight?" }, "options": ["Ακυρώθηκε", "Είχε μία ώρα καθυστέρηση", "Ήταν πολύ ωραία"], "answer": 1, "items": ["w12d2-11", "w12d2-02"] },
+      { "type": "mc", "q": { "el": "Ποιος ξέρει τον κωδικό;", "en": "Who knows the password?" }, "options": ["Η θεία Ελένη", "Η Δάφνη", "Ο θείος Νίκος"], "answer": 2, "items": ["w01d2-06", "w02d3-09"] },
+      { "type": "mc", "q": { "el": "Τι μαγείρεψε η θεία;", "en": "What has Aunt cooked?" }, "options": ["Μουσακά", "Γεμιστά", "Ψάρι"], "answer": 1, "items": ["w05d4-09"] }
+    ],
+    "shadow": [1, 3, 5, 7, 9, 11, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "So good to be here, aunt! I missed you!", "el": "Καλώς σε βρήκα, θεία! Μου έλειψες!", "items": ["w12d2-05", "w12d1-07"] },
+      { "en": "Hello everyone! So good to be here!", "el": "Γεια σας! Καλώς σας βρήκα!", "items": ["w01d1-02", "w12d2-05"] },
+      { "en": "I eat, I eat! I haven't lost weight.", "el": "Τρώω, τρώω! Δεν αδυνάτισα.", "items": ["w03d3-05", "a04-04"] },
+      { "en": "Where shall I put the suitcase?", "el": "Πού να βάλω τη βαλίτσα;", "items": ["w07d2-07", "w12d2-06"] },
+      { "en": "A bit tired, but fine. The flight was late.", "el": "Λίγο κουρασμένος, αλλά καλά. Η πτήση είχε καθυστέρηση.", "items": ["w02d2-14", "w12d2-02", "w12d2-11"] },
+      { "en": "Can you give me a towel?", "el": "Μου δίνεις μια πετσέτα;", "items": ["a04-07"] },
+      { "en": "Where's the bathroom?", "el": "Πού είναι το μπάνιο;", "items": ["a04-06", "w02d3-02"] },
+      { "en": "I'll have a shower first, and then we'll eat.", "el": "Θα κάνω ένα μπάνιο πρώτα, και μετά θα φάμε.", "items": ["a04-06", "w04d3-05", "w04d3-06", "w04d2-14"] },
+      { "en": "Oh, and another thing: what's the wifi password?", "el": "Α, και κάτι άλλο: ποιος είναι ο κωδικός για το ίντερνετ;", "items": ["w12d4-01", "a04-08"] },
+      { "en": "I'll rest a little, and at eight I'll be ready.", "el": "Θα ξεκουραστώ λίγο, και στις οχτώ θα είμαι έτοιμος.", "items": ["w12d1-03", "w04d3-04", "w08d5-03", "w02d5-03"] },
+      { "en": "I've brought you a little present.", "el": "Σου έφερα ένα μικρό δώρο.", "items": ["w06d5-12", "w07d1-07"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": { "name": "θεία Ελένη", "who": "your aunt, 58, who lives in Pagrati; warm and talkative, always offering coffee and food, and calls you αγόρι μου." },
+    "setting": "Her flat in Pagrati on the evening you arrive in Athens; the suitcase is still in the hall.",
+    "goals": [
+      { "el": "Απάντησε στο «Καλώς τον!» και πες πώς ήταν το ταξίδι.", "en": "Answer «Καλώς τον!» and say how the journey was." },
+      { "el": "Ζήτα δύο πράγματα που χρειάζεσαι: πετσέτα, κωδικό, κλειδί…", "en": "Ask for two things you need: a towel, the password, a key…" },
+      { "el": "Δώσε το δώρο σου και πες για ποιον είναι.", "en": "Give your present and say who it is for." },
+      { "el": "Πες ότι είσαι κουρασμένος, αλλά πολύ χαρούμενος.", "en": "Say you're tired, but very happy." }
+    ],
+    "opener": "Καλώς τον! Καλώς τον! Έλα μέσα, αγόρι μου!",
+    "twist": "After a few turns she announces, delighted, that the whole family (γιαγιά Μαρία, παππούς Γιώργος, θείος Νίκος and Δάφνη) is coming over tonight at nine to see him. He is exhausted: he must react warmly, check the time, and offer to help (buy bread or wine, set the table)."
+  }
+}

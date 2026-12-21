@@ -1,0 +1,207 @@
+{
+  "id": "w02d1",
+  "week": 2,
+  "day": 1,
+  "kind": "lesson",
+  "art": "home",
+  "title": "Where I'm from, where I live",
+  "canDo": "I can say where I am from and where I live, and ask the same.",
+  "grammarId": "g-w02d1",
+  "items": [
+    {"id": "w02d1-01", "type": "chunk", "el": "από πού είσαι;", "en": "where are you from?", "note": "Word for word: from where are you?"},
+    {"id": "w02d1-02", "type": "pattern", "el": "είμαι από…", "say": "είμαι από", "en": "I'm from… (choose yours: από την Αγγλία, από την Αμερική, από την Αυστραλία, από την Κύπρο, από τον Καναδά, από τον Λίβανο, από τη Γαλλία, από τη Γερμανία)", "note": "Countries take the article: από την Αγγλία, από τον Καναδά. Say your own country aloud."},
+    {"id": "w02d1-03", "type": "word", "el": "μένω", "en": "I live, I stay", "note": "Both 'live' and 'stay': Μένω στη θεία μου = I'm staying at my aunt's."},
+    {"id": "w02d1-04", "type": "chunk", "el": "πού μένεις;", "en": "where do you live?"},
+    {"id": "w02d1-05", "type": "chunk", "el": "στην Αθήνα", "en": "in Athens / to Athens"},
+    {"id": "w02d1-06", "type": "word", "el": "το σπίτι", "en": "house, home"},
+    {"id": "w02d1-07", "type": "chunk", "el": "στο σπίτι", "en": "at home / to the house", "note": "In speech often just σπίτι: Είμαι σπίτι = I'm home."},
+    {"id": "w02d1-08", "type": "word", "el": "η Ελλάδα", "en": "Greece", "link": "Ελλάδα is Hellas; a Greek is a Hellene, as in Hellenic."},
+    {"id": "w02d1-09", "type": "word", "el": "από", "en": "from"},
+    {"id": "w02d1-10", "type": "word", "el": "κοντά", "en": "near"},
+    {"id": "w02d1-11", "type": "word", "el": "μακριά", "en": "far"},
+    {"id": "w02d1-12", "type": "word", "el": "εκεί", "en": "there"},
+    {"id": "w02d1-13", "type": "word", "el": "τώρα", "en": "now"},
+    {"id": "w02d1-14", "type": "word", "el": "Έλληνας, Ελληνίδα", "en": "Greek (man, woman)", "note": "The language is τα ελληνικά, as in μιλάω λίγο ελληνικά. Nationalities take a capital, the language does not."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Η κυρία Σούλα", "en": "Mrs Soula"},
+      "setting": "You are visiting your grandmother Maria in Kypseli. In the lift you meet her neighbour, Mrs Soula, 75. You use εσείς with her; she calls you εσύ.",
+      "speakers": {"A": {"name": "κυρία Σούλα", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Καλημέρα, παιδί μου! Ποιος είσαι εσύ;", "en": "Good morning, dear! And who are you?"},
+        {"s": "B", "el": "Καλημέρα σας! Είμαι ο Κρις. Η γιαγιά μου είναι η κυρία Μαρία.", "en": "Good morning! I'm Chris. My grandmother is Mrs Maria."},
+        {"s": "A", "el": "Α, ο εγγονός της Μαρίας! Από πού είσαι, Κρις;", "en": "Ah, Maria's grandson! Where are you from, Chris?"},
+        {"s": "B", "el": "Από μακριά! Εσείς;", "en": "From far away! And you?"},
+        {"s": "A", "el": "Εγώ είμαι από την Κέρκυρα. Αλλά τώρα μένω εδώ, στην Αθήνα.", "en": "I'm from Corfu. But now I live here, in Athens."},
+        {"s": "B", "el": "Α, η Κέρκυρα! Είναι μακριά;", "en": "Ah, Corfu! Is it far?"},
+        {"s": "A", "el": "Λίγο. Και εσύ πού μένεις τώρα; Εδώ, στο σπίτι της γιαγιάς σου;", "en": "A bit. And where are you staying now? Here, at your grandma's house?"},
+        {"s": "B", "el": "Όχι. Τώρα μένω στη θεία μου, στο Παγκράτι.", "en": "No. Now I'm staying at my aunt's, in Pagrati."},
+        {"s": "A", "el": "Α, κοντά είναι. Μπράβο, μιλάς ελληνικά σαν Έλληνας!", "en": "Ah, that's near. Well done, you speak Greek like a Greek!"},
+        {"s": "B", "el": "Ευχαριστώ! Μιλάω λίγο ελληνικά. Λίγο!", "en": "Thank you! I speak a little Greek. A little!"},
+        {"s": "A", "el": "Η γιαγιά σου είναι στο σπίτι ή στη λαϊκή;", "en": "Is your grandma at home or at the street market?"},
+        {"s": "B", "el": "Συγγνώμη, δεν καταλαβαίνω. Πιο σιγά, παρακαλώ.", "en": "Sorry, I don't understand. Slower, please."},
+        {"s": "A", "el": "Η γιαγιά σου. Είναι στο σπίτι;", "en": "Your grandma. Is she at home?"},
+        {"s": "B", "el": "Ναι, ναι! Είναι εκεί, στο σπίτι.", "en": "Yes, yes! She's there, at home."}
+      ],
+      "gloss": [
+        {"el": "ο εγγονός της Μαρίας", "en": "Maria's grandson"},
+        {"el": "η Κέρκυρα", "en": "Corfu"},
+        {"el": "αλλά", "en": "but"},
+        {"el": "της γιαγιάς σου", "en": "your grandma's"},
+        {"el": "σαν", "en": "like"},
+        {"el": "ή στη λαϊκή", "en": "or at the street market"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Where is Mrs Soula from?", "options": ["Athens", "Corfu", "Pagrati"], "answer": 1, "items": ["w02d1-01", "w02d1-02"]},
+        {"type": "mc", "q": "What does Chris answer when she asks where he is from?", "options": ["«Από την Ελλάδα.»", "«Από μακριά!»", "«Από το Παγκράτι.»"], "answer": 1, "why": "A friendly way to keep it short.", "items": ["w02d1-09", "w02d1-11"]},
+        {"type": "tf", "q": "Chris is staying at his grandmother's.", "answer": false, "why": "«Τώρα μένω στη θεία μου, στο Παγκράτι.»", "items": ["w02d1-03", "w02d1-13"]},
+        {"type": "mc", "q": "Mrs Soula says Pagrati is…", "options": ["near", "far", "in Corfu"], "answer": 0, "items": ["w02d1-10"]},
+        {"type": "mc", "q": "Where is grandma?", "options": ["At the market", "In Pagrati", "At home"], "answer": 2, "items": ["w02d1-07", "w02d1-12"]}
+      ],
+      "shadow": [1, 3, 7, 9, 11, 13]
+    },
+    "letters": {
+      "minutes": 5,
+      "intro": "Every Greek word of two or more syllables has one stress mark. It shows where the voice goes: read that syllable a little louder and longer. Move the mark and you can change the word.",
+      "cards": [
+        {"g": "ά έ ή ί ό ύ ώ", "sound": "the marked vowel is the loud one", "word": {"el": "καλά", "en": "well"}},
+        {"g": "πότε; / ποτέ", "sound": "PO-te asks 'when?'; po-TE means 'never'", "hint": "Same letters, different word.", "word": {"el": "πότε;", "en": "when?"}},
+        {"g": "πού; / που", "sound": "with the mark it asks 'where?'; without it means 'that, who'", "hint": "One-syllable words have no mark, except a few like this one, to tell two words apart.", "word": {"el": "πού μένεις;", "en": "where do you live?"}},
+        {"g": "last syllable", "sound": "e-KI: the voice at the end", "word": {"el": "εκεί", "en": "there"}},
+        {"g": "second from the end", "sound": "e-LA-tha: the most common place", "word": {"el": "Ελλάδα", "en": "Greece"}},
+        {"g": "third from the end", "sound": "E-li-nas: never further back than this", "hint": "On a capital the mark sits before the letter: Έ.", "word": {"el": "Έλληνας", "en": "a Greek man"}}
+      ],
+      "readAloud": [
+        {"el": "εκεί", "en": "there"},
+        {"el": "κοντά", "en": "near"},
+        {"el": "τώρα", "en": "now"},
+        {"el": "σπίτι", "en": "house"},
+        {"el": "Αθήνα", "en": "Athens"},
+        {"el": "Ελλάδα", "en": "Greece"},
+        {"el": "Έλληνας", "en": "Greek man"},
+        {"el": "Ελληνίδα", "en": "Greek woman"},
+        {"el": "Κέρκυρα", "en": "Corfu"},
+        {"el": "Παγκράτι", "en": "Pagrati"}
+      ]
+    },
+    "pattern": {
+      "minutes": 4,
+      "title": "στο, στη, στον: in, at and to",
+      "explain": "Greek has one small word for in, at and to: σε. Before 'the' it joins it into one word: σε + το = στο, σε + τη(ν) = στη(ν), σε + τον = στον. So στο σπίτι is 'at home' or 'to the house', and στην Αθήνα is 'in Athens' or 'to Athens'. 'From' is από, with the full 'the': από την Αθήνα. Countries and cities take 'the', like names.",
+      "examples": [
+        {"el": "Η γιαγιά μένει στην Αθήνα.", "en": "Grandma lives in Athens."},
+        {"el": "Ο θείος είναι στο σπίτι.", "en": "Uncle is at home."},
+        {"el": "Η κυρία Σούλα είναι από την Κέρκυρα.", "en": "Mrs Soula is from Corfu."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 10,
+      "cues": [
+        {"en": "Where are you from? (to a relative)", "el": "Από πού είσαι;", "items": ["w02d1-01"]},
+        {"en": "I'm from Canada. (A sample: then say your own country aloud.)", "el": "Είμαι από τον Καναδά.", "items": ["w02d1-02"]},
+        {"en": "I'm from Cyprus. (Another sample.)", "el": "Είμαι από την Κύπρο.", "items": ["w02d1-02", "w02d1-09"]},
+        {"en": "Where do you live?", "el": "Πού μένεις;", "items": ["w02d1-04"]},
+        {"en": "Now I'm staying at my aunt's.", "el": "Τώρα μένω στη θεία μου.", "items": ["w02d1-13", "w02d1-03", "w01d2-05", "w01d2-13"]},
+        {"en": "I'm at home.", "el": "Είμαι στο σπίτι.", "items": ["w02d1-07"]},
+        {"en": "The house is near.", "el": "Το σπίτι είναι κοντά.", "items": ["w02d1-06", "w02d1-10"]},
+        {"en": "Is it far?", "el": "Είναι μακριά;", "items": ["w02d1-11"]},
+        {"en": "Grandma is there.", "el": "Η γιαγιά είναι εκεί.", "items": ["w02d1-12", "w01d2-03"]},
+        {"en": "I'm in Greece now.", "el": "Τώρα είμαι στην Ελλάδα.", "items": ["w02d1-13", "w02d1-08"]},
+        {"en": "Grandpa is in Athens now.", "el": "Ο παππούς είναι στην Αθήνα τώρα.", "items": ["w01d2-04", "w02d1-05", "w02d1-13"]},
+        {"en": "Are you Greek? (to a man)", "el": "Είσαι Έλληνας;", "items": ["w02d1-14", "w01d2-09"]},
+        {"en": "My grandma is Greek.", "el": "Η γιαγιά μου είναι Ελληνίδα.", "items": ["w02d1-14", "w01d2-03", "w01d2-13"]},
+        {"en": "Is uncle at home?", "el": "Ο θείος είναι στο σπίτι;", "items": ["w01d2-06", "w02d1-07"]},
+        {"en": "My family is here, in Greece.", "el": "Η οικογένειά μου είναι εδώ, στην Ελλάδα.", "items": ["w01d2-08", "w01d2-14", "w02d1-08"], "note": "οικογένεια + μου takes a second stress mark: οικογένειά μου."},
+        {"en": "Sorry, I don't understand. Where do you live?", "el": "Συγγνώμη, δεν καταλαβαίνω. Πού μένεις;", "items": ["w01d4-06", "w01d4-02", "w02d1-04"]},
+        {"en": "What does «μακριά» mean?", "el": "Τι σημαίνει «μακριά»;", "items": ["w01d4-07", "w02d1-11"]},
+        {"en": "Do you understand? It's near.", "el": "Καταλαβαίνεις; Είναι κοντά.", "items": ["w01d4-03", "w02d1-10"]},
+        {"en": "From far away! And you? (polite, to Mrs Soula)", "el": "Από μακριά! Εσείς;", "items": ["w02d1-09", "w02d1-11"], "note": "εσείς is the polite εσύ. More on Day 4."}
+      ]
+    },
+    "build": {
+      "minutes": 8,
+      "drills": [
+        {"type": "gap", "el": "Η γιαγιά μένει ___ Αθήνα.", "en": "Grandma lives in Athens.", "options": ["στο", "στην", "στον"], "answer": 1, "why": "η Αθήνα → στην Αθήνα.", "items": ["w02d1-05"]},
+        {"type": "gap", "el": "Ο θείος είναι ___ σπίτι.", "en": "Uncle is at home.", "options": ["στην", "στον", "στο"], "answer": 2, "why": "το σπίτι → στο σπίτι.", "items": ["w02d1-07"]},
+        {"type": "order", "en": "Where are you from?", "tokens": ["Από", "πού", "είσαι;"], "items": ["w02d1-01"]},
+        {"type": "mc", "q": "Mrs Soula asks «Πού μένεις;». She wants to know…", "options": ["where you live", "where you are from", "who you are"], "answer": 0, "items": ["w02d1-04", "w02d1-03"]},
+        {"type": "match", "q": "Match.", "pairs": [["κοντά", "near"], ["μακριά", "far"], ["εδώ", "here"], ["εκεί", "there"], ["τώρα", "now"]], "items": ["w02d1-10", "w02d1-11", "w01d2-14", "w02d1-12", "w02d1-13"]},
+        {"type": "gap", "el": "Ο κύριος Στέλιος είναι από ___ Καναδά.", "en": "Mr Stelios is from Canada.", "options": ["τον", "την", "το"], "answer": 0, "why": "ο Καναδάς → από τον Καναδά.", "items": ["w02d1-02", "w02d1-09"]},
+        {"type": "transform", "q": "Turn it into a question to your aunt.", "from": "Μένω κοντά.", "el": "Μένεις κοντά;", "items": ["w02d1-03", "w02d1-10"]},
+        {"type": "mc", "q": "A Greek woman is…", "options": ["Έλληνας", "Ελλάδα", "Ελληνίδα"], "answer": 2, "items": ["w02d1-14"]},
+        {"type": "mc", "q": "Which one is the country?", "options": ["η Ελλάδα", "ο Έλληνας", "η Ελληνίδα"], "answer": 0, "items": ["w02d1-08", "w02d1-14"]},
+        {"type": "order", "en": "My uncle is there, at home.", "tokens": ["Ο", "θείος", "μου", "είναι", "εκεί,", "στο", "σπίτι."], "items": ["w01d2-06", "w01d2-13", "w02d1-12", "w02d1-07"]},
+        {"type": "gap", "el": "___ είναι αυτός; Ο παππούς μου.", "options": ["Πού", "Ποιος", "Από"], "answer": 1, "items": ["w01d2-12", "w01d2-04"]},
+        {"type": "mc", "q": "She talks too fast about the market. You say:", "options": ["Είμαι από μακριά.", "Καληνύχτα.", "Πιο σιγά, παρακαλώ."], "answer": 2, "items": ["w01d4-04"]},
+        {"type": "gap", "el": "Είμαι στη θεία μου ___.", "en": "I'm at my aunt's now.", "options": ["εκεί", "τώρα", "κοντά"], "answer": 1, "items": ["w02d1-13"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "κυρία Σούλα", "who": "your grandmother's neighbour in Kypseli, 75. Kind, very curious, asks everything. Calls you παιδί μου and uses εσύ with you.", "address": "εσείς"},
+      "setting": "The lift and the landing of your grandmother's building. She has a lot of questions.",
+      "goals": [
+        "Greet her politely with «Καλημέρα σας» and say who you are.",
+        "Tell her where you are from (your own country) and where you are staying now.",
+        "Send each question back to her with «Εσείς;».",
+        "Say whether a place is near or far."
+      ],
+      "opener": "Καλημέρα, παιδί μου! Ποιος είσαι εσύ;"
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "In person, on a call or by voice note: ask two relatives where they are from and where they live now. Then tell them where you are from and where you live, with your real details.",
+      "phrases": [
+        {"el": "Από πού είσαι;", "en": "Where are you from?"},
+        {"el": "Πού μένεις τώρα;", "en": "Where do you live now?"},
+        {"el": "Είμαι από…", "en": "I'm from… (your country, with τον or την)"},
+        {"el": "Είναι κοντά; Είναι μακριά;", "en": "Is it near? Is it far?"},
+        {"el": "Πιο σιγά, παρακαλώ.", "en": "Slower, please."}
+      ],
+      "relativeNote": {"el": "Ρώτα με από πού είμαι και πού μένω. Μετά σε ρωτάω κι εγώ. Διόρθωσε το «στο, στη, στον»!", "en": "Ask me where I'm from and where I live. Then I'll ask you. Correct my «στο, στη, στον»!"},
+      "selfCheck": [
+        "I asked two people «Από πού είσαι;» and «Πού μένεις;».",
+        "I said my own country with από τον or από την.",
+        {"el": "Μόνο ελληνικά!", "en": "Greek only, no English!"}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write three lines about yourself for the family group chat: your name, where you are from, where you are staying now. The country in the model is a sample: write your own.",
+      "model": {"el": "Γεια σας! Είμαι ο Κρις. Είμαι από την Αγγλία. Τώρα μένω στην Αθήνα, στη θεία μου.", "en": "Hi everyone! I'm Chris. I'm from England (a sample). Now I'm staying in Athens, at my aunt's."},
+      "checklist": [
+        "από τον for ο-countries, από την for η-countries.",
+        "στην Αθήνα: σε + την join into one word.",
+        "Γεια σας, because you are writing to several people."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η θεία Ελένη", "en": "Aunt Eleni"},
+      "text": [
+        {"el": "Η θεία Ελένη είναι Ελληνίδα, από την Αθήνα.", "en": "Aunt Eleni is Greek, from Athens."},
+        {"el": "Μένει στο Παγκράτι, κοντά στο κέντρο.", "en": "She lives in Pagrati, near the centre."},
+        {"el": "Ο θείος Νίκος είναι ο άντρας της.", "en": "Uncle Nikos is her husband."},
+        {"el": "Η γιαγιά Μαρία μένει στην Κυψέλη. Δεν είναι μακριά.", "en": "Grandma Maria lives in Kypseli. It isn't far."},
+        {"el": "Τώρα ο Κρις μένει στο Παγκράτι, στο σπίτι της θείας του.", "en": "Now Chris is staying in Pagrati, at his aunt's house."}
+      ],
+      "gloss": [
+        {"el": "μένει", "en": "she / he lives"},
+        {"el": "κοντά στο κέντρο", "en": "near the centre"},
+        {"el": "ο άντρας της", "en": "her husband"},
+        {"el": "της θείας του", "en": "his aunt's"}
+      ],
+      "questions": [
+        {"type": "tf", "q": "Aunt Eleni lives in Kypseli.", "answer": false, "why": "«Μένει στο Παγκράτι.»"},
+        {"type": "mc", "q": "Who is staying at Eleni's now?", "options": ["Grandma Maria", "Chris", "Mrs Soula"], "answer": 1},
+        {"type": "mc", "q": "Is Kypseli far from Pagrati?", "options": ["It's in Corfu", "Yes, very far", "No, not far"], "answer": 2}
+      ],
+      "retell": "Say the profile aloud from memory in 60 seconds, then again in 45. Then say your own three lines (name, from, where you live) in 20."
+    }
+  }
+}

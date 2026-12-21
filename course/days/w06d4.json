@@ -1,0 +1,195 @@
+{
+  "id": "w06d4",
+  "week": 6,
+  "day": 4,
+  "kind": "lesson",
+  "art": "repeat",
+  "title": "Always, never, sometimes",
+  "canDo": "I can say how often I do things and what I will try or start to do.",
+  "grammarId": "g-w06d4",
+  "items": [
+    {"id": "w06d4-01", "type": "word", "el": "πάντα", "en": "always"},
+    {"id": "w06d4-02", "type": "word", "el": "ποτέ", "en": "never; ever", "note": "'Never' needs δεν too: δεν πίνω ποτέ. In a question it means 'ever': έχεις πάει ποτέ;"},
+    {"id": "w06d4-03", "type": "word", "el": "συχνά", "en": "often"},
+    {"id": "w06d4-04", "type": "chunk", "el": "μερικές φορές", "en": "sometimes"},
+    {"id": "w06d4-05", "type": "chunk", "el": "κάθε πότε;", "en": "how often?"},
+    {"id": "w06d4-06", "type": "chunk", "el": "να σου πω", "en": "let me tell you; listen", "note": "Opens a remark or a change of subject. To εσείς: να σας πω."},
+    {"id": "w06d4-07", "type": "chunk", "el": "θα σου πω", "en": "I'll tell you", "ex": {"el": "Θα σου πω αύριο.", "en": "I'll let you know tomorrow."}},
+    {"id": "w06d4-08", "type": "chunk", "el": "θα το δω", "en": "I'll look at it"},
+    {"id": "w06d4-09", "type": "chunk", "el": "θα το σκεφτώ", "en": "I'll think about it", "note": "Often a polite 'no'."},
+    {"id": "w06d4-10", "type": "pattern", "el": "ξεκινάω → να ξεκινήσω", "en": "start, set off", "say": "ξεκινάω, να ξεκινήσω"},
+    {"id": "w06d4-11", "type": "pattern", "el": "σταματάω → να σταματήσω", "en": "stop", "say": "σταματάω, να σταματήσω"},
+    {"id": "w06d4-12", "type": "pattern", "el": "προσπαθώ → να προσπαθήσω", "en": "try", "say": "προσπαθώ, να προσπαθήσω", "note": "Try to do something: θα προσπαθήσω να έρθω."},
+    {"id": "w06d4-13", "type": "pattern", "el": "μαθαίνω → να μάθω", "en": "learn", "say": "μαθαίνω, να μάθω", "note": "The past is έμαθα, which you know as 'I heard (the news)'."},
+    {"id": "w06d4-14", "type": "chunk", "el": "θέλω να μάθω ελληνικά", "en": "I want to learn Greek"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "Uncle's habits",
+      "setting": "Uncle Nikos's balcony in Pagrati after lunch. He compares his habits with Chris's.",
+      "speakers": {"A": {"name": "θείος Νίκος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, εσύ πίνεις καφέ το βράδυ;", "en": "Chris, do you drink coffee in the evening?"},
+        {"s": "B", "el": "Όχι, δεν πίνω ποτέ καφέ το βράδυ. Εσύ;", "en": "No, I never drink coffee in the evening. You?"},
+        {"s": "A", "el": "Εγώ; Πάντα! Έναν ελληνικό, κάθε βράδυ στις εννιά. Και κοιμάμαι σαν παιδί!", "en": "Me? Always! A Greek coffee, every evening at nine. And I sleep like a baby!"},
+        {"s": "B", "el": "Αλήθεια; Κάθε βράδυ;", "en": "Really? Every evening?"},
+        {"s": "A", "el": "Κάθε βράδυ. Να σου πω, κάνεις γυμναστική; Κάθε πότε;", "en": "Every evening. Listen, do you exercise? How often?"},
+        {"s": "B", "el": "Μερικές φορές. Όχι συχνά. Έχω πολλή δουλειά.", "en": "Sometimes. Not often. I have a lot of work."},
+        {"s": "A", "el": "Ε, πρέπει να ξεκινήσεις! Εγώ περπατάω κάθε πρωί μία ώρα.", "en": "Well, you have to start! I walk for an hour every morning."},
+        {"s": "B", "el": "Μία ώρα; Κάθε πρωί; Θα το σκεφτώ…", "en": "An hour? Every morning? I'll think about it…"},
+        {"s": "A", "el": "Χα! «Θα το σκεφτώ» σημαίνει «όχι»! Και τα ελληνικά; Κάθε πότε διαβάζεις;", "en": "Ha! 'I'll think about it' means 'no'! And your Greek? How often do you study?"},
+        {"s": "B", "el": "Πάντα! Κάθε μέρα, μία ώρα. Θέλω να μάθω ελληνικά καλά.", "en": "Always! Every day, an hour. I want to learn Greek well."},
+        {"s": "A", "el": "Μπράβο, παλικάρι μου! Θα σου πω και ένα μυστικό.", "en": "Well done, my lad! I'll tell you a secret too."},
+        {"s": "B", "el": "Ναι; Τι;", "en": "Yes? What?"},
+        {"s": "A", "el": "Θέλω να σταματήσω το τσιγάρο. Θα προσπαθήσω από τη Δευτέρα.", "en": "I want to stop smoking. I'll try from Monday."},
+        {"s": "B", "el": "Μπράβο, θείε! Κι εγώ θα προσπαθήσω. Θα ξεκινήσω αύριο!", "en": "Good for you, uncle! I'll try too. I'll start tomorrow!"}
+      ],
+      "gloss": [
+        {"el": "κοιμάμαι σαν παιδί", "en": "I sleep like a baby"},
+        {"el": "η γυμναστική", "en": "exercise"},
+        {"el": "περπατάω", "en": "I walk"},
+        {"el": "παλικάρι μου", "en": "my lad"},
+        {"el": "το μυστικό", "en": "secret"},
+        {"el": "το τσιγάρο", "en": "cigarette; smoking"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Κάθε πότε πίνει καφέ το βράδυ ο Κρις;", "en": "How often does Chris drink coffee in the evening?"}, "options": ["Πάντα", "Ποτέ", "Μερικές φορές"], "answer": 1, "items": ["w06d4-02", "w06d4-05"]},
+        {"type": "mc", "q": "How often does Chris exercise?", "options": ["Every day", "Never", "Sometimes, not often"], "answer": 2, "items": ["w06d4-04", "w06d4-03"]},
+        {"type": "tf", "q": "Nikos thinks «Θα το σκεφτώ» means yes.", "answer": false, "why": "«“Θα το σκεφτώ” σημαίνει “όχι”!»", "items": ["w06d4-09"]},
+        {"type": "mc", "q": {"el": "Τι θέλει να σταματήσει ο θείος;", "en": "What does uncle want to stop?"}, "options": ["Το τσιγάρο", "Τον καφέ", "Τη γυμναστική"], "answer": 0, "items": ["w06d4-11"]},
+        {"type": "mc", "q": "When will Chris start?", "options": ["On Monday", "Tomorrow", "Never"], "answer": 1, "items": ["w06d4-10"]}
+      ],
+      "shadow": [1, 5, 7, 9, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Πάντα, ποτέ, συχνά", "en": "Time words choose the form"},
+      "explain": "Words for how often take the first form: πάντα, συχνά, μερικές φορές, κάθε μέρα, συνήθως. Θα πίνω νερό κάθε μέρα. Words for one time take the second: αύριο, απόψε, μια φορά. Θα ξεκινήσω αύριο. ποτέ also needs δεν: δεν πίνω ποτέ καφέ. Two handy openers: να σου πω (let me tell you) and θα σου πω (I'll tell you).",
+      "examples": [
+        {"el": "Δεν πίνω ποτέ καφέ το βράδυ.", "en": "I never drink coffee in the evening."},
+        {"el": "Θα προσπαθήσω να διαβάζω κάθε μέρα.", "en": "I'll try to study every day."},
+        {"el": "Θα ξεκινήσω αύριο.", "en": "I'll start tomorrow."}
+      ],
+      "link": "French does the same: je ne bois jamais. Greek: δεν πίνω ποτέ."
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I always drink water.", "el": "Πάντα πίνω νερό.", "items": ["w06d4-01"]},
+        {"en": "I never drink coffee in the evening.", "el": "Δεν πίνω ποτέ καφέ το βράδυ.", "items": ["w06d4-02", "w02d5-08"]},
+        {"en": "I often eat fish.", "el": "Τρώω συχνά ψάρι.", "items": ["w06d4-03", "w03d1-07"]},
+        {"en": "Sometimes I work on Saturday.", "el": "Μερικές φορές δουλεύω το Σάββατο.", "items": ["w06d4-04", "w02d2-02"]},
+        {"en": "How often do you see grandma?", "el": "Κάθε πότε βλέπεις τη γιαγιά;", "items": ["w06d4-05", "w06d3-08"]},
+        {"en": "Listen, I'm a bit tired.", "el": "Να σου πω, είμαι λίγο κουρασμένος.", "items": ["w06d4-06", "w02d2-14"]},
+        {"en": "I'll tell you tomorrow.", "el": "Θα σου πω αύριο.", "items": ["w06d4-07"]},
+        {"en": "I'll look at it tonight.", "el": "Θα το δω απόψε.", "items": ["w06d4-08"]},
+        {"en": "I'll think about it.", "el": "Θα το σκεφτώ.", "items": ["w06d4-09"]},
+        {"en": "I'll start tomorrow.", "el": "Θα ξεκινήσω αύριο.", "items": ["w06d4-10"]},
+        {"en": "I want to stop coffee in the evening.", "el": "Θέλω να σταματήσω τον καφέ το βράδυ.", "items": ["w06d4-11"]},
+        {"en": "I'll try.", "el": "Θα προσπαθήσω.", "items": ["w06d4-12"]},
+        {"en": "I try to speak Greek every day.", "el": "Προσπαθώ να μιλάω ελληνικά κάθε μέρα.", "items": ["w06d4-12", "w06d3-04"]},
+        {"en": "I want to learn Greek.", "el": "Θέλω να μάθω ελληνικά.", "items": ["w06d4-14"]},
+        {"en": "I'm learning Greek with my family.", "el": "Μαθαίνω ελληνικά με την οικογένειά μου.", "items": ["w06d4-13", "w01d2-08"]},
+        {"en": "I never buy expensive clothes.", "el": "Δεν αγοράζω ποτέ ακριβά ρούχα.", "items": ["w06d4-02", "w06d2-02", "w03d4-07"]},
+        {"en": "These shoes always fit me.", "el": "Αυτά τα παπούτσια μου κάνουν πάντα.", "items": ["w06d2-05", "w06d2-10", "w06d4-01"]},
+        {"en": "Is there a discount? I'll think about it.", "el": "Έχει έκπτωση; Θα το σκεφτώ.", "items": ["w06d2-15", "w06d4-09"]},
+        {"en": "What's new? Same as ever.", "el": "Τι νέα; Τα ίδια.", "items": ["w05d5-01", "w05d5-02"]},
+        {"en": "Did you have a good time at the birthday?", "el": "Πώς πέρασες στα γενέθλια;", "items": ["w05d5-12", "w05d5-10"]},
+        {"en": "I often see my cousin. (a man)", "el": "Βλέπω συχνά τον ξάδερφό μου.", "items": ["w05d5-07", "w06d4-03"]},
+        {"en": "How about we all eat together on Saturday evening?", "el": "Τι λες να φάμε όλοι μαζί το Σάββατο το βράδυ;", "items": ["w04d4-02", "w04d4-14"]},
+        {"en": "Good idea! What should I bring?", "el": "Ωραία ιδέα! Τι να φέρω;", "items": ["w04d4-10", "w04d4-13"]},
+        {"en": "Agreed. Let's arrange it.", "el": "Σύμφωνοι. Να κανονίσουμε.", "items": ["w04d4-11", "w04d4-09"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Δεν πίνω ___ καφέ το βράδυ.", "en": "I never drink coffee in the evening.", "options": ["πάντα", "ποτέ", "συχνά"], "answer": 1, "items": ["w06d4-02"]},
+        {"type": "gap", "el": "___ πίνω νερό το πρωί.", "en": "I always drink water in the morning.", "options": ["Ποτέ", "Μια φορά", "Πάντα"], "answer": 2, "items": ["w06d4-01"]},
+        {"type": "gap", "el": "Θα ___ αύριο.", "en": "I'll start tomorrow.", "options": ["ξεκινάω", "ξεκινήσω"], "answer": 1, "why": "αύριο: once, so the second form.", "items": ["w06d4-10"]},
+        {"type": "gap", "el": "Θα ___ να έρθω απόψε.", "en": "I'll try to come tonight.", "options": ["προσπαθήσω", "προσπαθώ"], "answer": 0, "why": "One try, tonight: the second form.", "items": ["w06d4-12", "w04d2-06"]},
+        {"type": "gap", "el": "Θέλω να ___ ελληνικά καλά.", "en": "I want to learn Greek well.", "options": ["έμαθα", "μάθω", "μαθαίνω"], "answer": 1, "why": "Learn it as a whole result: να μάθω.", "items": ["w06d4-13", "w06d4-14"]},
+        {"type": "mc", "q": "Uncle asks «Κάθε πότε διαβάζεις ελληνικά;». He wants to know:", "options": ["how often", "where", "since when"], "answer": 0, "items": ["w06d4-05"]},
+        {"type": "mc", "q": "Someone suggests a plan you're not sure about. A polite answer:", "options": ["Θα σου πω ποτέ.", "Δεν το ξέρω ποτέ.", "Θα το σκεφτώ."], "answer": 2, "items": ["w06d4-09"]},
+        {"type": "order", "en": "I never drink coffee in the evening.", "tokens": ["Δεν", "πίνω", "ποτέ", "καφέ", "το", "βράδυ."], "items": ["w06d4-02"]},
+        {"type": "order", "en": "I'll tell you tomorrow.", "tokens": ["Θα", "σου", "πω", "αύριο."], "items": ["w06d4-07"]},
+        {"type": "transform", "q": "Make it a promise for tomorrow.", "from": "Σταματάω τον καφέ.", "el": "Θα σταματήσω τον καφέ αύριο.", "items": ["w06d4-11"]},
+        {"type": "transform", "q": "Say it with συχνά instead.", "from": "Βλέπω τη θεία κάθε μέρα.", "el": "Βλέπω συχνά τη θεία.", "items": ["w06d4-03"]},
+        {"type": "match", "q": "Match.", "pairs": [["πάντα", "always"], ["ποτέ", "never"], ["συχνά", "often"], ["μερικές φορές", "sometimes"], ["κάθε πότε;", "how often?"]], "items": ["w06d4-01", "w06d4-02", "w06d4-03", "w06d4-04", "w06d4-05"]},
+        {"type": "mc", "q": {"el": "«Να σου πω…» Τι σημαίνει;", "en": "«Να σου πω…» What does it mean?"}, "options": ["I'll tell you", "Listen, let me tell you", "Tell me"], "answer": 1, "items": ["w06d4-06"]},
+        {"type": "gap", "el": "Αυτά τα παπούτσια δεν μου ___.", "en": "These shoes don't fit me.", "options": ["κάνει", "κάνουν", "κάνω"], "answer": 1, "items": ["w06d2-11", "w06d2-05"]},
+        {"type": "mc", "q": "«Τι λες να φάμε όλοι μαζί;» A good answer:", "options": ["Ωραία ιδέα! Τι να φέρω;", "Τα ίδια.", "Δεν μου κάνει."], "answer": 0, "items": ["w04d4-10", "w04d4-13"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θείος Νίκος", "who": "your uncle, 62, retired from a bank, now helps at a friend's shop. Teasing and competitive; loves the islands."},
+      "setting": "His balcony in Pagrati after lunch. He compares his habits with yours and pushes you to promise one new habit.",
+      "goals": [
+        {"el": "Πες κάθε πότε κάνεις τέσσερα πράγματα.", "en": "Say how often you do four things (πάντα, συχνά, μερικές φορές, ποτέ)."},
+        "Ask him «Κάθε πότε…;» about two of his habits.",
+        {"el": "Πες μία φορά «Θα το σκεφτώ».", "en": "Dodge one suggestion with «Θα το σκεφτώ»."},
+        "Promise one new habit with «Θα προσπαθήσω να…» or «Θα ξεκινήσω…»."
+      ],
+      "opener": "Να σου πω, Κρις: εσύ πίνεις καφέ το βράδυ;",
+      "twist": "When you promise your new habit, he bets you a taverna dinner that you won't keep it for a week, and asks exactly when you will start."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative how often they do four things: coffee, cooking, walking, calling the family. Then say how often you do them.",
+      "phrases": [
+        {"el": "Κάθε πότε πίνεις καφέ;", "en": "How often do you drink coffee?"},
+        {"el": "Εγώ πίνω συχνά. Εσύ;", "en": "I drink it often. You?"},
+        {"el": "Δεν μαγειρεύω ποτέ.", "en": "I never cook."},
+        {"el": "Θα προσπαθήσω να σε παίρνω τηλέφωνο κάθε Κυριακή.", "en": "I'll try to call you every Sunday."},
+        {"el": "Θα το σκεφτώ!", "en": "I'll think about it!"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω «πάντα», «ποτέ», «συχνά». Ρώτα με «Κάθε πότε…;» και πρόσεξε αν λέω «δεν… ποτέ».", "en": "Today I'm learning 'always', 'never', 'often'. Ask me 'How often…?' and check that I say «δεν… ποτέ»."},
+      "selfCheck": [
+        {"el": "Ρώτησα «Κάθε πότε…;» τέσσερις φορές.", "en": "I asked «Κάθε πότε…;» four times."},
+        {"el": "Είπα «δεν… ποτέ» σωστά.", "en": "I said «δεν… ποτέ» correctly."},
+        "I promised one thing with θα προσπαθήσω or θα ξεκινήσω."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text your aunt about your Greek study habit: how often you study, and one thing you will try.",
+      "model": {"el": "Θεία, διαβάζω ελληνικά κάθε μέρα, μία ώρα. Μερικές φορές μιλάω με τη Δάφνη. Θα προσπαθήσω να σε παίρνω τηλέφωνο κάθε Κυριακή, στα ελληνικά!", "en": "Auntie, I study Greek every day, for an hour. Sometimes I talk with Dafni. I'll try to call you every Sunday, in Greek!"},
+      "checklist": [
+        {"el": "Μία λέξη για «κάθε πότε».", "en": "One 'how often' word."},
+        "θα προσπαθήσω να + first form for a habit (να σε παίρνω).",
+        "Stress marks on μερικές, προσπαθήσω, Κυριακή."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Τεστ: Αγαπάς τη ρουτίνα;", "en": "Quiz: do you love routine?"},
+      "text": [
+        {"el": "Πίνεις καφέ κάθε πρωί;", "en": "Do you drink coffee every morning?"},
+        {"el": "α) Πάντα. β) Μερικές φορές. γ) Ποτέ.", "en": "a) Always. b) Sometimes. c) Never."},
+        {"el": "Ξυπνάς την ίδια ώρα κάθε μέρα;", "en": "Do you wake up at the same time every day?"},
+        {"el": "α) Πάντα. β) Συχνά. γ) Ποτέ.", "en": "a) Always. b) Often. c) Never."},
+        {"el": "Πας στην ίδια ταβέρνα κάθε Σάββατο;", "en": "Do you go to the same taverna every Saturday?"},
+        {"el": "α) Συχνά. β) Μερικές φορές. γ) Ποτέ.", "en": "a) Often. b) Sometimes. c) Never."},
+        {"el": "Μόνο α: Αγαπάς τη ρουτίνα!", "en": "Only a: You love routine!"},
+        {"el": "Μόνο γ: Κάθε μέρα είναι καινούργια για σένα!", "en": "Only c: Every day is new for you!"}
+      ],
+      "gloss": [
+        {"el": "ίδιος, ίδια, ίδιο", "en": "same"},
+        {"el": "η ρουτίνα", "en": "routine"},
+        {"el": "μόνο", "en": "only"},
+        {"el": "για σένα", "en": "for you"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "If you answered only a), you…", "options": ["love routine", "never drink coffee", "work a lot"], "answer": 0, "items": ["w06d4-01"]},
+        {"type": "mc", "q": {"el": "Ποια λέξη δεν είναι στο τεστ;", "en": "Which word is not in the quiz?"}, "options": ["Πάντα", "Συχνά", "Συνήθως"], "answer": 2, "items": ["w06d4-03", "w06d3-13"]},
+        {"type": "tf", "q": {"el": "Το τεστ ρωτάει για τον καφέ.", "en": "The quiz asks about coffee."}, "answer": true}
+      ],
+      "retell": {"el": "Κάνε το τεστ και πες τις απαντήσεις σου. 60 δευτερόλεπτα, μετά 45, μετά 30.", "en": "Do the quiz and say your answers aloud in full sentences (Πίνω πάντα καφέ το πρωί…). 60 seconds, then 45, then 30."}
+    }
+  }
+}

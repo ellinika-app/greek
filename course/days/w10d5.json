@@ -1,0 +1,196 @@
+{
+  "id": "w10d5",
+  "week": 10,
+  "day": 5,
+  "kind": "lesson",
+  "art": "hotel",
+  "title": {"el": "Ευγενικά και επίσημα", "en": "Polite and formal Greek"},
+  "canDo": {"el": "Μπορώ να μιλήσω επίσημα με «εσείς» και να γράψω ένα μικρό επίσημο email.", "en": "I can handle a formal exchange with εσείς and write a short formal email."},
+  "grammarId": "g-w10d5",
+  "items": [
+    {"id": "w10d5-01", "type": "word", "el": "κύριε, κυρία", "en": "sir, madam (addressing someone)", "note": "κύριε is the calling form of κύριος. With a name: κύριε Στέλιο, κυρία Άννα.", "reg": "polite"},
+    {"id": "w10d5-02", "type": "chunk", "el": "Αγαπητέ κύριε, Αγαπητή κυρία", "en": "Dear Sir, Dear Madam", "note": "Opens a formal email. With a surname: Αγαπητέ κύριε Παπαδόπουλε, Αγαπητή κυρία Αλεξίου.", "reg": "formal"},
+    {"id": "w10d5-03", "type": "chunk", "el": "θα ήθελα να ρωτήσω", "en": "I would like to ask", "note": "The polite opener for any question, spoken or written.", "reg": "polite"},
+    {"id": "w10d5-04", "type": "chunk", "el": "μπορείτε να με βοηθήσετε;", "en": "can you help me?", "note": "εσείς form. To family: μπορείς να με βοηθήσεις;", "reg": "polite"},
+    {"id": "w10d5-05", "type": "word", "el": "η βοήθεια", "en": "help", "note": "Ευχαριστώ για τη βοήθεια = thanks for the help."},
+    {"id": "w10d5-06", "type": "word", "el": "το ξενοδοχείο", "en": "hotel"},
+    {"id": "w10d5-07", "type": "word", "el": "το δωμάτιο", "en": "room", "note": "In a hotel or a house: το δωμάτιό μου = my room."},
+    {"id": "w10d5-08", "type": "word", "el": "η κράτηση", "en": "booking, reservation", "note": "For hotels, tables, tickets."},
+    {"id": "w10d5-09", "type": "chunk", "el": "έχω κάνει κράτηση", "en": "I have a booking", "note": "Word for word 'I have made a booking': the 'have done' form you will meet again next week."},
+    {"id": "w10d5-10", "type": "word", "el": "το διαβατήριο", "en": "passport", "note": "Το διαβατήριό σας; = Your passport? (two stress marks before σας)."},
+    {"id": "w10d5-11", "type": "chunk", "el": "πού υπογράφω;", "en": "where do I sign?", "link": "υπογραφή = signature; the same γραφ as in graphic, autograph."},
+    {"id": "w10d5-12", "type": "chunk", "el": "σας ευχαριστώ εκ των προτέρων", "en": "thank you in advance", "reg": "formal", "note": "εκ των προτέρων is old written Greek, used only in formal emails and letters."},
+    {"id": "w10d5-13", "type": "chunk", "el": "περιμένω την απάντησή σας", "en": "I look forward to your reply", "reg": "formal", "note": "Word for word 'I await your reply'."},
+    {"id": "w10d5-14", "type": "chunk", "el": "Με εκτίμηση", "en": "Yours sincerely", "reg": "formal", "note": "The last line before your name in a formal email."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Στη ρεσεψιόν", "en": "At reception"},
+      "setting": "Role play: a small hotel in Corfu town. Chris checks in, and there is a problem with the name on the booking.",
+      "speakers": {"A": {"name": "υπάλληλος ρεσεψιόν", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "B", "el": "Καλησπέρα σας. Έχω κάνει κράτηση για τρία βράδια.", "en": "Good evening. I have a booking for three nights."},
+        {"s": "A", "el": "Καλησπέρα σας, καλώς ήρθατε! Σε ποιο όνομα;", "en": "Good evening, welcome! Under what name?"},
+        {"s": "B", "el": "Στο όνομα Κρις.", "en": "Under the name Chris."},
+        {"s": "A", "el": "Λυπάμαι, κύριε, δεν βλέπω τίποτα… Α, μισό λεπτό! Μήπως «Κρης», με ήτα;", "en": "I'm sorry, sir, I don't see anything… Ah, one moment! Could it be «Κρης», with an eta?"},
+        {"s": "B", "el": "Ναι, εγώ είμαι! Γράφεται με γιώτα, αλλά δεν πειράζει.", "en": "Yes, that's me! It's spelled with an iota, but never mind."},
+        {"s": "A", "el": "Συγγνώμη για το λάθος. Το διαβατήριό σας, παρακαλώ;", "en": "Sorry for the mistake. Your passport, please?"},
+        {"s": "B", "el": "Ορίστε. Πού υπογράφω;", "en": "Here you are. Where do I sign?"},
+        {"s": "A", "el": "Εδώ, κάτω. Ορίστε το κλειδί. Δωμάτιο είκοσι πέντε.", "en": "Here, at the bottom. Here's the key. Room twenty-five."},
+        {"s": "B", "el": "Ευχαριστώ. Θα ήθελα να ρωτήσω κάτι: είναι ήσυχο το δωμάτιο;", "en": "Thank you. I'd like to ask something: is the room quiet?"},
+        {"s": "A", "el": "Είναι πάνω από το μπαρ, γι' αυτό το βράδυ έχει λίγη φασαρία.", "en": "It's above the bar, so in the evening there's a bit of noise."},
+        {"s": "B", "el": "Α… Μπορείτε να με βοηθήσετε; Θα προτιμούσα ένα άλλο δωμάτιο.", "en": "Ah… Can you help me? I'd prefer a different room."},
+        {"s": "A", "el": "Βεβαίως. Έχουμε ένα στο πίσω μέρος, με θέα στον κήπο.", "en": "Certainly. I have one at the back, overlooking the garden."},
+        {"s": "B", "el": "Τέλεια! Σας ευχαριστώ πολύ για τη βοήθεια.", "en": "Perfect! Thank you very much for your help."},
+        {"s": "A", "el": "Παρακαλώ! Καλή διαμονή!", "en": "You're welcome! Enjoy your stay!"}
+      ],
+      "gloss": [
+        {"el": "μήπως", "en": "could it be…?, perhaps"},
+        {"el": "γράφεται", "en": "it is spelled"},
+        {"el": "ήσυχο", "en": "quiet"},
+        {"el": "η φασαρία", "en": "noise"},
+        {"el": "με θέα στον κήπο", "en": "overlooking the garden"},
+        {"el": "καλή διαμονή", "en": "enjoy your stay"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Ποιο ήταν το πρόβλημα με την κράτηση;", "en": "What was the problem with the booking?"}, "options": ["Δεν είχαν δωμάτιο.", "Το όνομα ήταν γραμμένο λάθος.", "Η κράτηση ήταν για άλλη μέρα."], "answer": 1, "items": ["w10d5-08", "w10d5-09"]},
+        {"type": "mc", "q": {"el": "Τι ζητάει η υπάλληλος από τον Κρις;", "en": "What does the receptionist ask Chris for?"}, "options": ["Το κινητό του", "Λεφτά", "Το διαβατήριό του"], "answer": 2, "items": ["w10d5-10"]},
+        {"type": "tf", "q": {"el": "Το πρώτο δωμάτιο είναι ήσυχο το βράδυ.", "en": "The first room is quiet in the evening."}, "answer": false, "why": "It is above the bar.", "items": ["w10d5-07"]},
+        {"type": "mc", "q": {"el": "Πώς ζητάει ο Κρις βοήθεια;", "en": "How does Chris ask for help?"}, "options": ["Μπορείτε να με βοηθήσετε;", "Μπορείς να με βοηθήσεις;", "Βοήθεια!"], "answer": 0, "why": "To staff he does not know: εσείς.", "items": ["w10d5-04", "w10d5-05"]},
+        {"type": "mc", "q": {"el": "Πόσα βράδια θα μείνει;", "en": "How many nights will he stay?"}, "options": ["Δύο", "Πέντε", "Τρία"], "answer": 2, "items": ["w10d5-09"]}
+      ],
+      "shadow": [0, 4, 6, 8, 10, 12]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Ένα επίσημο email", "en": "A formal email"},
+      "explain": "A formal email has a fixed frame. Open with Αγαπητέ κύριε + surname for a man, Αγαπητή κυρία + surname for a woman; if you don't know who reads it, write Αγαπητέ κύριε / Αγαπητή κυρία. Use εσείς throughout: θα ήθελα να ρωτήσω, μπορείτε να…; Close with Σας ευχαριστώ εκ των προτέρων, then Με εκτίμηση and your name. This is the second writing task of the A2 exam.",
+      "examples": [
+        {"el": "Αγαπητή κυρία Αλεξίου,", "en": "Dear Ms Alexiou,"},
+        {"el": "Θα ήθελα να ρωτήσω αν έχετε ελεύθερο δωμάτιο.", "en": "I would like to ask if you have a free room."},
+        {"el": "Σας ευχαριστώ εκ των προτέρων. Με εκτίμηση, Κρις", "en": "Thank you in advance. Yours sincerely, Chris"}
+      ],
+      "link": "The same frame as Dear… / Yours sincerely, and French Madame… / Cordialement."
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Excuse me, sir, I have a booking.", "el": "Συγγνώμη, κύριε, έχω κάνει κράτηση.", "items": ["w10d5-01", "w10d5-09"]},
+        {"en": "Dear Mr Alexiou, (opening an email)", "el": "Αγαπητέ κύριε Αλεξίου,", "items": ["w10d5-02"]},
+        {"en": "I would like to ask about my booking.", "el": "Θα ήθελα να ρωτήσω για την κράτησή μου.", "items": ["w10d5-03", "w10d5-08"]},
+        {"en": "Can you help me, please?", "el": "Μπορείτε να με βοηθήσετε, παρακαλώ;", "items": ["w10d5-04"]},
+        {"en": "Thank you very much for your help.", "el": "Σας ευχαριστώ πολύ για τη βοήθεια.", "items": ["w10d5-05", "w07d1-12"]},
+        {"en": "Is the hotel near the sea?", "el": "Είναι κοντά στη θάλασσα το ξενοδοχείο;", "items": ["w10d5-06", "w02d1-10", "w08d4-11"]},
+        {"en": "I'd like a room for two nights.", "el": "Θα ήθελα ένα δωμάτιο για δύο βράδια.", "items": ["w10d5-07", "w03d2-01"], "note": "Greeks count hotel nights as βράδια."},
+        {"en": "Here's my passport.", "el": "Ορίστε το διαβατήριό μου.", "items": ["w10d5-10", "w03d2-09"]},
+        {"en": "Where do I sign?", "el": "Πού υπογράφω;", "items": ["w10d5-11"]},
+        {"en": "Thank you in advance.", "el": "Σας ευχαριστώ εκ των προτέρων.", "items": ["w10d5-12"]},
+        {"en": "I look forward to your reply. Yours sincerely, Chris", "el": "Περιμένω την απάντησή σας. Με εκτίμηση, Κρις", "items": ["w10d5-13", "w10d5-14"]},
+        {"en": "Could you speak more slowly? (to the receptionist)", "el": "Θα μπορούσατε να μιλάτε πιο σιγά;", "items": ["w01d4-04"]},
+        {"en": "If possible, I'd prefer a different room.", "el": "Αν γίνεται, θα προτιμούσα ένα άλλο δωμάτιο.", "items": ["w10d3-10", "w10d5-07"]},
+        {"en": "If you want, I can wait. (to the receptionist)", "el": "Αν θέλετε, μπορώ να περιμένω.", "items": ["w10d3-01"]},
+        {"en": "I'll keep the booking, just in case.", "el": "Κρατάω την κράτηση, για κάθε περίπτωση.", "items": ["w10d3-12", "w10d5-08"]},
+        {"en": "Can you talk? I'm at the hotel. (to your cousin)", "el": "Μπορείς να μιλήσεις; Είμαι στο ξενοδοχείο.", "items": ["w10d1-01", "w10d5-06"]},
+        {"en": "I can't hear you well. I'll call you later from the room.", "el": "Δεν σε ακούω καλά. Σε παίρνω αργότερα από το δωμάτιο.", "items": ["w10d1-03", "w10d1-05", "w10d5-07"]},
+        {"en": "Send me a message with the name of the hotel.", "el": "Στείλε μου μήνυμα με το όνομα του ξενοδοχείου.", "items": ["w10d1-10", "w10d5-06"]},
+        {"en": "Don't worry, everything will be fine. (polite)", "el": "Μην ανησυχείτε, όλα θα πάνε καλά.", "items": ["w08d5-13", "w07d2-13"]},
+        {"en": "Never mind, it's not a problem.", "el": "Δεν πειράζει, δεν είναι πρόβλημα.", "items": ["w08d5-06"]},
+        {"en": "I'm sure that I have a booking.", "el": "Είμαι σίγουρος ότι έχω κάνει κράτηση.", "items": ["w08d5-04", "w10d5-09"]},
+        {"en": "I'm ready. Where do I sign?", "el": "Είμαι έτοιμος. Πού υπογράφω;", "items": ["w08d5-03", "w10d5-11"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "order", "en": "Dear Madam, I would like to ask about the room.", "tokens": ["Αγαπητή", "κυρία,", "θα", "ήθελα", "να", "ρωτήσω", "για", "το", "δωμάτιο."], "items": ["w10d5-02", "w10d5-03", "w10d5-07"]},
+        {"type": "match", "q": {"el": "Όπως στις εξετάσεις: ένωσε τα δύο μισά.", "en": "Exam style, reading: join the two halves."}, "pairs": [["Σας ευχαριστώ", "εκ των προτέρων."], ["Περιμένω", "την απάντησή σας."], ["Έχω κάνει κράτηση", "για τρία βράδια."], ["Μπορείτε", "να με βοηθήσετε;"], ["Θα ήθελα", "να ρωτήσω κάτι."]], "items": ["w10d5-12", "w10d5-13", "w10d5-09", "w10d5-04", "w10d5-03"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four words."}, "el": "Έχω κάνει ___ στο όνομα Κρις.", "options": ["κράτηση", "δωμάτιο", "διαβατήριο", "βοήθεια"], "answer": 0, "items": ["w10d5-08"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four words."}, "el": "Θα ήθελα ένα ___ με θέα στη θάλασσα.", "options": ["κράτηση", "δωμάτιο", "διαβατήριο", "βοήθεια"], "answer": 1, "items": ["w10d5-07"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four words."}, "el": "Το ___ σας, παρακαλώ;", "options": ["κράτηση", "δωμάτιο", "διαβατήριο", "βοήθεια"], "answer": 2, "items": ["w10d5-10"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four words."}, "el": "Σας ευχαριστώ πολύ για τη ___.", "options": ["κράτηση", "δωμάτιο", "διαβατήριο", "βοήθεια"], "answer": 3, "items": ["w10d5-05"]},
+        {"type": "tf", "q": {"el": "Ανακοίνωση στο ξενοδοχείο: «Το πρωινό σερβίρεται από τις 7:00 μέχρι τις 10:30.» Μπορείς να φας πρωινό στις 11:00.", "en": "Hotel notice: 'Breakfast is served from 7:00 to 10:30.' You can have breakfast at 11:00."}, "answer": false, "items": ["w10d5-06"]},
+        {"type": "tf", "q": {"el": "Ανακοίνωση: «Παρακαλούμε, αφήστε το κλειδί του δωματίου στη ρεσεψιόν όταν βγαίνετε.» Δίνεις το κλειδί όταν βγαίνεις.", "en": "Notice: 'Please leave your room key at reception when you go out.' You hand in the key when you go out."}, "answer": true, "items": ["w10d5-07"]},
+        {"type": "mc", "q": {"el": "Γράφεις σε ένα ξενοδοχείο. Δεν ξέρεις ποιος θα το διαβάσει. Πώς ξεκινάς;", "en": "You write to a hotel. You don't know who will read it. How do you begin?"}, "options": ["Γεια σου!", "Αγαπητέ κύριε / Αγαπητή κυρία,", "Έλα, τι κάνεις;", "Αγαπητή μου,"], "answer": 1, "items": ["w10d5-02"]},
+        {"type": "mc", "q": {"el": "Πώς κλείνεις ένα επίσημο email;", "en": "How do you close a formal email?"}, "options": ["Φιλιά!", "Τα λέμε!", "Με εκτίμηση,", "Θα τα πούμε!"], "answer": 2, "items": ["w10d5-14", "w10d1-11"]},
+        {"type": "transform", "q": {"el": "Κάν' το επίσημο (εσείς).", "en": "Make it formal (εσείς)."}, "from": "Μπορείς να με βοηθήσεις;", "el": "Μπορείτε να με βοηθήσετε;", "items": ["w10d5-04"]},
+        {"type": "transform", "q": {"el": "Κάν' το πιο ευγενικό.", "en": "Make it more polite."}, "from": "Θέλω να ρωτήσω για την κράτηση.", "el": "Θα ήθελα να ρωτήσω για την κράτηση.", "items": ["w10d5-03", "w10d5-08"]},
+        {"type": "gap", "el": "Θα ___ ένα δωμάτιο πιο κοντά στη θάλασσα.", "en": "I'd prefer a room closer to the sea.", "options": ["προτιμάω", "προτιμούσα", "προτίμησα"], "answer": 1, "items": ["w10d3-10"]},
+        {"type": "mc", "q": {"el": "Η υπάλληλος λέει: «Λυπάμαι, δεν έχουμε δωμάτιο απόψε.» Τι λες;", "en": "The receptionist says: 'I'm sorry, we have no room tonight.' What do you say?"}, "options": ["Μπράβο σας!", "Συγχαρητήρια!", "Δεν πειράζει. Μπορείτε να με βοηθήσετε να βρω άλλο ξενοδοχείο;"], "answer": 2, "items": ["w08d5-06", "w10d5-04", "w10d5-06"]},
+        {"type": "gap", "el": "Είμαι ___ ότι η κράτηση είναι για τρία βράδια.", "en": "I'm sure the booking is for three nights.", "options": ["έτοιμος", "σίγουρος", "χαρούμενος"], "answer": 1, "items": ["w08d5-04", "w08d5-03"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "υπάλληλος ρεσεψιόν", "who": "a hotel receptionist in Corfu town, about 40, polite and efficient; always uses εσείς.", "address": "εσείς"},
+      "setting": "Role play: check-in at a small hotel in Corfu town. This is also practice for the role play in the A2 exam: stay with εσείς from start to finish.",
+      "goals": [
+        {"el": "Πες ότι έχεις κάνει κράτηση και δώσε το όνομα.", "en": "Say you have a booking and give the name."},
+        {"el": "Λύσε το πρόβλημα με το όνομα: πες το γράμμα γράμμα.", "en": "Sort out the name problem: spell it letter by letter."},
+        {"el": "Ζήτα ευγενικά ένα πιο ήσυχο δωμάτιο.", "en": "Ask politely for a quieter room."},
+        {"el": "Μίλα με «εσείς» από την αρχή ως το τέλος.", "en": "Use εσείς from beginning to end."}
+      ],
+      "opener": "Καλησπέρα σας, καλώς ήρθατε! Πώς μπορώ να σας βοηθήσω;",
+      "twist": "The booking is under a misspelled name and at first she cannot find it. Then the room she gives is above the bar; when Chris asks for a quieter one, the only free room has no view and costs ten euros more, so he must decide."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask an older relative how they would word a polite request to an office or a hotel. Write their sentence down, then read it back to them aloud.",
+      "phrases": [
+        {"el": "Πώς θα το έγραφες σε ένα γραφείο;", "en": "How would you write it to an office?"},
+        {"el": "Θα ήθελα να ρωτήσω…", "en": "I would like to ask…"},
+        {"el": "Μπορείτε να με βοηθήσετε;", "en": "Can you help me?"},
+        {"el": "Σας ευχαριστώ εκ των προτέρων.", "en": "Thank you in advance."},
+        {"el": "Με εκτίμηση,", "en": "Yours sincerely,"}
+      ],
+      "relativeNote": {"el": "Πώς θα έγραφες ένα ευγενικό email σε ένα γραφείο ή σε ένα ξενοδοχείο; Πες μου μία πρόταση να τη γράψω. Μετά άκου με να τη διαβάζω.", "en": "How would you write a polite email to an office or a hotel? Tell me one sentence to write down. Then listen to me read it."},
+      "selfCheck": [
+        {"el": "Έγραψα την πρόταση του συγγενή.", "en": "I wrote down my relative's sentence."},
+        {"el": "Τη διάβασα δυνατά.", "en": "I read it aloud."},
+        {"el": "Έμαθα μία καινούργια ευγενική φράση.", "en": "I learned one new polite phrase."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Exam style: write a formal email of 60 to 80 words to a hotel. You have a booking and want to ask two things.",
+      "model": {"el": "Αγαπητή κυρία Αλεξίου, έχω κάνει κράτηση στο ξενοδοχείο σας για τρία βράδια, στο όνομα Κρις. Θα ήθελα να ρωτήσω δύο πράγματα. Πρώτα, μπορείτε να μου δώσετε ένα δωμάτιο μακριά από το μπαρ; Αν δεν γίνεται, δεν πειράζει. Και κάτι ακόμα: τι ώρα είναι το πρωινό; Φτάνω το απόγευμα, περίπου στις πέντε. Είναι εντάξει; Σας ευχαριστώ εκ των προτέρων. Περιμένω την απάντησή σας. Με εκτίμηση, Κρις", "en": "Dear Ms Alexiou, I have a booking at your hotel for three nights, under the name Chris. I would like to ask two things. First, can you give me a room away from the bar? If not, never mind. And one more thing: what time is breakfast? I arrive in the afternoon, at about five. Is that OK? Thank you in advance. I look forward to your reply. Yours sincerely, Chris"},
+      "checklist": [
+        {"el": "Αρχή: Αγαπητέ κύριε / Αγαπητή κυρία + επώνυμο.", "en": "Opening: Αγαπητέ κύριε / Αγαπητή κυρία + surname."},
+        "εσείς everywhere: μπορείτε, σας, την απάντησή σας.",
+        "Two questions, each ending with ;",
+        "Closing: Σας ευχαριστώ εκ των προτέρων… Με εκτίμηση, + your name. 60 to 80 words."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Επιβεβαίωση κράτησης", "en": "Booking confirmation"},
+      "text": [
+        {"el": "Θέμα: Επιβεβαίωση κράτησης", "en": "Subject: Booking confirmation"},
+        {"el": "Αγαπητέ κύριε,", "en": "Dear Sir,"},
+        {"el": "Σας ευχαριστούμε για την κράτησή σας στο ξενοδοχείο μας στην Κέρκυρα.", "en": "Thank you for your booking at our hotel in Corfu."},
+        {"el": "Η κράτηση είναι για ένα δίκλινο δωμάτιο, για τρία βράδια, με πρωινό.", "en": "The booking is for a double room, for three nights, with breakfast."},
+        {"el": "Το πρωινό είναι από τις εφτά μέχρι τις δέκα και μισή.", "en": "Breakfast is from seven to half past ten."},
+        {"el": "Το δωμάτιο είναι έτοιμο από τις δύο το μεσημέρι.", "en": "The room is ready from two in the afternoon."},
+        {"el": "Αν φτάσετε μετά τις δέκα το βράδυ, παρακαλούμε, στείλτε μας μήνυμα.", "en": "If you arrive after ten in the evening, please send us a message."},
+        {"el": "Αν έχετε ερωτήσεις, μπορείτε να μας πάρετε τηλέφωνο.", "en": "If you have questions, you can call us."},
+        {"el": "Με εκτίμηση,", "en": "Yours sincerely,"},
+        {"el": "Σοφία Αλεξίου, Ρεσεψιόν", "en": "Sofia Alexiou, Reception"}
+      ],
+      "gloss": [
+        {"el": "η επιβεβαίωση", "en": "confirmation"},
+        {"el": "δίκλινο", "en": "double (room for two)"},
+        {"el": "οι ερωτήσεις", "en": "questions"}
+      ],
+      "questions": [
+        {"type": "tf", "q": {"el": "Το πρωινό είναι μέσα στην τιμή.", "en": "Breakfast is included."}, "answer": true, "why": "«με πρωινό»", "items": ["w10d5-08"]},
+        {"type": "tf", "q": {"el": "Το δωμάτιο είναι έτοιμο από το πρωί.", "en": "The room is ready from the morning."}, "answer": false, "why": "From two in the afternoon.", "items": ["w10d5-07"]},
+        {"type": "mc", "q": {"el": "Τι πρέπει να κάνει ο πελάτης αν φτάσει αργά;", "en": "What must the guest do if he arrives late?"}, "options": ["Να πάρει ταξί", "Να στείλει μήνυμα", "Να πληρώσει πιο πολλά", "Να περιμένει στη ρεσεψιόν"], "answer": 1, "items": ["w09d4-01"]},
+        {"type": "mc", "q": {"el": "Μέχρι τι ώρα είναι το πρωινό;", "en": "Until what time is breakfast?"}, "options": ["Μέχρι τις δέκα", "Μέχρι τις εφτά", "Μέχρι τις δύο", "Μέχρι τις δέκα και μισή"], "answer": 3, "items": ["w07d4-14"]}
+      ],
+      "retell": {"el": "Πες τι λέει το email με απλά λόγια: πόσα βράδια, πότε είναι το πρωινό, τι κάνεις αν φτάσεις αργά. 60, μετά 45, μετά 30 δευτερόλεπτα.", "en": "Say what the email says in simple words: how many nights, when breakfast is, what to do if you arrive late. 60, then 45, then 30 seconds."}
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "id": "w12d3",
+  "week": 12,
+  "day": 3,
+  "kind": "lesson",
+  "art": "taverna",
+  "title": "The dinner, with surprises",
+  "canDo": "I can arrange a family dinner and re-arrange it when plans change.",
+  "grammarId": "g-w12d3",
+  "items": [
+    {"id": "w12d3-01", "type": "chunk", "el": "να το αλλάξουμε;", "en": "shall we change it?", "note": "να + we-form with a question mark = shall we…?"},
+    {"id": "w12d3-02", "type": "chunk", "el": "να το αναβάλουμε", "en": "let's postpone it", "note": "One λ in the one-event form (να αναβάλουμε), two in the present (αναβάλλουμε)."},
+    {"id": "w12d3-03", "type": "word", "el": "ακυρώθηκε", "en": "it was cancelled", "note": "From ακυρώνω, to cancel. -θηκε: it was done to it, like γεννήθηκε."},
+    {"id": "w12d3-04", "type": "pattern", "el": "γίνεται να…;", "en": "is it possible to…?", "say": "γίνεται να", "note": "Γίνεται να έρθουμε πιο αργά; The answers: Γίνεται! or Δεν γίνεται."},
+    {"id": "w12d3-05", "type": "chunk", "el": "κανένα πρόβλημα", "en": "no problem"},
+    {"id": "w12d3-06", "type": "word", "el": "το πρόβλημα", "en": "problem", "note": "Neuter, though it ends in -α: το πρόβλημα, τα προβλήματα.", "link": "English «problem» comes from it."},
+    {"id": "w12d3-07", "type": "chunk", "el": "τι να κάνουμε;", "en": "what can we do?", "note": "Also a sigh: 'oh well, what can you do?'"},
+    {"id": "w12d3-08", "type": "chunk", "el": "έχω μια ιδέα", "en": "I have an idea"},
+    {"id": "w12d3-09", "type": "chunk", "el": "ας πάμε αλλού", "en": "let's go somewhere else", "note": "ας + we-form = let's. It decides; να…; only proposes."},
+    {"id": "w12d3-10", "type": "word", "el": "αλλού", "en": "somewhere else"},
+    {"id": "w12d3-11", "type": "chunk", "el": "να κλείσω τραπέζι;", "en": "shall I book a table?", "note": "κλείνω τραπέζι = book a table at a restaurant."},
+    {"id": "w12d3-12", "type": "chunk", "el": "για πόσα άτομα;", "en": "for how many people?", "note": "What the taverna asks on the phone."},
+    {"id": "w12d3-13", "type": "word", "el": "το άτομο", "en": "person (when counting)", "note": "Bookings count άτομα: ένα τραπέζι για έξι άτομα."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Το τραπέζι αλλάζει", "en": "The dinner keeps changing"},
+      "setting": {"el": "Η θεία Ελένη κανονίζει το οικογενειακό τραπέζι. Κάθε φορά που όλα είναι έτοιμα, κάτι αλλάζει.", "en": "Aunt Eleni is arranging the family dinner. Every time it's settled, something changes."},
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, έλα! Για το τραπέζι: Σάββατο, στις εννιά, στην ταβέρνα στην πλατεία. Εντάξει;", "en": "Chris, hi! About the dinner: Saturday, at nine, at the taverna on the square. OK?"},
+        {"s": "B", "el": "Τέλεια! Να κλείσω τραπέζι;", "en": "Perfect! Shall I book a table?"},
+        {"s": "A", "el": "Ναι, αν έχεις χρόνο. Για οχτώ άτομα.", "en": "Yes, if you have time. For eight people."},
+        {"s": "B", "el": "Εντάξει. Θα τους πάρω τηλέφωνο αργότερα.", "en": "OK. I'll call them later."},
+        {"s": "A", "el": "Μισό λεπτό… Ο θείος σου λέει ότι το Σάββατο έχει ματς. Να το αλλάξουμε;", "en": "Half a minute… Your uncle says there's a match on Saturday. Shall we change it?"},
+        {"s": "B", "el": "Κανένα πρόβλημα. Γίνεται να το κάνουμε την Κυριακή;", "en": "No problem. Can we do it on Sunday?"},
+        {"s": "A", "el": "Την Κυριακή; Ωραία. Αλλά την Κυριακή η ταβέρνα είναι κλειστή. Τι να κάνουμε;", "en": "Sunday? Fine. But on Sunday the taverna is closed. What can we do?"},
+        {"s": "B", "el": "Έχω μια ιδέα. Ας πάμε αλλού. Στο Κουκάκι, κοντά στη Δάφνη.", "en": "I have an idea. Let's go somewhere else. To Koukaki, near Dafni."},
+        {"s": "A", "el": "Θα ήταν ωραία. Αλλά η γιαγιά λέει ότι είναι μακριά.", "en": "That would be nice. But grandma says it's far."},
+        {"s": "B", "el": "Τότε να το κάνουμε στο σπίτι σου; Θα φέρω εγώ το κρασί και το γλυκό.", "en": "Then shall we do it at your place? I'll bring the wine and the dessert."},
+        {"s": "A", "el": "Ωραία ιδέα! Στο σπίτι μου, την Κυριακή, στις δύο το μεσημέρι.", "en": "Good idea! At my place, on Sunday, at two in the afternoon."},
+        {"s": "A", "el": "Α, και μου έστειλε μήνυμα η Δάφνη. Το ταξίδι της ακυρώθηκε, γι' αυτό θα έρθει κι αυτή!", "en": "Oh, and Dafni sent me a message. Her trip was cancelled, so she's coming too!"},
+        {"s": "B", "el": "Τέλεια! Πόσα άτομα είμαστε τελικά;", "en": "Great! How many of us are there in the end?"},
+        {"s": "A", "el": "Εννιά. Κι αν έρθει και η θεία Βούλα, δέκα!", "en": "Nine. And if aunt Voula comes too, ten!"},
+        {"s": "B", "el": "Ωραία. Τα λέμε την Κυριακή!", "en": "Good. See you on Sunday!"}
+      ],
+      "gloss": [
+        {"el": "θα τους πάρω τηλέφωνο", "en": "I'll call them"},
+        {"el": "κι αυτή", "en": "she too"},
+        {"el": "Πόσα άτομα είμαστε;", "en": "How many of us are there?"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Γιατί αλλάζει η μέρα;", "en": "Why does the day change?"}, "options": ["Γιατί το Σάββατο έχει ματς.", "Γιατί η ταβέρνα είναι κλειστή το Σάββατο.", "Γιατί η γιαγιά είναι άρρωστη."], "answer": 0, "items": ["w12d3-01"]},
+        {"type": "mc", "q": {"el": "Τι πρόβλημα έχει η Κυριακή;", "en": "What's the problem with Sunday?"}, "options": ["Βρέχει.", "Η Δάφνη δουλεύει.", "Η ταβέρνα είναι κλειστή."], "answer": 2, "items": ["w12d3-06", "w12d3-07"]},
+        {"type": "tf", "q": {"el": "Στο τέλος θα φάνε στο Κουκάκι.", "en": "In the end they'll eat in Koukaki."}, "answer": false, "why": "«Στο σπίτι μου, την Κυριακή, στις δύο το μεσημέρι.»", "items": ["w12d3-09", "w12d3-10"]},
+        {"type": "mc", "q": {"el": "Γιατί έρχεται και η Δάφνη;", "en": "Why is Dafni coming too?"}, "options": ["Γιατί είναι τα γενέθλιά της.", "Γιατί το ταξίδι της ακυρώθηκε.", "Γιατί η ταβέρνα είναι κοντά της."], "answer": 1, "items": ["w12d3-03"]},
+        {"type": "mc", "q": {"el": "Πόσα άτομα θα είναι σίγουρα στο τραπέζι;", "en": "How many people will certainly be at the dinner?"}, "options": ["Εννιά", "Οχτώ", "Δέκα"], "answer": 0, "items": ["w12d3-13", "w12d3-12"]}
+      ],
+      "shadow": [1, 5, 7, 9, 12, 14]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Αλλάζουμε το σχέδιο", "en": "Changing the plan: να…; ας… γίνεται να…;"},
+      "explain": "Three ways to propose a change. να + we-form with a question mark proposes: Να το αλλάξουμε; Να πάμε την Κυριακή; ας + we-form says 'let's' and decides: Ας πάμε αλλού. Γίνεται να…; asks whether something is possible: Γίνεται να έρθουμε πιο αργά; All three take the one-event form. Answer with Κανένα πρόβλημα!, Ωραία ιδέα! or, to refuse, Δεν γίνεται.",
+      "examples": [
+        {"el": "Να το αλλάξουμε για την Κυριακή;", "en": "Shall we change it to Sunday?"},
+        {"el": "Ας πάμε αλλού.", "en": "Let's go somewhere else."},
+        {"el": "Γίνεται να έρθουμε στις εννιά;", "en": "Is it possible for us to come at nine?"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Shall we change it?", "el": "Να το αλλάξουμε;", "items": ["w12d3-01"]},
+        {"en": "Let's postpone it to next week.", "el": "Να το αναβάλουμε για την άλλη εβδομάδα.", "items": ["w12d3-02", "w04d3-12"]},
+        {"en": "The flight was cancelled.", "el": "Η πτήση ακυρώθηκε.", "items": ["w12d3-03", "w12d2-02"]},
+        {"en": "Is it possible to come later?", "el": "Γίνεται να έρθουμε πιο αργά;", "items": ["w12d3-04", "w02d5-14"]},
+        {"en": "No problem! Sunday, then.", "el": "Κανένα πρόβλημα! Την Κυριακή, τότε.", "items": ["w12d3-05", "w04d1-07"]},
+        {"en": "We have a problem: the taverna is closed.", "el": "Έχουμε ένα πρόβλημα: η ταβέρνα είναι κλειστή.", "items": ["w12d3-06", "w06d5-07", "w03d3-07"]},
+        {"en": "What can we do?", "el": "Τι να κάνουμε;", "items": ["w12d3-07"]},
+        {"en": "I have an idea. Let's go somewhere else.", "el": "Έχω μια ιδέα. Ας πάμε αλλού.", "items": ["w12d3-08", "w12d3-09"]},
+        {"en": "Let's eat somewhere else, near Dafni.", "el": "Ας φάμε αλλού, κοντά στη Δάφνη.", "items": ["w12d3-10", "w02d1-10"]},
+        {"en": "Shall I book a table for Sunday?", "el": "Να κλείσω τραπέζι για την Κυριακή;", "items": ["w12d3-11"]},
+        {"en": "(The waiter's question) For how many people? Then answer: for eight.", "el": "Για πόσα άτομα; Για οχτώ άτομα.", "items": ["w12d3-12", "w12d3-13"]},
+        {"en": "A table for ten people, at nine, please.", "el": "Ένα τραπέζι για δέκα άτομα, στις εννιά, παρακαλώ.", "items": ["w12d3-13", "w03d3-08"]},
+        {"en": "If it rains, let's eat at home.", "el": "Αν βρέξει, ας φάμε στο σπίτι.", "items": ["w10d3-04", "w12d3-09"]},
+        {"en": "If you can't, no problem.", "el": "Αν δεν μπορείς, κανένα πρόβλημα.", "items": ["w10d3-05", "w12d3-05"]},
+        {"en": "If you have time, shall we meet on Saturday?", "el": "Αν έχεις χρόνο, να βρεθούμε το Σάββατο;", "items": ["w10d3-02", "w04d4-05"]},
+        {"en": "I'd prefer Sunday.", "el": "Θα προτιμούσα την Κυριακή.", "items": ["w10d3-10"]},
+        {"en": "Whatever you want. As you like.", "el": "Ό,τι θέλεις. Όπως θέλεις.", "items": ["w10d3-13", "w10d3-14"]},
+        {"en": "It would be nice to eat all together.", "el": "Θα ήταν ωραία να φάμε όλοι μαζί.", "items": ["w10d3-06", "w04d4-08"]},
+        {"en": "Grandma, how's your health? Can you come on Sunday?", "el": "Γιαγιά, πώς είναι η υγεία σου; Μπορείς να έρθεις την Κυριακή;", "items": ["w12d1-05", "w04d2-03"]},
+        {"en": "I miss you all. I can't wait to see you.", "el": "Μου λείπετε. Ανυπομονώ να σας δω.", "items": ["w12d1-08", "w12d1-09"]},
+        {"en": "Lately I've had a lot of running around, sorry.", "el": "Τον τελευταίο καιρό είχα πολύ τρέξιμο, συγγνώμη.", "items": ["w12d1-01", "w12d1-02"]},
+        {"en": "The taverna is open every day except Monday.", "el": "Η ταβέρνα είναι ανοιχτή καθημερινά εκτός από τη Δευτέρα.", "items": ["w11d4-12", "w11d4-13", "w06d5-06"]},
+        {"en": "Look at the opening hours at the entrance.", "el": "Κοίτα το ωράριο στην είσοδο.", "items": ["w11d4-11", "w11d4-08", "w07d2-05"]},
+        {"en": "Give everyone my love!", "el": "Δώσε φιλιά σε όλους!", "items": ["w12d1-12"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Ας ___ αλλού.", "en": "Let's go somewhere else.", "options": ["πάμε", "πηγαίνουμε", "πήγαμε"], "answer": 0, "why": "ας + the one-event we-form.", "items": ["w12d3-09"]},
+        {"type": "gap", "el": "Γίνεται να ___ πιο αργά;", "en": "Is it possible for us to come later?", "options": ["ερχόμαστε", "έρθουμε", "ήρθαμε"], "answer": 1, "items": ["w12d3-04"]},
+        {"type": "order", "en": "Shall I book a table?", "tokens": ["Να", "κλείσω", "τραπέζι;"], "items": ["w12d3-11"]},
+        {"type": "order", "en": "The dinner was cancelled.", "tokens": ["Το", "τραπέζι", "ακυρώθηκε."], "items": ["w12d3-03"]},
+        {"type": "mc", "q": {"el": "Η ταβέρνα είναι κλειστή. Τι λες;", "en": "The taverna is closed. What do you say?"}, "options": ["Κανένα πρόβλημα, ας πάμε αλλού.", "Καλώς σε βρήκα!", "Τι κάνουν τα παιδιά;"], "answer": 0, "items": ["w12d3-05", "w12d3-09"]},
+        {"type": "mc", "q": {"el": "Ο θείος δεν μπορεί το Σάββατο. Προτείνεις άλλη μέρα:", "en": "Uncle can't on Saturday. You propose another day:"}, "options": ["Δεν γίνεται.", "Ακυρώθηκε.", "Να το αλλάξουμε για την Κυριακή;"], "answer": 2, "items": ["w12d3-01"]},
+        {"type": "match", "q": {"el": "Ταίριαξε.", "en": "Match."}, "pairs": [["αλλού", "somewhere else"], ["το άτομο", "person (counting)"], ["να το αναβάλουμε", "let's postpone it"], ["τι να κάνουμε;", "what can we do?"], ["έχω μια ιδέα", "I have an idea"]], "items": ["w12d3-10", "w12d3-13", "w12d3-02", "w12d3-07", "w12d3-08"]},
+        {"type": "transform", "q": {"el": "Πες το με «ας».", "en": "Say it with «ας» (let's)."}, "from": "Να φάμε στο σπίτι;", "el": "Ας φάμε στο σπίτι.", "items": ["w12d3-09"]},
+        {"type": "transform", "q": {"el": "Ρώτα αν γίνεται.", "en": "Ask whether it's possible."}, "from": "Θα έρθουμε στις δέκα.", "el": "Γίνεται να έρθουμε στις δέκα;", "items": ["w12d3-04"]},
+        {"type": "gap", "el": "Ένα τραπέζι για έξι ___, παρακαλώ.", "en": "A table for six people, please.", "options": ["άτομο", "άτομα", "ατόμων"], "answer": 1, "items": ["w12d3-13"]},
+        {"type": "mc", "q": {"el": "Στο τηλέφωνο, η ταβέρνα σε ρωτάει:", "en": "On the phone, the taverna asks you:"}, "options": ["Πόσων χρονών είστε;", "Για πόσα άτομα;", "Πόσο κάνουν;"], "answer": 1, "items": ["w12d3-12"]},
+        {"type": "gap", "el": "Αν ___ χρόνο, έλα κι εσύ!", "en": "If you have time, come too!", "options": ["θα έχεις", "έχεις", "είχες"], "answer": 1, "items": ["w10d3-02"]},
+        {"type": "mc", "q": {"el": "«Θα προτιμούσα την Κυριακή.» Τι σημαίνει;", "en": "«Θα προτιμούσα την Κυριακή.» What does it mean?"}, "options": ["I prefer Sundays.", "I preferred Sunday.", "I'd prefer Sunday."], "answer": 2, "items": ["w10d3-10"]},
+        {"type": "mc", "q": {"el": "Στην πόρτα: «Ανοιχτά καθημερινά εκτός από Δευτέρα». Πότε είναι κλειστά;", "en": "On the door: «Open daily except Monday». When is it closed?"}, "options": ["Τη Δευτέρα", "Το Σαββατοκύριακο", "Κάθε μέρα"], "answer": 0, "items": ["w11d4-12", "w11d4-13"]},
+        {"type": "gap", "el": "Τον ___ καιρό είχα πολύ τρέξιμο.", "en": "Lately I've had a lot of running around.", "options": ["άλλο", "τελευταίο", "καλό"], "answer": 1, "items": ["w12d1-01", "w12d1-02"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, organises every family meal and changes her mind often."},
+      "setting": "A phone call to arrange the family dinner: day, time, place, who comes, how many people. Each time the plan is settled, something changes.",
+      "goals": [
+        {"el": "Κανόνισε μέρα, ώρα, μέρος και πόσα άτομα.", "en": "Settle the day, time, place and how many people."},
+        {"el": "Πρότεινε αλλαγές με «Να το…;», «Ας…» και «Γίνεται να…;».", "en": "Propose changes with «Να το…;», «Ας…» and «Γίνεται να…;»."},
+        {"el": "Σε κάθε αλλαγή, πες «Κανένα πρόβλημα» και πρότεινε κάτι άλλο.", "en": "At each change, say «Κανένα πρόβλημα» and propose something else."},
+        {"el": "Στο τέλος, πες όλο το σχέδιο από την αρχή.", "en": "At the end, repeat the whole plan from the start."}
+      ],
+      "opener": "Κρις, έλα! Για το τραπέζι της οικογένειας: τι λες, Σάββατο βράδυ στην ταβέρνα;",
+      "twist": "Each time the plan is settled, bring one change: first the day (uncle has a match), then the taverna is closed that day, then one relative can't come and another one can. At least three changes."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Κανόνισε ένα φαγητό με έναν συγγενή. Ο συγγενής θα αλλάξει το σχέδιο δύο φορές. Εσύ κλείνεις το τελικό σχέδιο, στα ελληνικά.", "en": "Arrange a meal with a relative. They will change the plan twice. You settle the final plan, in Greek."},
+      "phrases": [
+        {"el": "Να το αλλάξουμε;", "en": "Shall we change it?"},
+        {"el": "Γίνεται να έρθουμε πιο αργά;", "en": "Is it possible for us to come later?"},
+        {"el": "Κανένα πρόβλημα. Έχω μια ιδέα.", "en": "No problem. I have an idea."},
+        {"el": "Ας πάμε αλλού.", "en": "Let's go somewhere else."},
+        {"el": "Να κλείσω τραπέζι; Για πόσα άτομα;", "en": "Shall I book a table? For how many people?"},
+        {"el": "Λοιπόν: την Κυριακή, στις δύο, στο σπίτι σου.", "en": "So: Sunday, at two, at your place."}
+      ],
+      "relativeNote": {"el": "Κανονίζουμε ένα φαγητό. Άλλαξε το σχέδιο δύο φορές: τη μέρα και το μέρος. Μίλα μου μόνο ελληνικά.", "en": "We're arranging a meal. Change the plan twice: the day and the place. Speak only Greek to me."},
+      "selfCheck": [
+        {"el": "Πρότεινα μια αλλαγή με «ας» ή «να…;».", "en": "I proposed a change with «ας» or «να…;»."},
+        {"el": "Δεν σταμάτησα όταν άλλαξε το σχέδιο.", "en": "I didn't freeze when the plan changed."},
+        {"el": "Στο τέλος είπα όλο το σχέδιο: μέρα, ώρα, μέρος, άτομα.", "en": "At the end I said the whole plan: day, time, place, people."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Γράψε στην οικογένεια το καινούργιο σχέδιο για το τραπέζι: τι άλλαξε, γιατί, και τι κάνουμε τώρα.", "en": "Write to the family with the new dinner plan: what changed, why, and what we do now."},
+      "model": {"el": "Γεια σας! Αλλαγή για το τραπέζι: η ταβέρνα την Κυριακή είναι κλειστή, γι' αυτό ας φάμε στο σπίτι της θείας Ελένης. Την Κυριακή, στις δύο το μεσημέρι. Θα φέρω εγώ το κρασί. Γίνεται να φέρει η Δάφνη ένα γλυκό; Αν δεν μπορείτε, κανένα πρόβλημα, πείτε μου. Φιλιά, Κρις", "en": "Hi everyone! A change for the dinner: the taverna is closed on Sunday, so let's eat at aunt Eleni's. Sunday, at two in the afternoon. I'll bring the wine. Could Dafni bring a dessert? If you can't make it, no problem, tell me. Love, Chris"},
+      "checklist": [
+        {"el": "Είπα τι άλλαξε και γιατί (γι' αυτό).", "en": "I said what changed and why (γι' αυτό)."},
+        {"el": "Μία πρόταση με «ας» και μία με «γίνεται να…;».", "en": "One sentence with «ας» and one with «γίνεται να…;»."},
+        {"el": "Έγραψα μέρα, ώρα και μέρος.", "en": "I wrote day, time and place."},
+        "To the whole group, the εσείς forms: μπορείτε, πείτε μου."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Τρεις αλλαγές στο κινητό", "en": "Three changes on the phone: the family chat"},
+      "text": [
+        {"el": "Ελένη: Τραπέζι το Σάββατο στις εννιά, στην ταβέρνα στην πλατεία. Ποιος έρχεται;", "en": "Eleni: Dinner on Saturday at nine, at the taverna on the square. Who's coming?"},
+        {"el": "Νίκος: Το Σάββατο έχει ματς! Να το αλλάξουμε;", "en": "Nikos: There's a match on Saturday! Shall we change it?"},
+        {"el": "Ελένη: Καλά, καλά… Την Κυριακή στις δύο;", "en": "Eleni: All right, all right… Sunday at two?"},
+        {"el": "Δάφνη: Εγώ την Κυριακή δουλεύω μέχρι τις τρεις. Γίνεται στις τέσσερις;", "en": "Dafni: I work until three on Sunday. Can we do four?"},
+        {"el": "Ελένη: Στις τέσσερις η ταβέρνα είναι κλειστή. Τι να κάνουμε;", "en": "Eleni: At four the taverna is closed. What can we do?"},
+        {"el": "Κρις: Έχω μια ιδέα: ας φάμε στο σπίτι, όλοι μαζί!", "en": "Chris: I have an idea: let's eat at home, all together!"},
+        {"el": "Γιαγιά Μαρία: Μπράβο, παιδί μου! Θα φτιάξω εγώ γεμιστά.", "en": "Grandma Maria: Well done, my child! I'll make stuffed vegetables."},
+        {"el": "Ελένη: Τέλεια! Κυριακή στις τέσσερις, στης γιαγιάς. Κανένα πρόβλημα πια!", "en": "Eleni: Perfect! Sunday at four, at grandma's. No more problems!"},
+        {"el": "Νίκος: Σύμφωνοι. Φέρνω εγώ το κρασί.", "en": "Nikos: Agreed. I'll bring the wine."}
+      ],
+      "gloss": [
+        {"el": "Καλά, καλά…", "en": "All right, all right… (a little impatient)"},
+        {"el": "στης γιαγιάς", "en": "at grandma's"},
+        {"el": "θα φτιάξω", "en": "I'll make"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Γιατί δεν μπορεί ο Νίκος το Σάββατο;", "en": "Why can't Nikos do Saturday?"}, "options": ["Έχει ματς.", "Δουλεύει.", "Είναι άρρωστος."], "answer": 0},
+        {"type": "mc", "q": {"el": "Πού θα φάνε στο τέλος;", "en": "Where will they eat in the end?"}, "options": ["Στην ταβέρνα", "Στο σπίτι της Δάφνης", "Στο σπίτι της γιαγιάς"], "answer": 2},
+        {"type": "tf", "q": {"el": "Θα φάνε την Κυριακή στις δύο.", "en": "They'll eat on Sunday at two."}, "answer": false, "why": "Στις τέσσερις, γιατί η Δάφνη δουλεύει μέχρι τις τρεις."}
+      ],
+      "retell": {"el": "Πες τις τρεις αλλαγές με τη σειρά, χωρίς να κοιτάς: ένα λεπτό, μετά 45, μετά 30 δευτερόλεπτα.", "en": "Say the three changes in order, without looking: one minute, then 45, then 30 seconds."}
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "w07d2",
+  "week": 7,
+  "day": 2,
+  "kind": "lesson",
+  "art": "cook",
+  "title": "Come, tell me, wait",
+  "canDo": "I can ask one person or several to do something, and tell someone not to.",
+  "grammarId": "g-w07d2",
+  "items": [
+    {"id": "w07d2-01", "type": "chunk", "el": "πες μου", "en": "tell me", "note": "To several people, or politely: πείτε μου."},
+    {"id": "w07d2-02", "type": "chunk", "el": "δώσε μου", "en": "give me", "note": "With 'it': δώσ' μου το. Polite: δώστε μου."},
+    {"id": "w07d2-03", "type": "word", "el": "πάρε", "en": "take", "note": "With 'it': πάρ' το. Polite: πάρτε."},
+    {"id": "w07d2-04", "type": "word", "el": "φάε", "en": "eat", "note": "You will hear it a hundred times a day from grandma."},
+    {"id": "w07d2-05", "type": "word", "el": "κοίτα", "en": "look"},
+    {"id": "w07d2-06", "type": "word", "el": "άκου", "en": "listen"},
+    {"id": "w07d2-07", "type": "word", "el": "βάλε", "en": "put", "note": "With 'it': βάλ' το."},
+    {"id": "w07d2-08", "type": "word", "el": "φέρε", "en": "bring", "note": "Bring me: φέρε μου. With 'it': φέρ' το."},
+    {"id": "w07d2-09", "type": "chunk", "el": "άσ' το", "en": "leave it", "note": "Also 'forget it, never mind'."},
+    {"id": "w07d2-10", "type": "word", "el": "ελάτε", "en": "come (several, or polite)"},
+    {"id": "w07d2-11", "type": "chunk", "el": "πείτε μου", "en": "tell me (polite, or several)", "reg": "polite", "note": "Shop staff say it to mean 'how can I help?'"},
+    {"id": "w07d2-12", "type": "word", "el": "περιμένετε", "en": "wait (polite, or several)", "reg": "polite"},
+    {"id": "w07d2-13", "type": "chunk", "el": "μην ανησυχείς", "en": "don't worry", "note": "Polite, or to several: μην ανησυχείτε."},
+    {"id": "w07d2-14", "type": "chunk", "el": "μην φύγεις", "en": "don't leave"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "In aunt's kitchen",
+      "setting": "Aunt Eleni's kitchen, an hour before the grandparents arrive for lunch. She gives orders non-stop.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Βάλε την ποδιά και άκου.", "en": "Come on, Chris! Put the apron on and listen."},
+        {"s": "B", "el": "Εντάξει, θεία. Πες μου τι να κάνω.", "en": "OK, auntie. Tell me what to do."},
+        {"s": "A", "el": "Πάρε τις ντομάτες. Όχι, όχι! Κοίτα: μικρά κομμάτια.", "en": "Take the tomatoes. No, no! Look: small pieces."},
+        {"s": "B", "el": "Πιο σιγά, θεία! Δώσε μου ένα λεπτό.", "en": "Slower, auntie! Give me a minute."},
+        {"s": "A", "el": "Καλά, καλά. Φέρε μου το λάδι. Όχι αυτό, το άλλο!", "en": "All right, all right. Bring me the oil. Not that one, the other one!"},
+        {"s": "B", "el": "Ορίστε. Και αλάτι;", "en": "Here you are. And salt?"},
+        {"s": "A", "el": "Λίγο. Άσ' το, άσ' το, θα το βάλω εγώ! Εσύ φάε μια ελιά.", "en": "A little. Leave it, leave it, I'll put it in! You eat an olive."},
+        {"s": "B", "el": "Μμμ! Πολύ νόστιμη! Και άλλη;", "en": "Mmm! Delicious! Another one?"},
+        {"s": "A", "el": "Όχι τώρα! Μην ανησυχείς, θα φας πολλές το μεσημέρι!", "en": "Not now! Don't worry, you'll eat lots at lunch!"},
+        {"s": "B", "el": "Θεία, να σου πω: στις δύο πρέπει να φύγω.", "en": "Auntie, listen: I have to leave at two."},
+        {"s": "A", "el": "Όχι, μην φύγεις! Σε λίγο έρχονται η γιαγιά και ο παππούς.", "en": "No, don't leave! Grandma and grandpa are coming soon."},
+        {"s": "B", "el": "Θεία, η πόρτα!", "en": "Auntie, the door!"},
+        {"s": "A", "el": "Περιμένετε! Ανοίγει ο Κρις!", "en": "Just a moment! Chris is opening the door!"},
+        {"s": "B", "el": "Γεια σας! Ελάτε!", "en": "Hello! Come in!"},
+        {"s": "A", "el": "Ελάτε, ελάτε! Λοιπόν, πείτε μου: πεινάτε;", "en": "Come in, come in! So, tell me: are you hungry?"}
+      ],
+      "gloss": [
+        {"el": "η ποδιά", "en": "apron"},
+        {"el": "τα κομμάτια", "en": "pieces"},
+        {"el": "το αλάτι", "en": "salt"},
+        {"el": "θα φας", "en": "you'll eat"},
+        {"el": "η πόρτα", "en": "door"},
+        {"el": "πεινάτε;", "en": "are you hungry? (to several)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι φέρνει ο Κρις στη θεία;", "en": "What does Chris bring his aunt?"}, "options": ["Το αλάτι", "Το λάδι", "Τις ντομάτες"], "answer": 1, "items": ["w07d2-08"]},
+        {"type": "tf", "q": "Eleni lets Chris put the salt in.", "answer": false, "why": "«Άσ' το, θα το βάλω εγώ!»", "items": ["w07d2-09"]},
+        {"type": "mc", "q": "What does Eleni tell him to eat?", "options": ["A tomato", "Some bread", "An olive"], "answer": 2, "items": ["w07d2-04"]},
+        {"type": "mc", "q": {"el": "Τι λέει η θεία όταν ο Κρις θέλει να φύγει;", "en": "What does aunt say when Chris wants to leave?"}, "options": ["Μην φύγεις!", "Μην ανησυχείς!", "Περιμένετε!"], "answer": 0, "items": ["w07d2-14"]},
+        {"type": "mc", "q": "At the door she says «Ελάτε», not «Έλα». Why?", "options": ["She is angry", "Two people are coming in", "It is the past"], "answer": 1, "items": ["w07d2-10"]}
+      ],
+      "shadow": [1, 3, 5, 9, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Πες μου, δώσ' μου, μην φύγεις", "en": "Telling someone to do it"},
+      "explain": "To one person you know: πες, δώσε, πάρε, φάε, βάλε, φέρε, κοίτα, άκου. To several people, or politely: πείτε, δώστε, πάρτε, ελάτε, περιμένετε. The small word moves after the order: πες μου, δώσ' μου το, πάρ' το. For 'don't', use μην with the να-form, and the small word goes back in front: μην το πάρεις, μην φύγεις.",
+      "examples": [
+        {"el": "Πες μου τι να κάνω.", "en": "Tell me what to do."},
+        {"el": "Φέρε μου ένα νερό.", "en": "Bring me a water."},
+        {"el": "Μην φύγεις, έλα να φάμε!", "en": "Don't leave, come and eat!"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Tell me.", "el": "Πες μου.", "items": ["w07d2-01"]},
+        {"en": "Tell me what to do.", "el": "Πες μου τι να κάνω.", "items": ["w07d2-01"]},
+        {"en": "Give me the bread.", "el": "Δώσε μου το ψωμί.", "items": ["w07d2-02", "w01d5-04"]},
+        {"en": "Give it to me.", "el": "Δώσ' μου το.", "items": ["w07d2-02"], "note": "Spoken short form of δώσε μου το."},
+        {"en": "Have a bit more. (take)", "el": "Πάρε λίγο ακόμα.", "items": ["w07d2-03", "w01d5-09"]},
+        {"en": "Eat, it's delicious!", "el": "Φάε, είναι πολύ νόστιμο!", "items": ["w07d2-04", "w01d5-05"]},
+        {"en": "Look, grandma's here!", "el": "Κοίτα, η γιαγιά είναι εδώ!", "items": ["w07d2-05"]},
+        {"en": "Listen, I've got news.", "el": "Άκου, έχω νέα.", "items": ["w07d2-06"]},
+        {"en": "Put it on the table.", "el": "Βάλ' το στο τραπέζι.", "items": ["w07d2-07", "w03d3-08"]},
+        {"en": "Bring me a coffee, please.", "el": "Φέρε μου έναν καφέ, παρακαλώ.", "items": ["w07d2-08"]},
+        {"en": "Leave it, I'll do it.", "el": "Άσ' το, θα το κάνω εγώ.", "items": ["w07d2-09", "w04d3-05"]},
+        {"en": "Come on, everyone! (guys)", "el": "Ελάτε, παιδιά!", "items": ["w07d2-10"]},
+        {"en": "Tell me, how much does it cost? (to a shop assistant)", "el": "Πείτε μου, πόσο κοστίζει;", "items": ["w07d2-11", "w06d5-01"]},
+        {"en": "Wait a moment, please. (to two people)", "el": "Περιμένετε ένα λεπτό, παρακαλώ.", "items": ["w07d2-12", "w03d2-13"]},
+        {"en": "Don't worry, grandma!", "el": "Μην ανησυχείς, γιαγιά!", "items": ["w07d2-13"]},
+        {"en": "Don't leave yet!", "el": "Μην φύγεις ακόμα!", "items": ["w07d2-14"]},
+        {"en": "Take it, it's for you.", "el": "Πάρ' το, είναι για σένα.", "items": ["w07d2-03"]},
+        {"en": "Give me the receipt, please. (polite)", "el": "Δώστε μου την απόδειξη, παρακαλώ.", "items": ["w06d5-03", "w07d2-02"]},
+        {"en": "Tell me, what time do you close?", "el": "Πείτε μου, τι ώρα κλείνετε;", "items": ["w07d2-11", "w06d5-08"]},
+        {"en": "Bring me a bag.", "el": "Φέρε μου μια σακούλα.", "items": ["w07d2-08", "w06d5-11"]},
+        {"en": "What did you do yesterday? Tell me!", "el": "Τι έκανες χθες; Πες μου!", "items": ["w05d2-01", "w07d2-01"]},
+        {"en": "I didn't do anything. I went home.", "el": "Δεν έκανα τίποτα. Πήγα σπίτι.", "items": ["w05d2-12", "w05d2-03"]},
+        {"en": "Where did you go? With whom?", "el": "Πού πήγες; Με ποιον;", "items": ["w05d2-13", "w05d2-14"]},
+        {"en": "Eat now, don't wait!", "el": "Φάε τώρα, μην περιμένεις!", "items": ["w07d2-04"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "___ μου, θεία, τι έκανες χθες;", "en": "Tell me, auntie, what did you do yesterday?", "options": ["Πες", "Πείτε", "Λέω"], "answer": 0, "why": "Your aunt: εσύ, so πες.", "items": ["w07d2-01", "w05d2-01"]},
+        {"type": "gap", "el": "Κυρία Άννα, ___ μου, πόσο κοστίζει;", "en": "Mrs Anna, tell me, how much is it?", "options": ["πες", "πείτε", "λες"], "answer": 1, "why": "A shopkeeper: εσείς, so πείτε.", "items": ["w07d2-11"]},
+        {"type": "gap", "el": "Παιδιά, ___ να φάμε!", "en": "Guys, come and eat!", "options": ["ελάτε", "έλα", "έρχομαι"], "answer": 0, "items": ["w07d2-10"]},
+        {"type": "gap", "el": "Μην ___, γιαγιά!", "en": "Don't worry, grandma!", "options": ["ανησυχώ", "ανησυχείτε", "ανησυχείς"], "answer": 2, "items": ["w07d2-13"]},
+        {"type": "mc", "q": "Which one is a 'don't'?", "options": ["Πες μου.", "Μην φύγεις.", "Άκου."], "answer": 1, "items": ["w07d2-14"]},
+        {"type": "mc", "q": "You want your aunt to pass you the oil. You say:", "options": ["Φέρε μου το λάδι.", "Φέρνω το λάδι.", "Έφερα το λάδι."], "answer": 0, "items": ["w07d2-08", "w03d5-05"]},
+        {"type": "match", "q": "Match each order.", "pairs": [["πάρε", "take"], ["φάε", "eat"], ["κοίτα", "look"], ["άκου", "listen"], ["βάλε", "put"], ["φέρε", "bring"]], "items": ["w07d2-03", "w07d2-04", "w07d2-05", "w07d2-06", "w07d2-07", "w07d2-08"]},
+        {"type": "order", "en": "Give me the bread.", "tokens": ["Δώσε", "μου", "το", "ψωμί."], "items": ["w07d2-02"]},
+        {"type": "order", "en": "Don't leave yet!", "tokens": ["Μην", "φύγεις", "ακόμα!"], "items": ["w07d2-14"]},
+        {"type": "transform", "q": "Say it to two people, or politely.", "from": "Περίμενε λίγο.", "el": "Περιμένετε λίγο.", "items": ["w07d2-12", "w04d5-13"]},
+        {"type": "transform", "q": "Say it to two people, or politely.", "from": "Πες μου.", "el": "Πείτε μου.", "items": ["w07d2-11"]},
+        {"type": "transform", "q": "Make it an order: 'Take it!'", "from": "Θα το πάρω.", "el": "Πάρ' το!", "items": ["w06d3-06", "w07d2-03"]},
+        {"type": "transform", "q": "Make it a 'don't': the small word goes back in front.", "from": "Πάρ' το!", "el": "Μην το πάρεις!", "items": ["w07d2-03", "w07d2-14"]},
+        {"type": "gap", "el": "Θέλω να το ___ πρώτα.", "en": "I want to see it first.", "options": ["βλέπω", "δω", "είδα"], "answer": 1, "items": ["w06d3-08"]},
+        {"type": "gap", "el": "Θα σου ___ τα κλειδιά αύριο.", "en": "I'll give you the keys tomorrow.", "options": ["δώσω", "δίνω", "έδωσα"], "answer": 0, "items": ["w06d3-07"]},
+        {"type": "mc", "q": "«Άσ' το!» means:", "options": ["Take it!", "Say it!", "Leave it!"], "answer": 2, "items": ["w07d2-09"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. A whirlwind in the kitchen; gives orders non-stop, always with love."},
+      "setting": "Her kitchen in Pagrati, an hour before the family arrives for lunch. You are her helper.",
+      "goals": [
+        {"el": "Πες της «Πιο σιγά!» ή «Περίμενε!» δύο φορές.", "en": "Ask her to slow down or wait, twice («Πιο σιγά!», «Περίμενε!»)."},
+        {"el": "Ζήτα τρία πράγματα: «Δώσε μου…», «Φέρε μου…».", "en": "Ask her to pass you three things: «Δώσε μου…», «Φέρε μου…»."},
+        {"el": "Πες της μία φορά «Μην…» ή «Άσ' το, θα το κάνω εγώ».", "en": "Tell her once not to do something: «Μην…» or «Άσ' το, θα το κάνω εγώ»."},
+        "When grandma and grandpa arrive, welcome them with «Ελάτε!»."
+      ],
+      "opener": "Έλα, Κρις, γρήγορα! Βάλε την ποδιά και άκου!",
+      "twist": "Halfway through she discovers there is no bread and sends you to the bakery; ask her exactly what to buy and how much."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Cook or set the table with a relative who gives you orders in Greek. Do what they say, then give them three orders back.",
+      "phrases": [
+        {"el": "Πες μου τι να κάνω.", "en": "Tell me what to do."},
+        {"el": "Δώσε μου το αλάτι.", "en": "Give me the salt."},
+        {"el": "Φέρε μου τα ποτήρια.", "en": "Bring me the glasses."},
+        {"el": "Κάτσε, άσ' το, θα το κάνω εγώ.", "en": "Sit down, leave it, I'll do it."},
+        {"el": "Μην ανησυχείς!", "en": "Don't worry!"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω «πες μου», «δώσε μου», «φέρε». Δώσε μου οδηγίες στα ελληνικά όταν μαγειρεύουμε ή στρώνουμε το τραπέζι.", "en": "Today I'm learning 'tell me', 'give me', 'bring'. Give me instructions in Greek while we cook or set the table."},
+      "selfCheck": [
+        {"el": "Έκανα πέντε πράγματα που μου είπαν.", "en": "I did five things they told me to do."},
+        {"el": "Έδωσα κι εγώ τρεις οδηγίες.", "en": "I gave three orders back."},
+        "I used one μην (don't)."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write four short instructions for someone looking after your flat.",
+      "model": {"el": "Πάρε τα κλειδιά από τη θεία Ελένη. Φέρε γάλα και ψωμί. Κλείσε την πόρτα το βράδυ. Μην ανησυχείς, θα γυρίσω την Κυριακή!", "en": "Get the keys from aunt Eleni. Bring milk and bread. Close the door at night. Don't worry, I'll be back on Sunday!"},
+      "checklist": [
+        {"el": "Τέσσερις οδηγίες.", "en": "Four instructions."},
+        {"el": "Ένα «μην».", "en": "One μην."},
+        "Orders to one person you know: πάρε, φέρε, κλείσε."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Χωριάτικη σαλάτα", "en": "A recipe card: Greek salad"},
+      "text": [
+        {"el": "Για τέσσερα άτομα.", "en": "For four people."},
+        {"el": "Πάρε τρεις ντομάτες και ένα αγγούρι.", "en": "Take three tomatoes and a cucumber."},
+        {"el": "Κόψε τις ντομάτες σε κομμάτια.", "en": "Cut the tomatoes into pieces."},
+        {"el": "Βάλε και ένα κρεμμύδι, λίγες ελιές και φέτα.", "en": "Add an onion, a few olives and feta."},
+        {"el": "Ρίξε λάδι και λίγο αλάτι.", "en": "Pour on oil and a little salt."},
+        {"el": "Φάε τη με ψωμί. Καλή όρεξη!", "en": "Eat it with bread. Enjoy!"}
+      ],
+      "gloss": [
+        {"el": "τα άτομα", "en": "people (in counts)"},
+        {"el": "το αγγούρι", "en": "cucumber"},
+        {"el": "κόψε", "en": "cut"},
+        {"el": "το κρεμμύδι", "en": "onion"},
+        {"el": "ρίξε", "en": "pour, throw in"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πόσες ντομάτες θέλει η σαλάτα;", "en": "How many tomatoes does the salad need?"}, "options": ["Δύο", "Τρεις", "Τέσσερις"], "answer": 1},
+        {"type": "tf", "q": {"el": "Βάζεις ζάχαρη στη σαλάτα.", "en": "You put sugar in the salad."}, "answer": false, "why": "Oil and a little salt: «Ρίξε λάδι και λίγο αλάτι.»", "items": ["w07d2-07"]},
+        {"type": "mc", "q": "What do you eat it with?", "options": ["Rice", "Wine", "Bread"], "answer": 2, "items": ["w07d2-04"]}
+      ],
+      "retell": "Give the recipe aloud to a cousin, as orders: «Πάρε… Βάλε… Φάε…». 60 seconds, then 45, then 30."
+    }
+  }
+}

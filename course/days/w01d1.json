@@ -1,0 +1,194 @@
+{
+  "id": "w01d1",
+  "week": 1,
+  "day": 1,
+  "kind": "lesson",
+  "art": "door",
+  "title": "Hello and how are you",
+  "canDo": "I can greet a relative, ask how they are and answer.",
+  "grammarId": "g-w01d1",
+  "items": [
+    {"id": "w01d1-01", "type": "chunk", "el": "γεια σου", "en": "hi / bye (to one person you know)", "note": "The same words say hello and goodbye."},
+    {"id": "w01d1-02", "type": "chunk", "el": "γεια σας", "en": "hello / goodbye (polite, or to several people)", "reg": "polite"},
+    {"id": "w01d1-03", "type": "word", "el": "καλημέρα", "en": "good morning", "note": "καλή + μέρα: good + day. Used until early afternoon."},
+    {"id": "w01d1-04", "type": "word", "el": "καλησπέρα", "en": "good evening", "note": "A greeting when you arrive, from late afternoon on."},
+    {"id": "w01d1-05", "type": "word", "el": "καληνύχτα", "en": "good night", "note": "Only when leaving or going to bed.", "link": "νύχτα = night, like French nuit and English nocturnal."},
+    {"id": "w01d1-06", "type": "chunk", "el": "τι κάνεις;", "en": "how are you?", "note": "Word for word: what are you doing?"},
+    {"id": "w01d1-07", "type": "word", "el": "καλά", "en": "well, fine"},
+    {"id": "w01d1-08", "type": "chunk", "el": "πολύ καλά", "en": "very well"},
+    {"id": "w01d1-09", "type": "word", "el": "εσύ;", "en": "and you?", "note": "εσύ = you. On its own with a rising voice it sends the question back."},
+    {"id": "w01d1-10", "type": "word", "el": "ναι", "en": "yes", "note": "Sounds like 'neh', close to English 'nay', but means yes."},
+    {"id": "w01d1-11", "type": "word", "el": "όχι", "en": "no"},
+    {"id": "w01d1-12", "type": "word", "el": "ευχαριστώ", "en": "thank you", "link": "Same root as English Eucharist, 'thanksgiving'."},
+    {"id": "w01d1-13", "type": "word", "el": "παρακαλώ", "en": "please / you're welcome", "note": "One word for both."},
+    {"id": "w01d1-14", "type": "chunk", "el": "είμαι ο Κρις", "en": "I'm Chris", "note": "είμαι = I am. Names take 'the': ο Κρις."}
+  ],
+  "sessionA": {
+    "diagnostic": {"minutes": 20, "test": "diagnostic"},
+    "review": {"minutes": 0},
+    "listen": {
+      "minutes": 10,
+      "title": "At the door",
+      "setting": "You arrive at your aunt Eleni's flat in Pagrati. She opens the door.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Κρις! Γεια σου, αγόρι μου! Τι κάνεις;", "en": "Chris! Hi, my boy! How are you?"},
+        {"s": "B", "el": "Γεια σου, θεία! Καλά, ευχαριστώ. Εσύ;", "en": "Hi, auntie! Fine, thanks. And you?"},
+        {"s": "A", "el": "Πολύ καλά! Καλώς ήρθες! Έλα μέσα, έλα.", "en": "Very well! Welcome! Come in, come."},
+        {"s": "B", "el": "Ευχαριστώ.", "en": "Thank you."},
+        {"s": "A", "el": "Είσαι καλά;", "en": "Are you well?"},
+        {"s": "B", "el": "Ναι, ναι. Είμαι καλά.", "en": "Yes, yes. I'm fine."},
+        {"s": "A", "el": "Μπράβο. Θέλεις καφέ;", "en": "Good. Do you want coffee?"},
+        {"s": "B", "el": "Ναι, παρακαλώ!", "en": "Yes, please!"},
+        {"s": "A", "el": "Κάτσε, κάτσε.", "en": "Sit, sit."}
+      ],
+      "gloss": [
+        {"el": "αγόρι μου", "en": "my boy (said warmly by older relatives)"},
+        {"el": "καλώς ήρθες", "en": "welcome (said to someone arriving)"},
+        {"el": "έλα μέσα", "en": "come in"},
+        {"el": "θέλεις καφέ;", "en": "do you want coffee?"},
+        {"el": "κάτσε", "en": "sit down"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How is your aunt?", "options": ["Very well", "Tired", "So-so"], "answer": 0, "items": ["w01d1-08"]},
+        {"type": "tf", "q": "Chris says he is not well.", "answer": false, "why": "He says «Είμαι καλά»: I'm fine.", "items": ["w01d1-07"]},
+        {"type": "mc", "q": "What does she offer?", "options": ["Water", "Coffee", "Food"], "answer": 1, "why": "«Θέλεις καφέ;»"},
+        {"type": "mc", "q": "How does Chris accept?", "options": ["Όχι, ευχαριστώ.", "Ναι, παρακαλώ!", "Καληνύχτα!"], "answer": 1, "items": ["w01d1-10", "w01d1-13"]}
+      ],
+      "shadow": [1, 3, 5, 7]
+    },
+    "letters": {
+      "minutes": 6,
+      "intro": "Eleven letters today. Seven look and sound much like English. Four need care: ν looks like v, ρ looks like p, and π and σ/ς are new shapes.",
+      "cards": [
+        {"g": "Α α", "sound": "a, as in father", "word": {"el": "μαμά", "en": "mum"}},
+        {"g": "Ε ε", "sound": "e, as in met", "word": {"el": "ένα", "en": "one"}},
+        {"g": "Ι ι", "sound": "i, as in machine", "word": {"el": "τι", "en": "what"}},
+        {"g": "Ο ο", "sound": "o, as in more", "word": {"el": "το", "en": "the (neuter)"}},
+        {"g": "Κ κ", "sound": "k", "word": {"el": "κάτι", "en": "something"}},
+        {"g": "Μ μ", "sound": "m", "word": {"el": "μία", "en": "one (feminine)"}},
+        {"g": "Τ τ", "sound": "t", "word": {"el": "τότε", "en": "then"}},
+        {"g": "Ν ν", "sound": "n", "hint": "Trap: small ν looks like v. It is n.", "word": {"el": "νέα", "en": "news"}},
+        {"g": "Π π", "sound": "p", "hint": "The pi from maths.", "word": {"el": "πάμε", "en": "let's go"}},
+        {"g": "Ρ ρ", "sound": "r, tapped with the tongue tip", "hint": "Trap: looks like p. It is r.", "word": {"el": "νερό", "en": "water"}},
+        {"g": "Σ σ ς", "sound": "s", "hint": "ς is the same letter at the end of a word.", "word": {"el": "σας", "en": "you / your (polite or plural)"}}
+      ],
+      "readAloud": [
+        {"el": "μαμά", "en": "mum"},
+        {"el": "μετρό", "en": "metro"},
+        {"el": "πατάτα", "en": "potato"},
+        {"el": "καρότο", "en": "carrot"},
+        {"el": "πιάνο", "en": "piano"},
+        {"el": "σινεμά", "en": "cinema"},
+        {"el": "πάρκο", "en": "park"},
+        {"el": "πότε;", "en": "when?"},
+        {"el": "ποτέ", "en": "never"}
+      ]
+    },
+    "pattern": {
+      "minutes": 4,
+      "title": "σου or σας",
+      "explain": "Greek has two ways to say 'you'. σου is for one person you know: family, friends, children. σας is for several people, or for one person you don't know, such as a shopkeeper or an older stranger. So it is γεια σου to your grandmother, and γεια σας in a shop or to the whole table. This choice comes back again and again, so start hearing it now.",
+      "examples": [
+        {"el": "Γεια σου, θεία!", "en": "Hi, auntie!"},
+        {"el": "Γεια σας!", "en": "Hello! (walking into a shop, or to everyone at the table)"},
+        {"el": "Καλημέρα σας!", "en": "Good morning! (polite, to a neighbour)"}
+      ],
+      "link": "The same split as French tu and vous."
+    },
+    "sayIt": {
+      "minutes": 8,
+      "cues": [
+        {"en": "Hi! (to your aunt)", "el": "Γεια σου!", "items": ["w01d1-01"]},
+        {"en": "Hello! (walking into a shop)", "el": "Γεια σας!", "items": ["w01d1-02"]},
+        {"en": "Good morning!", "el": "Καλημέρα!", "items": ["w01d1-03"]},
+        {"en": "Good evening!", "el": "Καλησπέρα!", "items": ["w01d1-04"]},
+        {"en": "How are you? (to your grandmother)", "el": "Τι κάνεις;", "items": ["w01d1-06"]},
+        {"en": "Fine, thanks. And you?", "el": "Καλά, ευχαριστώ. Εσύ;", "items": ["w01d1-07", "w01d1-12", "w01d1-09"]},
+        {"en": "Very well.", "el": "Πολύ καλά.", "items": ["w01d1-08"]},
+        {"en": "I'm Chris.", "el": "Είμαι ο Κρις.", "items": ["w01d1-14"]},
+        {"en": "Yes, please.", "el": "Ναι, παρακαλώ.", "items": ["w01d1-10", "w01d1-13"]},
+        {"en": "No, thank you.", "el": "Όχι, ευχαριστώ.", "items": ["w01d1-11", "w01d1-12"]},
+        {"en": "Thank you! (and the reply) You're welcome!", "el": "Ευχαριστώ! Παρακαλώ!", "items": ["w01d1-12", "w01d1-13"]},
+        {"en": "Good night, grandma!", "el": "Καληνύχτα, γιαγιά!", "items": ["w01d1-05"]},
+        {"en": "Good morning, auntie! How are you?", "el": "Καλημέρα, θεία! Τι κάνεις;", "items": ["w01d1-03", "w01d1-06"]},
+        {"en": "Bye! (to the whole family)", "el": "Γεια σας!", "items": ["w01d1-02"], "note": "Several people, so σας."}
+      ]
+    },
+    "build": {
+      "minutes": 6,
+      "drills": [
+        {"type": "mc", "q": "You walk into a bakery at 9 in the morning. You say:", "options": ["Καλημέρα σας!", "Καληνύχτα!", "Γεια σου, γιαγιά!"], "answer": 0, "items": ["w01d1-03"]},
+        {"type": "mc", "q": "Your aunt asks «Τι κάνεις;» You answer:", "options": ["Παρακαλώ.", "Καλά, ευχαριστώ. Εσύ;", "Καληνύχτα."], "answer": 1, "items": ["w01d1-06", "w01d1-07"]},
+        {"type": "order", "en": "Fine, thanks. And you?", "tokens": ["Καλά,", "ευχαριστώ.", "Εσύ;"], "items": ["w01d1-07", "w01d1-09"]},
+        {"type": "gap", "el": "Γεια ___, γιαγιά!", "options": ["σου", "σας"], "answer": 0, "why": "One person you know.", "items": ["w01d1-01"]},
+        {"type": "gap", "q": "To your two uncles together:", "el": "Γεια ___!", "options": ["σου", "σας"], "answer": 1, "why": "More than one person.", "items": ["w01d1-02"]},
+        {"type": "mc", "q": "It is 11 at night and you are leaving. You say:", "options": ["Καλησπέρα!", "Καλημέρα!", "Καληνύχτα!"], "answer": 2, "why": "καλησπέρα is for arriving; καληνύχτα is for leaving.", "items": ["w01d1-05", "w01d1-04"]},
+        {"type": "order", "en": "No, thank you. I'm fine.", "tokens": ["Όχι,", "ευχαριστώ.", "Είμαι", "καλά."], "items": ["w01d1-11", "w01d1-07"]},
+        {"type": "mc", "q": "Someone says «Ευχαριστώ!» You answer:", "options": ["Όχι.", "Εσύ;", "Παρακαλώ!"], "answer": 2, "items": ["w01d1-13"]},
+        {"type": "match", "q": "Match the Greek to the moment.", "pairs": [["καλημέρα", "10 in the morning"], ["καλησπέρα", "arriving at 7 in the evening"], ["καληνύχτα", "going to bed"], ["γεια σας", "greeting three people"]], "items": ["w01d1-03", "w01d1-04", "w01d1-05", "w01d1-02"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 15,
+      "voiceTest": true,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, always offering coffee and food."},
+      "setting": "She opens her front door. You have just arrived for a visit.",
+      "goals": [
+        "Greet her and ask how she is.",
+        "Answer when she asks how you are.",
+        "Accept a coffee with ναι, παρακαλώ.",
+        "Thank her and say good night at the end."
+      ],
+      "opener": "Κρις! Γεια σου, αγόρι μου!"
+    },
+    "mission": {
+      "minutes": 10,
+      "task": "Greet one relative in Greek, on a call, by voice note or in person. Ask how they are, answer when they ask you, and tell them you are learning. Then send the family the line below so they stop switching to English.",
+      "phrases": [
+        {"el": "Γεια σου! Τι κάνεις;", "en": "Hi! How are you?"},
+        {"el": "Καλά, ευχαριστώ. Εσύ;", "en": "Fine, thanks. And you?"},
+        {"el": "Μαθαίνω ελληνικά!", "en": "I'm learning Greek!"},
+        {"el": "Σας παρακαλώ, να μου μιλάτε ελληνικά, σιγά σιγά!", "en": "Please speak Greek to me, nice and slowly! (to the whole family)"}
+      ],
+      "relativeNote": {"el": "Μαθαίνω ελληνικά. Μίλα μου ελληνικά, σιγά σιγά, και διόρθωνέ με όταν κάνω λάθος στην προφορά.", "en": "I'm learning Greek. Speak Greek to me, slowly, and correct me when my pronunciation is wrong."},
+      "selfCheck": [
+        "I said hello in Greek before any English.",
+        "I answered «Τι κάνεις;» in Greek.",
+        "I sent the family the 'speak Greek to me' line."
+      ]
+    },
+    "write": {
+      "minutes": 5,
+      "task": "Text your aunt: say good morning and ask how she is. Use the Greek keyboard.",
+      "model": {"el": "Καλημέρα, θεία! Τι κάνεις;", "en": "Good morning, auntie! How are you?"},
+      "checklist": [
+        "Every word of two or more syllables has its stress mark: καλημέρα, θεία, κάνεις.",
+        "The question ends with ; which is the Greek question mark.",
+        "You typed Greek letters, not English ones."
+      ]
+    },
+    "read": {
+      "minutes": 6,
+      "title": "A chat with γιαγιά",
+      "text": [
+        {"el": "Καλησπέρα, γιαγιά! Τι κάνεις;", "en": "Good evening, grandma! How are you?"},
+        {"el": "Καλησπέρα, αγόρι μου! Καλά, πολύ καλά. Εσύ;", "en": "Good evening, my boy! Fine, very well. And you?"},
+        {"el": "Καλά, ευχαριστώ.", "en": "Fine, thanks."},
+        {"el": "Μπράβο, αγόρι μου. Καληνύχτα!", "en": "Good, my boy. Good night!"},
+        {"el": "Καληνύχτα, γιαγιά!", "en": "Good night, grandma!"}
+      ],
+      "gloss": [
+        {"el": "αγόρι μου", "en": "my boy"},
+        {"el": "μπράβο", "en": "good, well done"}
+      ],
+      "questions": [
+        {"type": "tf", "q": "They are chatting in the morning.", "answer": false, "why": "καλησπέρα and καληνύχτα: it is evening."},
+        {"type": "mc", "q": "How is γιαγιά?", "options": ["Not well", "Very well", "She doesn't say"], "answer": 1}
+      ],
+      "retell": "Say the whole chat aloud from memory, both parts, in 30 seconds. Then once more in 20."
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "w02d6",
+  "week": 2,
+  "day": 6,
+  "kind": "review",
+  "art": "star",
+  "title": "Week 2 review and mini-test",
+  "canDo": "I can introduce myself fully: origin, home, work, age, daily routine, and ask the same back.",
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 15},
+    "listen": {
+      "minutes": 8,
+      "title": {"el": "Η θεία Βούλα", "en": "Aunt Voula"},
+      "setting": "At aunt Eleni's. Uncle Nikos's sister, Voula, from Piraeus, meets you for the first time. She wants to know everything.",
+      "speakers": {"A": {"name": "θεία Βούλα", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Ώστε εσύ είσαι ο Κρις! Γεια σου, παιδί μου! Είμαι η Βούλα, η αδερφή του Νίκου.", "en": "So you're Chris! Hello, dear! I'm Voula, Nikos's sister."},
+        {"s": "B", "el": "Γεια σου, θεία Βούλα! Τι κάνεις;", "en": "Hi, aunt Voula! How are you?"},
+        {"s": "A", "el": "Καλά, καλά. Λοιπόν, από πού είσαι;", "en": "Fine, fine. So, where are you from?"},
+        {"s": "B", "el": "Από μακριά! Τώρα μένω εδώ, στη θεία Ελένη.", "en": "From far away! Now I'm staying here, at aunt Eleni's."},
+        {"s": "A", "el": "Και τι δουλειά κάνεις;", "en": "And what do you do for work?"},
+        {"s": "B", "el": "Έχω δική μου εταιρεία. Δουλεύω και σε μια εταιρεία.", "en": "I have my own company. I also work for a company."},
+        {"s": "A", "el": "Δύο δουλειές! Και πόσων χρονών είσαι;", "en": "Two jobs! And how old are you?"},
+        {"s": "B", "el": "Χα! Εσύ, θεία; Πού μένεις;", "en": "Ha! And you, aunt? Where do you live?"},
+        {"s": "A", "el": "Στον Πειραιά. Δεν είναι μακριά. Τι ώρα ξυπνάς εσύ;", "en": "In Piraeus. It isn't far. What time do you wake up?"},
+        {"s": "B", "el": "Κάθε μέρα στις εφτά. Δουλεύω το πρωί και το απόγευμα.", "en": "Every day at seven. I work in the morning and in the afternoon."},
+        {"s": "A", "el": "Πολλή δουλειά! Και το βράδυ; Βγαίνεις, πας για φαγητό;", "en": "A lot of work! And in the evening? Do you go out, go out to eat?"},
+        {"s": "B", "el": "Συγγνώμη, θεία, πιο σιγά, παρακαλώ.", "en": "Sorry, aunt, slower, please."},
+        {"s": "A", "el": "Το βράδυ. Τι κάνεις;", "en": "In the evening. What do you do?"},
+        {"s": "B", "el": "Το βράδυ είμαι στο σπίτι. Είμαι λίγο κουρασμένος!", "en": "In the evening I'm at home. I'm a bit tired!"}
+      ],
+      "gloss": [
+        {"el": "ώστε", "en": "so (surprised)"},
+        {"el": "η αδερφή του Νίκου", "en": "Nikos's sister"},
+        {"el": "στον Πειραιά", "en": "in Piraeus, the port of Athens"},
+        {"el": "βγαίνεις", "en": "do you go out?"},
+        {"el": "πας για φαγητό", "en": "you go out to eat"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Who is Voula?", "options": ["Eleni's sister", "Nikos's sister", "Chris's neighbour"], "answer": 1},
+        {"type": "mc", "q": "Where does Voula live?", "options": ["In Piraeus", "In Kypseli", "In Corfu"], "answer": 0, "items": ["w02d1-04"]},
+        {"type": "tf", "q": "Chris tells Voula his age.", "answer": false, "why": "He laughs and asks her a question instead.", "items": ["w02d4-07"]},
+        {"type": "mc", "q": "What does Chris do in the evening?", "options": ["He works", "He goes out to eat", "He stays at home"], "answer": 2, "items": ["w02d5-08", "w02d1-07"]}
+      ],
+      "shadow": [1, 3, 5, 9, 11, 13]
+    },
+    "test": {
+      "minutes": 22,
+      "title": "Week 2 mini-test",
+      "passPercent": 70,
+      "sections": [
+        {
+          "skill": "listening",
+          "title": "By ear",
+          "intro": "You hear each line once or twice. Tap what it means.",
+          "questions": [
+            {"type": "mc", "audio": "Από πού είσαι;", "options": ["Where do you live?", "Where are you from?", "Who are you?"], "answer": 1, "items": ["w02d1-01"]},
+            {"type": "mc", "audio": "Η θεία μένει στο Παγκράτι, κοντά.", "options": ["Aunt lives in Pagrati, nearby.", "Aunt works in Pagrati.", "Aunt is far from Pagrati."], "answer": 0, "items": ["w02d1-03", "w02d1-10"]},
+            {"type": "mc", "audio": "Ο θείος έχει πολλή δουλειά.", "options": ["Uncle has a new job.", "Uncle is a bit tired.", "Uncle has a lot of work."], "answer": 2, "items": ["w02d2-05", "w02d2-12"]},
+            {"type": "mc", "audio": "Ο παππούς είναι ογδόντα δύο χρονών.", "options": ["Grandpa is 72.", "Grandpa is 82.", "Grandpa is 92."], "answer": 1, "items": ["w02d4-06", "w02d4-08"]},
+            {"type": "mc", "audio": "Το φαγητό είναι στις δύο και μισή.", "options": ["The meal is at 2:30.", "The meal is at 12:30.", "The meal is at 2:00."], "answer": 0, "items": ["w02d5-03", "w02d5-04"]},
+            {"type": "mc", "audio": "Ξυπνάω νωρίς, στις έξι, κάθε μέρα.", "options": ["I go to work at six every day.", "I wake up late, at six.", "I wake up early, at six, every day."], "answer": 2, "items": ["w02d5-11", "w02d5-13", "w02d5-10"]}
+          ]
+        },
+        {
+          "skill": "speaking",
+          "title": "Out loud",
+          "intro": "Say it in Greek, then listen and mark yourself. Understandable counts as right.",
+          "questions": [
+            {"type": "say", "en": "Where are you from? And where do you live?", "el": "Από πού είσαι; Και πού μένεις;", "items": ["w02d1-01", "w02d1-04"]},
+            {"type": "say", "en": "I'm from Australia. (A sample: then say your own.)", "el": "Είμαι από την Αυστραλία.", "items": ["w02d1-02"]},
+            {"type": "say", "en": "I have my own company. I also work for a company.", "el": "Έχω δική μου εταιρεία. Δουλεύω και σε μια εταιρεία.", "items": ["w02d2-07", "w02d2-09"]},
+            {"type": "say", "en": "How is work going? It's going well!", "el": "Πώς πάει η δουλειά; Καλά πάει!", "items": ["w02d2-10", "w02d2-11"]},
+            {"type": "say", "en": "Who is she? I don't know.", "el": "Ποια είναι αυτή; Δεν ξέρω.", "items": ["w02d3-07", "w02d3-10"]},
+            {"type": "say", "en": "How are you, Mrs Anna? (polite)", "el": "Τι κάνετε, κυρία Άννα;", "items": ["w02d4-10"]},
+            {"type": "say", "en": "Grandma is eighty years old.", "el": "Η γιαγιά είναι ογδόντα χρονών.", "items": ["w02d4-06", "w02d4-08"]},
+            {"type": "say", "en": "I wake up at seven and go to work at half past eight.", "el": "Ξυπνάω στις εφτά και πάω στη δουλειά στις οχτώ και μισή.", "items": ["w02d5-11", "w02d5-12", "w02d5-03", "w02d5-04"]}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Read aloud",
+          "intro": "A short text you have not seen. Read each line aloud, then hear it.",
+          "questions": [
+            {"type": "readAloud", "el": "Η θεία Βούλα μένει στον Πειραιά.", "en": "Aunt Voula lives in Piraeus."},
+            {"type": "readAloud", "el": "Είναι εξήντα χρονών και δουλεύει πολύ.", "en": "She is sixty and works a lot."},
+            {"type": "readAloud", "el": "Ξυπνάει κάθε μέρα στις έξι και μισή.", "en": "She wakes up every day at half past six."},
+            {"type": "readAloud", "el": "Το βράδυ είναι στο σπίτι με την οικογένεια.", "en": "In the evening she is at home with the family."}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "A short text",
+          "questions": [
+            {"type": "write", "task": "Write three lines to introduce yourself to aunt Voula: your name, where you are from and where you are staying, and your work. The country in the model is a sample: use your own.", "model": {"el": "Γεια σου, θεία Βούλα! Είμαι ο Κρις, από τον Καναδά. Τώρα μένω στην Αθήνα. Έχω δική μου εταιρεία και δουλεύω και σε μια εταιρεία.", "en": "Hi, aunt Voula! I'm Chris, from Canada (a sample). Now I'm staying in Athens. I have my own company and I also work for a company."}, "checklist": ["Three lines: who, from and staying, work.", "από τον / από την before the country; στην Αθήνα.", "Every word of two or more syllables has its stress mark."]}
+          ]
+        }
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Βούλα", "who": "uncle Nikos's sister, 60, from Piraeus. Curious, friendly, asks everything about you. Uses εσύ with you from the start."},
+      "setting": "Coffee at aunt Eleni's. She has just met you and wants to know all about you.",
+      "goals": [
+        "Tell her where you are from, where you live and where you are staying now.",
+        "Explain your work: your own company and the company you also work for.",
+        "Answer her age question your way, and ask hers.",
+        "Describe your day with three times.",
+        "Ask her three questions with three different question words."
+      ],
+      "opener": "Ώστε εσύ είσαι ο Κρις! Έλα, κάτσε. Λοιπόν, από πού είσαι;"
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Introduce yourself to a relative in Greek for one minute without stopping: name, where you are from and live, work, age, your day. Then ask them three questions.",
+      "phrases": [
+        {"el": "Είμαι ο Κρις.", "en": "I'm Chris."},
+        {"el": "Είμαι από… Μένω…", "en": "I'm from… I live…"},
+        {"el": "Έχω δική μου εταιρεία.", "en": "I have my own company."},
+        {"el": "Ξυπνάω στις… Το πρωί δουλεύω.", "en": "I wake up at… In the morning I work."},
+        {"el": "Εσύ; Πού μένεις; Τι δουλειά κάνεις;", "en": "And you? Where do you live? What do you do?"}
+      ],
+      "relativeNote": {"el": "Ένα λεπτό μιλάω μόνο ελληνικά, χωρίς να σταματήσω. Μετά πες μου δύο λάθη που έκανα.", "en": "For one minute I speak only Greek, without stopping. Then tell me two mistakes I made."},
+      "selfCheck": [
+        "One minute without stopping and without English.",
+        "I asked three questions with three question words.",
+        {"el": "Μόνο ελληνικά!", "en": "Greek only!"}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write a short self-introduction for the family group chat: greet everyone, your name, where you are staying, your work, and one line about your day.",
+      "model": {"el": "Γεια σας! Είμαι ο Κρις. Τώρα μένω στη θεία Ελένη, στο Παγκράτι. Έχω δική μου εταιρεία. Δουλεύω το πρωί και το απόγευμα, και το βράδυ είμαι εδώ!", "en": "Hi everyone! I'm Chris. Now I'm staying at aunt Eleni's, in Pagrati. I have my own company. I work in the morning and the afternoon, and in the evening I'm here!"},
+      "checklist": [
+        "Γεια σας: you are writing to several people.",
+        "στη θεία Ελένη: στη before θ.",
+        "One line about your day with a part of the day."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ο Κρις", "en": "Chris"},
+      "text": [
+        {"el": "Ο Κρις είναι ο ανιψιός μου.", "en": "Chris is my nephew."},
+        {"el": "Τώρα μένει εδώ, στο σπίτι μας, στο Παγκράτι.", "en": "Now he is staying here, at our house, in Pagrati."},
+        {"el": "Έχει δική του εταιρεία και δουλεύει στην τεχνητή νοημοσύνη.", "en": "He has his own company and works in artificial intelligence."},
+        {"el": "Δουλεύει και σε μια άλλη εταιρεία.", "en": "He also works for another company."},
+        {"el": "Ξυπνάει νωρίς και δουλεύει πολύ.", "en": "He wakes up early and works a lot."},
+        {"el": "Μιλάει λίγο ελληνικά, αλλά καταλαβαίνει πολλά. Μπράβο του!", "en": "He speaks a little Greek, but understands a lot. Good for him!"}
+      ],
+      "gloss": [
+        {"el": "ο ανιψιός μου", "en": "my nephew"},
+        {"el": "δική του", "en": "his own"},
+        {"el": "άλλη", "en": "other, another"},
+        {"el": "αλλά καταλαβαίνει πολλά", "en": "but he understands a lot"},
+        {"el": "μπράβο του", "en": "good for him"}
+      ],
+      "questions": [
+        {"type": "tf", "q": "Chris is staying at Eleni's in Pagrati.", "answer": true, "why": "«Τώρα μένει εδώ, στο σπίτι μας, στο Παγκράτι.»"},
+        {"type": "mc", "q": "What does Eleni say about his Greek?", "options": ["He speaks it perfectly", "He speaks a little but understands a lot", "He doesn't understand anything"], "answer": 1},
+        {"type": "mc", "q": "How many companies does he work with?", "options": ["One", "Three", "Two"], "answer": 2}
+      ],
+      "retell": "Retell Eleni's message about Chris from memory: 60 seconds, then 45, then 30. Then say it about yourself with «Είμαι…, μένω…, έχω…»."
+    }
+  }
+}

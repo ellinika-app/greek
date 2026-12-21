@@ -1,0 +1,199 @@
+{
+  "id": "w11d5",
+  "week": 11,
+  "day": 5,
+  "kind": "lesson",
+  "art": "letter",
+  "title": {"el": "Γράμμα, φωτογραφία, παιχνίδι ρόλων", "en": "A friendly letter, a picture, a role play"},
+  "canDo": {"el": "Μπορώ να γράψω ένα φιλικό γράμμα 80-100 λέξεων και να μιλήσω ένα λεπτό για μια φωτογραφία.", "en": "I can write a friendly letter of 80 to 100 words and speak for a minute about a picture."},
+  "grammarId": "g-w11d5",
+  "items": [
+    {"id": "w11d5-01", "type": "chunk", "el": "Αγαπητέ μου, Αγαπητή μου", "en": "My dear (opening a friendly letter)", "note": "Αγαπητέ μου Νίκο, (to a man), Αγαπητή μου Δάφνη, (to a woman). Friendlier still: Γεια σου, Δάφνη!"},
+    {"id": "w11d5-02", "type": "chunk", "el": "σου γράφω για να", "en": "I'm writing to", "note": "Says why you write: Σου γράφω για να σε ευχαριστήσω."},
+    {"id": "w11d5-03", "type": "chunk", "el": "σε ευχαριστώ για", "en": "thank you for", "note": "για + the thing: σε ευχαριστώ για το δώρο. Polite: σας ευχαριστώ για…"},
+    {"id": "w11d5-04", "type": "chunk", "el": "ήθελα να σου πω", "en": "I wanted to tell you", "note": "The past ήθελα makes it softer, as in English."},
+    {"id": "w11d5-05", "type": "chunk", "el": "περιμένω νέα σου", "en": "I look forward to hearing from you", "note": "The friendly twin of περιμένω την απάντησή σας."},
+    {"id": "w11d5-06", "type": "chunk", "el": "με αγάπη", "en": "with love", "note": "Closing a letter to family."},
+    {"id": "w11d5-07", "type": "chunk", "el": "φιλιά πολλά", "en": "lots of kisses", "note": "Closing a letter or message to family and close friends."},
+    {"id": "w11d5-08", "type": "word", "el": "επίσης", "en": "also; you too", "note": "In a letter: also. As a reply to a wish (Καλή όρεξη!): you too."},
+    {"id": "w11d5-09", "type": "word", "el": "τέλος", "en": "finally; the end", "note": "Τέλος, … opens the last point of a letter."},
+    {"id": "w11d5-10", "type": "chunk", "el": "για παράδειγμα", "en": "for example", "link": "παράδειγμα gives English 'paradigm'."},
+    {"id": "w11d5-11", "type": "chunk", "el": "στη φωτογραφία βλέπω", "en": "in the photo I see", "note": "The first sentence of the picture task in the speaking exam."},
+    {"id": "w11d5-12", "type": "word", "el": "υπάρχει, υπάρχουν", "en": "there is, there are", "note": "υπάρχει for one thing, υπάρχουν for several. In speech people also say έχει: έχει πολύ κόσμο."},
+    {"id": "w11d5-13", "type": "word", "el": "φοράει", "en": "he / she is wearing", "note": "From φοράω: φοράω, φοράς, φοράει."},
+    {"id": "w11d5-14", "type": "word", "el": "κρατάει", "en": "he / she is holding", "note": "From κρατάω, the verb of κράτα το (keep it)."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Μια προφορική εξέταση", "en": "A speaking exam"},
+      "setting": "A practice A2 speaking exam: personal questions, a photo, then a role play with the examiner playing Chris's friend.",
+      "speakers": {"A": {"name": "εξεταστής", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Καλημέρα. Πώς σας λένε;", "en": "Good morning. What's your name?"},
+        {"s": "B", "el": "Καλημέρα σας. Με λένε Κρις.", "en": "Good morning. My name is Chris."},
+        {"s": "A", "el": "Τι σας αρέσει να κάνετε το Σαββατοκύριακο;", "en": "What do you like doing at the weekend?"},
+        {"s": "B", "el": "Μου αρέσει να βγαίνω με φίλους και να πηγαίνω στο γυμναστήριο.", "en": "I like going out with friends and going to the gym."},
+        {"s": "A", "el": "Ωραία. Τώρα κοιτάξτε τη φωτογραφία. Τι βλέπετε;", "en": "Good. Now look at the photo. What do you see?"},
+        {"s": "B", "el": "Στη φωτογραφία βλέπω μια οικογένεια σε ένα τραπέζι. Υπάρχουν πολλά φαγητά.", "en": "In the photo I see a family at a table. There's lots of food."},
+        {"s": "A", "el": "Τι κάνουν οι άνθρωποι;", "en": "What are the people doing?"},
+        {"s": "B", "el": "Μια γιαγιά κρατάει ένα μεγάλο γλυκό. Ένα παιδί φοράει καπέλο. Νομίζω ότι έχουν γιορτή.", "en": "A grandmother is holding a big cake. A child is wearing a hat. I think they're having a celebration."},
+        {"s": "A", "el": "Πολύ καλά. Τι γιορτή, κατά τη γνώμη σας;", "en": "Very good. What celebration, in your opinion?"},
+        {"s": "B", "el": "Μάλλον γενέθλια, γιατί υπάρχουν κεριά στο γλυκό.", "en": "Probably a birthday, because there are candles on the cake."},
+        {"s": "A", "el": "Ωραία. Τελευταίο μέρος: τώρα μιλάμε στον ενικό. Είμαι ο φίλος σου ο Πέτρος.", "en": "Good. Last part: now we use εσύ. I'm your friend Petros."},
+        {"s": "B", "el": "Γεια σου, Πέτρο! Την Κυριακή έχω τη γιορτή μου. Κάνω τραπέζι στο σπίτι. Θα έρθεις;", "en": "Hi, Petros! On Sunday it's my name day. I'm having people over. Will you come?"},
+        {"s": "A", "el": "Χρόνια πολλά! Βέβαια. Τι ώρα; Να φέρω κάτι;", "en": "Happy name day! Of course. What time? Shall I bring something?"},
+        {"s": "B", "el": "Στις οχτώ. Αν θέλεις, φέρε ένα κρασί. Θα περάσουμε τέλεια!", "en": "At eight. If you like, bring a wine. We'll have a great time!"}
+      ],
+      "gloss": [
+        {"el": "κοιτάξτε", "en": "look (polite)"},
+        {"el": "το καπέλο", "en": "hat"},
+        {"el": "τα κεριά", "en": "candles"},
+        {"el": "το μέρος", "en": "part"},
+        {"el": "κάνω τραπέζι", "en": "I have people over for a meal"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι αρέσει στον Κρις να κάνει το Σαββατοκύριακο;", "en": "What does Chris like doing at the weekend?"}, "options": ["Να διαβάζει", "Να βγαίνει και να πηγαίνει στο γυμναστήριο", "Να μαγειρεύει"], "answer": 1, "items": ["w11d3-08", "w11d3-11"]},
+        {"type": "mc", "q": {"el": "Ποια κρατάει το γλυκό;", "en": "Who is holding the cake?"}, "options": ["Η γιαγιά", "Το παιδί", "Η μαμά"], "answer": 0, "items": ["w11d5-14"]},
+        {"type": "tf", "q": {"el": "Ο Κρις νομίζει ότι η γιορτή στη φωτογραφία είναι γάμος.", "en": "Chris thinks the celebration in the photo is a wedding."}, "answer": false, "why": "«Μάλλον γενέθλια.»", "items": ["w11d5-11", "w11d5-12"]},
+        {"type": "mc", "q": {"el": "Τι φοράει το παιδί;", "en": "What is the child wearing?"}, "options": ["Πουκάμισο", "Μπουφάν", "Καπέλο"], "answer": 2, "items": ["w11d5-13"]},
+        {"type": "mc", "q": {"el": "Τι λέει πρώτα ο Πέτρος για τη γιορτή του Κρις;", "en": "What does Petros say first about Chris's name day?"}, "options": ["Καλό ταξίδι!", "Χρόνια πολλά!", "Να ζήσετε!"], "answer": 1, "items": ["w11d1-01"]}
+      ],
+      "shadow": [3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Ένα φιλικό γράμμα", "en": "A friendly letter"},
+      "explain": "The A2 exam's first writing task is a friendly letter. Open with Αγαπητέ μου Νίκο, or Γεια σου, Δάφνη! Say why you write: Σου γράφω για να… Then two or three short parts joined with επίσης, γι' αυτό and τέλος. Close with Περιμένω νέα σου! and Φιλιά πολλά or Με αγάπη, then your name. For a photo: Στη φωτογραφία βλέπω… Υπάρχει… Φοράει… Κρατάει…",
+      "examples": [
+        {"el": "Αγαπητή μου Δάφνη, σου γράφω για να σε ευχαριστήσω.", "en": "My dear Dafni, I'm writing to thank you."},
+        {"el": "Επίσης, ήθελα να σου πω τα νέα μου.", "en": "Also, I wanted to tell you my news."},
+        {"el": "Στη φωτογραφία βλέπω μια γυναίκα που κρατάει ένα δώρο.", "en": "In the photo I see a woman who is holding a present."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "My dear Dafni, (opening a letter)", "el": "Αγαπητή μου Δάφνη,", "items": ["w11d5-01"]},
+        {"en": "I'm writing to tell you my news.", "el": "Σου γράφω για να σου πω τα νέα μου.", "items": ["w11d5-02"]},
+        {"en": "Thank you for the lovely present.", "el": "Σε ευχαριστώ για το ωραίο δώρο.", "items": ["w11d5-03", "w06d5-12"]},
+        {"en": "I wanted to tell you something.", "el": "Ήθελα να σου πω κάτι.", "items": ["w11d5-04"]},
+        {"en": "I look forward to hearing from you! With love,", "el": "Περιμένω νέα σου! Με αγάπη,", "items": ["w11d5-05", "w11d5-06"]},
+        {"en": "Lots of kisses, Chris", "el": "Φιλιά πολλά, Κρις", "items": ["w11d5-07"]},
+        {"en": "Also, I've started going to the gym.", "el": "Επίσης, ξεκίνησα γυμναστήριο.", "items": ["w11d5-08", "w11d3-11", "w06d4-10"], "note": "Also right: άρχισα γυμναστήριο, or γράφτηκα σε γυμναστήριο (I joined a gym)."},
+        {"en": "Finally, thank you for everything.", "el": "Τέλος, σε ευχαριστώ για όλα.", "items": ["w11d5-09", "w11d5-03"]},
+        {"en": "I like going out, for example to the cinema.", "el": "Μου αρέσει να βγαίνω, για παράδειγμα για σινεμά.", "items": ["w11d5-10", "w11d3-08"]},
+        {"en": "In the photo I see a family at a taverna.", "el": "Στη φωτογραφία βλέπω μια οικογένεια σε μια ταβέρνα.", "items": ["w11d5-11"]},
+        {"en": "There's a big table. There's lots of food.", "el": "Υπάρχει ένα μεγάλο τραπέζι. Υπάρχουν πολλά φαγητά.", "items": ["w11d5-12"]},
+        {"en": "The woman is wearing a white shirt.", "el": "Η γυναίκα φοράει ένα άσπρο πουκάμισο.", "items": ["w11d5-13", "w07d3-10", "w06d2-03"]},
+        {"en": "The man is holding a drink.", "el": "Ο άντρας κρατάει ένα ποτό.", "items": ["w11d5-14", "w11d3-13", "w07d3-09"]},
+        {"en": "I think they're having a good time.", "el": "Νομίζω ότι περνάνε καλά.", "items": ["w11d3-14", "w09d3-01"]},
+        {"en": "Shall we go for a walk tomorrow?", "el": "Πάμε μια βόλτα αύριο;", "items": ["w11d3-12"]},
+        {"en": "Are we going out on Saturday? It's my name day!", "el": "Θα βγούμε το Σάββατο; Έχω τη γιορτή μου!", "items": ["w11d3-09", "w05d5-11"]},
+        {"en": "Happy name day, Petros!", "el": "Χρόνια πολλά, Πέτρο!", "items": ["w11d1-01"]},
+        {"en": "Have a good trip, and good luck!", "el": "Καλό ταξίδι και καλή επιτυχία!", "items": ["w11d1-09", "w11d1-08"]},
+        {"en": "Thanks, I appreciate it, Petros!", "el": "Να είσαι καλά, Πέτρο!", "items": ["w11d1-06"]},
+        {"en": "When I come to Athens, I'll call you.", "el": "Όταν έρθω στην Αθήνα, θα σε πάρω τηλέφωνο.", "items": ["w09d5-04", "w04d3-08"]},
+        {"en": "Dafni is planning to travel in September.", "el": "Η Δάφνη σκοπεύει να ταξιδέψει τον Σεπτέμβριο.", "items": ["w09d5-01", "w09d5-07", "w09d5-10"]},
+        {"en": "I can't wait for the holidays!", "el": "Ανυπομονώ για τις διακοπές!", "items": ["w09d5-13", "w09d5-14"]},
+        {"en": "I hope to see you in Athens.", "el": "Ελπίζω να σε δω στην Αθήνα.", "items": ["w09d5-02", "w02d1-05"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "order", "en": "My dear Nikos, I'm writing to thank you.", "tokens": ["Αγαπητέ", "μου", "Νίκο,", "σου", "γράφω", "για", "να", "σε", "ευχαριστήσω."], "items": ["w11d5-01", "w11d5-02"]},
+        {"type": "match", "q": {"el": "Όπως στις εξετάσεις: ένωσε τα δύο μισά του γράμματος.", "en": "Exam style: join the two halves of each line of the letter."}, "pairs": [["Σου γράφω", "για να σου πω τα νέα μου."], ["Σε ευχαριστώ", "για το ωραίο δώρο."], ["Περιμένω", "νέα σου!"], ["Ήθελα να σου πω", "ότι η γιαγιά είναι καλά."], ["Φιλιά", "πολλά!"]], "items": ["w11d5-02", "w11d5-03", "w11d5-05", "w11d5-04", "w11d5-07"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four."}, "el": "Η Αθήνα είναι τέλεια. ___, ο καιρός είναι πολύ ωραίος.", "en": "Athens is perfect. Also, the weather is very nice.", "options": ["Επίσης", "Γι' αυτό", "Τέλος", "Για παράδειγμα"], "answer": 0, "items": ["w11d5-08"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four."}, "el": "Είχα πολλή δουλειά. ___ δεν σου έγραψα.", "options": ["Επίσης", "Γι' αυτό", "Τέλος", "Για παράδειγμα"], "answer": 1, "items": ["w09d2-06"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four."}, "el": "Μου αρέσει το φαγητό εδώ, ___ ο μουσακάς.", "options": ["επίσης", "γι' αυτό", "τέλος", "για παράδειγμα"], "answer": 3, "items": ["w11d5-10"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four."}, "el": "___, σε ευχαριστώ για όλα. Φιλιά!", "en": "Finally, thank you for everything. Kisses!", "options": ["Επίσης", "Γι' αυτό", "Τέλος", "Για παράδειγμα"], "answer": 2, "items": ["w11d5-09"]},
+        {"type": "mc", "q": {"el": "Πώς κλείνεις ένα φιλικό γράμμα;", "en": "How do you close a friendly letter?"}, "options": ["Με εκτίμηση,", "Φιλιά πολλά,", "Αγαπητέ κύριε,", "Σας ευχαριστώ εκ των προτέρων."], "answer": 1, "items": ["w11d5-07", "w10d5-14"]},
+        {"type": "mc", "q": {"el": "Πώς κλείνεις ένα γράμμα στη γιαγιά;", "en": "How do you close a letter to grandma?"}, "options": ["Με εκτίμηση,", "Περιμένω την απάντησή σας.", "Αγαπητή κυρία,", "Με αγάπη,"], "answer": 3, "items": ["w11d5-06"]},
+        {"type": "gap", "el": "Στη φωτογραφία ___ δύο παιδιά.", "en": "In the photo there are two children.", "options": ["υπάρχει", "υπάρχουν", "φοράει"], "answer": 1, "items": ["w11d5-12", "w11d5-11"]},
+        {"type": "gap", "el": "Η γιαγιά ___ ένα μεγάλο γλυκό.", "en": "Grandma is holding a big cake.", "options": ["κρατάει", "φοράει", "υπάρχει"], "answer": 0, "items": ["w11d5-14"]},
+        {"type": "gap", "el": "Ο παππούς ___ ένα μαύρο μπουφάν.", "en": "Grandpa is wearing a black jacket.", "options": ["κρατάει", "βγαίνει", "φοράει"], "answer": 2, "items": ["w11d5-13"]},
+        {"type": "transform", "q": {"el": "Κάν' το φιλικό (εσύ).", "en": "Make it friendly (εσύ)."}, "from": "Σας ευχαριστώ για τη βοήθεια. Περιμένω την απάντησή σας.", "el": "Σε ευχαριστώ για τη βοήθεια. Περιμένω νέα σου!", "items": ["w11d5-03", "w11d5-05"]},
+        {"type": "tf", "q": {"el": "Γράμμα: «Αγαπητή μου Ελένη, σου γράφω από την Κέρκυρα…» Η Ελένη γράφει το γράμμα.", "en": "A letter: 'My dear Eleni, I'm writing to you from Corfu…' Eleni is writing the letter."}, "answer": false, "why": "Eleni receives it: Αγαπητή μου Ελένη is the opening.", "items": ["w11d5-01", "w11d5-02"]},
+        {"type": "order", "en": "Are we going out tonight? There's a good film.", "tokens": ["Θα", "βγούμε", "απόψε;", "Έχει", "μια", "καλή", "ταινία."], "items": ["w11d3-09", "w11d3-10"]},
+        {"type": "gap", "el": "Όταν ___ στην Αθήνα, θα σε κεράσω έναν καφέ.", "options": ["έρχομαι", "θα έρθω", "έρθω"], "answer": 2, "items": ["w09d5-04"]},
+        {"type": "speak", "task": {"el": "Όπως στις εξετάσεις: διάλεξε μια φωτογραφία στο κινητό σου και μίλησε ένα λεπτό: πού είναι, ποιοι είναι, τι φοράνε, τι κρατάνε, τι νομίζεις ότι γίνεται.", "en": "Exam style: pick a photo on your phone and talk for one minute: where it is, who is there, what they are wearing and holding, what you think is happening."}, "seconds": 60, "model": {"el": "Στη φωτογραφία βλέπω μια οικογένεια σε μια ταβέρνα δίπλα στη θάλασσα. Υπάρχουν πολλά φαγητά στο τραπέζι, για παράδειγμα ψάρι και σαλάτα. Η γιαγιά φοράει ένα άσπρο πουκάμισο και κρατάει ένα ποτό. Ένα παιδί τρώει παγωτό. Νομίζω ότι είναι καλοκαίρι, γιατί κάνει ζέστη και έχει ήλιο. Μάλλον έχουν γιορτή. Περνάνε πολύ καλά!", "en": "In the photo I see a family at a taverna by the sea. There's lots of food on the table, for example fish and salad. Grandma is wearing a white shirt and holding a drink. A child is eating ice cream. I think it's summer, because it's hot and sunny. They're probably celebrating. They're having a great time!"}, "rubric": [
+          {"el": "Μίλησα ένα λεπτό χωρίς μεγάλες παύσεις.", "en": "I spoke for a minute without long silences."},
+          {"el": "Είπα «υπάρχει», «φοράει», «κρατάει».", "en": "I used υπάρχει, φοράει, κρατάει."},
+          {"el": "Ένωσα προτάσεις με «και», «αλλά», «γιατί».", "en": "I linked sentences with και, αλλά, γιατί."},
+          {"el": "Είπα μία γνώμη: «νομίζω ότι…».", "en": "I gave one opinion: νομίζω ότι…"}
+        ]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "εξεταστής", "who": "an examiner for the Greek A2 exam, calm and friendly. Uses εσείς in parts 1 and 2; in part 3 plays your friend Petros and uses εσύ.", "address": "εσείς"},
+      "setting": "A practice A2 speaking exam in three parts: personal questions, describing a photo, then a role play from a card (inviting a friend to your name-day party).",
+      "goals": [
+        {"el": "Μέρος 1: απάντησε σε 4-5 προσωπικές ερωτήσεις με πλήρεις προτάσεις.", "en": "Part 1: answer 4-5 personal questions in full sentences."},
+        {"el": "Μέρος 2: περίγραψε τη φωτογραφία ένα λεπτό: υπάρχει, φοράει, κρατάει.", "en": "Part 2: describe the photo for a minute: υπάρχει, φοράει, κρατάει."},
+        {"el": "Μέρος 3: κάλεσε τον φίλο σου στη γιορτή σου: πότε, πού, τι να φέρει.", "en": "Part 3: invite your friend to your name-day party: when, where, what to bring."},
+        {"el": "Ένωσε τις προτάσεις με «και», «αλλά», «γιατί», «επίσης».", "en": "Link your sentences with και, αλλά, γιατί, επίσης."}
+      ],
+      "opener": "Καλημέρα σας. Καθίστε, παρακαλώ. Πώς σας λένε;",
+      "twist": "There is no picture, so in part 2 the examiner describes the photo in two sentences first (a family at a beach taverna: a grandmother holding a plate, a child in a red hat, the sea behind) and Chris must describe it back in his own words for a minute. In part 3 the friend cannot come at the time Chris suggests, so Chris must offer another time."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Περίγραψε σε έναν συγγενή μια οικογενειακή φωτογραφία, ένα λεπτό, στα ελληνικά. Μετά άκου τον συγγενή να περιγράφει μία.", "en": "Describe a family photo to a relative for one minute, in Greek. Then they describe one to you."},
+      "phrases": [
+        {"el": "Στη φωτογραφία βλέπω…", "en": "In the photo I see…"},
+        {"el": "Υπάρχουν πολλά παιδιά.", "en": "There are lots of children."},
+        {"el": "Η γιαγιά φοράει…", "en": "Grandma is wearing…"},
+        {"el": "Ο παππούς κρατάει…", "en": "Grandpa is holding…"},
+        {"el": "Νομίζω ότι είναι καλοκαίρι, γιατί…", "en": "I think it's summer, because…"}
+      ],
+      "relativeNote": {"el": "Θα σου περιγράψω μια φωτογραφία για ένα λεπτό. Μην με σταματήσεις. Στο τέλος πες μου δύο λάθη. Μετά περίγραψέ μου εσύ μία.", "en": "I'll describe a photo to you for one minute. Don't stop me. At the end tell me two mistakes. Then you describe one to me."},
+      "selfCheck": [
+        {"el": "Μίλησα ένα λεπτό χωρίς αγγλικά.", "en": "I spoke for a minute with no English."},
+        {"el": "Είπα «υπάρχει» ή «υπάρχουν» σωστά.", "en": "I used υπάρχει or υπάρχουν correctly."},
+        {"el": "Κατάλαβα τη φωτογραφία του συγγενή.", "en": "I understood my relative's photo."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Exam style: a friendly letter of 80 to 100 words to a friend. Thank them for something and tell them your news.",
+      "model": {"el": "Αγαπητή μου Σοφία, σου γράφω για να σε ευχαριστήσω για το ωραίο Σαββατοκύριακο στο σπίτι σου. Πέρασα τέλεια! Το φαγητό ήταν πολύ νόστιμο και η βόλτα στη θάλασσα πολύ ωραία. Επίσης, ήθελα να σου πω τα νέα μου. Ξεκίνησα γυμναστήριο και πηγαίνω τρεις φορές την εβδομάδα. Η δουλειά πάει καλά, αλλά είμαι λίγο κουρασμένος. Μαθαίνω και ελληνικά κάθε μέρα, γι' αυτό σου γράφω στα ελληνικά! Αν έχεις χρόνο την άλλη εβδομάδα, θα σε κεράσω έναν καφέ. Τέλος, χαιρετίσματα στην οικογένειά σου. Περιμένω νέα σου! Φιλιά πολλά, Κρις", "en": "My dear Sofia, I'm writing to thank you for the lovely weekend at your house. I had a wonderful time! The food was delicious and the walk by the sea very nice. Also, I wanted to tell you my news. I've started going to the gym and I go three times a week. Work is going well, but I'm a bit tired. I'm also learning Greek every day, that's why I'm writing to you in Greek! If you have time next week, I'll treat you to a coffee. Finally, say hello to your family. I look forward to hearing from you! Lots of kisses, Chris"},
+      "checklist": [
+        {"el": "Αρχή: Αγαπητή μου… / Αγαπητέ μου…", "en": "Opening: Αγαπητή μου… / Αγαπητέ μου…"},
+        "Why you write: σου γράφω για να…",
+        "Linking words: επίσης, γι' αυτό, τέλος.",
+        "Closing: Περιμένω νέα σου! Φιλιά πολλά, + your name. 80 to 100 words."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ένα γράμμα από τη Θεσσαλονίκη", "en": "A letter from Thessaloniki"},
+      "text": [
+        {"el": "Αγαπητέ μου Κρις,", "en": "My dear Chris,"},
+        {"el": "σου γράφω από τη Θεσσαλονίκη! Ήθελα να σου πω τα νέα μου.", "en": "I'm writing to you from Thessaloniki! I wanted to tell you my news."},
+        {"el": "Βρήκα καινούργια δουλειά σε μια εταιρεία με υπολογιστές και μένω σε ένα μικρό διαμέρισμα κοντά στη θάλασσα.", "en": "I found a new job at a computer company and I live in a small flat near the sea."},
+        {"el": "Μου αρέσει πολύ η πόλη, αλλά κάνει πιο πολύ κρύο από την Αθήνα.", "en": "I like the city a lot, but it's colder than Athens."},
+        {"el": "Τα Σαββατοκύριακα βγαίνω με τους συναδέλφους μου. Επίσης, πηγαίνω στο γήπεδο: εδώ όλοι είναι ΠΑΟΚ!", "en": "At weekends I go out with my colleagues. I also go to the stadium: here everyone supports PAOK!"},
+        {"el": "Τον Οκτώβριο έχω γενέθλια. Αν έρθεις ποτέ στη Θεσσαλονίκη, σε περιμένω!", "en": "My birthday is in October. If you ever come to Thessaloniki, I'll be waiting for you!"},
+        {"el": "Τέλος, χαιρετίσματα στη θεία σου και στον θείο σου.", "en": "Finally, say hello to your aunt and uncle."},
+        {"el": "Περιμένω νέα σου! Με αγάπη, Σοφία", "en": "I look forward to hearing from you! With love, Sofia"}
+      ],
+      "gloss": [
+        {"el": "το γήπεδο", "en": "stadium"},
+        {"el": "ΠΑΟΚ", "en": "a Thessaloniki football club"}
+      ],
+      "questions": [
+        {"type": "tf", "q": {"el": "Η Σοφία μένει στην Αθήνα.", "en": "Sofia lives in Athens."}, "answer": false, "why": "In Thessaloniki.", "items": ["w11d5-02"]},
+        {"type": "tf", "q": {"el": "Βρήκε καινούργια δουλειά.", "en": "She found a new job."}, "answer": true, "items": ["w11d5-04"]},
+        {"type": "tf", "q": {"el": "Η Θεσσαλονίκη είναι πιο ζεστή από την Αθήνα.", "en": "Thessaloniki is warmer than Athens."}, "answer": false, "why": "κάνει πιο πολύ κρύο", "items": ["w08d4-01"]},
+        {"type": "tf", "q": {"el": "Τα γενέθλιά της είναι τον Οκτώβριο.", "en": "Her birthday is in October."}, "answer": true, "items": ["w09d5-10"]},
+        {"type": "mc", "q": {"el": "Τι κάνει τα Σαββατοκύριακα;", "en": "What does she do at weekends?"}, "options": ["Δουλεύει.", "Πηγαίνει στο χωριό.", "Βγαίνει με συναδέλφους και πάει στο γήπεδο.", "Μένει σπίτι."], "answer": 2, "items": ["w11d3-08", "w11d5-08"]}
+      ],
+      "retell": "Tell Sofia's news to a relative as if you got the letter today: where she is, her job, her flat, her weekends, the invitation. 60 seconds, then 45, then 30."
+    }
+  }
+}

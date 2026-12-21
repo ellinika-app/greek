@@ -1,0 +1,191 @@
+{
+  "id": "w03d3",
+  "week": 3,
+  "day": 3,
+  "kind": "lesson",
+  "art": "taverna",
+  "title": "At the taverna",
+  "canDo": "I can ask for a table, say what I eat and drink, and order for myself.",
+  "grammarId": "g-w03d3",
+  "items": [
+    {"id": "w03d3-01", "type": "chunk", "el": "μιλάς ελληνικά;", "en": "do you speak Greek?", "note": "Polite or to several: Μιλάτε ελληνικά;"},
+    {"id": "w03d3-02", "type": "word", "el": "μιλάμε", "en": "we speak, we talk"},
+    {"id": "w03d3-03", "type": "word", "el": "ρωτάω", "en": "I ask"},
+    {"id": "w03d3-04", "type": "word", "el": "διψάω", "en": "I'm thirsty", "note": "Like πεινάω: one verb, no 'I am'."},
+    {"id": "w03d3-05", "type": "word", "el": "τρώω", "en": "I eat", "note": "τρώω, τρως, τρώει, τρώμε, τρώτε, τρώνε."},
+    {"id": "w03d3-06", "type": "word", "el": "πίνω", "en": "I drink", "note": "A plain -ω verb: πίνω, πίνεις, πίνει."},
+    {"id": "w03d3-07", "type": "word", "el": "η ταβέρνα", "en": "taverna"},
+    {"id": "w03d3-08", "type": "word", "el": "το τραπέζι", "en": "table", "link": "As in trapezium, from the Greek for 'little table'."},
+    {"id": "w03d3-09", "type": "chunk", "el": "ένα τραπέζι για τέσσερις", "en": "a table for four", "note": "For people: για δύο, για τρεις, για τέσσερις."},
+    {"id": "w03d3-10", "type": "word", "el": "ο κατάλογος", "en": "menu", "note": "Asking for it: Τον κατάλογο, παρακαλώ.", "link": "As in catalogue."},
+    {"id": "w03d3-11", "type": "chunk", "el": "τι θα φάμε;", "en": "what shall we eat?"},
+    {"id": "w03d3-12", "type": "chunk", "el": "για μένα", "en": "for me", "note": "Για σένα; = for you?"},
+    {"id": "w03d3-13", "type": "word", "el": "η μπίρα", "en": "beer"},
+    {"id": "w03d3-14", "type": "chunk", "el": "για όλους", "en": "for everyone"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Στην ταβέρνα", "en": "At the taverna"},
+      "setting": "A taverna in Pagrati with uncle Nikos and aunt Eleni. Nikos has been coming here for years.",
+      "speakers": {"A": {"name": "θείος Νίκος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Λοιπόν, ένα τραπέζι για τέσσερις. Η Δάφνη έρχεται μετά.", "en": "So, a table for four. Dafni is coming later."},
+        {"s": "B", "el": "Μου αρέσει η ταβέρνα, θείε! Πού είναι ο κατάλογος;", "en": "I like this taverna, uncle! Where's the menu?"},
+        {"s": "A", "el": "Κατάλογος; Δεν χρειάζεται! Ξέρω τι τρώμε εδώ.", "en": "Menu? No need! I know what we eat here."},
+        {"s": "B", "el": "Τι θα φάμε, λοιπόν;", "en": "So what shall we eat?"},
+        {"s": "A", "el": "Χωριάτικη, τζατζίκι, μπιφτέκια, πατάτες, ψάρι… για όλους!", "en": "Greek salad, tzatziki, meat patties, chips, fish… for everyone!"},
+        {"s": "B", "el": "Πολύ φαγητό! Εγώ τρώω λίγο.", "en": "That's a lot of food! I eat a little."},
+        {"s": "A", "el": "Λίγο; Όχι! Εδώ τρώμε πολύ. Πεινάς;", "en": "A little? No! Here we eat a lot. Are you hungry?"},
+        {"s": "B", "el": "Ναι, πεινάω. Και διψάω!", "en": "Yes, I'm hungry. And thirsty!"},
+        {"s": "A", "el": "Τι πίνεις; Κρασί, μπίρα;", "en": "What are you drinking? Wine, beer?"},
+        {"s": "B", "el": "Για μένα μια μπίρα, παρακαλώ.", "en": "A beer for me, please."},
+        {"s": "A", "el": "Εγώ, κρασί. Ο σερβιτόρος μιλάει γρήγορα, ε; Καταλαβαίνεις;", "en": "Wine for me. The waiter talks fast, eh? Do you understand?"},
+        {"s": "B", "el": "Λίγο. Ρωτάω «Τι σημαίνει;», και μετά μιλάμε!", "en": "A little. I ask 'What does it mean?', and then we talk!"},
+        {"s": "A", "el": "Μπράβο! Μιλάς ελληνικά σαν Αθηναίος!", "en": "Well done! You speak Greek like an Athenian!"},
+        {"s": "B", "el": "Ευχαριστώ, θείε! Στην υγειά μας!", "en": "Thanks, uncle! Cheers!"}
+      ],
+      "gloss": [
+        {"el": "έρχεται", "en": "is coming"},
+        {"el": "δεν χρειάζεται", "en": "no need"},
+        {"el": "χωριάτικη", "en": "Greek village salad"},
+        {"el": "μπιφτέκια", "en": "grilled meat patties"},
+        {"el": "ο σερβιτόρος μιλάει γρήγορα", "en": "the waiter talks fast"},
+        {"el": "σαν Αθηναίος", "en": "like an Athenian"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How many people is the table for?", "options": ["Two", "Four", "Six"], "answer": 1, "items": ["w03d3-09"]},
+        {"type": "mc", "q": "Why doesn't Nikos need the menu?", "options": ["He knows what they eat here", "He can't read it", "The waiter tells them"], "answer": 0, "items": ["w03d3-10"]},
+        {"type": "tf", "q": "Chris is thirsty.", "answer": true, "why": "«Και διψάω!»", "items": ["w03d3-04"]},
+        {"type": "mc", "q": "What does Chris drink?", "options": ["Wine", "Water", "A beer"], "answer": 2, "items": ["w03d3-06", "w03d3-13", "w03d3-12"]},
+        {"type": "mc", "q": "What does Chris do when he doesn't understand the waiter?", "options": ["He speaks English", "He asks what it means", "He lets Nikos order"], "answer": 1, "items": ["w03d3-03"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Μιλάω, μιλάς, μιλάει", "en": "Verbs in -άω"},
+      "explain": "Some verbs end in -άω, not -ω. You know μιλάω and πεινάω. Their endings: μιλάω, μιλάς, μιλάει, μιλάμε, μιλάτε, μιλάνε. The same for ρωτάω, διψάω, αγαπάω, ξυπνάω. τρώω (I eat) is close: τρώω, τρως, τρώει, τρώμε, τρώτε, τρώνε. πίνω (I drink) is a plain -ω verb: πίνω, πίνεις, πίνει.",
+      "examples": [
+        {"el": "Μιλάς ελληνικά;", "en": "Do you speak Greek?"},
+        {"el": "Τι τρώμε σήμερα;", "en": "What are we eating today?"},
+        {"el": "Διψάω. Πίνω λίγο νερό.", "en": "I'm thirsty. I'll drink some water."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Do you speak Greek?", "el": "Μιλάς ελληνικά;", "items": ["w03d3-01"]},
+        {"en": "At the table we speak Greek.", "el": "Στο τραπέζι μιλάμε ελληνικά.", "items": ["w03d3-02", "w03d3-08"]},
+        {"en": "I'm asking: what does it mean?", "el": "Ρωτάω: τι σημαίνει;", "items": ["w03d3-03", "w01d4-07"]},
+        {"en": "I'm thirsty.", "el": "Διψάω.", "items": ["w03d3-04"]},
+        {"en": "I eat a little.", "el": "Τρώω λίγο.", "items": ["w03d3-05", "w01d3-14"]},
+        {"en": "I drink water.", "el": "Πίνω νερό.", "items": ["w03d3-06", "w01d3-05"]},
+        {"en": "A table for four, please.", "el": "Ένα τραπέζι για τέσσερις, παρακαλώ.", "items": ["w03d3-08", "w03d3-09"]},
+        {"en": "The menu, please.", "el": "Τον κατάλογο, παρακαλώ.", "items": ["w03d3-10"]},
+        {"en": "What shall we eat?", "el": "Τι θα φάμε;", "items": ["w03d3-11"]},
+        {"en": "A beer for me, please.", "el": "Μια μπίρα για μένα, παρακαλώ.", "items": ["w03d3-12", "w03d3-13"]},
+        {"en": "Salad for everyone.", "el": "Σαλάτα για όλους.", "items": ["w03d3-14", "w03d1-08"]},
+        {"en": "I like this taverna.", "el": "Μου αρέσει η ταβέρνα.", "items": ["w03d3-07", "w03d1-01"]},
+        {"en": "Do you like the wine?", "el": "Σου αρέσει το κρασί;", "items": ["w03d1-03", "w03d1-12"]},
+        {"en": "I don't like meat. I eat fish.", "el": "Δεν μου αρέσει το κρέας. Τρώω ψάρι.", "items": ["w03d1-04", "w03d1-06", "w03d1-07", "w03d3-05"]},
+        {"en": "Would you like wine? (to several people)", "el": "Θέλετε κρασί;", "items": ["w02d4-14", "w03d1-12"]},
+        {"en": "We are five.", "el": "Είμαστε πέντε.", "items": ["w02d4-11"]},
+        {"en": "We have a table for four.", "el": "Έχουμε τραπέζι για τέσσερις.", "items": ["w02d4-13", "w03d3-09"]},
+        {"en": "How are you all?", "el": "Τι κάνετε;", "items": ["w02d4-10"]},
+        {"en": "A coffee with milk, please.", "el": "Έναν καφέ με γάλα, παρακαλώ.", "items": ["w01d3-09", "w01d3-11", "w01d3-07"]},
+        {"en": "No sugar for me.", "el": "Χωρίς ζάχαρη για μένα.", "items": ["w01d3-12", "w01d3-08", "w03d3-12"]},
+        {"en": "Are you thirsty, grandpa? A little water?", "el": "Διψάς, παππού; Λίγο νερό;", "items": ["w03d3-04", "w01d3-05", "w01d3-14"]},
+        {"en": "What are you drinking, uncle?", "el": "Τι πίνεις, θείε;", "items": ["w03d3-06"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "___ ελληνικά;", "en": "Do you speak Greek?", "options": ["Μιλάω", "Μιλάμε", "Μιλάς"], "answer": 2, "items": ["w03d3-01"]},
+        {"type": "gap", "el": "Εμείς ___ ελληνικά.", "options": ["μιλάμε", "μιλάς", "μιλάει"], "answer": 0, "items": ["w03d3-02"]},
+        {"type": "transform", "q": "Say it about yourself.", "from": "Ο Νίκος τρώει πολύ.", "el": "Τρώω πολύ.", "items": ["w03d3-05"]},
+        {"type": "transform", "q": "Ask your aunt.", "from": "Πίνω κρασί.", "el": "Πίνεις κρασί;", "items": ["w03d3-06"]},
+        {"type": "match", "q": "Match.", "pairs": [["διψάω", "I'm thirsty"], ["πεινάω", "I'm hungry"], ["ρωτάω", "I ask"], ["τρώω", "I eat"], ["πίνω", "I drink"]], "items": ["w03d3-04", "w03d3-03", "w03d3-05", "w03d3-06"]},
+        {"type": "order", "en": "A table for four, please.", "tokens": ["Ένα", "τραπέζι", "για", "τέσσερις,", "παρακαλώ."], "items": ["w03d3-08", "w03d3-09"]},
+        {"type": "mc", "q": "You want to see the menu:", "options": ["Τον λογαριασμό, παρακαλώ.", "Τον κατάλογο, παρακαλώ.", "Για όλους."], "answer": 1, "items": ["w03d3-10"]},
+        {"type": "gap", "el": "Μια μπίρα για ___, παρακαλώ.", "options": ["μου", "με", "μένα"], "answer": 2, "items": ["w03d3-12", "w03d3-13"]},
+        {"type": "mc", "q": "Uncle orders one big salad for the whole table. He says:", "options": ["Για μένα.", "Για όλους.", "Για τέσσερις."], "answer": 1, "items": ["w03d3-14"]},
+        {"type": "mc", "q": "«Τι θα φάμε;» means…", "options": ["What shall we eat?", "What are you drinking?", "Where is the taverna?"], "answer": 0, "items": ["w03d3-11", "w03d3-07"]},
+        {"type": "gap", "el": "Μου ___ τα λαχανικά.", "options": ["αρέσει", "αρέσουν", "αγαπάω"], "answer": 1, "items": ["w03d1-02", "w03d1-09"]},
+        {"type": "gap", "el": "Δεν μου αρέσει ___ κρέας.", "options": ["ο", "η", "το"], "answer": 2, "items": ["w03d1-04", "w03d1-06"]},
+        {"type": "gap", "el": "Πόσων χρονών ___, κύριε Στέλιο;", "options": ["είσαι", "είστε", "είμαστε"], "answer": 1, "why": "εσείς with Mr Stelios.", "items": ["w02d4-07", "w02d4-12"]},
+        {"type": "gap", "el": "Έναν καφέ ___ ζάχαρη, παρακαλώ.", "en": "A coffee without sugar, please.", "options": ["χωρίς", "με", "και"], "answer": 0, "items": ["w01d3-12", "w01d3-09"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θείος Νίκος", "who": "your uncle, 62. Generous and teasing; orders far too much food for everyone."},
+      "setting": "A taverna in Pagrati with the family. He takes charge of the order.",
+      "goals": [
+        "Say what you eat and what you drink.",
+        "Order one thing «για μένα».",
+        "Refuse one dish politely and say why, with γιατί.",
+        "Ask him what he is eating and drinking."
+      ],
+      "opener": "Λοιπόν, Κρις! Τι τρως, τι πίνεις; Εγώ παραγγέλνω για όλους!",
+      "twist": "When the food arrives there is a dish nobody ordered. Ask what it is and whether it is for everyone."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative what the family always orders at a taverna, and learn the names of two dishes. Say each name back and ask if they like it.",
+      "phrases": [
+        {"el": "Τι τρώμε στην ταβέρνα;", "en": "What do we eat at the taverna?"},
+        {"el": "Πώς το λένε αυτό;", "en": "What is this called?"},
+        {"el": "Σου αρέσει;", "en": "Do you like it?"},
+        {"el": "Για μένα, μια μπίρα.", "en": "A beer for me."},
+        {"el": "Τι πίνεις;", "en": "What do you drink?"}
+      ],
+      "relativeNote": {"el": "Πες μου τι τρώμε πάντα στην ταβέρνα. Πες τα σιγά, να τα γράψω.", "en": "Tell me what we always eat at the taverna. Say it slowly so I can write it down."},
+      "selfCheck": [
+        "I learned the names of two dishes.",
+        "I used τρώω and πίνω in full sentences.",
+        {"el": "Μιλάμε μόνο ελληνικά!", "en": "We speak only Greek!"}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text uncle Nikos to invite him to a taverna: when, and a table for how many.",
+      "model": {"el": "Γεια σου, θείε! Θέλεις ταβέρνα αύριο το βράδυ; Στις εννιά, ένα τραπέζι για τέσσερις. Τρώμε ψάρι!", "en": "Hi, uncle! Do you want to go to a taverna tomorrow evening? At nine, a table for four. We'll eat fish!"},
+      "checklist": [
+        "A time with στις.",
+        "για τέσσερις: τέσσερις for people.",
+        "A question that ends with ;"
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ο κατάλογος", "en": "The menu"},
+      "text": [
+        {"el": "Χωριάτικη σαλάτα: 8 €", "en": "Greek salad: 8"},
+        {"el": "Τζατζίκι: 4,50 €", "en": "Tzatziki: 4.50"},
+        {"el": "Μπιφτέκια με πατάτες: 10 €", "en": "Meat patties with chips: 10"},
+        {"el": "Κοτόπουλο με λαχανικά: 9 €", "en": "Chicken with vegetables: 9"},
+        {"el": "Ψάρι της ημέρας: 14 €", "en": "Fish of the day: 14"},
+        {"el": "Μπίρα: 4 €", "en": "Beer: 4"},
+        {"el": "Κρασί χύμα, μισό κιλό: 6 €", "en": "House wine, half a kilo: 6"}
+      ],
+      "gloss": [
+        {"el": "χωριάτικη", "en": "Greek village salad"},
+        {"el": "μπιφτέκια", "en": "grilled meat patties"},
+        {"el": "κοτόπουλο", "en": "chicken"},
+        {"el": "της ημέρας", "en": "of the day"},
+        {"el": "χύμα", "en": "house wine, from the barrel"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What is the most expensive?", "options": ["Fish of the day", "Meat patties with chips", "Greek salad"], "answer": 0},
+        {"type": "mc", "q": "How much is a beer?", "options": ["€6", "€4", "€4.50"], "answer": 1},
+        {"type": "tf", "q": "House wine is sold by weight here.", "answer": true, "why": "«μισό κιλό»: tavernas sell house wine by the half kilo."}
+      ],
+      "retell": "Order for four from the menu aloud: two dishes for everyone, a drink for you, a drink for uncle. 60 seconds, then 45, then 30."
+    }
+  }
+}

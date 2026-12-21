@@ -1,0 +1,102 @@
+{
+  "id": "diagnostic",
+  "kind": "diagnostic",
+  "title": "Where you start",
+  "intro": "About 20 minutes. Nothing here is graded as pass or fail. It finds what your ear already knows, so the course skips it, and how well you read the letters. Guessing is fine; so is 'no idea'.",
+  "minutes": 20,
+  "sections": [
+    {
+      "skill": "listening",
+      "title": "By ear",
+      "intro": "You hear Greek. Tap what it means. The last six are harder on purpose.",
+      "questions": [
+        {"type": "mc", "audio": "Καλημέρα!", "options": ["Good morning", "Good night", "Thank you"], "answer": 0, "items": ["w01d1-03"]},
+        {"type": "mc", "audio": "Ευχαριστώ.", "options": ["Please", "Thank you", "Sorry"], "answer": 1, "items": ["w01d1-12"]},
+        {"type": "mc", "audio": "Τι κάνεις;", "options": ["How are you?", "What is your name?", "Where are you?"], "answer": 0, "items": ["w01d1-06"]},
+        {"type": "mc", "audio": "Όχι.", "options": ["Yes", "No", "OK"], "answer": 1, "items": ["w01d1-11"]},
+        {"type": "mc", "audio": "Ναι.", "options": ["No", "Yes", "Now"], "answer": 1, "items": ["w01d1-10"]},
+        {"type": "mc", "audio": "Καληνύχτα!", "options": ["Good evening", "Good night", "Good morning"], "answer": 1, "items": ["w01d1-05"]},
+        {"type": "mc", "audio": "Η γιαγιά.", "options": ["Grandma", "Aunt", "Mum"], "answer": 0, "items": ["w01d2-03"]},
+        {"type": "mc", "audio": "Ο παππούς.", "options": ["Dad", "Grandpa", "Uncle"], "answer": 1, "items": ["w01d2-04"]},
+        {"type": "mc", "audio": "Η θεία.", "options": ["Aunt", "Grandma", "Family"], "answer": 0, "items": ["w01d2-05"]},
+        {"type": "mc", "audio": "Το παιδί.", "options": ["The food", "The bread", "The child"], "answer": 2, "items": ["w01d2-07"]},
+        {"type": "mc", "audio": "Θέλω νερό.", "options": ["I want water", "I want coffee", "I don't want water"], "answer": 0, "items": ["w01d3-01", "w01d3-05"]},
+        {"type": "mc", "audio": "Δεν θέλω καφέ.", "options": ["I want a coffee", "I don't want coffee", "Do you want coffee?"], "answer": 1, "items": ["w01d3-03", "w01d3-04"]},
+        {"type": "mc", "audio": "Με ζάχαρη.", "options": ["Without sugar", "With milk", "With sugar"], "answer": 2, "items": ["w01d3-11", "w01d3-08"]},
+        {"type": "mc", "audio": "Δεν καταλαβαίνω.", "options": ["I don't understand", "I don't want", "I don't know"], "answer": 0, "items": ["w01d4-02"]},
+        {"type": "mc", "audio": "Πιο σιγά, παρακαλώ.", "options": ["Again, please", "Slower, please", "Louder, please"], "answer": 1, "items": ["w01d4-04"]},
+        {"type": "mc", "audio": "Συγγνώμη.", "options": ["Sorry", "Thanks", "OK"], "answer": 0, "items": ["w01d4-06"]},
+        {"type": "mc", "audio": "Τρία.", "options": ["Two", "Three", "Four"], "answer": 1, "items": ["w01d4-11"]},
+        {"type": "mc", "audio": "Οχτώ.", "options": ["Six", "Seven", "Eight"], "answer": 2, "items": ["w01d5-13"]},
+        {"type": "mc", "audio": "Έλα, κάτσε.", "options": ["Come, sit down", "Come, eat", "Go, sit down"], "answer": 0, "items": ["w01d5-01", "w01d5-02"]},
+        {"type": "mc", "audio": "Πεινάς;", "options": ["Are you tired?", "Are you hungry?", "Are you thirsty?"], "answer": 1, "items": ["w01d5-07"]},
+        {"type": "mc", "audio": "Χόρτασα.", "options": ["I'm full", "I'm hungry", "I'm tired"], "answer": 0, "items": ["w01d5-10"]},
+        {"type": "mc", "audio": "Είναι πολύ νόστιμο.", "options": ["It's very hot", "It's very nice", "It's very tasty"], "answer": 2, "items": ["w01d5-05"]},
+        {"type": "mc", "audio": "Πού μένεις;", "options": ["Where do you live?", "Where are you going?", "What is your name?"], "answer": 0},
+        {"type": "mc", "audio": "Τι ώρα είναι;", "options": ["What day is it?", "How much is it?", "What time is it?"], "answer": 2},
+        {"type": "mc", "audio": "Πόσο κάνει αυτό;", "options": ["What is this?", "How much is this?", "Where is this?"], "answer": 1},
+        {"type": "mc", "audio": "Μου αρέσει πολύ η Αθήνα.", "options": ["I like Athens a lot", "I live in Athens", "I'm going to Athens"], "answer": 0},
+        {"type": "mc", "audio": "Χθες πήγα στη δουλειά.", "options": ["Tomorrow I'll go to work", "Yesterday I went to work", "Today I'm at work"], "answer": 1},
+        {"type": "mc", "audio": "Θα έρθεις αύριο;", "options": ["Did you come yesterday?", "Are you coming now?", "Will you come tomorrow?"], "answer": 2}
+      ]
+    },
+    {
+      "skill": "speaking",
+      "title": "Out loud",
+      "intro": "Say the Greek aloud, then listen and mark yourself honestly. Close enough to be understood counts as right.",
+      "questions": [
+        {"type": "say", "en": "Hi! (to your grandmother)", "el": "Γεια σου!", "items": ["w01d1-01"]},
+        {"type": "say", "en": "Thank you.", "el": "Ευχαριστώ.", "items": ["w01d1-12"]},
+        {"type": "say", "en": "How are you?", "el": "Τι κάνεις;", "items": ["w01d1-06"]},
+        {"type": "say", "en": "Fine. And you?", "el": "Καλά. Εσύ;", "items": ["w01d1-07", "w01d1-09"]},
+        {"type": "say", "en": "Good evening!", "el": "Καλησπέρα!", "items": ["w01d1-04"]},
+        {"type": "say", "en": "My mum.", "el": "Η μαμά μου.", "items": ["w01d2-01", "w01d2-13"]},
+        {"type": "say", "en": "A coffee, please.", "el": "Έναν καφέ, παρακαλώ.", "items": ["w01d3-09"]},
+        {"type": "say", "en": "I don't understand.", "el": "Δεν καταλαβαίνω.", "items": ["w01d4-02"]},
+        {"type": "say", "en": "I speak a little Greek.", "el": "Μιλάω λίγο ελληνικά.", "items": ["w01d4-09"]},
+        {"type": "say", "en": "It's delicious.", "el": "Είναι νόστιμο.", "items": ["w01d5-05"]},
+        {"type": "say", "en": "Cheers!", "el": "Στην υγειά μας!", "items": ["w01d5-12"]},
+        {"type": "say", "en": "Count from one to five.", "el": "Ένα, δύο, τρία, τέσσερα, πέντε.", "items": ["w01d4-11", "w01d4-12"]},
+        {"type": "say", "en": "Where is the metro?", "el": "Πού είναι το μετρό;"},
+        {"type": "say", "en": "What time is it?", "el": "Τι ώρα είναι;"},
+        {"type": "say", "en": "Yesterday I went to work.", "el": "Χθες πήγα στη δουλειά."},
+        {"type": "say", "en": "I'll call you tomorrow.", "el": "Θα σε πάρω τηλέφωνο αύριο."}
+      ]
+    },
+    {
+      "skill": "letters",
+      "title": "Reading the letters",
+      "intro": "Read each word aloud, then hear it. Mark it right only if every sound matched.",
+      "questions": [
+        {"type": "readAloud", "el": "νερό", "en": "water"},
+        {"type": "readAloud", "el": "γάλα", "en": "milk"},
+        {"type": "readAloud", "el": "δέκα", "en": "ten"},
+        {"type": "readAloud", "el": "θέλω", "en": "I want"},
+        {"type": "readAloud", "el": "χαρά", "en": "joy"},
+        {"type": "readAloud", "el": "βιβλίο", "en": "book"},
+        {"type": "readAloud", "el": "ψωμί", "en": "bread"},
+        {"type": "readAloud", "el": "ξένος", "en": "foreigner, stranger"},
+        {"type": "readAloud", "el": "ζωή", "en": "life"},
+        {"type": "readAloud", "el": "ούζο", "en": "ouzo"},
+        {"type": "readAloud", "el": "παιδί", "en": "child"},
+        {"type": "readAloud", "el": "αύριο", "en": "tomorrow"},
+        {"type": "readAloud", "el": "μπαμπάς", "en": "dad"},
+        {"type": "readAloud", "el": "ντομάτα", "en": "tomato"},
+        {"type": "readAloud", "el": "τζατζίκι", "en": "tzatziki"},
+        {"type": "readAloud", "el": "οικογένεια", "en": "family"}
+      ]
+    },
+    {
+      "skill": "reading",
+      "title": "Signs",
+      "intro": "What does the sign say?",
+      "questions": [
+        {"type": "mc", "q": "ΦΑΡΜΑΚΕΙΟ", "options": ["Bakery", "Pharmacy", "Bank"], "answer": 1},
+        {"type": "mc", "q": "ΕΞΟΔΟΣ", "options": ["Exit", "Entrance", "Toilets"], "answer": 0},
+        {"type": "mc", "q": "ΤΡΑΠΕΖΑ", "options": ["Restaurant", "Station", "Bank"], "answer": 2},
+        {"type": "mc", "q": "Ανοιχτό", "options": ["Open", "Closed", "Free"], "answer": 0},
+        {"type": "mc", "q": "Καφές 2 €  ·  Τσάι 2,50 €", "options": ["The coffee is cheaper", "The tea is cheaper", "Same price"], "answer": 0}
+      ]
+    }
+  ]
+}

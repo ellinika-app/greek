@@ -1,0 +1,113 @@
+{
+  "id": "w04d6",
+  "week": 4,
+  "day": 6,
+  "kind": "review",
+  "art": "exam",
+  "title": "Week 4 review and Checkpoint 1",
+  "canDo": "I can hold a five-minute conversation about myself, food and plans, and arrange a meeting.",
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 10},
+    "listen": {
+      "minutes": 5,
+      "title": {"el": "Το τραπέζι της Κυριακής", "en": "Sunday lunch"},
+      "setting": "A month in. You call aunt Eleni to arrange Sunday lunch for the whole family.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Τι κάνεις, αγόρι μου;", "en": "Hello, Chris! How are you, my boy?"},
+        {"s": "B", "el": "Μια χαρά, θεία! Λοιπόν, τι λες να φάμε όλοι μαζί την Κυριακή;", "en": "Great, auntie! So, how about we all eat together on Sunday?"},
+        {"s": "A", "el": "Ωραία ιδέα! Πού; Στη γιαγιά;", "en": "Nice idea! Where? At grandma's?"},
+        {"s": "B", "el": "Όχι, στο σπίτι μου. Θα κάνω εγώ το φαγητό!", "en": "No, at my place. I'll do the cooking!"},
+        {"s": "A", "el": "Σοβαρά; Μπράβο! Τι ώρα;", "en": "Really? Well done! What time?"},
+        {"s": "B", "el": "Στις δύο. Μπορείς;", "en": "At two. Can you?"},
+        {"s": "A", "el": "Εγώ μπορώ, αλλά ο θείος δουλεύει μέχρι τις τρεις.", "en": "I can, but your uncle works until three."},
+        {"s": "B", "el": "Κρίμα. Στις τρεις και μισή, λοιπόν;", "en": "What a pity. Half past three, then?"},
+        {"s": "A", "el": "Σύμφωνοι! Τι να φέρω;", "en": "Agreed! What should I bring?"},
+        {"s": "B", "el": "Ένα γλυκό! Και θα πάρω τηλέφωνο τη γιαγιά και τη Δάφνη.", "en": "A dessert! And I'll call grandma and Dafni."},
+        {"s": "A", "el": "Τέλεια. Τα λέμε την Κυριακή!", "en": "Perfect. See you on Sunday!"},
+        {"s": "B", "el": "Τα λέμε, θεία!", "en": "See you, auntie!"}
+      ],
+      "gloss": [
+        {"el": "σοβαρά;", "en": "really? seriously?"},
+        {"el": "μέχρι τις τρεις", "en": "until three"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Where will they eat?", "options": ["At grandma's", "At Chris's", "At a taverna"], "answer": 1, "items": ["w04d4-06"]},
+        {"type": "mc", "q": "Why do they change the time?", "options": ["Uncle works until three", "Grandma is tired", "Dafni is late"], "answer": 0, "items": ["w04d5-10"]},
+        {"type": "mc", "q": "What time in the end?", "options": ["At two", "At three", "At half past three"], "answer": 2, "items": ["w02d5-04"]},
+        {"type": "tf", "q": "Eleni will bring a dessert.", "answer": true, "why": "«Τι να φέρω;» «Ένα γλυκό!»", "items": ["w04d4-13"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9]
+    },
+    "exam": {"minutes": 30, "test": "checkpoint-1"}
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, always offering coffee and food."},
+      "setting": "A full catch-up in her kitchen, then you arrange Sunday lunch together: day, time, place and what each person brings.",
+      "goals": [
+        "Catch up: say how you are, how work is going and what you like to eat.",
+        "Suggest Sunday lunch and agree the day, the time and the place.",
+        {"el": "Πες τι θα φέρεις και ρώτα τι θα φέρει εκείνη.", "en": "Say what you'll bring and ask what she'll bring."},
+        "Refuse one thing kindly, with a reason."
+      ],
+      "opener": "Έλα, Κρις! Τι κάνεις, αγόρι μου; Πώς πάει η δουλειά;",
+      "twist": "When everything is agreed, she says grandma wants the lunch at her own flat in Kypseli instead; agree the new place and check the time still works."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "A five-minute call in Greek with a relative that ends with a real arrangement: a meal, a coffee or a call. At the end they name two things to fix; say both again, correctly.",
+      "phrases": [
+        {"el": "Τι κάνεις; Πώς πάει η δουλειά;", "en": "How are you? How's work going?"},
+        {"el": "Τι λες να φάμε μαζί την Κυριακή;", "en": "How about we eat together on Sunday?"},
+        {"el": "Τι ώρα; Στις δύο;", "en": "What time? At two?"},
+        {"el": "Πού θα βρεθούμε;", "en": "Where shall we meet?"},
+        {"el": "Θα φέρω ένα γλυκό.", "en": "I'll bring a dessert."},
+        {"el": "Σύμφωνοι! Τα λέμε την Κυριακή!", "en": "Agreed! See you on Sunday!"}
+      ],
+      "relativeNote": {"el": "Πέντε λεπτά μόνο ελληνικά! Στο τέλος, πες μου δύο πράγματα που πρέπει να διορθώσω.", "en": "Five minutes of Greek only! At the end, tell me two things I need to fix."},
+      "selfCheck": [
+        {"el": "Πέντε λεπτά, μόνο ελληνικά.", "en": "Five minutes, Greek only."},
+        "We ended with a real day, time and place.",
+        "I said both corrections again aloud."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "A message to your aunt confirming the lunch: day, time, place and what you'll bring.",
+      "model": {"el": "Θεία, σύμφωνοι: την Κυριακή στις δύο, στο σπίτι σου. Θα φέρω κρασί και ένα γλυκό. Τα λέμε!", "en": "Auntie, agreed: Sunday at two, at your place. I'll bring wine and a dessert. See you!"},
+      "checklist": [
+        "Day, time and place are all there.",
+        "θα + verb for what you'll bring.",
+        {"el": "«Τα λέμε!» στο τέλος.", "en": "«Τα λέμε!» at the end."}
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ένα μήνυμα από τον θείο Νίκο", "en": "A message from uncle Nikos"},
+      "text": [
+        {"el": "Κρις, γεια σου!", "en": "Chris, hi!"},
+        {"el": "Την Κυριακή η θεία σου κάνει τραπέζι. Έρχεσαι;", "en": "On Sunday your aunt is having everyone over for lunch. Are you coming?"},
+        {"el": "Θα φάμε στις δύο, στο σπίτι μας στο Παγκράτι.", "en": "We'll eat at two, at our place in Pagrati."},
+        {"el": "Θα έρθει όλη η οικογένεια: η γιαγιά, ο παππούς, η Δάφνη.", "en": "The whole family will come: grandma, grandpa, Dafni."},
+        {"el": "Εγώ θα κάνω σουβλάκια στο μπαλκόνι!", "en": "I'll make souvlaki on the balcony!"},
+        {"el": "Μην φέρεις τίποτα. Μόνο έλα!", "en": "Don't bring anything. Just come!"},
+        {"el": "Πάρε με τηλέφωνο. Τα λέμε!", "en": "Give me a call. See you!"}
+      ],
+      "gloss": [
+        {"el": "κάνει τραπέζι", "en": "is having people over for a meal"},
+        {"el": "στο μπαλκόνι", "en": "on the balcony"},
+        {"el": "μην φέρεις τίποτα", "en": "don't bring anything"},
+        {"el": "μόνο", "en": "only, just"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Who is cooking on the balcony?", "options": ["Aunt Eleni", "Uncle Nikos", "Grandpa"], "answer": 1},
+        {"type": "tf", "q": "Chris has to bring wine.", "answer": false, "why": "«Μην φέρεις τίποτα.»"},
+        {"type": "mc", "q": "Who is coming?", "options": ["Only grandma", "Only Dafni", "The whole family"], "answer": 2}
+      ],
+      "retell": "Answer uncle Nikos aloud from memory: accept, repeat the day, the time and the place, and say what you'll bring anyway. 60 seconds, then 45, then 30."
+    }
+  }
+}

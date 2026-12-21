@@ -1,0 +1,17 @@
+{
+  "id": "w12d5",
+  "week": 12,
+  "day": 5,
+  "kind": "review",
+  "art": "exam",
+  "title": "Mock A2 exam: reading, listening, writing",
+  "canDo": "I can complete the three written papers of an A2 exam in the official time.",
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 0},
+    "exam": {"minutes": 55, "test": "mock-a2", "skills": ["reading", "listening"]}
+  },
+  "sessionB": {
+    "exam": {"minutes": 45, "test": "mock-a2", "skills": ["writing"]}
+  }
+}

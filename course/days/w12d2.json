@@ -1,0 +1,197 @@
+{
+  "id": "w12d2",
+  "week": 12,
+  "day": 2,
+  "kind": "lesson",
+  "art": "plane",
+  "title": "The journey",
+  "canDo": "I can explain my travel plans with dates and times and ask about departures, arrivals and delays.",
+  "grammarId": "g-w12d2",
+  "items": [
+    {"id": "w12d2-01", "type": "word", "el": "το αεροδρόμιο", "en": "airport"},
+    {"id": "w12d2-02", "type": "word", "el": "η πτήση", "en": "flight", "note": "Η πτήση έχει καθυστέρηση = the flight is delayed."},
+    {"id": "w12d2-03", "type": "word", "el": "φτάνω", "en": "I arrive", "note": "One event: θα φτάσω, να φτάσω, όταν φτάσω."},
+    {"id": "w12d2-04", "type": "word", "el": "έφτασα", "en": "I've arrived", "note": "The message everyone waits for the moment you land: «Έφτασα!»"},
+    {"id": "w12d2-05", "type": "chunk", "el": "καλώς ήρθες! — καλώς σε βρήκα!", "en": "welcome! — glad to be here! (the fixed reply)", "say": "καλώς ήρθες! καλώς σε βρήκα!", "note": "To several people, or politely: Καλώς ήρθατε! — Καλώς σας βρήκα!"},
+    {"id": "w12d2-06", "type": "word", "el": "η βαλίτσα", "en": "suitcase"},
+    {"id": "w12d2-07", "type": "word", "el": "το πλοίο", "en": "ship, ferry"},
+    {"id": "w12d2-08", "type": "word", "el": "το λιμάνι", "en": "port", "note": "The big one in Athens is ο Πειραιάς."},
+    {"id": "w12d2-09", "type": "chunk", "el": "πότε φεύγει;", "en": "when does it leave?", "note": "For a ship, a bus or a person."},
+    {"id": "w12d2-10", "type": "chunk", "el": "πότε φτάνει;", "en": "when does it arrive?"},
+    {"id": "w12d2-11", "type": "word", "el": "η καθυστέρηση", "en": "delay", "note": "έχει καθυστέρηση = it's delayed; έχει μία ώρα καθυστέρηση = it's an hour late."},
+    {"id": "w12d2-12", "type": "chunk", "el": "θα έρθεις να με πάρεις;", "en": "will you come and pick me up?", "note": "παίρνω also means 'pick someone up'."},
+    {"id": "w12d2-13", "type": "chunk", "el": "θα πάρω ταξί", "en": "I'll take a taxi"},
+    {"id": "w12d2-14", "type": "chunk", "el": "στις δέκα Απριλίου", "en": "on the tenth of April", "note": "Month in its του-form. Say your own dates aloud with the same pattern."},
+    {"id": "w12d2-15", "type": "chunk", "el": "για τρεις εβδομάδες", "en": "for three weeks"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Πότε φτάνεις;", "en": "When do you arrive?"},
+      "setting": {"el": "Ο θείος Νίκος παίρνει τηλέφωνο για να κανονίσει την άφιξή σου. Έχει και ένα σχέδιο για την Κέρκυρα.", "en": "Uncle Nikos calls to arrange your arrival. He also has a plan for Corfu."},
+      "speakers": {"A": {"name": "θείος Νίκος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Λοιπόν, πότε φτάνεις;", "en": "Hi, Chris! So, when do you arrive?"},
+        {"s": "B", "el": "Την Παρασκευή, θείε. Η πτήση φτάνει στις εφτά το βράδυ.", "en": "On Friday, uncle. The flight lands at seven in the evening."},
+        {"s": "A", "el": "Ωραία. Και για πόσο καιρό θα μείνεις;", "en": "Great. And how long will you stay?"},
+        {"s": "B", "el": "Για τρεις εβδομάδες. Θα έρθεις να με πάρεις από το αεροδρόμιο;", "en": "For three weeks. Will you come and pick me up from the airport?"},
+        {"s": "A", "el": "Βέβαια! Θα σε περιμένω στην έξοδο. Αν έχει καθυστέρηση, στείλε μου μήνυμα.", "en": "Of course! I'll wait for you at the exit. If there's a delay, text me."},
+        {"s": "B", "el": "Εντάξει. Αν δεν μπορείς, δεν πειράζει. Θα πάρω ταξί.", "en": "OK. If you can't, it doesn't matter. I'll take a taxi."},
+        {"s": "A", "el": "Τι ταξί; Θα έρθω! Να σου πω, η θεία κι εγώ θα πάμε στην Κέρκυρα για τρεις μέρες. Έλα μαζί μας!", "en": "What taxi? I'll come! Listen, your aunt and I are going to Corfu for three days. Come with us!"},
+        {"s": "B", "el": "Τέλεια! Με το αεροπλάνο;", "en": "Great! By plane?"},
+        {"s": "A", "el": "Όχι, με το αυτοκίνητο μέχρι την Ηγουμενίτσα και μετά με το πλοίο.", "en": "No, by car to Igoumenitsa and then by ferry."},
+        {"s": "B", "el": "Πότε φεύγει το πλοίο; Και πότε φτάνει;", "en": "When does the ferry leave? And when does it arrive?"},
+        {"s": "A", "el": "Φεύγει στις εφτά το πρωί και φτάνει στις εννιά.", "en": "It leaves at seven in the morning and arrives at nine."},
+        {"s": "B", "el": "Στις εφτά το πρωί; Σοβαρά;", "en": "At seven in the morning? Seriously?"},
+        {"s": "A", "el": "Χα! Θα ξυπνήσουμε στις τρεις. Θα κοιμηθείς στο αυτοκίνητο!", "en": "Ha! We'll get up at three. You'll sleep in the car!"},
+        {"s": "B", "el": "Εντάξει, θείε. Ανυπομονώ!", "en": "OK, uncle. I can't wait!"},
+        {"s": "A", "el": "Άντε, καλό ταξίδι! Μόλις φτάσεις, στείλε μου «Έφτασα!».", "en": "Right, have a good trip! As soon as you land, send me «I've arrived!»."},
+        {"s": "B", "el": "Σύμφωνοι! Τα λέμε στο αεροδρόμιο!", "en": "Deal! See you at the airport!"}
+      ],
+      "gloss": [
+        {"el": "το αεροπλάνο", "en": "plane"},
+        {"el": "η Ηγουμενίτσα", "en": "Igoumenitsa, the port in north-west Greece for the Corfu ferry"},
+        {"el": "θα κοιμηθείς", "en": "you'll sleep"},
+        {"el": "μόλις φτάσεις", "en": "as soon as you arrive"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πότε φτάνει ο Κρις;", "en": "When does Chris arrive?"}, "options": ["Την Παρασκευή, στις δέκα το βράδυ", "Την Παρασκευή, στις εφτά το πρωί", "Την Παρασκευή, στις εφτά το βράδυ"], "answer": 2, "items": ["w12d2-03"]},
+        {"type": "mc", "q": {"el": "Για πόσο καιρό θα μείνει;", "en": "How long will he stay?"}, "options": ["Για δύο εβδομάδες", "Για τρεις εβδομάδες", "Για τρεις μέρες"], "answer": 1, "items": ["w12d2-15"]},
+        {"type": "tf", "q": {"el": "Ο θείος Νίκος θα πάρει τον Κρις από το αεροδρόμιο.", "en": "Uncle Nikos will pick Chris up from the airport."}, "answer": true, "why": "«Τι ταξί; Θα έρθω!»", "items": ["w12d2-12", "w12d2-01"]},
+        {"type": "mc", "q": {"el": "Πώς θα πάνε στην Κέρκυρα;", "en": "How will they get to Corfu?"}, "options": ["Με το αυτοκίνητο και μετά με το πλοίο", "Με το αεροπλάνο", "Με το λεωφορείο και μετά με ταξί"], "answer": 0, "items": ["w12d2-07"]},
+        {"type": "mc", "q": {"el": "Τι θέλει ο θείος να του γράψει ο Κρις μόλις φτάσει;", "en": "What does uncle want Chris to text as soon as he lands?"}, "options": ["«Καλώς σε βρήκα!»", "«Έφτασα!»", "«Πότε φεύγει;»"], "answer": 1, "items": ["w12d2-04"]}
+      ],
+      "shadow": [1, 3, 5, 9, 11, 15]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Ημερομηνίες και «για πόσο»", "en": "Dates, and how long"},
+      "explain": "A date is στις + number + the month in its του-form: στις δέκα Απριλίου, στις είκοσι Ιουλίου, στις τρεις Οκτωβρίου. The numbers are feminine here (στις τέσσερις), because ημέρα is understood. Only 'the first' is different: την πρώτη Αυγούστου. Most months simply end in -ου: Απριλίου, Ιουλίου, Αυγούστου, Ιανουαρίου. How long takes για: για τρεις εβδομάδες, για δύο μέρες, για έναν μήνα.",
+      "examples": [
+        {"el": "Η Δάφνη φτάνει στις δέκα Απριλίου.", "en": "Dafni arrives on the tenth of April."},
+        {"el": "Η πτήση φεύγει την πρώτη Ιουλίου.", "en": "The flight leaves on the first of July."},
+        {"el": "Θα μείνω για τρεις εβδομάδες.", "en": "I'll stay for three weeks."}
+      ],
+      "link": "για + a length of time works like French «pour trois semaines»."
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Dafni arrives on the tenth of April.", "el": "Η Δάφνη φτάνει στις δέκα Απριλίου.", "items": ["w12d2-03", "w12d2-14"]},
+        {"en": "The flight leaves at nine in the morning.", "el": "Η πτήση φεύγει στις εννιά το πρωί.", "items": ["w12d2-02", "w02d5-05"]},
+        {"en": "I'll stay for three weeks.", "el": "Θα μείνω για τρεις εβδομάδες.", "items": ["w12d2-15"]},
+        {"en": "On the first of July I'll be at work.", "el": "Την πρώτη Ιουλίου θα είμαι στη δουλειά.", "items": ["w12d2-14", "w04d3-04"]},
+        {"en": "Uncle, will you come and pick me up from the airport?", "el": "Θείε, θα έρθεις να με πάρεις από το αεροδρόμιο;", "items": ["w12d2-12", "w12d2-01"]},
+        {"en": "If you can't, I'll take a taxi.", "el": "Αν δεν μπορείς, θα πάρω ταξί.", "items": ["w12d2-13", "w10d3-05"]},
+        {"en": "I've arrived! I'm at the exit.", "el": "Έφτασα! Είμαι στην έξοδο.", "items": ["w12d2-04", "w11d4-09"]},
+        {"en": "The flight is an hour late.", "el": "Η πτήση έχει μία ώρα καθυστέρηση.", "items": ["w12d2-11", "w12d2-02"]},
+        {"en": "I have one big suitcase.", "el": "Έχω μία μεγάλη βαλίτσα.", "items": ["w12d2-06", "w03d4-02"]},
+        {"en": "(Your aunt opens the door: «Καλώς ήρθες!») You answer:", "el": "Καλώς σε βρήκα!", "items": ["w12d2-05"]},
+        {"en": "When does the ferry leave? And when does it arrive?", "el": "Πότε φεύγει το πλοίο; Και πότε φτάνει;", "items": ["w12d2-09", "w12d2-10", "w12d2-07"]},
+        {"en": "The ferry leaves from the port at seven.", "el": "Το πλοίο φεύγει από το λιμάνι στις εφτά.", "items": ["w12d2-07", "w12d2-08"]},
+        {"en": "Sorry, I didn't catch that. Can you say it another way?", "el": "Συγγνώμη, δεν το έπιασα. Μπορείς να το πεις αλλιώς;", "items": ["w10d2-02", "w10d2-03"]},
+        {"en": "Half a minute, I'm not sure.", "el": "Μισό λεπτό, δεν είμαι σίγουρος.", "items": ["w10d2-05", "w10d2-07"]},
+        {"en": "I don't know if the flight is delayed.", "el": "Δεν ξέρω αν η πτήση έχει καθυστέρηση.", "items": ["w10d2-06", "w12d2-11"]},
+        {"en": "At seven in the morning? Seriously?", "el": "Στις εφτά το πρωί; Σοβαρά;", "items": ["w10d2-10"]},
+        {"en": "How do you say «boarding pass» in Greek?", "el": "Πώς λέγεται «boarding pass» στα ελληνικά;", "items": ["w10d2-04"]},
+        {"en": "Uncle, did your team win?", "el": "Θείε, κέρδισε η ομάδα σου;", "items": ["w11d3-01", "w11d3-06"]},
+        {"en": "Are we going out tonight? There's a match on.", "el": "Θα βγούμε απόψε; Έχει ματς.", "items": ["w11d3-09", "w11d3-03"]},
+        {"en": "Shall we go for a walk at the port?", "el": "Πάμε μια βόλτα στο λιμάνι;", "items": ["w11d3-12", "w12d2-08"]},
+        {"en": "I'm writing to tell you about my flight.", "el": "Σου γράφω για να σου πω για την πτήση μου.", "items": ["w11d5-02", "w12d2-02"]},
+        {"en": "Thank you for everything. I'm waiting for your news.", "el": "Σε ευχαριστώ για όλα. Περιμένω νέα σου.", "items": ["w11d5-03", "w11d5-05"]},
+        {"en": "Also, I wanted to tell you that I'll arrive late.", "el": "Επίσης, ήθελα να σου πω ότι θα φτάσω αργά.", "items": ["w11d5-08", "w11d5-04", "w12d2-03"]},
+        {"en": "With love, Chris.", "el": "Με αγάπη, Κρις.", "items": ["w11d5-06"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Η Δάφνη φτάνει στις δέκα ___.", "en": "Dafni arrives on the tenth of April.", "options": ["Απρίλιος", "Απριλίου", "τον Απρίλιο"], "answer": 1, "why": "A date takes the month's του-form.", "items": ["w12d2-14"]},
+        {"type": "gap", "el": "Θα μείνω ___ τρεις εβδομάδες.", "en": "I'll stay for three weeks.", "options": ["στις", "από", "για"], "answer": 2, "items": ["w12d2-15"]},
+        {"type": "gap", "el": "Η πτήση φεύγει ___ πρώτη Ιουλίου.", "en": "The flight leaves on the first of July.", "options": ["την", "στις", "το"], "answer": 0, "why": "Only 'the first' takes την.", "items": ["w12d2-14", "w12d2-02"]},
+        {"type": "match", "q": {"el": "Ταίριαξε.", "en": "Match."}, "pairs": [["το αεροδρόμιο", "airport"], ["το λιμάνι", "port"], ["η βαλίτσα", "suitcase"], ["η καθυστέρηση", "delay"], ["το πλοίο", "ferry"], ["η πτήση", "flight"]], "items": ["w12d2-01", "w12d2-08", "w12d2-06", "w12d2-11", "w12d2-07", "w12d2-02"]},
+        {"type": "mc", "q": {"el": "Η θεία σου λέει «Καλώς ήρθες!». Απαντάς:", "en": "Your aunt says «Καλώς ήρθες!». You answer:"}, "options": ["Καλώς ήρθες!", "Καλώς σε βρήκα!", "Καλό ταξίδι!"], "answer": 1, "items": ["w12d2-05"]},
+        {"type": "order", "en": "Will you come and pick me up?", "tokens": ["Θα", "έρθεις", "να", "με", "πάρεις;"], "items": ["w12d2-12"]},
+        {"type": "transform", "q": {"el": "Πες ότι έγινε ήδη.", "en": "Say it has already happened."}, "from": "Φτάνω στο αεροδρόμιο.", "el": "Έφτασα στο αεροδρόμιο.", "items": ["w12d2-03", "w12d2-04"]},
+        {"type": "mc", "q": {"el": "Θέλεις να μάθεις την ώρα που φεύγει το πλοίο. Ρωτάς:", "en": "You want to know when the ferry leaves. You ask:"}, "options": ["Πότε φτάνει το πλοίο;", "Πού είναι το λιμάνι;", "Πότε φεύγει το πλοίο;"], "answer": 2, "items": ["w12d2-09"]},
+        {"type": "transform", "q": {"el": "Πες το στη θεία και στον θείο μαζί.", "en": "Say it to your aunt and uncle together."}, "from": "Καλώς σε βρήκα!", "el": "Καλώς σας βρήκα!", "items": ["w12d2-05"]},
+        {"type": "order", "en": "I'll take a taxi from the airport.", "tokens": ["Θα", "πάρω", "ταξί", "από", "το", "αεροδρόμιο."], "items": ["w12d2-13", "w12d2-01"]},
+        {"type": "mc", "q": {"el": "Ο θείος μιλάει πολύ γρήγορα. Τι λες;", "en": "Uncle is talking very fast. What do you say?"}, "options": ["Σοβαρά;", "Δεν το έπιασα. Μπορείς να το πεις αλλιώς;", "Κατάλαβα, ευχαριστώ."], "answer": 1, "items": ["w10d2-02", "w10d2-03"]},
+        {"type": "gap", "el": "Δεν ___ αν η πτήση έχει καθυστέρηση.", "en": "I don't know if the flight is delayed.", "options": ["ξέρω", "είμαι", "ξέχασα"], "answer": 0, "items": ["w10d2-06", "w12d2-11"]},
+        {"type": "order", "en": "Thank you for everything. I'm waiting for your news.", "tokens": ["Σε", "ευχαριστώ", "για", "όλα.", "Περιμένω", "νέα", "σου."], "items": ["w11d5-03", "w11d5-05"]},
+        {"type": "gap", "el": "Σου γράφω ___ να σου πω την ώρα της πτήσης.", "en": "I'm writing to tell you the time of the flight.", "options": ["γιατί", "για", "από"], "answer": 1, "items": ["w11d5-02"]},
+        {"type": "match", "q": {"el": "Ταίριαξε.", "en": "Match."}, "pairs": [["κέρδισαν", "they won"], ["έχασαν", "they lost"], ["το ματς", "the match"], ["πάμε μια βόλτα;", "shall we go for a walk?"]], "items": ["w11d3-06", "w11d3-07", "w11d3-03", "w11d3-12"]},
+        {"type": "mc", "q": {"el": "«Φεύγω στις τρεις Οκτωβρίου.» Πότε φεύγει;", "en": "«Φεύγω στις τρεις Οκτωβρίου.» When is he leaving?"}, "options": ["13 October", "3 August", "3 October"], "answer": 2, "items": ["w12d2-14"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θείος Νίκος", "who": "your uncle, 62, retired from a bank, now helps at a friend's shop. Teases you, loves football and the islands, and has already planned everything."},
+      "setting": "A phone call to plan your arrival in Athens: the date and time of the flight, who picks you up, the suitcases. Then his plan for a few days in Κέρκυρα with him and θεία Ελένη: by plane, or by car to Ηγουμενίτσα and then the ferry.",
+      "goals": [
+        {"el": "Πες πότε φτάνεις (μέρα, μήνας, ώρα) και για πόσο καιρό θα μείνεις.", "en": "Say when you arrive (day, month, time) and how long you'll stay."},
+        {"el": "Ρώτα αν θα έρθει να σε πάρει από το αεροδρόμιο.", "en": "Ask if he'll come and pick you up from the airport."},
+        {"el": "Ρώτα πότε φεύγει και πότε φτάνει το πλοίο.", "en": "Ask when the ferry leaves and when it arrives."},
+        {"el": "Όταν δεν καταλαβαίνεις, πες «Δεν το έπιασα» ή «Τι εννοείς;».", "en": "When you don't understand, say «Δεν το έπιασα» or «Τι εννοείς;»."}
+      ],
+      "opener": "Έλα, Κρις! Λοιπόν, πότε φτάνεις;",
+      "twist": "Once everything is settled, say that the flight now shows a two-hour delay and that you can no longer come to the airport. He must change the plan (a taxi, or someone else) and say when he will arrive now."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Πες σε έναν συγγενή τις αληθινές σου ημερομηνίες: πότε φτάνεις, τι ώρα, για πόσο καιρό. Κανόνισε στα ελληνικά πώς θα πας από το αεροδρόμιο στο σπίτι.", "en": "Tell a relative your real dates: when you arrive, at what time, for how long. Arrange in Greek how you'll get from the airport to the house."},
+      "phrases": [
+        {"el": "Φτάνω την Παρασκευή, στις εφτά το βράδυ.", "en": "I arrive on Friday at seven in the evening. (Say your own date: στις + number + month.)"},
+        {"el": "Θα μείνω για τρεις εβδομάδες.", "en": "I'll stay for three weeks."},
+        {"el": "Θα έρθεις να με πάρεις;", "en": "Will you come and pick me up?"},
+        {"el": "Αν δεν μπορείς, θα πάρω ταξί.", "en": "If you can't, I'll take a taxi."},
+        {"el": "Μόλις φτάσω, θα σου στείλω μήνυμα.", "en": "As soon as I land, I'll text you."}
+      ],
+      "relativeNote": {"el": "Θα σου πω πότε έρχομαι. Ρώτα με για την πτήση, τις βαλίτσες και την ώρα, και διόρθωσέ μου τις ημερομηνίες.", "en": "I'll tell you when I'm coming. Ask me about the flight, the suitcases and the time, and correct my dates."},
+      "selfCheck": [
+        {"el": "Είπα την ημερομηνία σωστά: στις + αριθμός + μήνας σε -ου.", "en": "I said the date correctly: στις + number + month in -ου."},
+        {"el": "Είπα για πόσο καιρό θα μείνω.", "en": "I said how long I'll stay."},
+        {"el": "Κανονίσαμε πώς θα πάω στο σπίτι.", "en": "We arranged how I'll get to the house."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Γράψε στον θείο Νίκο πότε φτάνεις: ημερομηνία, ώρα, πτήση, και τι χρειάζεσαι.", "en": "Write to uncle Nikos with your arrival details: date, time, flight, and what you need."},
+      "model": {"el": "Γεια σου, θείε! Φτάνω την Παρασκευή, στις εφτά και είκοσι το βράδυ. Η πτήση μου είναι η 345. Θα έρθεις να με πάρεις από το αεροδρόμιο; Έχω μία μεγάλη βαλίτσα. Αν έχει καθυστέρηση, θα σου στείλω μήνυμα. Αν δεν μπορείς, δεν πειράζει, θα πάρω ταξί. Φιλιά, Κρις", "en": "Hi, uncle! I arrive on Friday at seven twenty in the evening. My flight is number 345. Will you come and pick me up from the airport? I have one big suitcase. If there's a delay, I'll text you. If you can't, it doesn't matter, I'll take a taxi. Love, Chris"},
+      "checklist": [
+        {"el": "Πότε φτάνεις: η μέρα, ή η ημερομηνία σου με στις + αριθμό + μήνα σε -ου.", "en": "When you arrive: the day, or your own date with στις + number + month in -ου."},
+        {"el": "Μία ερώτηση: Θα έρθεις να με πάρεις;", "en": "One question: will you come and pick me up?"},
+        {"el": "Ένα «αν»: τι γίνεται αν έχει καθυστέρηση.", "en": "One «αν»: what happens if there's a delay."},
+        "αν + present for a real possibility: αν έχει, αν δεν μπορείς; then θα for the result."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Μια ανακοίνωση στο λιμάνι κι ένα μήνυμα", "en": "A notice at the port (invented times) and a message"},
+      "text": [
+        {"el": "ΑΝΑΚΟΙΝΩΣΗ", "en": "NOTICE"},
+        {"el": "Το πλοίο για την Κέρκυρα φεύγει καθημερινά στις 07:00 και στις 13:00.", "en": "The ferry to Corfu leaves daily at 07:00 and 13:00."},
+        {"el": "Σήμερα, λόγω καιρού, το πλοίο των 07:00 έχει καθυστέρηση δύο ωρών.", "en": "Today, because of the weather, the 07:00 ferry is two hours late."},
+        {"el": "Φεύγει στις 09:00 και φτάνει στην Κέρκυρα στις 11:00.", "en": "It leaves at 09:00 and arrives in Corfu at 11:00."},
+        {"el": "Πληροφορίες στο γραφείο του λιμανιού.", "en": "Information at the port office."},
+        {"el": "Μήνυμα από τον θείο Νίκο:", "en": "A message from uncle Nikos:"},
+        {"el": "Κρις, το πλοίο έχει καθυστέρηση! Φεύγουμε στις εννιά.", "en": "Chris, the ferry is delayed! We leave at nine."},
+        {"el": "Πάμε για καφέ στο λιμάνι; Κερνάω εγώ!", "en": "Shall we go for a coffee at the port? My treat!"},
+        {"el": "Η θεία λέει να φέρεις τη μικρή βαλίτσα, όχι τη μεγάλη.", "en": "Your aunt says to bring the small suitcase, not the big one."}
+      ],
+      "gloss": [
+        {"el": "λόγω καιρού", "en": "because of the weather (notice language)"},
+        {"el": "το πλοίο των 07:00", "en": "the 7 o'clock ferry"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Γιατί έχει καθυστέρηση το πλοίο;", "en": "Why is the ferry delayed?"}, "options": ["Γιατί άργησε ο θείος", "Λόγω καιρού", "Γιατί δεν έχει εισιτήρια"], "answer": 1},
+        {"type": "tf", "q": {"el": "Σήμερα το πρώτο πλοίο φεύγει στις εννιά.", "en": "Today the first ferry leaves at nine."}, "answer": true, "why": "«Φεύγει στις 09:00…»"},
+        {"type": "mc", "q": {"el": "Ποια βαλίτσα πρέπει να φέρει ο Κρις;", "en": "Which suitcase should Chris bring?"}, "options": ["Τη μεγάλη", "Δύο βαλίτσες", "Τη μικρή"], "answer": 2}
+      ],
+      "retell": {"el": "Πες τι λέει η ανακοίνωση και τι λέει ο θείος, χωρίς να κοιτάς: ένα λεπτό, μετά 45, μετά 30 δευτερόλεπτα.", "en": "Say what the notice says and what uncle says, without looking: one minute, then 45, then 30 seconds."}
+    }
+  }
+}

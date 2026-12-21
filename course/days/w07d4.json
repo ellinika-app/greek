@@ -1,0 +1,192 @@
+{
+  "id": "w07d4",
+  "week": 7,
+  "day": 4,
+  "kind": "lesson",
+  "art": "directions",
+  "title": "Where is it? Straight, left, right",
+  "canDo": "I can ask for and follow directions on foot.",
+  "grammarId": "g-w07d4",
+  "items": [
+    {"id": "w07d4-01", "type": "pattern", "el": "πώς πάω στο…;", "en": "how do I get to…?", "say": "πώς πάω στο φαρμακείο;", "note": "στο, στη or στον, like the place: πώς πάω στην πλατεία;"},
+    {"id": "w07d4-02", "type": "word", "el": "ευθεία", "en": "straight on"},
+    {"id": "w07d4-03", "type": "word", "el": "δεξιά", "en": "right"},
+    {"id": "w07d4-04", "type": "word", "el": "αριστερά", "en": "left"},
+    {"id": "w07d4-05", "type": "word", "el": "στρίψτε", "en": "turn (polite)", "reg": "polite", "note": "To family and friends: στρίψε."},
+    {"id": "w07d4-06", "type": "chunk", "el": "στη γωνία", "en": "at the corner"},
+    {"id": "w07d4-07", "type": "word", "el": "το φαρμακείο", "en": "pharmacy", "note": "Look for the green cross. Many close in the afternoon; one in each area stays open late (εφημερεύον)."},
+    {"id": "w07d4-08", "type": "word", "el": "ο δρόμος", "en": "street, road; way"},
+    {"id": "w07d4-09", "type": "word", "el": "η πλατεία", "en": "square", "ex": {"el": "η πλατεία Συντάγματος", "en": "Syntagma Square"}},
+    {"id": "w07d4-10", "type": "chunk", "el": "δίπλα στο", "en": "next to the", "note": "δίπλα στο, στη, στον, like the noun: δίπλα στον φούρνο."},
+    {"id": "w07d4-11", "type": "chunk", "el": "απέναντι από", "en": "opposite", "ex": {"el": "απέναντι από το περίπτερο", "en": "opposite the kiosk"}},
+    {"id": "w07d4-12", "type": "chunk", "el": "πίσω από", "en": "behind"},
+    {"id": "w07d4-13", "type": "word", "el": "μπροστά", "en": "in front, ahead", "note": "In front of the house: μπροστά στο σπίτι."},
+    {"id": "w07d4-14", "type": "word", "el": "μέχρι", "en": "until, as far as", "note": "Just the article after it: μέχρι το φανάρι, μέχρι την πλατεία."},
+    {"id": "w07d4-15", "type": "word", "el": "χάθηκα", "en": "I'm lost", "note": "Word for word 'I got lost', so it is a past form."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "Lost near Syntagma",
+      "setting": "A side street near Syntagma. Chris needs a pharmacy and then the metro, and asks a passer-by (εσείς).",
+      "speakers": {"A": {"name": "περαστική", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "B", "el": "Συγγνώμη. Χάθηκα. Έχει φαρμακείο εδώ κοντά;", "en": "Excuse me. I'm lost. Is there a pharmacy near here?"},
+        {"s": "A", "el": "Ναι, πολύ κοντά. Πηγαίνετε ευθεία μέχρι το φανάρι.", "en": "Yes, very close. Go straight on as far as the traffic light."},
+        {"s": "B", "el": "Ευθεία μέχρι το φανάρι. Και μετά;", "en": "Straight on to the traffic light. And then?"},
+        {"s": "A", "el": "Μετά στρίψτε δεξιά. Το φαρμακείο είναι στη γωνία, δίπλα στον φούρνο.", "en": "Then turn right. The pharmacy is on the corner, next to the bakery."},
+        {"s": "B", "el": "Δεξιά, στη γωνία, δίπλα στον φούρνο. Ευχαριστώ πολύ!", "en": "Right, on the corner, next to the bakery. Thank you very much!"},
+        {"s": "A", "el": "Παρακαλώ. Ψάχνετε και κάτι άλλο;", "en": "You're welcome. Are you looking for anything else?"},
+        {"s": "B", "el": "Ναι. Πώς πάω στο μετρό;", "en": "Yes. How do I get to the metro?"},
+        {"s": "A", "el": "Το μετρό είναι στην πλατεία Συντάγματος. Γυρίστε πίσω, στρίψτε αριστερά και μετά ευθεία.", "en": "The metro is in Syntagma Square. Go back, turn left and then straight on."},
+        {"s": "B", "el": "Συγγνώμη, πιο σιγά, παρακαλώ. Αριστερά;", "en": "Sorry, slower, please. Left?"},
+        {"s": "A", "el": "Ναι, αριστερά. Στο τέλος του δρόμου είναι η πλατεία. Το μετρό είναι εκεί, απέναντι από τη Βουλή.", "en": "Yes, left. At the end of the street is the square. The metro is there, opposite the Parliament."},
+        {"s": "B", "el": "Αριστερά, μέχρι το τέλος του δρόμου. Σας ευχαριστώ!", "en": "Left, to the end of the street. Thank you!"},
+        {"s": "A", "el": "Τίποτα! Καλή βόλτα!", "en": "Not at all! Enjoy your walk!"}
+      ],
+      "gloss": [
+        {"el": "πηγαίνετε", "en": "go (polite)"},
+        {"el": "το φανάρι", "en": "traffic light"},
+        {"el": "ψάχνετε", "en": "you're looking for (polite)"},
+        {"el": "γυρίστε πίσω", "en": "go back (polite)"},
+        {"el": "η Βουλή", "en": "the Parliament"},
+        {"el": "καλή βόλτα", "en": "enjoy your walk"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού είναι το φαρμακείο;", "en": "Where is the pharmacy?"}, "options": ["Στη γωνία, δίπλα στον φούρνο", "Απέναντι από τη Βουλή", "Στην πλατεία"], "answer": 0, "items": ["w07d4-07", "w07d4-06", "w07d4-10"]},
+        {"type": "mc", "q": "To the pharmacy: straight on to the traffic light, then…", "options": ["left", "right", "back"], "answer": 1, "items": ["w07d4-03", "w07d4-05"]},
+        {"type": "tf", "q": {"el": "Το μετρό είναι απέναντι από τη Βουλή.", "en": "The metro is opposite the Parliament."}, "answer": true, "items": ["w07d4-11"]},
+        {"type": "mc", "q": "Why does Chris say «Πιο σιγά, παρακαλώ»?", "options": ["He's tired.", "The directions are too fast.", "She is shouting."], "answer": 1},
+        {"type": "mc", "q": {"el": "Τι κάνει ο Κρις για να θυμηθεί τις οδηγίες;", "en": "What does Chris do to remember the directions?"}, "options": ["Τις λέει ξανά.", "Τις γράφει.", "Παίρνει τηλέφωνο."], "answer": 0, "items": ["w07d4-02", "w07d4-14"]}
+      ],
+      "shadow": [0, 2, 4, 6, 8, 10]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Δίπλα στο, απέναντι από", "en": "Place words"},
+      "explain": "Place words come in two families. With σε: δίπλα στο φαρμακείο (next to), μπροστά στο σπίτι (in front of), στη γωνία. With από: απέναντι από την πλατεία (opposite), πίσω από τον φούρνο (behind). μέχρι takes just the article: μέχρι το φανάρι. Polite directions: στρίψτε δεξιά, πηγαίνετε ευθεία. Repeat directions back: it helps you remember and lets them correct you.",
+      "examples": [
+        {"el": "Το φαρμακείο είναι δίπλα στον φούρνο.", "en": "The pharmacy is next to the bakery."},
+        {"el": "Στρίψτε αριστερά στη γωνία.", "en": "Turn left at the corner."},
+        {"el": "Πηγαίνετε ευθεία μέχρι την πλατεία.", "en": "Go straight on as far as the square."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "How do I get to the pharmacy?", "el": "Πώς πάω στο φαρμακείο;", "items": ["w07d4-01", "w07d4-07"]},
+        {"en": "Excuse me, how do I get to the square?", "el": "Συγγνώμη, πώς πάω στην πλατεία;", "items": ["w07d4-01", "w07d4-09"]},
+        {"en": "Straight on?", "el": "Ευθεία;", "items": ["w07d4-02"]},
+        {"en": "Right or left?", "el": "Δεξιά ή αριστερά;", "items": ["w07d4-03", "w07d4-04"]},
+        {"en": "Turn right at the corner. (polite)", "el": "Στρίψτε δεξιά στη γωνία.", "items": ["w07d4-05", "w07d4-06", "w07d4-03"]},
+        {"en": "Turn left. (polite)", "el": "Στρίψτε αριστερά.", "items": ["w07d4-05", "w07d4-04"]},
+        {"en": "The pharmacy is on the corner.", "el": "Το φαρμακείο είναι στη γωνία.", "items": ["w07d4-07", "w07d4-06"]},
+        {"en": "Is this the street?", "el": "Αυτός είναι ο δρόμος;", "items": ["w07d4-08"]},
+        {"en": "It's next to the bakery.", "el": "Είναι δίπλα στον φούρνο.", "items": ["w07d4-10", "w03d5-09"]},
+        {"en": "It's opposite the kiosk.", "el": "Είναι απέναντι από το περίπτερο.", "items": ["w07d4-11", "w03d5-11"]},
+        {"en": "It's behind the square.", "el": "Είναι πίσω από την πλατεία.", "items": ["w07d4-12", "w07d4-09"]},
+        {"en": "It's right in front of you. (polite)", "el": "Είναι μπροστά σας.", "items": ["w07d4-13"]},
+        {"en": "Straight on as far as the square.", "el": "Ευθεία μέχρι την πλατεία.", "items": ["w07d4-02", "w07d4-14", "w07d4-09"]},
+        {"en": "Sorry, I'm lost.", "el": "Συγγνώμη, χάθηκα.", "items": ["w07d4-15"]},
+        {"en": "I'm lost. Where is the square?", "el": "Χάθηκα. Πού είναι η πλατεία;", "items": ["w07d4-15", "w07d4-09"]},
+        {"en": "Straight on, then right, at the corner. (repeating back)", "el": "Ευθεία, μετά δεξιά, στη γωνία.", "items": ["w07d4-02", "w07d4-03", "w07d4-06"]},
+        {"en": "Tell me again, please. (polite)", "el": "Πείτε μου ξανά, παρακαλώ.", "items": ["w07d2-11", "w01d4-05"]},
+        {"en": "Wait, I'm coming! (to two people)", "el": "Περιμένετε, έρχομαι!", "items": ["w07d2-12", "w04d5-01"]},
+        {"en": "Look, the pharmacy!", "el": "Κοίτα, το φαρμακείο!", "items": ["w07d2-05", "w07d4-07"]},
+        {"en": "Is the pharmacy open now?", "el": "Είναι ανοιχτό το φαρμακείο τώρα;", "items": ["w06d5-06", "w07d4-07"]},
+        {"en": "What time does the pharmacy close?", "el": "Τι ώρα κλείνει το φαρμακείο;", "items": ["w06d5-10", "w07d4-07"]},
+        {"en": "I went out, and then I got lost.", "el": "Βγήκα, και ύστερα χάθηκα.", "items": ["w05d4-07", "w05d4-01", "w07d4-15"]},
+        {"en": "In the end I went back home.", "el": "Στο τέλος γύρισα σπίτι.", "items": ["w05d4-02", "w05d4-08"]},
+        {"en": "I called my aunt from the square.", "el": "Πήρα τηλέφωνο τη θεία μου από την πλατεία.", "items": ["w05d4-04", "w07d4-09"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Το φαρμακείο είναι ___ στον φούρνο.", "en": "The pharmacy is next to the bakery.", "options": ["δίπλα", "απέναντι", "πίσω"], "answer": 0, "why": "απέναντι and πίσω go with από.", "items": ["w07d4-10"]},
+        {"type": "gap", "el": "Είναι απέναντι ___ την πλατεία.", "en": "It's opposite the square.", "options": ["στην", "από", "μέχρι"], "answer": 1, "items": ["w07d4-11"]},
+        {"type": "gap", "el": "Πηγαίνετε ευθεία ___ το φανάρι.", "en": "Go straight on as far as the traffic light.", "options": ["δίπλα", "πίσω", "μέχρι"], "answer": 2, "items": ["w07d4-14", "w07d4-02"]},
+        {"type": "gap", "el": "___ δεξιά στη γωνία.", "en": "Turn right at the corner. (to a stranger)", "options": ["Στρίψτε", "Στρίψε", "Στρίβω"], "answer": 0, "items": ["w07d4-05"]},
+        {"type": "mc", "q": "«δεξιά» means:", "options": ["left", "straight on", "right"], "answer": 2, "items": ["w07d4-03"]},
+        {"type": "mc", "q": {"el": "«Χάθηκα» σημαίνει:", "en": "«Χάθηκα» means:"}, "options": ["I'm late", "I'm lost", "I'm tired"], "answer": 1, "items": ["w07d4-15"]},
+        {"type": "match", "q": "Match.", "pairs": [["ευθεία", "straight on"], ["αριστερά", "left"], ["πίσω από", "behind"], ["απέναντι από", "opposite"], ["μπροστά", "in front"], ["η πλατεία", "square"]], "items": ["w07d4-02", "w07d4-04", "w07d4-12", "w07d4-11", "w07d4-13", "w07d4-09"]},
+        {"type": "order", "en": "How do I get to the pharmacy?", "tokens": ["Πώς", "πάω", "στο", "φαρμακείο;"], "items": ["w07d4-01", "w07d4-07"]},
+        {"type": "order", "en": "The pharmacy is behind the square.", "tokens": ["Το", "φαρμακείο", "είναι", "πίσω", "από", "την", "πλατεία."], "items": ["w07d4-12"]},
+        {"type": "transform", "q": "Give the opposite direction.", "from": "Στρίψτε δεξιά.", "el": "Στρίψτε αριστερά.", "items": ["w07d4-04", "w07d4-05"]},
+        {"type": "transform", "q": "Ask a stranger the way there.", "from": "το φαρμακείο", "el": "Συγγνώμη, πώς πάω στο φαρμακείο;", "items": ["w07d4-01"]},
+        {"type": "mc", "q": "The passer-by talks very fast. You say:", "options": ["Πείτε μου ξανά, πιο σιγά, παρακαλώ.", "Άσ' το.", "Φάε!"], "answer": 0, "items": ["w07d2-11"]},
+        {"type": "gap", "el": "Συγγνώμη, πόσο ___;", "en": "Excuse me, how much does it cost?", "options": ["κλείνει", "κοστίζει", "ανοίγει"], "answer": 1, "items": ["w06d5-01"]},
+        {"type": "gap", "el": "Το φαρμακείο είναι ___ τώρα. Ανοίγει στις πέντε.", "en": "The pharmacy is closed now. It opens at five.", "options": ["ανοιχτό", "κλειστό"], "answer": 1, "items": ["w06d5-07", "w06d5-09"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "περαστική", "who": "a woman crossing Syntagma square, about 50. Helpful, but speaks fast and points a lot.", "address": "εσείς"},
+      "setting": "A side street near Syntagma. You are lost; you need a pharmacy and then the metro.",
+      "goals": [
+        {"el": "Πες «Συγγνώμη, χάθηκα» και ρώτα «Πώς πάω στο…;».", "en": "Say you're lost and ask «Πώς πάω στο…;»."},
+        {"el": "Πες ξανά τις οδηγίες της, για να τις ελέγξει.", "en": "Repeat her directions back so she can check them."},
+        "Ask her once to slow down or say it again («Πείτε μου ξανά, παρακαλώ»).",
+        "Ask where the metro is and whether it is near or far."
+      ],
+      "opener": "Ναι; Μπορώ να σας βοηθήσω;",
+      "twist": "After giving you directions to the pharmacy, she remembers it is closed today and sends you to another one, opposite a kiosk on a different street."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Have a relative direct you around the house (or along a map) in Greek to find something they have hidden. Then you direct them.",
+      "phrases": [
+        {"el": "Πώς πάω στην κουζίνα;", "en": "How do I get to the kitchen?"},
+        {"el": "Ευθεία, μετά δεξιά.", "en": "Straight on, then right."},
+        {"el": "Είναι δίπλα στο τραπέζι.", "en": "It's next to the table."},
+        {"el": "Στρίψε αριστερά!", "en": "Turn left! (to family)"},
+        {"el": "Σταμάτα, εδώ είναι!", "en": "Stop, it's here!"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω δεξιά, αριστερά, ευθεία. Κρύψε κάτι και δώσε μου οδηγίες στα ελληνικά. Μετά θα σου δώσω κι εγώ.", "en": "Today I'm learning right, left, straight on. Hide something and give me directions in Greek. Then I'll give you some."},
+      "selfCheck": [
+        {"el": "Βρήκα το πράγμα με τις οδηγίες.", "en": "I found the thing by following the directions."},
+        {"el": "Έδωσα οδηγίες με δεξιά, αριστερά, ευθεία.", "en": "I gave directions with right, left, straight on."},
+        "I used δίπλα, απέναντι or πίσω από at least once."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text a friend directions in four steps, from the square to aunt Eleni's flat in Pagrati.",
+      "model": {"el": "Από την πλατεία, ευθεία μέχρι το περίπτερο. Εκεί στρίψε δεξιά. Στη γωνία έχει έναν φούρνο. Το σπίτι της θείας είναι απέναντι από τον φούρνο. Τα λέμε!", "en": "From the square, straight on as far as the kiosk. There, turn right. On the corner there's a bakery. Aunt's flat is opposite the bakery. See you!"},
+      "checklist": [
+        {"el": "Τέσσερα βήματα.", "en": "Four steps."},
+        "To a friend: στρίψε, not στρίψτε.",
+        "απέναντι από + τον / την / το."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Πώς θα έρθεις σπίτι μου", "en": "Aunt Eleni's directions to her flat"},
+      "text": [
+        {"el": "Κρις μου, είναι εύκολο!", "en": "Chris dear, it's easy!"},
+        {"el": "Από την πλατεία, πήγαινε ευθεία στον μεγάλο δρόμο.", "en": "From the square, go straight on along the main road."},
+        {"el": "Στο δεύτερο φανάρι, στρίψε αριστερά.", "en": "At the second traffic light, turn left."},
+        {"el": "Θα δεις έναν φούρνο. Απέναντι από τον φούρνο είναι ένα περίπτερο.", "en": "You'll see a bakery. Opposite the bakery there's a kiosk."},
+        {"el": "Το σπίτι μου είναι πίσω από το περίπτερο, στο νούμερο δώδεκα.", "en": "My house is behind the kiosk, at number twelve."},
+        {"el": "Τρίτος όροφος. Χτύπα το κουδούνι!", "en": "Third floor. Ring the bell!"}
+      ],
+      "gloss": [
+        {"el": "εύκολο", "en": "easy"},
+        {"el": "πήγαινε", "en": "go (to one person)"},
+        {"el": "το δεύτερο φανάρι", "en": "the second traffic light"},
+        {"el": "ο τρίτος όροφος", "en": "the third floor"},
+        {"el": "χτύπα το κουδούνι", "en": "ring the bell"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού στρίβει ο Κρις;", "en": "Where does Chris turn?"}, "options": ["Στο πρώτο φανάρι", "Στο δεύτερο φανάρι", "Στον φούρνο"], "answer": 1, "items": ["w07d4-04"]},
+        {"type": "mc", "q": {"el": "Τι είναι απέναντι από τον φούρνο;", "en": "What is opposite the bakery?"}, "options": ["Ένα περίπτερο", "Ένα φαρμακείο", "Η πλατεία"], "answer": 0, "items": ["w07d4-11"]},
+        {"type": "tf", "q": "The flat is behind the kiosk.", "answer": true, "why": "«πίσω από το περίπτερο»", "items": ["w07d4-12"]},
+        {"type": "mc", "q": "What number is the house?", "options": ["3", "2", "12"], "answer": 2, "items": ["w06d2-08"]}
+      ],
+      "retell": {"el": "Πες τις οδηγίες της θείας απ' έξω. Μετά πες πώς πάμε από την πλατεία σε ένα μέρος που ξέρεις. 60 δευτερόλεπτα, μετά 45, μετά 30.", "en": "Give aunt's directions from memory. Then give directions from a square to a place you know. 60 seconds, then 45, then 30."}
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "id": "w06d6",
+  "week": 6,
+  "day": 6,
+  "kind": "review",
+  "art": "star",
+  "title": "Week 6 review and mini-test",
+  "canDo": "I can shop for clothes and a gift politely, and talk about habits and one-off plans.",
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 15},
+    "listen": {
+      "minutes": 8,
+      "title": "Shopping with Dafni",
+      "setting": "An afternoon on Ermou street with cousin Dafni: clothes, a gift for grandma, then something to drink.",
+      "speakers": {"A": {"name": "ξαδέρφη Δάφνη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Πάμε στην Ερμού; Έχει εκπτώσεις!", "en": "Come on, Chris! Shall we go to Ermou? The sales are on!"},
+        {"s": "B", "el": "Πάμε! Θέλω να αγοράσω ένα μπουφάν.", "en": "Let's go! I want to buy a jacket."},
+        {"s": "A", "el": "Κοίτα αυτό το μαύρο μπουφάν. Σου αρέσει;", "en": "Look at this black jacket. Do you like it?"},
+        {"s": "B", "el": "Ναι, πολύ! Θα το δοκιμάσω.", "en": "Yes, a lot! I'll try it on."},
+        {"s": "A", "el": "Λοιπόν; Σου κάνει;", "en": "Well? Does it fit?"},
+        {"s": "B", "el": "Δεν μου κάνει. Είναι μικρό. Θα ρωτήσω για πιο μεγάλο.", "en": "It doesn't fit me. It's small. I'll ask for a bigger one."},
+        {"s": "A", "el": "Και το δώρο για τη γιαγιά; Το αγόρασες;", "en": "And the gift for grandma? Did you buy it?"},
+        {"s": "B", "el": "Όχι ακόμα. Θα το αγοράσω σήμερα. Τι λες;", "en": "Not yet. I'll buy it today. What do you think?"},
+        {"s": "A", "el": "Ένα ωραίο φουλάρι! Η γιαγιά φοράει πάντα φουλάρι.", "en": "A nice scarf! Grandma always wears a scarf."},
+        {"s": "B", "el": "Ωραία ιδέα! Πόσο κοστίζει;", "en": "Good idea! How much does it cost?"},
+        {"s": "A", "el": "Αυτό εδώ, τριάντα ευρώ. Και έχει έκπτωση!", "en": "This one, thirty euros. And it's on sale!"},
+        {"s": "B", "el": "Τέλεια! Είναι για δώρο. Θα πληρώσω με κάρτα.", "en": "Perfect! It's a gift. I'll pay by card."},
+        {"s": "A", "el": "Και μετά; Εγώ συνήθως πίνω φρέντο, αλλά σήμερα θα πιω ζεστή σοκολάτα.", "en": "And after? I usually drink a freddo, but today I'll have a hot chocolate."},
+        {"s": "B", "el": "Κι εγώ θα πιω μια σοκολάτα. Δεν πίνω ποτέ καφέ το απόγευμα.", "en": "I'll have a chocolate too. I never drink coffee in the afternoon."}
+      ],
+      "gloss": [
+        {"el": "οι εκπτώσεις", "en": "the sales"},
+        {"el": "όχι ακόμα", "en": "not yet"},
+        {"el": "το φουλάρι", "en": "scarf"},
+        {"el": "φοράει", "en": "she wears"},
+        {"el": "η ζεστή σοκολάτα", "en": "hot chocolate"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι θέλει να αγοράσει ο Κρις;", "en": "What does Chris want to buy?"}, "options": ["Ένα πουκάμισο", "Ένα μπουφάν", "Παπούτσια"], "answer": 1, "items": ["w06d2-06", "w06d3-01"]},
+        {"type": "tf", "q": "The jacket fits him.", "answer": false, "why": "«Δεν μου κάνει. Είναι μικρό.»", "items": ["w06d2-11"]},
+        {"type": "mc", "q": "What do they choose for grandma?", "options": ["A bag", "Glasses", "A scarf"], "answer": 2, "items": ["w06d5-12"]},
+        {"type": "mc", "q": {"el": "Τι θα πιει ο Κρις;", "en": "What will Chris drink?"}, "options": ["Σοκολάτα", "Φρέντο", "Ελληνικό καφέ"], "answer": 0, "items": ["w06d3-11", "w06d4-02"]}
+      ],
+      "shadow": [1, 5, 7, 9, 11, 13]
+    },
+    "test": {
+      "minutes": 22,
+      "title": "Week 6 mini-test",
+      "passPercent": 70,
+      "sections": [
+        {
+          "skill": "listening",
+          "title": "By ear",
+          "intro": {"el": "Άκου και διάλεξε τι σημαίνει.", "en": "Listen and tap what it means."},
+          "questions": [
+            {"type": "mc", "audio": "Τα κλειδιά; Τα έχω εγώ.", "options": ["The keys? I have them.", "The glasses? I lost them.", "The keys? I found them."], "answer": 0, "items": ["w06d1-13"]},
+            {"type": "mc", "audio": "Δεν μου κάνει. Έχετε πιο μεγάλο;", "options": ["It fits me. Do you have it in black?", "It doesn't fit me. Do you have a bigger one?", "It's too big. Do you have a smaller one?"], "answer": 1, "items": ["w06d2-11", "w06d2-12"]},
+            {"type": "mc", "audio": "Συνήθως πίνω καφέ το πρωί, αλλά απόψε θα πιω ένα κρασί.", "options": ["I always drink wine in the evening.", "I never drink coffee.", "I usually drink coffee in the morning, but tonight I'll have a wine."], "answer": 2, "items": ["w06d3-13", "w06d3-11"]},
+            {"type": "mc", "audio": "Πόσο κοστίζει αυτό το πουκάμισο;", "options": ["How much does this shirt cost?", "Can I try this shirt on?", "Is there a discount on shirts?"], "answer": 0, "items": ["w06d5-01", "w06d2-03"]},
+            {"type": "mc", "audio": "Το μαγαζί κλείνει στις εννιά, αλλά την Κυριακή είναι κλειστό.", "options": ["The shop opens at nine and is open on Sunday.", "The shop closes at nine, but it's closed on Sunday.", "The shop closes at nine on Sunday."], "answer": 1, "items": ["w06d5-10", "w06d5-07"]},
+            {"type": "mc", "audio": "Θα προσπαθήσω να διαβάζω ελληνικά κάθε μέρα.", "options": ["I'll study Greek tonight.", "I want to learn Greek one day.", "I'll try to study Greek every day."], "answer": 2, "items": ["w06d4-12", "w06d3-12"]}
+          ]
+        },
+        {
+          "skill": "speaking",
+          "title": "Out loud",
+          "intro": {"el": "Πες το στα ελληνικά, μετά άκου και βαθμολόγησε.", "en": "Say it in Greek, then listen and mark yourself. Understandable counts as right."},
+          "questions": [
+            {"type": "say", "en": "The coffee? I drank it.", "el": "Τον καφέ; Τον ήπια.", "items": ["w05d2-07"]},
+            {"type": "say", "en": "Grandma? I saw her yesterday.", "el": "Τη γιαγιά; Την είδα χθες.", "items": ["w06d1-04"]},
+            {"type": "say", "en": "Him? I don't know him.", "el": "Αυτόν; Δεν τον ξέρω.", "items": ["w06d1-03"]},
+            {"type": "say", "en": "This shirt? Can I try it on?", "el": "Αυτό το πουκάμισο; Μπορώ να το δοκιμάσω;", "items": ["w06d2-03", "w06d2-09"]},
+            {"type": "say", "en": "The keys? I found them!", "el": "Τα κλειδιά; Τα βρήκα!", "items": ["w06d1-11", "w06d1-13"]},
+            {"type": "say", "en": "I want to see it first.", "el": "Θέλω να το δω πρώτα.", "items": ["w06d3-08"]},
+            {"type": "say", "en": "I'll take it. It's a gift.", "el": "Θα το πάρω. Είναι για δώρο.", "items": ["w06d3-06", "w06d5-13"]},
+            {"type": "say", "en": "The receipt? I lost it.", "el": "Την απόδειξη; Την έχασα.", "items": ["w06d1-12", "w06d5-03"]}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "A shop notice",
+          "intro": {"el": "Διάβασε την ανακοίνωση και απάντησε.", "en": "Read the notice and answer."},
+          "text": [
+            {"el": "ΜΕΓΑΛΕΣ ΕΚΠΤΩΣΕΙΣ!", "en": "BIG SALE!"},
+            {"el": "Όλα τα μπουφάν: σαράντα τοις εκατό έκπτωση.", "en": "All jackets: forty per cent off."},
+            {"el": "Πουκάμισα: δύο για τριάντα ευρώ.", "en": "Shirts: two for thirty euros."},
+            {"el": "Τα παπούτσια δεν έχουν έκπτωση.", "en": "Shoes are not on sale."},
+            {"el": "Είμαστε ανοιχτά από τις δέκα το πρωί έως τις εννιά το βράδυ. Την Κυριακή: κλειστά.", "en": "We're open from ten in the morning until nine in the evening. Sunday: closed."},
+            {"el": "Πληρωμή με κάρτα ή μετρητά.", "en": "Payment by card or cash."},
+            {"el": "Για δώρο; Το τυλίγουμε δωρεάν!", "en": "A gift? We wrap it for free!"}
+          ],
+          "questions": [
+            {"type": "mc", "q": {"el": "Τι έχει σαράντα τοις εκατό έκπτωση;", "en": "What is forty per cent off?"}, "options": ["Τα παπούτσια", "Τα μπουφάν", "Τα πουκάμισα"], "answer": 1, "items": ["w06d2-06"]},
+            {"type": "mc", "q": "How much do two shirts cost?", "options": ["€30", "€15", "€60"], "answer": 0, "items": ["w06d2-03"]},
+            {"type": "tf", "q": {"el": "Το μαγαζί είναι ανοιχτό την Κυριακή.", "en": "The shop is open on Sunday."}, "answer": false, "items": ["w06d5-06", "w06d5-07"]},
+            {"type": "mc", "q": "If it's a gift, what do they do?", "options": ["Deliver it", "Give a discount", "Wrap it"], "answer": 2, "items": ["w06d5-13"]}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "A short message",
+          "questions": [
+            {"type": "write", "task": "Write about 40 words to cousin Dafni about a shopping trip: where you went, what you bought, for whom, how much, and what you'll do with it.", "words": "about 40", "model": {"el": "Γεια σου, Δάφνη! Σήμερα πήγα στην Ερμού με τη θεία. Είχε εκπτώσεις! Αγόρασα ένα άσπρο πουκάμισο για τον γάμο. Μου κάνει τέλεια και πλήρωσα τριάντα ευρώ. Αγόρασα και ένα δώρο για τη γιαγιά. Θα το δώσω αύριο!", "en": "Hi, Dafni! Today I went to Ermou with auntie. The sales were on! I bought a white shirt for the wedding. It fits me perfectly and I paid thirty euros. I also bought a gift for grandma. I'll give it to her tomorrow!"}, "checklist": ["About 40 words, in Greek letters.", "At least two past verbs (πήγα, αγόρασα, πλήρωσα).", "One small word before a verb: το, τον, την or τα.", "A stress mark on every word of two or more syllables."]}
+          ]
+        }
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "ξαδέρφη Δάφνη", "who": "your cousin, 30, lives in Koukaki and works in marketing. Loves the sales; younger register: έλα ρε, τέλεια, σοβαρά;"},
+      "setting": "Ermou street on a sale afternoon: clothes, a gift to choose, then plans for the evening.",
+      "goals": [
+        {"el": "Πες τη γνώμη σου για δύο ρούχα.", "en": "Give your opinion on two pieces of clothing (μου αρέσει, μου κάνει, πολύ ακριβό)."},
+        "Choose a gift together and ask how much it costs.",
+        {"el": "Πες κάθε πότε αγοράζεις ρούχα.", "en": "Say how often you buy clothes (συχνά, μερικές φορές, ποτέ)."},
+        "Agree on a one-off plan for the evening with θα + second form (θα πάμε, θα φάμε).",
+        "Use το, τον, την or τα before a verb at least five times."
+      ],
+      "opener": "Έλα ρε Κρις! Πάμε; Στην Ερμού έχει εκπτώσεις σήμερα!",
+      "twist": "Halfway through she realises she has lost her phone in one of the shops; help her work out where she last had it."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Tell a relative what you bought recently, for whom and for how much. They check every το, τον, την.",
+      "phrases": [
+        {"el": "Αγόρασα ένα δώρο για τη γιαγιά.", "en": "I bought a gift for grandma."},
+        {"el": "Το πλήρωσα τριάντα ευρώ.", "en": "I paid thirty euros for it."},
+        {"el": "Είχε έκπτωση!", "en": "It was on sale!"},
+        {"el": "Θα το δώσω στη γιαγιά την Κυριακή.", "en": "I'll give it to grandma on Sunday."},
+        {"el": "Σου αρέσει;", "en": "Do you like it?"}
+      ],
+      "relativeNote": {"el": "Αυτή την εβδομάδα έμαθα το, τον, την, τα. Άκου τι αγόρασα και διόρθωσε κάθε «το», «τον», «την».", "en": "This week I learned το, τον, την, τα. Listen to what I bought and correct every «το», «τον», «την»."},
+      "selfCheck": [
+        {"el": "Είπα τι αγόρασα, για ποιον και πόσο.", "en": "I said what I bought, for whom and for how much."},
+        {"el": "Το «το», «τον», «την» ήταν πριν από το ρήμα.", "en": "το, τον, την came before the verb."},
+        "I repeated every correction aloud."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write about 40 words: what you bought this week and why.",
+      "model": {"el": "Αυτή την εβδομάδα αγόρασα πολλά! Ένα μαύρο παντελόνι, γιατί το παλιό δεν μου κάνει. Ένα άσπρο πουκάμισο για τον γάμο. Και ένα δώρο για τη θεία Ελένη, επειδή την αγαπάω πολύ. Το πλήρωσα με κάρτα.", "en": "This week I bought lots! A pair of black trousers, because the old ones don't fit me. A white shirt for the wedding. And a gift for aunt Eleni, because I love her very much. I paid for it by card."},
+      "checklist": [
+        {"el": "Περίπου σαράντα λέξεις.", "en": "About 40 words."},
+        {"el": "Ένας λόγος με «γιατί» ή «επειδή».", "en": "A reason with γιατί or επειδή."},
+        "Colours agree: μαύρο παντελόνι, άσπρο πουκάμισο."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Μήνυμα από τη Δάφνη", "en": "A message from Dafni"},
+      "text": [
+        {"el": "Κρις! Έμαθες τα νέα; Ξεκίνησαν οι εκπτώσεις!", "en": "Chris! Have you heard? The sales have started!"},
+        {"el": "Χθες πήγα στην Ερμού. Είχε πολύ κόσμο!", "en": "Yesterday I went to Ermou. It was packed!"},
+        {"el": "Αγόρασα δύο φορέματα και ένα μπουφάν. Το μπουφάν είχε πενήντα τοις εκατό έκπτωση!", "en": "I bought two dresses and a jacket. The jacket was fifty per cent off!"},
+        {"el": "Αλλά τα παπούτσια που ήθελα δεν τα βρήκα στο νούμερό μου.", "en": "But the shoes I wanted, I didn't find in my size."},
+        {"el": "Θα ξαναπάω το Σάββατο. Έρχεσαι;", "en": "I'll go again on Saturday. Are you coming?"}
+      ],
+      "gloss": [
+        {"el": "ξεκίνησαν", "en": "they started"},
+        {"el": "πολύ κόσμο", "en": "lots of people"},
+        {"el": "τα φορέματα", "en": "dresses"},
+        {"el": "που ήθελα", "en": "that I wanted"},
+        {"el": "θα ξαναπάω", "en": "I'll go again"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι αγόρασε η Δάφνη;", "en": "What did Dafni buy?"}, "options": ["Δύο φορέματα και ένα μπουφάν", "Παπούτσια", "Ένα πουκάμισο"], "answer": 0},
+        {"type": "tf", "q": "She found the shoes in her size.", "answer": false, "why": "«δεν τα βρήκα στο νούμερό μου»", "items": ["w06d1-11", "w06d2-08"]},
+        {"type": "mc", "q": {"el": "Πότε θα ξαναπάει;", "en": "When will she go again?"}, "options": ["Αύριο", "Την Κυριακή", "Το Σάββατο"], "answer": 2}
+      ],
+      "retell": {"el": "Πες τι έγινε όλη την εβδομάδα: τι έχασε η θεία, τι αγόρασες, τι θα κάνεις κάθε μέρα. Ένα λεπτό, μετά 45 δευτερόλεπτα.", "en": "Tell the whole week aloud: what got lost, what you bought, and your new habits. One minute, then 45 seconds."}
+    }
+  }
+}

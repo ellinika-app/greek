@@ -1,0 +1,136 @@
+{
+  "id": "checkpoint-1",
+  "kind": "checkpoint",
+  "title": {"el": "Πρώτο τεστ", "en": "Checkpoint 1"},
+  "intro": "The end of week 4. Four parts: listening, speaking, reading and writing, all on what weeks 1 to 4 taught. Each skill gets its own score, so you see which one needs more work. The pass mark is 60% overall. Do it in one sitting, without notes.",
+  "minutes": 30,
+  "passPercent": 60,
+  "sections": [
+    {
+      "skill": "listening",
+      "title": {"el": "Τι λέει;", "en": "Listening 1: What does it say?"},
+      "intro": "Four short lines. Play each one, at most twice, then choose what it means.",
+      "questions": [
+        {"type": "mc", "audio": "Θέλεις να πάμε για καφέ αύριο;", "options": ["Do you want to go for a coffee tomorrow?", "Do you want a coffee now?", "Shall we eat together tomorrow?"], "answer": 0, "items": ["w04d2-12", "w02d3-13"]},
+        {"type": "mc", "audio": "Δυστυχώς δεν μπορώ, έχω δουλειά. Άλλη φορά!", "options": ["Of course I'm coming. See you later!", "Sorry, I'm late. Wait for me!", "Unfortunately I can't, I'm busy. Another time!"], "answer": 2, "items": ["w04d5-06", "w04d2-04", "w04d5-07", "w04d5-08"]},
+        {"type": "mc", "audio": "Ένα κιλό ντομάτες και μισό κιλό ελιές. Πόσο κάνουν;", "options": ["Half a kilo of tomatoes and a kilo of olives. That's all.", "A kilo of tomatoes and half a kilo of olives. How much are they?", "A kilo of oranges and half a kilo of eggs. How much?"], "answer": 1, "items": ["w03d5-06", "w03d5-01", "w03d5-07", "w03d5-04", "w03d5-08"]},
+        {"type": "mc", "audio": "Θα έρθω την Πέμπτη, στις εννιά και μισή.", "options": ["I'll go on Tuesday at half past eight.", "I'll come on Thursday at nine.", "I'll come on Thursday at half past nine."], "answer": 2, "items": ["w04d3-02", "w04d1-04", "w01d5-14", "w02d5-04"]}
+      ]
+    },
+    {
+      "skill": "listening",
+      "title": {"el": "Η θεία Ελένη στο τηλέφωνο", "en": "Listening 2: Aunt Eleni on the phone"},
+      "intro": "Aunt Eleni calls Chris. Play the call, at most twice, then answer.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "audio": [
+        {"s": "A", "el": "Έλα, Κρις! Τι κάνεις, αγόρι μου;", "en": "Hello, Chris! How are you, my boy?"},
+        {"s": "B", "el": "Γεια σου, θεία! Καλά, αλλά λίγο κουρασμένος. Έχω πολλή δουλειά.", "en": "Hi, auntie! Fine, but a bit tired. I have a lot of work."},
+        {"s": "A", "el": "Αχ, παιδί μου! Θέλεις να έρθεις αύριο για καφέ;", "en": "Oh, my dear! Do you want to come over for a coffee tomorrow?"},
+        {"s": "B", "el": "Αύριο δυστυχώς δεν μπορώ. Έχω δουλειά.", "en": "Tomorrow, unfortunately, I can't. I'm working."},
+        {"s": "A", "el": "Κρίμα! Την Παρασκευή; Είσαι ελεύθερος;", "en": "What a pity! Friday? Are you free?"},
+        {"s": "B", "el": "Ναι, την Παρασκευή είμαι ελεύθερος. Τι ώρα;", "en": "Yes, on Friday I'm free. What time?"},
+        {"s": "A", "el": "Στις έντεκα το πρωί;", "en": "At eleven in the morning?"},
+        {"s": "B", "el": "Στις έντεκα είναι λίγο νωρίς για μένα. Στις δώδεκα;", "en": "Eleven is a bit early for me. At twelve?"},
+        {"s": "A", "el": "Εντάξει, στις δώδεκα, στο σπίτι μου.", "en": "OK, at twelve, at my place."},
+        {"s": "B", "el": "Τέλεια! Τι να φέρω;", "en": "Perfect! What should I bring?"},
+        {"s": "A", "el": "Τίποτα, αγόρι μου! Έχω εγώ γλυκό.", "en": "Nothing, my boy! I've got something sweet."},
+        {"s": "B", "el": "Ωραία. Τα λέμε την Παρασκευή, θεία!", "en": "Good. See you on Friday, auntie!"},
+        {"s": "A", "el": "Τα λέμε!", "en": "See you!"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How is Chris?", "options": ["Very well, and free all week", "A bit tired: he has a lot of work", "Hungry, and at home"], "answer": 1, "items": ["w02d2-14", "w02d2-12"]},
+        {"type": "tf", "q": "Chris can't meet tomorrow.", "answer": true, "items": ["w02d3-13", "w04d2-04"]},
+        {"type": "mc", "q": "When do they meet?", "options": ["On Friday at eleven", "On Saturday at twelve", "On Friday at twelve"], "answer": 2, "items": ["w04d1-05", "w02d4-01", "w04d1-13"]},
+        {"type": "mc", "q": "What will Chris bring?", "options": ["Nothing: his aunt has something sweet", "Wine", "A dessert from the bakery"], "answer": 0, "items": ["w04d4-13", "w03d1-13"]}
+      ]
+    },
+    {
+      "skill": "speaking",
+      "title": {"el": "Μιλάω ελληνικά", "en": "Speaking 1: Say it in Greek"},
+      "intro": "Read the English, say the Greek aloud, then hear the model and mark yourself honestly. Understandable counts as right.",
+      "questions": [
+        {"type": "say", "en": "(To your grandmother's neighbour, κυρία Σούλα) Good evening! How are you?", "el": "Καλησπέρα σας, κυρία Σούλα! Τι κάνετε;", "items": ["w01d1-04", "w02d4-10"]},
+        {"type": "say", "en": "I have my own company. I work in artificial intelligence.", "el": "Έχω δική μου εταιρεία. Δουλεύω στην τεχνητή νοημοσύνη.", "items": ["w02d2-07", "w02d2-02", "w02d2-08"]},
+        {"type": "say", "en": "I don't like fish, but I like cheese very much.", "el": "Δεν μου αρέσει το ψάρι, αλλά μου αρέσει πάρα πολύ το τυρί.", "items": ["w03d1-04", "w03d1-07", "w04d5-10", "w03d1-01", "w03d1-14", "w03d1-11"]},
+        {"type": "say", "en": "(In a café) I'd like a freddo espresso, no sugar, to take away, please.", "el": "Θα ήθελα έναν φρέντο εσπρέσο σκέτο, πακέτο, παρακαλώ.", "items": ["w03d2-01", "w03d2-02", "w03d2-03", "w03d2-14"]},
+        {"type": "say", "en": "It's cold today. Are you cold, auntie?", "el": "Κάνει κρύο σήμερα. Κρυώνεις, θεία;", "items": ["w03d4-14", "w02d3-12", "w03d4-15"]},
+        {"type": "say", "en": "I want to see you, grandma. Are you free on Saturday?", "el": "Θέλω να σε δω, γιαγιά. Είσαι ελεύθερη το Σάββατο;", "items": ["w04d2-11", "w04d1-13", "w04d1-06"]},
+        {"type": "say", "en": "How about we all eat together on Sunday? What should I bring?", "el": "Τι λες να φάμε όλοι μαζί την Κυριακή; Τι να φέρω;", "items": ["w04d4-02", "w04d1-07", "w04d4-13"]},
+        {"type": "say", "en": "I can't on Friday, because I'm working. Another time?", "el": "Την Παρασκευή δεν μπορώ, γιατί έχω δουλειά. Άλλη φορά;", "items": ["w04d1-05", "w04d2-04", "w02d3-05", "w04d5-07", "w04d5-08"]},
+        {"type": "say", "en": "I'll definitely come! I'll call you tomorrow.", "el": "Σίγουρα θα έρθω! Θα σε πάρω τηλέφωνο αύριο.", "items": ["w04d3-14", "w04d3-02", "w04d3-08", "w02d3-13"]},
+        {"type": "say", "en": "Sorry, I'm late! I'll be there in five minutes.", "el": "Συγγνώμη, άργησα! Φτάνω σε πέντε λεπτά.", "items": ["w01d4-06", "w04d5-12", "w04d5-14"]}
+      ]
+    },
+    {
+      "skill": "speaking",
+      "title": {"el": "Ένα λεπτό για σένα", "en": "Speaking 2: One minute about you"},
+      "intro": "Speak for one minute while the timer runs. Use your own details; the model afterwards is only one example.",
+      "questions": [
+        {
+          "type": "speak",
+          "task": "Your aunt calls. Talk to her for one minute: how you are, your work, what you like to eat and drink, and a plan for the weekend with her.",
+          "seconds": 60,
+          "model": {
+            "el": "Έλα, θεία! Καλά είμαι, αλλά λίγο κουρασμένος. Έχω πολλή δουλειά. Έχω δική μου εταιρεία και δουλεύω και σε μια εταιρεία. Μου αρέσει πολύ το ελληνικό φαγητό: η σαλάτα, το ψάρι, το τυρί. Πίνω καφέ κάθε μέρα, σκέτο. Το Σαββατοκύριακο είμαι ελεύθερος. Θέλω να σε δω! Τι λες να φάμε όλοι μαζί την Κυριακή; Θα φέρω κρασί και γλυκό. Τα λέμε!",
+            "en": "Hi, auntie! I'm fine, but a bit tired. I have a lot of work. I have my own company and I also work for a company. I really like Greek food: salad, fish, cheese. I drink coffee every day, no sugar. At the weekend I'm free. I want to see you! How about we all eat together on Sunday? I'll bring wine and a dessert. See you!"
+          },
+          "rubric": [
+            "I covered all four: how I am, work, food and drink, a plan.",
+            "I kept going for a minute without long silences.",
+            "I used θα or να for the plan (θα φέρω, θέλω να σε δω, τι λες να…).",
+            "I linked sentences with και, αλλά, γιατί.",
+            "My pronunciation was understandable, with the stress in the right place."
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "reading",
+      "title": {"el": "Από τη θεία Βούλα", "en": "Reading: From aunt Voula"},
+      "intro": "A message from aunt Voula, uncle Nikos's sister. Read it, then answer.",
+      "text": [
+        {"el": "Καλημέρα, Κρις! Η θεία Βούλα είμαι, από τον Πειραιά.", "en": "Good morning, Chris! It's aunt Voula, from Piraeus."},
+        {"el": "Τι κάνεις; Πώς πάει η δουλειά; Μιλάς ελληνικά τώρα;", "en": "How are you? How's work going? Do you speak Greek now?"},
+        {"el": "Την Κυριακή το μεσημέρι θα φάμε ψάρι σε μια ταβέρνα κοντά στο σπίτι μου.", "en": "On Sunday at lunchtime we'll eat fish at a taverna near my house."},
+        {"el": "Ο θείος Νίκος και η θεία Ελένη θα είναι εκεί. Έρχεσαι κι εσύ;", "en": "Uncle Nikos and aunt Eleni will be there. Are you coming too?"},
+        {"el": "Η ταβέρνα είναι μικρή, αλλά το ψάρι είναι πολύ φρέσκο και φτηνό.", "en": "The taverna is small, but the fish is very fresh and cheap."},
+        {"el": "Δεν σου αρέσει το ψάρι; Έχει και κρέας και ωραίες σαλάτες.", "en": "You don't like fish? There's also meat and lovely salads."},
+        {"el": "Θα βρεθούμε στις δύο, στο σπίτι μου, και μετά πάμε όλοι μαζί.", "en": "We'll meet at two, at my house, and then we'll all go together."},
+        {"el": "Το σπίτι μου είναι κοντά στο μετρό.", "en": "My house is near the metro."},
+        {"el": "Θα σε πάρω τηλέφωνο αύριο. Τα λέμε!", "en": "I'll call you tomorrow. Talk soon!"},
+        {"el": "Η θεία Βούλα", "en": "Aunt Voula"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What does aunt Voula ask Chris about?", "options": ["His work and his Greek", "His family and his house", "His age and his phone number"], "answer": 0, "items": ["w02d2-10", "w03d3-01"]},
+        {"type": "mc", "q": "What is the plan?", "options": ["Coffee on Saturday morning", "Fish at a taverna on Sunday at lunchtime", "Dinner at her house on Sunday evening"], "answer": 1, "items": ["w04d1-07", "w02d5-06", "w03d1-07", "w03d3-07"]},
+        {"type": "tf", "q": "Uncle Nikos and aunt Eleni will be there too.", "answer": true, "items": ["w04d3-04", "w02d1-12"]},
+        {"type": "tf", "q": "The fish at the taverna is expensive.", "answer": false, "items": ["w03d4-07", "w03d4-08", "w03d4-06"]},
+        {"type": "mc", "q": "If Chris doesn't like fish, what else is there?", "options": ["Only bread", "Cheese and fruit", "Meat and salads"], "answer": 2, "items": ["w03d1-06", "w03d1-08"]},
+        {"type": "mc", "q": "Where and when do they meet first?", "options": ["At twelve, at the metro", "At two, at Voula's house", "At two, at the taverna"], "answer": 1, "items": ["w04d4-05", "w02d5-03", "w04d4-06"]}
+      ]
+    },
+    {
+      "skill": "writing",
+      "title": {"el": "Δυστυχώς δεν μπορώ", "en": "Writing: Unfortunately I can't"},
+      "intro": "About eight minutes. Write in Greek letters, then compare with the model and tick what you did.",
+      "questions": [
+        {
+          "type": "write",
+          "task": "Your cousin Dafni wants to meet on Friday. Text her: you can't on Friday and why, suggest another day and time, and ask where to meet.",
+          "words": "30-40 λέξεις",
+          "model": {
+            "el": "Γεια σου, Δάφνη! Δυστυχώς την Παρασκευή δεν μπορώ, γιατί έχω πολλή δουλειά. Κρίμα! Τι λες για το Σάββατο το απόγευμα; Είμαι ελεύθερος. Θέλεις να πάμε για καφέ στις έξι; Πού θα βρεθούμε; Τα λέμε!",
+            "en": "Hi, Dafni! Unfortunately I can't on Friday, because I have a lot of work. What a pity! How about Saturday afternoon? I'm free. Do you want to go for a coffee at six? Where shall we meet? See you!"
+          },
+          "checklist": [
+            "All four points: I can't on Friday, a reason with γιατί or επειδή, a new day and time, where to meet.",
+            "30 to 40 words.",
+            "δεν before the verb (δεν μπορώ), and να after θέλεις or τι λες (θέλεις να πάμε…).",
+            "The day with its article: την Παρασκευή, το Σάββατο; the time with στις.",
+            "A stress mark on every word of two or more syllables, and ; at the end of each question."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "a10",
+  "group": "Around the city",
+  "title": { "el": "Ρούχα και νούμερα", "en": "Clothes shops and sizes" },
+  "canDo": { "el": "Ζητάω το νούμερό μου και άλλο χρώμα, δοκιμάζω και λέω αν μου κάνει.", "en": "I can ask for my size and another colour, try things on and say whether they fit." },
+  "items": [
+    { "id": "a10-01", "type": "chunk", "el": "να σας βοηθήσω;", "en": "can I help you? (shop staff)", "note": "The first thing you hear in a shop. You know μπορείτε να με βοηθήσετε; for asking." },
+    { "id": "a10-02", "type": "chunk", "el": "απλώς κοιτάω", "en": "I'm just looking", "note": "Answer to Να σας βοηθήσω; Add ευχαριστώ." },
+    { "id": "a10-03", "type": "chunk", "el": "τι νούμερο φοράτε;", "en": "what size do you take? (polite)", "note": "Answer with your own size: Φοράω σαράντα. Φοράω σαράντα δύο. Not sure? Δεν είμαι σίγουρος. For shoes too." },
+    { "id": "a10-04", "type": "word", "el": "το δοκιμαστήριο", "en": "fitting room" },
+    { "id": "a10-05", "type": "chunk", "el": "σε άλλο χρώμα", "en": "in another colour", "ex": { "el": "Το έχετε σε άλλο χρώμα;", "en": "Do you have it in another colour?" }, "note": "το χρώμα = colour." },
+    { "id": "a10-06", "type": "word", "el": "μπλε", "en": "blue", "note": "It never changes: μπλε πουκάμισο, μπλε παπούτσια." },
+    { "id": "a10-07", "type": "word", "el": "στενός", "en": "tight; narrow", "note": "Μου είναι στενό = it's tight on me." },
+    { "id": "a10-08", "type": "word", "el": "φαρδύς", "en": "loose, wide", "note": "φαρδύς, φαρδιά, φαρδύ; plural φαρδιά: Μου είναι φαρδιά = they're loose on me." },
+    { "id": "a10-09", "type": "chunk", "el": "σας πάει", "en": "it suits you (polite)", "note": "Σας πάει πολύ! = It really suits you! To family: Σου πάει. Asking: Μου πάει;" },
+    { "id": "a10-10", "type": "chunk", "el": "μπορώ να το αλλάξω;", "en": "can I exchange it?", "note": "Keep the receipt (την απόδειξη)." }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Ένα πουκάμισο για τον γάμο", "en": "A shirt for the wedding" },
+    "setting": { "el": "Ένα μαγαζί με ρούχα στην Ερμού. Ο Κρις θέλει πουκάμισο για τον γάμο.", "en": "A clothes shop on Ermou street. Chris wants a shirt for the wedding." },
+    "speakers": { "A": { "name": "πωλήτρια", "voice": "high" }, "B": { "name": "Κρις", "voice": "mid" } },
+    "lines": [
+      { "s": "A", "el": "Καλησπέρα! Να σας βοηθήσω;", "en": "Good evening! Can I help you?" },
+      { "s": "B", "el": "Καλησπέρα. Απλώς κοιτάω, ευχαριστώ.", "en": "Good evening. I'm just looking, thanks." },
+      { "s": "A", "el": "Βέβαια, ελεύθερα.", "en": "Of course, feel free." },
+      { "s": "B", "el": "Συγγνώμη… Αυτό το πουκάμισο το έχετε σε άλλο χρώμα;", "en": "Excuse me… Do you have this shirt in another colour?" },
+      { "s": "A", "el": "Σε άσπρο και σε μπλε. Τι νούμερο φοράτε;", "en": "In white and in blue. What size do you take?" },
+      { "s": "B", "el": "Δεν είμαι σίγουρος. Μπορώ να δοκιμάσω το μπλε;", "en": "I'm not sure. Can I try on the blue one?" },
+      { "s": "A", "el": "Βέβαια. Δοκιμάστε αυτό, το σαράντα ένα. Το δοκιμαστήριο είναι εκεί, στο βάθος.", "en": "Of course. Try this one, the forty-one. The fitting room is over there, at the back." },
+      { "s": "B", "el": "Μου είναι λίγο στενό. Το έχετε πιο μεγάλο;", "en": "It's a bit tight on me. Do you have it bigger?" },
+      { "s": "A", "el": "Ένα λεπτό… Ορίστε το σαράντα δύο.", "en": "One moment… Here's the forty-two." },
+      { "s": "B", "el": "Α, αυτό μου κάνει. Τι λέτε;", "en": "Ah, this one fits. What do you think?" },
+      { "s": "A", "el": "Σας πάει πολύ! Για γάμο;", "en": "It really suits you! For a wedding?" },
+      { "s": "B", "el": "Ναι! Πόσο κάνει; Και αν χρειαστεί, μπορώ να το αλλάξω;", "en": "Yes! How much is it? And if I need to, can I exchange it?" },
+      { "s": "A", "el": "Σαράντα ευρώ, με την έκπτωση. Και ναι, μέσα σε δεκαπέντε μέρες, με την απόδειξη.", "en": "Forty euros, with the discount. And yes, within fifteen days, with the receipt." },
+      { "s": "B", "el": "Τέλεια, θα το πάρω!", "en": "Perfect, I'll take it!" }
+    ],
+    "gloss": [
+      { "el": "ελεύθερα", "en": "feel free (look around)" },
+      { "el": "στο βάθος", "en": "at the back" },
+      { "el": "αν χρειαστεί", "en": "if need be" },
+      { "el": "μέσα σε", "en": "within" }
+    ],
+    "questions": [
+      { "type": "mc", "audio": "Να σας βοηθήσω;", "q": { "el": "Τι λέει η πωλήτρια;", "en": "What is the shop assistant saying?" }, "options": ["Can I help you?", "Are you paying by card?", "Do you need a bag?"], "answer": 0 },
+      { "type": "mc", "q": { "el": "Σε ποια χρώματα έχουν το πουκάμισο;", "en": "What colours do they have the shirt in?" }, "options": ["Σε μαύρο και άσπρο", "Σε άσπρο και μπλε", "Μόνο σε μπλε"], "answer": 1, "items": ["w06d2-14", "w06d2-03"] },
+      { "type": "tf", "q": { "el": "Το πρώτο πουκάμισο είναι μεγάλο για τον Κρις.", "en": "The first shirt is too big for Chris." }, "answer": false, "why": "«Μου είναι λίγο στενό.»", "items": ["w06d2-12"] },
+      { "type": "mc", "q": { "el": "Τι νούμερο παίρνει στο τέλος;", "en": "What size does he take in the end?" }, "options": ["Σαράντα", "Σαράντα ένα", "Σαράντα δύο"], "answer": 2, "items": ["w06d2-08"] },
+      { "type": "mc", "q": { "el": "Μέσα σε πόσες μέρες μπορεί να το αλλάξει;", "en": "Within how many days can he exchange it?" }, "options": ["Πέντε", "Δεκαπέντε", "Τριάντα"], "answer": 1, "items": ["w06d5-03"] }
+    ],
+    "shadow": [1, 3, 5, 7, 9, 11]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "I'm just looking, thank you.", "el": "Απλώς κοιτάω, ευχαριστώ.", "items": ["a10-02"] },
+      { "en": "Do you have this shirt in another colour?", "el": "Αυτό το πουκάμισο το έχετε σε άλλο χρώμα;", "items": ["a10-05", "w06d2-03"] },
+      { "en": "Do you have it in blue?", "el": "Το έχετε σε μπλε;", "items": ["a10-06"] },
+      { "en": "I take a forty-two. (Then say your own size.)", "el": "Φοράω σαράντα δύο.", "items": ["a10-03", "w02d4-04"] },
+      { "en": "Can I try on the black trousers?", "el": "Μπορώ να δοκιμάσω το μαύρο παντελόνι;", "items": ["w06d2-09", "w06d2-04", "w06d2-14"] },
+      { "en": "Where is the fitting room?", "el": "Πού είναι το δοκιμαστήριο;", "items": ["a10-04"] },
+      { "en": "It's a bit tight on me. Do you have a bigger one?", "el": "Μου είναι λίγο στενό. Το έχετε πιο μεγάλο;", "items": ["a10-07", "w06d2-12"] },
+      { "en": "These shoes are loose on me. One size smaller?", "el": "Μου είναι φαρδιά αυτά τα παπούτσια. Ένα νούμερο πιο μικρό;", "items": ["a10-08", "w06d2-05", "w06d2-13", "w06d2-08"] },
+      { "en": "It fits me. I'll take it.", "el": "Μου κάνει. Θα το πάρω.", "items": ["w06d2-10", "w06d3-06"] },
+      { "en": "It's a gift. If it doesn't fit him, can he exchange it?", "el": "Είναι για δώρο. Αν δεν του κάνει, μπορεί να το αλλάξει;", "items": ["w06d5-13", "a10-10"] },
+      { "en": "Can I exchange it? Here's the receipt.", "el": "Μπορώ να το αλλάξω; Ορίστε η απόδειξη.", "items": ["a10-10", "w06d5-03"] },
+      { "en": "Do you like it, aunt? Does it suit me?", "el": "Σου αρέσει, θεία; Μου πάει;", "items": ["w03d1-03", "a10-09"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": { "name": "Μιχάλης", "who": "a shop assistant in a shoe shop on Ermou street, about 30; a friendly salesman who uses εσείς with customers.", "address": "εσείς" },
+    "setting": "A shoe shop on Ermou street. Chris needs smart black shoes for the wedding.",
+    "goals": [
+      { "el": "Πες τι ψάχνεις και ότι είναι για γάμο.", "en": "Say what you're looking for and that it's for a wedding." },
+      { "el": "Πες το νούμερό σου και δοκίμασε δύο.", "en": "Give your size and try on two pairs." },
+      { "el": "Πες αν σου κάνουν: στενά, φαρδιά, μεγάλα, μικρά.", "en": "Say whether they fit: tight, loose, big, small." },
+      { "el": "Ρώτα την τιμή, αν έχουν έκπτωση και αν μπορείς να τα αλλάξεις.", "en": "Ask the price, whether there's a discount and whether you can exchange them." }
+    ],
+    "opener": "Καλησπέρα σας! Να σας βοηθήσω;",
+    "twist": "The black shoes Chris likes are not available in his size: only in brown, or in black one size smaller. The assistant offers to order the black ones, ready in three days. Chris must decide whether that is in time for the wedding, or take another pair."
+  }
+}

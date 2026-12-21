@@ -1,0 +1,192 @@
+{
+  "id": "w03d5",
+  "week": 3,
+  "day": 5,
+  "kind": "lesson",
+  "art": "market",
+  "title": "At the street market",
+  "canDo": "I can buy food by weight and number, and ask prices of several things.",
+  "grammarId": "g-w03d5",
+  "items": [
+    {"id": "w03d5-01", "type": "word", "el": "οι ντομάτες", "en": "tomatoes", "note": "One: η ντομάτα."},
+    {"id": "w03d5-02", "type": "word", "el": "τα πορτοκάλια", "en": "oranges", "note": "One: το πορτοκάλι.", "link": "Named after Portugal, where the sweet orange came from."},
+    {"id": "w03d5-03", "type": "word", "el": "τα αυγά", "en": "eggs", "note": "One: το αυγό. Read av-GHA."},
+    {"id": "w03d5-04", "type": "word", "el": "οι ελιές", "en": "olives", "note": "One: η ελιά. Also means olive trees."},
+    {"id": "w03d5-05", "type": "word", "el": "το λάδι", "en": "oil (olive oil)", "note": "In a Greek kitchen λάδι means olive oil unless you say otherwise."},
+    {"id": "w03d5-06", "type": "chunk", "el": "ένα κιλό", "en": "a kilo", "note": "No word for 'of': ένα κιλό ντομάτες."},
+    {"id": "w03d5-07", "type": "chunk", "el": "μισό κιλό", "en": "half a kilo"},
+    {"id": "w03d5-08", "type": "chunk", "el": "πόσο κάνουν;", "en": "how much are they?", "note": "For several things. One thing: πόσο κάνει;"},
+    {"id": "w03d5-09", "type": "word", "el": "ο φούρνος", "en": "bakery; oven", "note": "Πάω στον φούρνο = I'm going to the bakery."},
+    {"id": "w03d5-10", "type": "word", "el": "η λαϊκή", "en": "street market", "note": "The weekly market in each neighbourhood: fruit, vegetables, fish, cheese, olives."},
+    {"id": "w03d5-11", "type": "word", "el": "το περίπτερο", "en": "kiosk", "note": "Water, snacks, newspapers, phone top-ups, until late."},
+    {"id": "w03d5-12", "type": "chunk", "el": "το σούπερ μάρκετ", "en": "supermarket"},
+    {"id": "w03d5-13", "type": "word", "el": "αυτά", "en": "these; that's all", "note": "At a stall, «Αυτά.» means 'That's all.'"},
+    {"id": "w03d5-14", "type": "word", "el": "όλα", "en": "everything, all", "note": "Όλα καλά; = All good?"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Στη λαϊκή", "en": "At the street market"},
+      "setting": "Saturday at the λαϊκή in Kypseli with grandma Maria. You do the buying. The stallholder uses εσείς with you.",
+      "speakers": {"A": {"name": "ο πωλητής", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Ελάτε, ελάτε! Φρέσκες ντομάτες, φρέσκα πορτοκάλια!", "en": "Come on, come on! Fresh tomatoes, fresh oranges!"},
+        {"s": "B", "el": "Καλημέρα σας! Πόσο κάνουν οι ντομάτες;", "en": "Good morning! How much are the tomatoes?"},
+        {"s": "A", "el": "Δύο ευρώ το κιλό. Πολύ καλές!", "en": "Two euros a kilo. Very good ones!"},
+        {"s": "B", "el": "Ένα κιλό, παρακαλώ.", "en": "A kilo, please."},
+        {"s": "A", "el": "Ορίστε. Κάτι άλλο;", "en": "Here you are. Anything else?"},
+        {"s": "B", "el": "Ναι. Μισό κιλό ελιές. Πόσο κάνουν;", "en": "Yes. Half a kilo of olives. How much are they?"},
+        {"s": "A", "el": "Οι ελιές; Έξι ευρώ το κιλό. Μισό κιλό, τρία ευρώ.", "en": "The olives? Six euros a kilo. Half a kilo, three euros."},
+        {"s": "B", "el": "Και τα αυγά; Είναι φρέσκα;", "en": "And the eggs? Are they fresh?"},
+        {"s": "A", "el": "Φρέσκα, από το χωριό! Έξι αυγά, δύο ευρώ.", "en": "Fresh, from the village! Six eggs, two euros."},
+        {"s": "B", "el": "Εντάξει, έξι αυγά. Και έχετε λάδι;", "en": "OK, six eggs. And do you have oil?"},
+        {"s": "A", "el": "Λάδι δεν έχω. Ρωτήστε στο σούπερ μάρκετ.", "en": "I don't have oil. Ask at the supermarket."},
+        {"s": "B", "el": "Εντάξει. Αυτά. Πόσο κάνουν όλα;", "en": "OK. That's all. How much is everything?"},
+        {"s": "A", "el": "Λοιπόν: δύο, τρία και δύο… εφτά ευρώ.", "en": "So: two, three and two… seven euros."},
+        {"s": "B", "el": "Ορίστε, δέκα ευρώ.", "en": "Here you are, ten euros."},
+        {"s": "A", "el": "Και τρία ρέστα. Ευχαριστώ! Καλή συνέχεια!", "en": "And three back. Thank you! Have a good day!"}
+      ],
+      "gloss": [
+        {"el": "ελάτε", "en": "come (to several people, or polite)"},
+        {"el": "φρέσκες, φρέσκα", "en": "fresh (for οι- and τα-words)"},
+        {"el": "από το χωριό", "en": "from the village"},
+        {"el": "ρωτήστε", "en": "ask (polite)"},
+        {"el": "ρέστα", "en": "change (money back)"},
+        {"el": "καλή συνέχεια", "en": "have a good rest of your day"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How much are the tomatoes?", "options": ["€2 a kilo", "€3 a kilo", "€6 a kilo"], "answer": 0, "items": ["w03d5-01", "w03d5-08", "w03d5-06"]},
+        {"type": "mc", "q": "How many olives does Chris buy?", "options": ["A kilo", "Half a kilo", "Six"], "answer": 1, "items": ["w03d5-04", "w03d5-07"]},
+        {"type": "tf", "q": "The eggs are from the village.", "answer": true, "why": "«Φρέσκα, από το χωριό!»", "items": ["w03d5-03"]},
+        {"type": "mc", "q": "Why doesn't he buy oil here?", "options": ["It's too expensive", "The stall doesn't sell it", "He has oil at home"], "answer": 1, "items": ["w03d5-05", "w03d5-12"]},
+        {"type": "mc", "q": "How much does he pay in all?", "options": ["€10", "€3", "€7"], "answer": 2, "items": ["w03d5-14", "w03d5-13"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Ο, η → οι, το → τα", "en": "More than one"},
+      "explain": "For more than one, the article changes: ο and η become οι, το becomes τα. The endings change too: η ντομάτα → οι ντομάτες, η ελιά → οι ελιές, το πορτοκάλι → τα πορτοκάλια, το αυγό → τα αυγά. After a verb, οι becomes τους for ο-words and τις for η-words; τα stays τα: Θέλω τις ελιές. One thing: πόσο κάνει; several: πόσο κάνουν;",
+      "examples": [
+        {"el": "Πόσο κάνουν οι ντομάτες;", "en": "How much are the tomatoes?"},
+        {"el": "Τα αυγά είναι φρέσκα.", "en": "The eggs are fresh."},
+        {"el": "Θέλω τις ελιές και τα πορτοκάλια.", "en": "I want the olives and the oranges."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "How much are the tomatoes?", "el": "Πόσο κάνουν οι ντομάτες;", "items": ["w03d5-01", "w03d5-08"]},
+        {"en": "A kilo of oranges, please.", "el": "Ένα κιλό πορτοκάλια, παρακαλώ.", "items": ["w03d5-02", "w03d5-06"]},
+        {"en": "Half a kilo of olives.", "el": "Μισό κιλό ελιές.", "items": ["w03d5-04", "w03d5-07"]},
+        {"en": "Are the eggs fresh?", "el": "Τα αυγά είναι φρέσκα;", "items": ["w03d5-03"]},
+        {"en": "Do you have oil? (polite)", "el": "Έχετε λάδι;", "items": ["w03d5-05"]},
+        {"en": "That's all, thank you.", "el": "Αυτά, ευχαριστώ.", "items": ["w03d5-13"]},
+        {"en": "How much is everything?", "el": "Πόσο κάνουν όλα;", "items": ["w03d5-08", "w03d5-14"]},
+        {"en": "I'm going to the bakery.", "el": "Πάω στον φούρνο.", "items": ["w03d5-09"]},
+        {"en": "The street market is near.", "el": "Η λαϊκή είναι κοντά.", "items": ["w03d5-10"]},
+        {"en": "Where is the kiosk?", "el": "Πού είναι το περίπτερο;", "items": ["w03d5-11"]},
+        {"en": "Is the supermarket far?", "el": "Το σούπερ μάρκετ είναι μακριά;", "items": ["w03d5-12"]},
+        {"en": "Everything is very fresh.", "el": "Όλα είναι πολύ φρέσκα.", "items": ["w03d5-14"]},
+        {"en": "I really like oranges.", "el": "Μου αρέσουν πάρα πολύ τα πορτοκάλια.", "items": ["w03d1-02", "w03d1-14", "w03d5-02"]},
+        {"en": "Do you like olives?", "el": "Σου αρέσουν οι ελιές;", "items": ["w03d1-03", "w03d5-04"], "note": "Several things: σου αρέσουν."},
+        {"en": "I don't like fish.", "el": "Δεν μου αρέσει το ψάρι.", "items": ["w03d1-04", "w03d1-07"]},
+        {"en": "We eat salad and we drink wine.", "el": "Τρώμε σαλάτα και πίνουμε κρασί.", "items": ["w03d3-05", "w03d3-06", "w03d1-12"]},
+        {"en": "I'm asking: how much are the eggs?", "el": "Ρωτάω: πόσο κάνουν τα αυγά;", "items": ["w03d3-03", "w03d5-03", "w03d5-08"]},
+        {"en": "I'm thirsty. Water for everyone?", "el": "Διψάω. Νερό για όλους;", "items": ["w03d3-04", "w03d3-14"]},
+        {"en": "What shall we eat this evening?", "el": "Τι θα φάμε το βράδυ;", "items": ["w03d3-11", "w02d5-08"]},
+        {"en": "Come, sit down. The food is delicious!", "el": "Έλα, κάτσε. Το φαγητό είναι νόστιμο!", "items": ["w01d5-01", "w01d5-02", "w01d5-05"]},
+        {"en": "Bread from the bakery? Yes, a little more!", "el": "Ψωμί από τον φούρνο; Ναι, λίγο ακόμα!", "items": ["w01d5-04", "w03d5-09", "w01d5-09"]},
+        {"en": "I'm hungry! Enjoy your meal!", "el": "Πεινάω! Καλή όρεξη!", "items": ["w01d5-08", "w01d5-11"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "___ ντομάτες είναι φρέσκες.", "options": ["Τα", "Οι", "Η"], "answer": 1, "items": ["w03d5-01"]},
+        {"type": "gap", "el": "___ αυγά είναι από το χωριό.", "options": ["Οι", "Το", "Τα"], "answer": 2, "items": ["w03d5-03"]},
+        {"type": "transform", "q": "Make it more than one.", "from": "το πορτοκάλι", "el": "τα πορτοκάλια", "items": ["w03d5-02"]},
+        {"type": "transform", "q": "Make it more than one.", "from": "η ελιά", "el": "οι ελιές", "items": ["w03d5-04"]},
+        {"type": "gap", "el": "Πόσο ___ οι ελιές;", "options": ["κάνει", "κάνω", "κάνουν"], "answer": 2, "why": "Several things: κάνουν.", "items": ["w03d5-08", "w03d5-04"]},
+        {"type": "gap", "el": "Πόσο ___ το λάδι;", "options": ["κάνει", "κάνουν", "κάνετε"], "answer": 0, "why": "One thing: κάνει.", "items": ["w03d5-05", "w03d2-07"]},
+        {"type": "match", "q": "Where do you buy it?", "pairs": [["ψωμί", "ο φούρνος"], ["νερό, εφημερίδα", "το περίπτερο"], ["ντομάτες, φρούτα", "η λαϊκή"], ["λάδι, γάλα", "το σούπερ μάρκετ"]], "items": ["w03d5-09", "w03d5-11", "w03d5-10", "w03d5-12"]},
+        {"type": "order", "en": "Half a kilo of olives, please.", "tokens": ["Μισό", "κιλό", "ελιές,", "παρακαλώ."], "items": ["w03d5-07", "w03d5-04"]},
+        {"type": "mc", "q": "The stallholder asks «Κάτι άλλο;». You have finished:", "options": ["Ένα κιλό.", "Αυτά, ευχαριστώ.", "Όλα."], "answer": 1, "items": ["w03d5-13"]},
+        {"type": "mc", "q": "«Όλα καλά;» means…", "options": ["All good?", "All of it?", "Is it all fresh?"], "answer": 0, "items": ["w03d5-14"]},
+        {"type": "gap", "el": "Μου ___ οι ελιές.", "options": ["αρέσουν", "αρέσει", "αρέσω"], "answer": 0, "items": ["w03d1-02", "w03d5-04"]},
+        {"type": "gap", "el": "Εμείς ___ πολύ στην ταβέρνα.", "en": "We eat a lot at the taverna.", "options": ["τρως", "τρώμε", "τρώει"], "answer": 1, "items": ["w03d3-05", "w03d3-07"]},
+        {"type": "gap", "el": "Τι ___; Νερό ή κρασί;", "en": "What are you drinking? Water or wine?", "options": ["πίνεις", "πίνω", "πίνουμε"], "answer": 0, "items": ["w03d3-06"]},
+        {"type": "mc", "q": "Grandma gives you more. You're full:", "options": ["Λίγο ακόμα!", "Πεινάω!", "Χόρτασα, γιαγιά!"], "answer": 2, "items": ["w01d5-10"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "ο πωλητής", "who": "a stallholder at the λαϊκή in Kypseli, about 50. Loud, friendly, praises everything he sells.", "address": "εσείς"},
+      "setting": "His fruit and vegetable stall on a busy Saturday morning. You are doing the shopping for grandma.",
+      "goals": [
+        "Buy three things by the kilo or half kilo.",
+        "Ask «Πόσο κάνει;» for one thing and «Πόσο κάνουν;» for several.",
+        "Ask whether something is fresh.",
+        "Finish with «Αυτά, ευχαριστώ» and pay."
+      ],
+      "opener": "Ελάτε, ελάτε! Φρέσκες ντομάτες, φρέσκα πορτοκάλια! Τι θέλετε;",
+      "twist": "One thing on your list is sold out. He offers you something else instead: decide, and say why."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative to dictate a five-item shopping list in Greek, with quantities. Write it down, then read it back aloud.",
+      "phrases": [
+        {"el": "Τι θέλουμε από τη λαϊκή;", "en": "What do we need from the market?"},
+        {"el": "Πόσο; Ένα κιλό ή μισό κιλό;", "en": "How much? A kilo or half a kilo?"},
+        {"el": "Πιο σιγά, παρακαλώ.", "en": "Slower, please."},
+        {"el": "Αυτά;", "en": "Is that all?"},
+        {"el": "Ένα κιλό ντομάτες, μισό κιλό ελιές…", "en": "A kilo of tomatoes, half a kilo of olives…"}
+      ],
+      "relativeNote": {"el": "Πες μου πέντε πράγματα για τη λαϊκή, με τις ποσότητες. Τα γράφω και σου τα διαβάζω.", "en": "Tell me five things for the market, with quantities. I'll write them down and read them back to you."},
+      "selfCheck": [
+        {"el": "Πέντε πράγματα, όλα σωστά!", "en": "Five things, all correct!"},
+        "I read the list back with the quantities.",
+        "I used οι and τα for the plurals."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write a shopping list of six things with quantities.",
+      "model": {"el": "Ένα κιλό ντομάτες. Μισό κιλό ελιές. Δύο κιλά πορτοκάλια. Έξι αυγά. Ένα λάδι. Ένα ψωμί από τον φούρνο.", "en": "A kilo of tomatoes. Half a kilo of olives. Two kilos of oranges. Six eggs. A bottle of oil. A loaf of bread from the bakery."},
+      "checklist": [
+        "Quantity first, with no word for 'of': ένα κιλό ντομάτες.",
+        "Plural forms: ντομάτες, ελιές, πορτοκάλια, αυγά.",
+        "από τον φούρνο: from the bakery."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Για τη λαϊκή", "en": "For the market"},
+      "text": [
+        {"el": "Κρις, για τη λαϊκή:", "en": "Chris, for the market:"},
+        {"el": "Δύο κιλά πορτοκάλια, για χυμό.", "en": "Two kilos of oranges, for juice."},
+        {"el": "Ένα κιλό ντομάτες, όχι πολύ μεγάλες.", "en": "A kilo of tomatoes, not too big."},
+        {"el": "Μισό κιλό ελιές, μαύρες.", "en": "Half a kilo of olives, black ones."},
+        {"el": "Δώδεκα αυγά, φρέσκα.", "en": "Twelve eggs, fresh."},
+        {"el": "Μετά, ψωμί από τον φούρνο.", "en": "Then bread from the bakery."},
+        {"el": "Λάδι έχουμε. Μην πάρεις!", "en": "We have oil. Don't buy any!"},
+        {"el": "Φιλιά, γιαγιά", "en": "Love, grandma"}
+      ],
+      "gloss": [
+        {"el": "για χυμό", "en": "for juice"},
+        {"el": "μεγάλες", "en": "big (for οι-words)"},
+        {"el": "μαύρες", "en": "black"},
+        {"el": "μην πάρεις", "en": "don't buy (any)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What are the oranges for?", "options": ["Juice", "A cake", "Salad"], "answer": 0},
+        {"type": "tf", "q": "Chris must buy oil.", "answer": false, "why": "«Λάδι έχουμε. Μην πάρεις!»"},
+        {"type": "mc", "q": "How many eggs?", "options": ["Six", "Twelve", "Two"], "answer": 1}
+      ],
+      "retell": "Read grandma's list aloud with the quantities, then say it from memory: 60 seconds, then 45, then 30."
+    }
+  }
+}

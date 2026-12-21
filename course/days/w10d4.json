@@ -1,0 +1,190 @@
+{
+  "id": "w10d4",
+  "week": 10,
+  "day": 4,
+  "kind": "lesson",
+  "art": "cafe",
+  "title": {"el": "Δώσ' μου το! Κερνάω εγώ", "en": "Give it to me; my treat"},
+  "canDo": {"el": "Μπορώ να πω «μου το», «σου το», να υποσχεθώ κάτι και να επιμείνω να πληρώσω.", "en": "I can use 'it to me / to you' together, promise things, and insist on paying."},
+  "grammarId": "g-w10d4",
+  "items": [
+    {"id": "w10d4-01", "type": "chunk", "el": "μου το είπε", "en": "he / she told me (it)", "note": "Person first, thing second: μου (to me) + το (it)."},
+    {"id": "w10d4-02", "type": "chunk", "el": "θα σου το στείλω", "en": "I'll send it to you", "note": "With several things: θα σου τα στείλω."},
+    {"id": "w10d4-03", "type": "chunk", "el": "δώσ' μου το", "en": "give it to me", "note": "δώσε loses its ε before μου in speech. After a command the small words follow the verb."},
+    {"id": "w10d4-04", "type": "chunk", "el": "πες μου το", "en": "tell me (it)", "note": "Πες μου το ξανά = tell me again."},
+    {"id": "w10d4-05", "type": "chunk", "el": "σου το υπόσχομαι", "en": "I promise you", "note": "υπόσχομαι = I promise, a -μαι verb like θυμάμαι."},
+    {"id": "w10d4-06", "type": "chunk", "el": "σ' το είπα", "en": "I told you so", "note": "Spoken short form of σου το είπα. Teasing, between family."},
+    {"id": "w10d4-07", "type": "chunk", "el": "κράτα το", "en": "keep it", "note": "Κράτα τα ρέστα = keep the change."},
+    {"id": "w10d4-08", "type": "chunk", "el": "ξέχνα το", "en": "forget it", "note": "Friendly refusal: don't even think about it."},
+    {"id": "w10d4-09", "type": "chunk", "el": "κερνάω εγώ", "en": "it's on me, my treat", "note": "κερνάω = I treat someone (to a drink, a meal). Here εγώ is said for contrast: me, not you."},
+    {"id": "w10d4-10", "type": "chunk", "el": "θα σε κεράσω", "en": "I'll treat you", "note": "Θα σε κεράσω έναν καφέ = I'll buy you a coffee."},
+    {"id": "w10d4-11", "type": "chunk", "el": "σου χρωστάω", "en": "I owe you", "note": "Polite: σας χρωστάω."},
+    {"id": "w10d4-12", "type": "chunk", "el": "δεν γίνεται", "en": "no way, that can't be", "note": "Word for word 'it can't happen'. The standard line when fighting over the bill."},
+    {"id": "w10d4-13", "type": "chunk", "el": "την επόμενη φορά", "en": "next time", "note": "Like την άλλη εβδομάδα: time phrases take την / τον with no preposition."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Ποιος πληρώνει;", "en": "Who's paying?"},
+      "setting": "A café in Koukaki. Uncle Nikos and Chris have finished their coffee. The bill comes.",
+      "speakers": {"A": {"name": "θείος Νίκος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Κατερίνα, τον λογαριασμό, σε παρακαλώ!", "en": "Katerina, the bill, please!"},
+        {"s": "B", "el": "Όχι, θείε, σήμερα κερνάω εγώ.", "en": "No, uncle, today it's on me."},
+        {"s": "A", "el": "Δεν γίνεται! Εσύ είσαι ο μουσαφίρης. Ορίστε, Κατερίνα.", "en": "No way! You're the guest. Here you are, Katerina."},
+        {"s": "B", "el": "Θείε, σου το υπόσχομαι, δεν είναι πρόβλημα. Δώσ' μου τον λογαριασμό!", "en": "Uncle, I promise you, it's not a problem. Give me the bill!"},
+        {"s": "A", "el": "Ξέχνα το, παιδί μου. Κατερίνα, κράτα τα ρέστα.", "en": "Forget it, my boy. Katerina, keep the change."},
+        {"s": "B", "el": "Πάλι πλήρωσες εσύ! Σου χρωστάω.", "en": "You paid again! I owe you."},
+        {"s": "A", "el": "Τίποτα δεν μου χρωστάς. Η θεία σου μου το είπε: «Μην τον αφήσεις να πληρώσει!»", "en": "You owe me nothing. Your aunt told me: 'Don't let him pay!'"},
+        {"s": "B", "el": "Α, η θεία! Εντάξει. Αλλά την επόμενη φορά κερνάω εγώ.", "en": "Ah, auntie! OK. But next time it's on me."},
+        {"s": "A", "el": "Καλά, καλά, την επόμενη φορά. Και τις φωτογραφίες από χθες, μου τις στέλνεις;", "en": "All right, all right, next time. And the photos from yesterday, will you send them to me?"},
+        {"s": "B", "el": "Βέβαια. Θα σου τις στείλω απόψε.", "en": "Of course. I'll send them to you tonight."},
+        {"s": "A", "el": "Και πες μου το όνομα της ταβέρνας, γιατί το ξέχασα.", "en": "And tell me the name of the taverna, because I forgot it."},
+        {"s": "B", "el": "Θα σ' το στείλω με μήνυμα. Σ' το είπα χθες, θείε!", "en": "I'll send it to you in a message. I told you yesterday, uncle!"},
+        {"s": "A", "el": "Χα! Τι να κάνουμε, μεγαλώνω!", "en": "Ha! What can we do, I'm getting old!"}
+      ],
+      "gloss": [
+        {"el": "ο μουσαφίρης", "en": "the guest (old, warm word)"},
+        {"el": "κράτα τα ρέστα", "en": "keep the change"},
+        {"el": "μην τον αφήσεις να πληρώσει", "en": "don't let him pay"},
+        {"el": "θα σου τις στείλω", "en": "I'll send them to you"},
+        {"el": "μεγαλώνω", "en": "I'm getting old (here)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Ποιος πληρώνει τελικά;", "en": "Who pays in the end?"}, "options": ["Ο Κρις", "Ο θείος Νίκος", "Η Κατερίνα"], "answer": 1, "items": ["w09d2-04", "w10d4-12"]},
+        {"type": "tf", "q": {"el": "Η θεία Ελένη είπε στον Νίκο να μην αφήσει τον Κρις να πληρώσει.", "en": "Aunt Eleni told Nikos not to let Chris pay."}, "answer": true, "why": "«Η θεία σου μου το είπε.»", "items": ["w10d4-01"]},
+        {"type": "mc", "q": {"el": "Τι υπόσχεται ο Κρις;", "en": "What does Chris promise?"}, "options": ["Θα φέρει γλυκό.", "Θα πάρει τη θεία τηλέφωνο.", "Την επόμενη φορά κερνάει αυτός."], "answer": 2, "items": ["w10d4-13", "w10d4-05"]},
+        {"type": "mc", "q": {"el": "Τι θα στείλει ο Κρις απόψε;", "en": "What will Chris send tonight?"}, "options": ["Λεφτά", "Τις φωτογραφίες και το όνομα της ταβέρνας", "Ένα δώρο"], "answer": 1, "items": ["w10d4-02"]},
+        {"type": "mc", "q": {"el": "«Κράτα τα ρέστα» σημαίνει:", "en": "«Κράτα τα ρέστα» means:"}, "options": ["Give me the bill.", "I owe you.", "Keep the change."], "answer": 2, "items": ["w10d4-07"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "μου το, σου το, του το", "en": "it to me, it to you, it to him"},
+      "explain": "When two small words go together, the person comes first and the thing second: μου το (it to me), σου το (it to you), του το (it to him). Both sit before the verb, after δεν, θα or να: Θα σου το στείλω. Δεν μου το είπε. After a command they follow the verb in the same order: Δώσ' μου το. Πες μου το. In speech σου το often becomes σ' το.",
+      "examples": [
+        {"el": "Μου το είπε η γιαγιά.", "en": "Grandma told me."},
+        {"el": "Θα σου το στείλω απόψε.", "en": "I'll send it to you tonight."},
+        {"el": "Πες μου το ξανά, σιγά σιγά.", "en": "Tell me again, slowly."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Today it's on me.", "el": "Σήμερα κερνάω εγώ.", "items": ["w10d4-09"]},
+        {"en": "Give it to me!", "el": "Δώσ' μου το!", "items": ["w10d4-03"]},
+        {"en": "No way! I'll pay.", "el": "Δεν γίνεται! Θα πληρώσω εγώ.", "items": ["w10d4-12", "w06d3-02"]},
+        {"en": "I promise you, next time it's on me.", "el": "Σου το υπόσχομαι, την επόμενη φορά κερνάω εγώ.", "items": ["w10d4-05", "w10d4-13", "w10d4-09"]},
+        {"en": "Thank you, I owe you.", "el": "Ευχαριστώ, σου χρωστάω.", "items": ["w10d4-11"]},
+        {"en": "Forget it, it's nothing.", "el": "Ξέχνα το, δεν είναι τίποτα.", "items": ["w10d4-08"]},
+        {"en": "Keep it, it's a present.", "el": "Κράτα το, είναι δώρο.", "items": ["w10d4-07", "w06d5-12"]},
+        {"en": "Who told you? — Grandma told me.", "el": "Ποιος σου το είπε; Μου το είπε η γιαγιά.", "items": ["w10d4-01"]},
+        {"en": "I'll send it to you tonight.", "el": "Θα σου το στείλω απόψε.", "items": ["w10d4-02", "w04d1-12"]},
+        {"en": "What happened? Tell me!", "el": "Τι έγινε; Πες μου το!", "items": ["w10d4-04", "w08d5-07"]},
+        {"en": "I told you so!", "el": "Σ' το είπα!", "items": ["w10d4-06"]},
+        {"en": "I'll treat you to a coffee.", "el": "Θα σε κεράσω έναν καφέ.", "items": ["w10d4-10"]},
+        {"en": "Hang on a second, I'll pay by card.", "el": "Μισό λεπτό, θα πληρώσω με κάρτα.", "items": ["w10d2-05", "w03d2-11"]},
+        {"en": "I forgot my money! Can you pay today?", "el": "Ξέχασα τα λεφτά μου! Μπορείς να πληρώσεις σήμερα;", "items": ["w10d2-09", "w09d4-06"]},
+        {"en": "What do you mean? You've already paid?", "el": "Τι εννοείς; Πλήρωσες ήδη;", "items": ["w10d2-01", "w09d2-10"]},
+        {"en": "You don't say! He paid again?", "el": "Τι λες τώρα! Πλήρωσε πάλι;", "items": ["w10d2-12"]},
+        {"en": "When I come to Athens, I'll treat you.", "el": "Όταν έρθω στην Αθήνα, θα σε κεράσω.", "items": ["w09d5-04", "w10d4-10"]},
+        {"en": "I hope to see you on Sunday.", "el": "Ελπίζω να σε δω την Κυριακή.", "items": ["w09d5-02", "w04d1-07"]},
+        {"en": "I can't wait! Next time I'm paying.", "el": "Ανυπομονώ! Την επόμενη φορά πληρώνω εγώ.", "items": ["w09d5-13", "w10d4-13"]},
+        {"en": "This café is better than the other one.", "el": "Αυτό το καφέ είναι καλύτερο από το άλλο.", "items": ["w08d4-02"]},
+        {"en": "Coffee here is more expensive.", "el": "Εδώ ο καφές είναι πιο ακριβός.", "items": ["w08d4-01", "w03d4-07"]},
+        {"en": "Last time I paid less.", "el": "Την άλλη φορά πλήρωσα λιγότερο.", "items": ["w08d4-05", "w05d3-06"]},
+        {"en": "In winter I want a hot coffee.", "el": "Τον χειμώνα θέλω ζεστό καφέ.", "items": ["w08d4-06", "w03d4-04"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "order", "en": "Give it to me!", "tokens": ["Δώσ'", "μου", "το!"], "items": ["w10d4-03"]},
+        {"type": "order", "en": "I'll send it to you tonight.", "tokens": ["Θα", "σου", "το", "στείλω", "απόψε."], "items": ["w10d4-02"]},
+        {"type": "gap", "el": "Θα ___ το στείλω αύριο.", "en": "I'll send it to you tomorrow.", "options": ["σε", "σου", "εσύ"], "answer": 1, "items": ["w10d4-02"]},
+        {"type": "gap", "el": "Ποιος σου το είπε; ___ το είπε η Δάφνη.", "en": "Who told you? Dafni told me.", "options": ["Με", "Εμένα", "Μου"], "answer": 2, "items": ["w10d4-01"]},
+        {"type": "transform", "q": {"el": "Πες το με «μου το».", "en": "Say it with «μου το»."}, "from": "Η γιαγιά είπε το νέο σε μένα.", "el": "Η γιαγιά μου το είπε.", "items": ["w10d4-01"]},
+        {"type": "transform", "q": {"el": "Κάν' το εντολή.", "en": "Make it a command."}, "from": "Μου το λες;", "el": "Πες μου το!", "items": ["w10d4-04"]},
+        {"type": "match", "q": {"el": "Ένωσε τα ελληνικά με τα αγγλικά.", "en": "Match the Greek to the English."}, "pairs": [["κερνάω εγώ", "it's on me"], ["σου χρωστάω", "I owe you"], ["ξέχνα το", "forget it"], ["κράτα το", "keep it"], ["δεν γίνεται", "no way"], ["σ' το είπα", "I told you so"]], "items": ["w10d4-09", "w10d4-11", "w10d4-08", "w10d4-07", "w10d4-12", "w10d4-06"]},
+        {"type": "mc", "q": {"el": "Ο θείος πιάνει τον λογαριασμό. Θέλεις να πληρώσεις εσύ. Λες:", "en": "Uncle grabs the bill. You want to pay. You say:"}, "options": ["Σου χρωστάω.", "Όχι, θείε, κερνάω εγώ!", "Κράτα τα ρέστα."], "answer": 1, "items": ["w10d4-09"]},
+        {"type": "mc", "q": {"el": "Έχασες: πλήρωσε ο θείος. Τι υπόσχεσαι;", "en": "You lost: uncle paid. What do you promise?"}, "options": ["Ξέχνα το.", "Δεν γίνεται.", "Την επόμενη φορά κερνάω εγώ, σου το υπόσχομαι."], "answer": 2, "items": ["w10d4-13", "w10d4-05"]},
+        {"type": "gap", "el": "Θα σε ___ ένα παγωτό!", "en": "I'll treat you to an ice cream!", "options": ["κεράσω", "κερνάω", "πληρώσω"], "answer": 0, "items": ["w10d4-10"]},
+        {"type": "gap", "el": "Μισό ___, πού είναι η κάρτα μου;", "options": ["ώρα", "φορά", "λεπτό"], "answer": 2, "items": ["w10d2-05"]},
+        {"type": "mc", "q": {"el": "Ο σερβιτόρος μιλάει γρήγορα. Λες:", "en": "The waiter speaks fast. You say:"}, "options": ["Συγγνώμη, δεν το έπιασα.", "Σ' το είπα!", "Κράτα το."], "answer": 0, "items": ["w10d2-02"]},
+        {"type": "tf", "q": {"el": "«Ξέχασα» σημαίνει «I forgot».", "en": "«Ξέχασα» means 'I forgot'."}, "answer": true, "items": ["w10d2-09"]},
+        {"type": "gap", "el": "Η Κέρκυρα είναι ___ πράσινη από τη Σαντορίνη.", "en": "Corfu is greener than Santorini.", "options": ["πιο", "πολύ", "πολλή"], "answer": 0, "items": ["w08d4-01", "w08d4-13"]},
+        {"type": "gap", "el": "Όταν ___ στην Αθήνα, θα σε κεράσω.", "options": ["θα έρθω", "έρθω", "έρχομαι"], "answer": 1, "why": "After όταν about the future: the one-event form, no θα.", "items": ["w09d5-04", "w10d4-10"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θείος Νίκος", "who": "your uncle, 62, retired from a bank, now helps at a friend's shop. Teasing, generous, never lets the young pay."},
+      "setting": "The end of a family meal at a taverna in Plaka. The bill arrives and he grabs it.",
+      "goals": [
+        {"el": "Πες ότι κερνάς εσύ, και πες «δεν γίνεται» δύο φορές.", "en": "Say it's on you, and say «δεν γίνεται» twice."},
+        {"el": "Χάσε ευγενικά: «Εντάξει, σου χρωστάω».", "en": "Lose gracefully: «Εντάξει, σου χρωστάω»."},
+        {"el": "Υποσχέσου ότι την επόμενη φορά πληρώνεις εσύ.", "en": "Promise that next time you pay."},
+        {"el": "Πες ότι θα του στείλεις κάτι: «Θα σου το στείλω».", "en": "Say you'll send him something: «Θα σου το στείλω»."}
+      ],
+      "opener": "Άσ' το, άσ' το! Τον λογαριασμό τον πήρα εγώ!",
+      "twist": "When Chris finally gives in, Nikos laughs: the bill was already paid. Aunt Eleni paid it secretly on her way to the bathroom, so now they both owe her, and Chris must decide with Nikos how to treat her next time."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Πρότεινε σε έναν συγγενή να τον κεράσεις κάτι. Όταν πει «όχι», πες «δεν γίνεται».", "en": "Offer to treat a relative to something. When they refuse, hold your ground with «δεν γίνεται»."},
+      "phrases": [
+        {"el": "Σήμερα κερνάω εγώ!", "en": "Today it's on me!"},
+        {"el": "Δεν γίνεται, θα πληρώσω εγώ.", "en": "No way, I'll pay."},
+        {"el": "Σου το υπόσχομαι.", "en": "I promise you."},
+        {"el": "Εντάξει, σου χρωστάω.", "en": "OK, I owe you."},
+        {"el": "Την επόμενη φορά, εγώ!", "en": "Next time, me!"}
+      ],
+      "relativeNote": {"el": "Θέλω να σε κεράσω κάτι. Πες μου «όχι» δύο φορές, για εξάσκηση, και διόρθωσέ με.", "en": "I want to treat you to something. Say 'no' twice, for practice, and correct me."},
+      "selfCheck": [
+        {"el": "Είπα «κερνάω εγώ» πρώτος.", "en": "I said «κερνάω εγώ» first."},
+        {"el": "Είπα «δεν γίνεται» τουλάχιστον μία φορά.", "en": "I said «δεν γίνεται» at least once."},
+        {"el": "Έκλεισα με υπόσχεση για την επόμενη φορά.", "en": "I finished with a promise for next time."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text your uncle: thank you for the meal, next time it's on you, and you'll send him the photos.",
+      "model": {"el": "Θείε, ευχαριστώ πολύ για το φαγητό χθες! Ήταν τέλειο. Την επόμενη φορά κερνάω εγώ, σου το υπόσχομαι. Θα σου στείλω τις φωτογραφίες απόψε. Φιλιά στη θεία!", "en": "Uncle, thank you very much for the meal yesterday! It was perfect. Next time it's on me, I promise. I'll send you the photos tonight. Kisses to auntie!"},
+      "checklist": [
+        "σου before the verb: σου το υπόσχομαι, θα σου στείλω.",
+        "One promise for next time.",
+        "A warm close: Φιλιά or Χαιρετίσματα."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η μάχη του λογαριασμού", "en": "The battle of the bill"},
+      "text": [
+        {"el": "Ταβέρνα στην Πλάκα. Έρχεται ο λογαριασμός.", "en": "A taverna in Plaka. The bill arrives."},
+        {"el": "Ο θείος Νίκος: «Δώσ' μου τον! Κερνάω εγώ.»", "en": "Uncle Nikos: 'Give it to me! It's on me.'"},
+        {"el": "Ο Κρις: «Δεν γίνεται, θείε! Σήμερα πληρώνω εγώ.»", "en": "Chris: 'No way, uncle! Today I'm paying.'"},
+        {"el": "Η θεία Ελένη: «Ξέχνα το, Νίκο. Τον πλήρωσα ήδη με την κάρτα.»", "en": "Aunt Eleni: 'Forget it, Nikos. I've already paid it by card.'"},
+        {"el": "Ο Κρις: «Τι; Πότε;»", "en": "Chris: 'What? When?'"},
+        {"el": "Η θεία: «Όταν πήγα στην τουαλέτα!»", "en": "Auntie: 'When I went to the bathroom!'"},
+        {"el": "Η γιαγιά: «Σ' το είπα, Κρις. Η Ελένη πάντα πληρώνει πρώτη.»", "en": "Grandma: 'I told you so, Chris. Eleni always pays first.'"},
+        {"el": "Ο Κρις: «Θεία, σου χρωστάω! Την επόμενη φορά κερνάω εγώ, σου το υπόσχομαι.»", "en": "Chris: 'Auntie, I owe you! Next time it's on me, I promise.'"},
+        {"el": "Η θεία: «Εντάξει. Αλλά το γλυκό τώρα το κερνάει ο θείος!»", "en": "Auntie: 'OK. But the dessert now is on uncle!'"}
+      ],
+      "gloss": [
+        {"el": "δώσ' μου τον", "en": "give it (the bill) to me"},
+        {"el": "πρώτη", "en": "first"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Ποιος πλήρωσε τον λογαριασμό;", "en": "Who paid the bill?"}, "options": ["Ο θείος Νίκος", "Η θεία Ελένη", "Ο Κρις"], "answer": 1},
+        {"type": "tf", "q": {"el": "Η θεία πλήρωσε με μετρητά.", "en": "Auntie paid in cash."}, "answer": false, "why": "«με την κάρτα»", "items": ["w03d2-12"]},
+        {"type": "mc", "q": {"el": "Πότε πλήρωσε;", "en": "When did she pay?"}, "options": ["Στο τέλος", "Πριν φάνε", "Όταν πήγε στην τουαλέτα"], "answer": 2},
+        {"type": "mc", "q": {"el": "Ποιος κερνάει το γλυκό;", "en": "Who's treating everyone to dessert?"}, "options": ["Ο θείος", "Η γιαγιά", "Ο Κρις"], "answer": 0, "items": ["w10d4-09"]}
+      ],
+      "retell": "Tell the battle of the bill as a short story: who grabbed it, who really paid, and what Chris promised. 60 seconds, then 45, then 30."
+    }
+  }
+}

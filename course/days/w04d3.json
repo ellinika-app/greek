@@ -1,0 +1,190 @@
+{
+  "id": "w04d3",
+  "week": 4,
+  "day": 3,
+  "kind": "lesson",
+  "art": "phone",
+  "title": "Tomorrow and later",
+  "canDo": "I can say what I will do and promise to call or come.",
+  "grammarId": "g-w04d3",
+  "items": [
+    {"id": "w04d3-01", "type": "chunk", "el": "θα πάω", "en": "I will go", "note": "θα + the same form as after να: να πάω, θα πάω."},
+    {"id": "w04d3-02", "type": "chunk", "el": "θα έρθω", "en": "I will come"},
+    {"id": "w04d3-03", "type": "chunk", "el": "θα έρθεις;", "en": "will you come?"},
+    {"id": "w04d3-04", "type": "chunk", "el": "θα είμαι", "en": "I will be"},
+    {"id": "w04d3-05", "type": "chunk", "el": "θα κάνω", "en": "I will do, I will make"},
+    {"id": "w04d3-06", "type": "chunk", "el": "θα φάμε", "en": "we will eat"},
+    {"id": "w04d3-07", "type": "chunk", "el": "θα δούμε", "en": "we'll see", "note": "Also the polite way to avoid saying yes."},
+    {"id": "w04d3-08", "type": "chunk", "el": "θα σε πάρω τηλέφωνο", "en": "I'll call you", "note": "Word for word: I'll take you on the phone. Short form: θα σε πάρω."},
+    {"id": "w04d3-09", "type": "chunk", "el": "τα λέμε", "en": "see you, talk soon", "note": "The everyday goodbye with family and friends."},
+    {"id": "w04d3-10", "type": "chunk", "el": "τα λέμε αύριο", "en": "see you tomorrow"},
+    {"id": "w04d3-11", "type": "chunk", "el": "σε λίγο", "en": "in a little while"},
+    {"id": "w04d3-12", "type": "chunk", "el": "την άλλη εβδομάδα", "en": "next week"},
+    {"id": "w04d3-13", "type": "word", "el": "ίσως", "en": "maybe"},
+    {"id": "w04d3-14", "type": "word", "el": "σίγουρα", "en": "definitely, for sure"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Θα έρθεις αύριο;", "en": "Will you come tomorrow?"},
+      "setting": "Grandpa Giorgos calls about your visit tomorrow. He wants to know when you'll come.",
+      "speakers": {"A": {"name": "παππούς Γιώργος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Ο παππούς. Θα έρθεις αύριο;", "en": "Hello, Chris! It's grandpa. Will you come tomorrow?"},
+        {"s": "B", "el": "Γεια σου, παππού! Ναι, σίγουρα. Θα έρθω αύριο το απόγευμα.", "en": "Hi, grandpa! Yes, definitely. I'll come tomorrow afternoon."},
+        {"s": "A", "el": "Μπράβο, παλικάρι μου! Τι ώρα θα είσαι εδώ;", "en": "Well done, my lad! What time will you be here?"},
+        {"s": "B", "el": "Θα είμαι εκεί στις πέντε. Ίσως στις πέντε και μισή.", "en": "I'll be there at five. Maybe at half past five."},
+        {"s": "A", "el": "Ωραία. Η γιαγιά θα κάνει γεμιστά. Θα φάμε όλοι μαζί!", "en": "Good. Grandma will make stuffed vegetables. We'll all eat together!"},
+        {"s": "B", "el": "Ωραία! Και η θεία Ελένη; Θα έρθει;", "en": "Great! And aunt Eleni? Will she come?"},
+        {"s": "A", "el": "Δεν ξέρω. Θα δούμε. Τώρα είναι στη λαϊκή.", "en": "I don't know. We'll see. She's at the market now."},
+        {"s": "B", "el": "Εντάξει. Θα σε πάρω τηλέφωνο αύριο το πρωί.", "en": "OK. I'll call you tomorrow morning."},
+        {"s": "A", "el": "Ναι, πάρε με πρώτα. Α, και την άλλη εβδομάδα θα πάμε στο χωριό. Θα έρθεις;", "en": "Yes, call me first. Oh, and next week we'll go to the village. Will you come?"},
+        {"s": "B", "el": "Την άλλη εβδομάδα; Ίσως. Θα δούμε. Πρέπει να δω πώς πάει η δουλειά.", "en": "Next week? Maybe. We'll see. I have to see how work goes."},
+        {"s": "A", "el": "Καλά, καλά. Η γιαγιά με φωνάζει. Σε λίγο θα φάμε.", "en": "All right, all right. Grandma is calling me. We'll eat in a little while."},
+        {"s": "B", "el": "Εντάξει, παππού. Τα λέμε αύριο!", "en": "OK, grandpa. See you tomorrow!"},
+        {"s": "A", "el": "Τα λέμε, παλικάρι μου. Φιλιά!", "en": "See you, my lad. Love!"}
+      ],
+      "gloss": [
+        {"el": "παλικάρι μου", "en": "my lad (warm, from older men)"},
+        {"el": "γεμιστά", "en": "tomatoes and peppers stuffed with rice"},
+        {"el": "πάρε με", "en": "call me"},
+        {"el": "στο χωριό", "en": "to the village"},
+        {"el": "με φωνάζει", "en": "is calling me"},
+        {"el": "φιλιά", "en": "kisses: a warm sign-off"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "When will Chris come?", "options": ["Tomorrow morning", "Tomorrow afternoon", "Next week"], "answer": 1, "items": ["w04d3-02"]},
+        {"type": "mc", "q": "What will they do all together?", "options": ["Go to the village", "Go to the market", "Eat"], "answer": 2, "items": ["w04d3-06"]},
+        {"type": "tf", "q": "Grandpa knows if aunt Eleni will come.", "answer": false, "why": "«Δεν ξέρω. Θα δούμε.»", "items": ["w04d3-07"]},
+        {"type": "mc", "q": "What will Chris do tomorrow morning?", "options": ["Call grandpa", "Go to the market", "Work at home"], "answer": 0, "items": ["w04d3-08"]},
+        {"type": "mc", "q": "Will Chris go to the village next week?", "options": ["Definitely", "No", "Maybe"], "answer": 2, "items": ["w04d3-13", "w04d3-12"]}
+      ],
+      "shadow": [1, 3, 7, 9, 11]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "θα + ρήμα", "en": "θα + verb = will"},
+      "explain": "Put θα in front of a verb and you have the future: θα πάω, θα έρθω, θα φάμε. The verb after θα is the same form you learned after να: να πάω, θα πάω; να φάω, θα φάω. θα itself never changes. 'Not' goes first: δεν θα έρθω = I won't come. Verbs with only one form just take θα: θα είμαι, θα έχω.",
+      "examples": [
+        {"el": "Αύριο θα πάω στη γιαγιά.", "en": "Tomorrow I'll go to grandma's."},
+        {"el": "Δεν θα έρθω απόψε.", "en": "I won't come tonight."},
+        {"el": "Θα φάμε μαζί την Κυριακή.", "en": "We'll eat together on Sunday."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Tomorrow I'll go to grandma's.", "el": "Αύριο θα πάω στη γιαγιά.", "items": ["w04d3-01", "w02d3-13"]},
+        {"en": "I'll come on Saturday.", "el": "Θα έρθω το Σάββατο.", "items": ["w04d3-02", "w04d1-06"]},
+        {"en": "Will you come tonight?", "el": "Θα έρθεις απόψε;", "items": ["w04d3-03", "w04d1-12"]},
+        {"en": "I'll be there at five.", "el": "Θα είμαι εκεί στις πέντε.", "items": ["w04d3-04", "w02d1-12"]},
+        {"en": "What will you do on Sunday?", "el": "Τι θα κάνεις την Κυριακή;", "items": ["w04d3-05", "w04d1-07", "w02d3-01"]},
+        {"en": "I'll make coffee for everyone.", "el": "Θα κάνω καφέ για όλους.", "items": ["w04d3-05", "w03d3-14"]},
+        {"en": "We'll eat together on Sunday.", "el": "Θα φάμε μαζί την Κυριακή.", "items": ["w04d3-06", "w04d2-13", "w04d1-07"]},
+        {"en": "We'll see.", "el": "Θα δούμε.", "items": ["w04d3-07"]},
+        {"en": "I'll call you tomorrow.", "el": "Θα σε πάρω τηλέφωνο αύριο.", "items": ["w04d3-08", "w02d3-13"]},
+        {"en": "See you!", "el": "Τα λέμε!", "items": ["w04d3-09"]},
+        {"en": "See you tomorrow, grandpa!", "el": "Τα λέμε αύριο, παππού!", "items": ["w04d3-10"]},
+        {"en": "I'll be there in a little while.", "el": "Θα είμαι εκεί σε λίγο.", "items": ["w04d3-11", "w04d3-04"]},
+        {"en": "Next week I'll be in Athens.", "el": "Την άλλη εβδομάδα θα είμαι στην Αθήνα.", "items": ["w04d3-12", "w04d3-04"]},
+        {"en": "Maybe on Wednesday.", "el": "Ίσως την Τετάρτη.", "items": ["w04d3-13", "w04d1-03"]},
+        {"en": "I'll definitely come!", "el": "Σίγουρα θα έρθω!", "items": ["w04d3-14", "w04d3-02"]},
+        {"en": "When will you come? I don't know yet.", "el": "Πότε θα έρθεις; Δεν ξέρω ακόμα.", "items": ["w04d3-03", "w02d3-03", "w02d3-10"]},
+        {"en": "Where will we eat? At grandma's?", "el": "Πού θα φάμε; Στη γιαγιά;", "items": ["w04d3-06", "w02d3-02"]},
+        {"en": "Why won't you come?", "el": "Γιατί δεν θα έρθεις;", "items": ["w04d3-03", "w02d3-05"]},
+        {"en": "On Friday I'll be free.", "el": "Την Παρασκευή θα είμαι ελεύθερος.", "items": ["w04d3-04", "w04d1-05", "w04d1-13"]},
+        {"en": "The day after tomorrow I'll go to the market.", "el": "Μεθαύριο θα πάω στη λαϊκή.", "items": ["w04d1-11", "w04d3-01", "w03d5-10"]},
+        {"en": "The new café in Koukaki is very beautiful.", "el": "Το καινούργιο καφέ στο Κουκάκι είναι πολύ όμορφο.", "items": ["w03d4-09", "w03d4-11"]},
+        {"en": "The coffee is cold!", "el": "Ο καφές είναι κρύος!", "items": ["w03d4-05"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Αύριο ___ πάω στον παππού.", "en": "Tomorrow I'll go to grandpa's.", "options": ["να", "θα", "δεν"], "answer": 1, "items": ["w04d3-01"]},
+        {"type": "transform", "q": "Make it the future.", "from": "Τρώμε μαζί.", "el": "Θα φάμε μαζί.", "items": ["w04d3-06"]},
+        {"type": "transform", "q": "Say you won't.", "from": "Θα έρθω απόψε.", "el": "Δεν θα έρθω απόψε.", "items": ["w04d3-02", "w04d1-12"]},
+        {"type": "order", "en": "I'll call you tomorrow.", "tokens": ["Θα", "σε", "πάρω", "τηλέφωνο", "αύριο."], "items": ["w04d3-08"]},
+        {"type": "mc", "q": "Grandpa asks «Θα έρθεις την Κυριακή;». You're not sure:", "options": ["Σίγουρα!", "Ίσως. Θα δούμε.", "Τα λέμε!"], "answer": 1, "items": ["w04d3-13", "w04d3-07"]},
+        {"type": "match", "q": "Match.", "pairs": [["θα πάω", "I'll go"], ["θα έρθω", "I'll come"], ["θα είμαι", "I'll be"], ["θα κάνω", "I'll do"], ["θα φάμε", "we'll eat"]], "items": ["w04d3-01", "w04d3-02", "w04d3-04", "w04d3-05", "w04d3-06"]},
+        {"type": "gap", "el": "Τα λέμε ___, γιαγιά!", "en": "See you tomorrow, grandma!", "options": ["αύριο", "ίσως", "σίγουρα"], "answer": 0, "items": ["w04d3-10"]},
+        {"type": "mc", "q": "«Σε λίγο» means:", "options": ["a little more", "slower", "in a little while"], "answer": 2, "items": ["w04d3-11"]},
+        {"type": "gap", "el": "Θα πάμε στο χωριό την ___ εβδομάδα.", "options": ["άλλη", "άλλο", "άλλος"], "answer": 0, "why": "εβδομάδα is feminine: την άλλη εβδομάδα.", "items": ["w04d3-12"]},
+        {"type": "gap", "el": "___ θα έρθεις; Το Σάββατο;", "en": "When will you come? On Saturday?", "options": ["Πού", "Πότε", "Πώς"], "answer": 1, "items": ["w02d3-03", "w04d3-03"]},
+        {"type": "mc", "q": "The opposite of «ίσως»:", "options": ["μαζί", "πρώτα", "σίγουρα"], "answer": 2, "items": ["w04d3-14", "w04d3-13"]},
+        {"type": "gap", "el": "Η σαλάτα είναι πολύ ___.", "options": ["φρέσκος", "φρέσκια", "φρέσκο"], "answer": 1, "items": ["w03d4-06", "w03d1-08"]},
+        {"type": "gap", "el": "___ ξέρω. Θα δούμε.", "en": "I don't know. We'll see.", "options": ["Δεν", "Θα", "Να"], "answer": 0, "items": ["w02d3-10", "w04d3-07"]},
+        {"type": "order", "en": "We'll see next week.", "tokens": ["Θα", "δούμε", "την", "άλλη", "εβδομάδα."], "items": ["w04d3-07", "w04d3-12"]},
+        {"type": "mc", "q": "Today is Monday. Grandpa says «Τα λέμε μεθαύριο». When do you see him?", "options": ["Tuesday", "Wednesday", "Saturday"], "answer": 1, "items": ["w04d1-11", "w04d3-09", "w04d1-03"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "παππούς Γιώργος", "who": "your grandfather, 82, from Kypseli in Athens. Speaks fast, tells old stories, calls you παλικάρι μου, proud that you are learning."},
+      "setting": "A phone call. He asks what you will do tomorrow and when you will come to see him.",
+      "goals": [
+        "Say three things you will do tomorrow with θα.",
+        "Tell him the day and the time you will come.",
+        {"el": "Πες «Θα σε πάρω τηλέφωνο».", "en": "Promise to call him."},
+        "Answer one question with «Ίσως» or «Θα δούμε».",
+        "End the call with «Τα λέμε!»."
+      ],
+      "opener": "Έλα, Κρις! Ο παππούς είμαι. Τι θα κάνεις αύριο, παλικάρι μου;",
+      "twist": "Halfway through he asks you to come a day earlier, because grandma wants to cook for you; answer whether you can."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Tell a relative three things you will do this week, each with its day, and promise to call them on a specific day: «Θα σε πάρω τηλέφωνο την Πέμπτη». Then keep the promise.",
+      "phrases": [
+        {"el": "Την Τρίτη θα πάω στη λαϊκή.", "en": "On Tuesday I'll go to the street market."},
+        {"el": "Το Σάββατο θα είμαι ελεύθερος.", "en": "On Saturday I'll be free."},
+        {"el": "Την Κυριακή θα φάμε μαζί;", "en": "Shall we eat together on Sunday?"},
+        {"el": "Θα σε πάρω τηλέφωνο την Πέμπτη.", "en": "I'll call you on Thursday."},
+        {"el": "Τα λέμε την Πέμπτη!", "en": "Talk to you on Thursday!"}
+      ],
+      "relativeNote": {"el": "Μαθαίνω το «θα». Θα σου πω τι θα κάνω αυτή την εβδομάδα. Διόρθωσέ με!", "en": "I'm learning «θα». I'll tell you what I'll do this week. Correct me!"},
+      "selfCheck": [
+        {"el": "Τρία «θα» με τρεις μέρες.", "en": "Three θα sentences, each with a day."},
+        "I promised a call on a specific day.",
+        "I put the call in my phone so I keep the promise."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text your grandpa: you'll come tomorrow afternoon, and you'll call him first.",
+      "model": {"el": "Παππού, θα έρθω αύριο το απόγευμα. Πρώτα θα σε πάρω τηλέφωνο. Τα λέμε!", "en": "Grandpa, I'll come tomorrow afternoon. I'll call you first. See you!"},
+      "checklist": [
+        "θα + verb, and θα never changes.",
+        "αύριο το απόγευμα: the day word, then the part of the day.",
+        "«Τα λέμε!» at the end."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ένα μήνυμα από τον παππού", "en": "A voice message from grandpa"},
+      "text": [
+        {"el": "Έλα, Κρις, ο παππούς είμαι.", "en": "Hello, Chris, it's grandpa."},
+        {"el": "Δεν είσαι εκεί; Εντάξει.", "en": "You're not there? OK."},
+        {"el": "Λοιπόν, αύριο η γιαγιά θα κάνει παστίτσιο.", "en": "So, tomorrow grandma will make pastitsio."},
+        {"el": "Θα έρθει και η θεία Ελένη, σίγουρα.", "en": "Aunt Eleni will come too, for sure."},
+        {"el": "Θα φάμε στις δύο.", "en": "We'll eat at two."},
+        {"el": "Θα έρθεις; Πάρε με τηλέφωνο σε λίγο.", "en": "Will you come? Call me in a little while."},
+        {"el": "Τα λέμε, παλικάρι μου!", "en": "See you, my lad!"}
+      ],
+      "gloss": [
+        {"el": "παστίτσιο", "en": "baked pasta with minced meat"},
+        {"el": "θα έρθει και η θεία", "en": "aunt will come too"},
+        {"el": "πάρε με τηλέφωνο", "en": "call me"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What will grandma make?", "options": ["Stuffed vegetables", "Pastitsio", "Fish"], "answer": 1},
+        {"type": "tf", "q": "Grandpa isn't sure whether aunt Eleni will come.", "answer": false, "why": "«Θα έρθει και η θεία Ελένη, σίγουρα.»"},
+        {"type": "mc", "q": "What time will they eat?", "options": ["At two", "At twelve", "At five"], "answer": 0}
+      ],
+      "retell": "Say grandpa's message aloud from memory, then leave him your answer: you'll come, the time, you'll call first, τα λέμε. 60 seconds, then 45, then 30."
+    }
+  }
+}

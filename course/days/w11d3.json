@@ -1,0 +1,189 @@
+{
+  "id": "w11d3",
+  "week": 11,
+  "day": 3,
+  "kind": "lesson",
+  "art": "sport",
+  "title": {"el": "Αθλητικά και έξοδος", "en": "Sport and going out"},
+  "canDo": {"el": "Μπορώ να μιλήσω για αθλητικά, ταινίες και μουσική και να κανονίσω να βγούμε.", "en": "I can talk about sport, films and music, and make plans to go out."},
+  "grammarId": "g-w11d3",
+  "items": [
+    {"id": "w11d3-01", "type": "word", "el": "η ομάδα", "en": "team", "note": "Also a group at work: η ομάδα μου = my team."},
+    {"id": "w11d3-02", "type": "chunk", "el": "τι ομάδα είσαι;", "en": "which team do you support?", "note": "Word for word 'what team are you?'. Answer with the team's name: Παναθηναϊκός! Ολυμπιακός! ΑΕΚ!"},
+    {"id": "w11d3-03", "type": "word", "el": "το ματς", "en": "match, game", "note": "From English. Never changes: τα ματς."},
+    {"id": "w11d3-04", "type": "word", "el": "το ποδόσφαιρο", "en": "football", "note": "πόδι (foot) + σφαίρα (ball)."},
+    {"id": "w11d3-05", "type": "word", "el": "το μπάσκετ", "en": "basketball", "note": "Greece is big on basketball; many families follow both."},
+    {"id": "w11d3-06", "type": "word", "el": "κέρδισαν", "en": "they won", "note": "Past of κερδίζω, which you know as 'I earn'. Κέρδισε η ομάδα μου! = My team won!"},
+    {"id": "w11d3-07", "type": "word", "el": "έχασαν", "en": "they lost", "note": "Past of χάνω, the same verb as το έχασα (I lost it)."},
+    {"id": "w11d3-08", "type": "word", "el": "βγαίνω", "en": "I go out", "note": "Past: βγήκα. Βγαίνω για ποτό = I go out for a drink."},
+    {"id": "w11d3-09", "type": "chunk", "el": "θα βγούμε απόψε;", "en": "are we going out tonight?", "note": "βγούμε is the one-event form of βγαίνουμε."},
+    {"id": "w11d3-10", "type": "word", "el": "η ταινία", "en": "film"},
+    {"id": "w11d3-11", "type": "word", "el": "το γυμναστήριο", "en": "gym", "link": "Same root as English gymnasium."},
+    {"id": "w11d3-12", "type": "chunk", "el": "πάμε μια βόλτα;", "en": "shall we go for a walk / a drive?", "note": "βόλτα is any trip out for pleasure: on foot, by car, on the seafront."},
+    {"id": "w11d3-13", "type": "word", "el": "το ποτό", "en": "drink", "note": "Usually an alcoholic drink, at a bar: πάμε για ποτό;"},
+    {"id": "w11d3-14", "type": "chunk", "el": "περνάμε καλά", "en": "we're having a good time", "note": "The present of πέρασα ωραία. Πώς περνάτε; = Are you having a good time?"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Τι ομάδα είσαι;", "en": "Which team?"},
+      "setting": "After a family lunch, uncle Nikos asks the question every Greek asks.",
+      "speakers": {"A": {"name": "θείος Νίκος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, να σε ρωτήσω κάτι σοβαρό. Τι ομάδα είσαι;", "en": "Chris, let me ask you something serious. Which team do you support?"},
+        {"s": "B", "el": "Χα! Δεν ξέρω, θείε. Εσύ;", "en": "Ha! I don't know, uncle. You?"},
+        {"s": "A", "el": "Πώς «δεν ξέρω»; Εγώ είμαι Παναθηναϊκός, από μικρός! Ο παππούς είναι ΑΕΚ και η Δάφνη Ολυμπιακός.", "en": "What do you mean, 'I don't know'? I'm Panathinaikos, since I was a kid! Grandpa is AEK and Dafni is Olympiakos."},
+        {"s": "B", "el": "Δηλαδή στην οικογένεια έχετε τρεις ομάδες;", "en": "So in the family you have three teams?"},
+        {"s": "A", "el": "Ακριβώς! Γι' αυτό, όταν έχει ματς, φωνάζουμε πολύ.", "en": "Exactly! That's why, when there's a match, we shout a lot."},
+        {"s": "B", "el": "Ποδόσφαιρο ή μπάσκετ;", "en": "Football or basketball?"},
+        {"s": "A", "el": "Και τα δύο! Χθες είχε μπάσκετ. Κέρδισαν οι δικοί μου!", "en": "Both! Yesterday there was basketball. My lot won!"},
+        {"s": "B", "el": "Μπράβο! Και στο ποδόσφαιρο;", "en": "Well done! And in football?"},
+        {"s": "A", "el": "Εκεί… έχασαν. Μην το συζητάς!", "en": "There… they lost. Don't even ask!"},
+        {"s": "B", "el": "Νομίζω ότι μου αρέσει περισσότερο το μπάσκετ.", "en": "I think I like basketball more."},
+        {"s": "A", "el": "Ωραία! Την Κυριακή έχει ματς. Θα σε πάρω μαζί μου στο γήπεδο!", "en": "Great! On Sunday there's a game. I'll take you with me to the stadium!"},
+        {"s": "B", "el": "Θα ήταν τέλεια! Και το Σάββατο βγαίνω με τη Δάφνη.", "en": "That would be great! And on Saturday I'm going out with Dafni."},
+        {"s": "A", "el": "Με τη Δάφνη; Πρόσεχε, θα σε κάνει Ολυμπιακό!", "en": "With Dafni? Careful, she'll turn you into an Olympiakos fan!"},
+        {"s": "B", "el": "Δεν γίνεται, θείε. Σου το υπόσχομαι!", "en": "No way, uncle. I promise you!"}
+      ],
+      "gloss": [
+        {"el": "από μικρός", "en": "since I was little"},
+        {"el": "φωνάζουμε", "en": "we shout"},
+        {"el": "οι δικοί μου", "en": "my lot, my team"},
+        {"el": "μην το συζητάς", "en": "don't even ask"},
+        {"el": "το γήπεδο", "en": "stadium, ground"},
+        {"el": "πρόσεχε", "en": "careful, watch out"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι ομάδα είναι ο θείος Νίκος;", "en": "Which team does uncle Nikos support?"}, "options": ["Ολυμπιακός", "ΑΕΚ", "Παναθηναϊκός"], "answer": 2, "items": ["w11d3-01", "w11d3-02"]},
+        {"type": "tf", "q": {"el": "Χθες η ομάδα του θείου κέρδισε στο μπάσκετ.", "en": "Yesterday uncle's team won at basketball."}, "answer": true, "items": ["w11d3-05", "w11d3-06"]},
+        {"type": "mc", "q": {"el": "Τι έγινε στο ποδόσφαιρο;", "en": "What happened in the football?"}, "options": ["Έχασαν.", "Κέρδισαν.", "Δεν έπαιξαν."], "answer": 0, "items": ["w11d3-04", "w11d3-07"]},
+        {"type": "mc", "q": {"el": "Τι κάνει ο Κρις το Σάββατο;", "en": "What is Chris doing on Saturday?"}, "options": ["Πάει στο γήπεδο.", "Βγαίνει με τη Δάφνη.", "Πάει στο γυμναστήριο."], "answer": 1, "items": ["w11d3-08"]},
+        {"type": "mc", "q": {"el": "Πότε είναι το ματς με τον θείο;", "en": "When is the game with uncle?"}, "options": ["Το Σάββατο", "Απόψε", "Την Κυριακή"], "answer": 2, "items": ["w11d3-03"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Μου αρέσει να… / Ποια ταινία;", "en": "I like to… / Which film?"},
+      "explain": "To like doing something: μου αρέσει να + verb. For a habit use the first form: Μου αρέσει να βγαίνω. Δεν μου αρέσει να τρέχω. 'Which' before a noun is ποιος, ποια, ποιο, and it agrees like a describing word: ποιος αγώνας, ποια ταινία, ποιο τραγούδι. In speech τι often replaces it, and never changes: Τι ομάδα είσαι; Τι ταινία είδες;",
+      "examples": [
+        {"el": "Μου αρέσει να βγαίνω το Σάββατο.", "en": "I like going out on Saturday."},
+        {"el": "Ποια ταινία θέλεις να δούμε;", "en": "Which film do you want to see?"},
+        {"el": "Τι ομάδα είσαι; — Παναθηναϊκός!", "en": "Which team do you support? — Panathinaikos!"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Which team do you support?", "el": "Τι ομάδα είσαι;", "items": ["w11d3-02"]},
+        {"en": "My team won yesterday!", "el": "Η ομάδα μου κέρδισε χθες!", "items": ["w11d3-01", "w11d3-06"]},
+        {"en": "Did you see the match?", "el": "Είδες το ματς;", "items": ["w11d3-03"]},
+        {"en": "I prefer basketball to football.", "el": "Προτιμάω το μπάσκετ από το ποδόσφαιρο.", "items": ["w11d3-05", "w11d3-04", "w10d3-09"]},
+        {"en": "They won two-one.", "el": "Κέρδισαν δύο-ένα.", "items": ["w11d3-06"]},
+        {"en": "They lost again!", "el": "Έχασαν πάλι!", "items": ["w11d3-07"]},
+        {"en": "I like going out on Saturday.", "el": "Μου αρέσει να βγαίνω το Σάββατο.", "items": ["w11d3-08", "w03d1-01"]},
+        {"en": "Are we going out tonight?", "el": "Θα βγούμε απόψε;", "items": ["w11d3-09"]},
+        {"en": "Which film do you want to see?", "el": "Ποια ταινία θέλεις να δούμε;", "items": ["w11d3-10"]},
+        {"en": "I go to the gym three times a week.", "el": "Πάω στο γυμναστήριο τρεις φορές την εβδομάδα.", "items": ["w11d3-11", "w04d1-09"]},
+        {"en": "Shall we go for a walk in Plaka?", "el": "Πάμε μια βόλτα στην Πλάκα;", "items": ["w11d3-12"]},
+        {"en": "One drink and home!", "el": "Ένα ποτό και σπίτι!", "items": ["w11d3-13"]},
+        {"en": "We're having a great time!", "el": "Περνάμε πολύ καλά!", "items": ["w11d3-14"]},
+        {"en": "I think Panathinaikos will win.", "el": "Νομίζω ότι θα κερδίσει ο Παναθηναϊκός.", "items": ["w09d3-01", "w11d3-06"]},
+        {"en": "I disagree. In my opinion, they'll lose.", "el": "Διαφωνώ. Κατά τη γνώμη μου, θα χάσουν.", "items": ["w09d3-04", "w09d3-07", "w11d3-07"]},
+        {"en": "It depends. If it rains, we'll watch the match at home.", "el": "Εξαρτάται. Αν βρέξει, θα δούμε το ματς σπίτι.", "items": ["w09d3-08", "w10d3-04", "w11d3-03"]},
+        {"en": "The match was very interesting.", "el": "Το ματς ήταν πολύ ενδιαφέρον.", "items": ["w09d3-11", "w11d3-03"]},
+        {"en": "Good luck to your team!", "el": "Καλή επιτυχία στην ομάδα σου!", "items": ["w11d1-08", "w11d3-01"]},
+        {"en": "Happy birthday! Shall we go out tonight?", "el": "Χρόνια πολλά! Θα βγούμε απόψε;", "items": ["w11d1-01", "w11d3-09"]},
+        {"en": "Thanks, I appreciate it, Dafni!", "el": "Να είσαι καλά, Δάφνη!", "items": ["w11d1-06"]},
+        {"en": "Tonight the drinks are on me!", "el": "Απόψε κερνάω εγώ τα ποτά!", "items": ["w10d4-09", "w11d3-13"]},
+        {"en": "No way! Next time.", "el": "Δεν γίνεται! Την επόμενη φορά.", "items": ["w10d4-12", "w10d4-13"]},
+        {"en": "The name of the film? I'll send it to you.", "el": "Το όνομα της ταινίας; Θα σου το στείλω.", "items": ["w10d4-02", "w11d3-10"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "___ ομάδα είσαι; — Ολυμπιακός.", "options": ["Πού", "Τι", "Πώς"], "answer": 1, "items": ["w11d3-02"]},
+        {"type": "gap", "el": "___ ταινία θέλεις να δούμε;", "options": ["Ποιος", "Ποια", "Ποιο"], "answer": 1, "why": "η ταινία, so ποια.", "items": ["w11d3-10"]},
+        {"type": "gap", "el": "___ τραγούδι σου αρέσει;", "options": ["Ποιος", "Ποια", "Ποιο"], "answer": 2, "why": "το τραγούδι, so ποιο.", "items": ["w11d2-07"]},
+        {"type": "gap", "el": "Μου αρέσει να ___ το Σάββατο.", "en": "I like going out on Saturday.", "options": ["βγήκα", "βγαίνω", "βγούμε"], "answer": 1, "items": ["w11d3-08"]},
+        {"type": "transform", "q": {"el": "Πες το με «Μου αρέσει να…».", "en": "Say it with «Μου αρέσει να…»."}, "from": "Πάω στο γυμναστήριο.", "el": "Μου αρέσει να πηγαίνω στο γυμναστήριο.", "items": ["w11d3-11"]},
+        {"type": "match", "q": {"el": "Ένωσε τα ελληνικά με τα αγγλικά.", "en": "Match the Greek to the English."}, "pairs": [["το ποδόσφαιρο", "football"], ["το μπάσκετ", "basketball"], ["το ματς", "match"], ["η ομάδα", "team"], ["το γυμναστήριο", "gym"], ["η ταινία", "film"]], "items": ["w11d3-04", "w11d3-05", "w11d3-03", "w11d3-01", "w11d3-11", "w11d3-10"]},
+        {"type": "mc", "q": {"el": "Η ομάδα σου έχασε. Ο θείος ρωτάει «Τι έγινε;». Λες:", "en": "Your team lost. Uncle asks «Τι έγινε;». You say:"}, "options": ["Κέρδισαν!", "Έχασαν, δυστυχώς.", "Περνάμε καλά."], "answer": 1, "items": ["w11d3-07", "w11d3-06"]},
+        {"type": "order", "en": "Are we going out tonight?", "tokens": ["Θα", "βγούμε", "απόψε;"], "items": ["w11d3-09"]},
+        {"type": "order", "en": "Shall we go for a walk to Monastiraki?", "tokens": ["Πάμε", "μια", "βόλτα", "στο", "Μοναστηράκι;"], "items": ["w11d3-12"]},
+        {"type": "gap", "el": "Νομίζω ___ θα κερδίσουν.", "options": ["αν", "που", "ότι"], "answer": 2, "items": ["w09d3-01", "w11d3-06"]},
+        {"type": "mc", "q": {"el": "Δεν συμφωνείς με τον θείο. Λες:", "en": "You don't agree with uncle. You say:"}, "options": ["Συμφωνώ.", "Διαφωνώ, θείε!", "Έχεις δίκιο."], "answer": 1, "items": ["w09d3-04", "w09d3-03"]},
+        {"type": "gap", "el": "Απόψε ___ εγώ τα ποτά.", "en": "Tonight the drinks are on me.", "options": ["χρωστάω", "κρατάω", "κερνάω"], "answer": 2, "items": ["w10d4-09", "w11d3-13"]},
+        {"type": "mc", "q": {"el": "Η Δάφνη έχει γενέθλια απόψε. Τι της λες πρώτα;", "en": "It's Dafni's birthday tonight. What do you say to her first?"}, "options": ["Καλό ταξίδι!", "Με το καλό!", "Χρόνια πολλά!"], "answer": 2, "items": ["w11d1-01", "w11d1-10", "w11d1-09"]},
+        {"type": "tf", "q": {"el": "«Περνάμε καλά» σημαίνει «we're walking well».", "en": "«Περνάμε καλά» means 'we're walking well'."}, "answer": false, "why": "It means 'we're having a good time'.", "items": ["w11d3-14"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θείος Νίκος, μετά ξαδέρφη Δάφνη", "who": "Two short scenes. First your uncle Nikos, 62, a football and basketball fan who teases. Then your cousin Dafni, 30, young and fast (έλα ρε, τέλεια, οκ), calls about Saturday night."},
+      "setting": "After a family lunch uncle Nikos talks sport; later Dafni calls to plan Saturday night.",
+      "goals": [
+        {"el": "Πες τι ομάδα είσαι, ή γιατί δεν έχεις ομάδα.", "en": "Say which team you support, or why you have none."},
+        {"el": "Δώσε μια γνώμη: «Νομίζω ότι…», «Διαφωνώ».", "en": "Give an opinion: «Νομίζω ότι…», «Διαφωνώ»."},
+        {"el": "Πες τι σου αρέσει να κάνεις το Σάββατο το βράδυ.", "en": "Say what you like doing on a Saturday night."},
+        {"el": "Κανόνισε με τη Δάφνη: πού, τι ώρα, τι.", "en": "Arrange with Dafni: where, what time, what."}
+      ],
+      "opener": "Κρις, να σε ρωτήσω κάτι σοβαρό: τι ομάδα είσαι;",
+      "twist": "Nikos is horrified if Chris picks a rival team and tries to win him over. When Dafni calls, her first plan (a film) is sold out, so Chris must choose between a drink in Koukaki and a walk in Plaka."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Μάθε τι ομάδα είναι κάθε συγγενής και γιατί. Πες τι σου αρέσει να κάνεις το Σάββατο το βράδυ.", "en": "Find out which team each relative supports and why. Say what you like doing on a Saturday night."},
+      "phrases": [
+        {"el": "Τι ομάδα είσαι; Γιατί;", "en": "Which team do you support? Why?"},
+        {"el": "Ποδόσφαιρο ή μπάσκετ;", "en": "Football or basketball?"},
+        {"el": "Κέρδισαν ή έχασαν;", "en": "Did they win or lose?"},
+        {"el": "Το Σάββατο το βράδυ μου αρέσει να βγαίνω για ποτό.", "en": "On Saturday night I like going out for a drink."},
+        {"el": "Πάμε μια βόλτα;", "en": "Shall we go for a walk?"}
+      ],
+      "relativeNote": {"el": "Πες μου τι ομάδα είσαι και γιατί, με λίγα λόγια. Μετά ρώτα με τι μου αρέσει να κάνω το Σάββατο το βράδυ.", "en": "Tell me which team you support and why, in a few words. Then ask me what I like doing on a Saturday night."},
+      "selfCheck": [
+        {"el": "Ρώτησα δύο συγγενείς τι ομάδα είναι.", "en": "I asked two relatives which team they support."},
+        {"el": "Είπα μία πρόταση με «μου αρέσει να…».", "en": "I said one sentence with «μου αρέσει να…»."},
+        {"el": "Κατάλαβα το «γιατί» τους.", "en": "I understood their reason."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text Dafni to suggest a night out: where, when, what. Add a plan B.",
+      "model": {"el": "Γεια σου, Δάφνη! Θα βγούμε το Σάββατο; Τι λες για μια ταινία στις εννιά και μετά ένα ποτό στο Κουκάκι; Αν δεν σου αρέσει, πάμε μια βόλτα στην Πλάκα. Πες μου! Φιλιά.", "en": "Hi, Dafni! Shall we go out on Saturday? What about a film at nine and then a drink in Koukaki? If you don't like that, let's go for a walk in Plaka. Let me know! Kisses."},
+      "checklist": [
+        {"el": "Μια ερώτηση: Θα βγούμε…;", "en": "A question: Θα βγούμε…;"},
+        "Where, when and what, plus a plan B with αν.",
+        "Each question ends with ;"
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Τι κάνουμε το Σαββατοκύριακο;", "en": "What's on this weekend?"},
+      "text": [
+        {"el": "Τι κάνουμε το Σαββατοκύριακο στην Αθήνα", "en": "What to do this weekend in Athens"},
+        {"el": "Παρασκευή, 21:00: Συναυλία με ελληνική μουσική στην Τεχνόπολη. Εισιτήριο: 15 ευρώ.", "en": "Friday, 21:00: Concert of Greek music at Technopolis. Ticket: 15 euros."},
+        {"el": "Σάββατο, 18:00: Ματς μπάσκετ στο ΟΑΚΑ. Εισιτήρια από 10 ευρώ.", "en": "Saturday, 18:00: Basketball game at OAKA. Tickets from 10 euros."},
+        {"el": "Σάββατο, 21:30: Θερινό σινεμά στο Θησείο: μια παλιά ελληνική ταινία.", "en": "Saturday, 21:30: Open-air cinema in Thissio: an old Greek film."},
+        {"el": "Κυριακή, 10:00: Βόλτα με ξεναγό στην Πλάκα και στο Μοναστηράκι. Χωρίς εισιτήριο.", "en": "Sunday, 10:00: Guided walk in Plaka and Monastiraki. No ticket needed."}
+      ],
+      "gloss": [
+        {"el": "η συναυλία", "en": "concert"},
+        {"el": "το θερινό σινεμά", "en": "open-air summer cinema"},
+        {"el": "ο ξεναγός", "en": "tour guide"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι μπορείς να κάνεις το Σάββατο το βράδυ;", "en": "What can you do on Saturday evening?"}, "options": ["Βόλτα με ξεναγό", "Θερινό σινεμά", "Συναυλία"], "answer": 1, "items": ["w11d3-10"]},
+        {"type": "tf", "q": {"el": "Η βόλτα στην Πλάκα κοστίζει δέκα ευρώ.", "en": "The walk in Plaka costs ten euros."}, "answer": false, "why": "No ticket needed.", "items": ["w11d3-12"]},
+        {"type": "mc", "q": {"el": "Πόσο κάνει το εισιτήριο για τη συναυλία;", "en": "How much is the concert ticket?"}, "options": ["10 ευρώ", "Τίποτα", "15 ευρώ"], "answer": 2, "items": ["w11d2-08"]},
+        {"type": "mc", "q": {"el": "Ποια μέρα είναι το ματς;", "en": "Which day is the game?"}, "options": ["Παρασκευή", "Σάββατο", "Κυριακή"], "answer": 1, "items": ["w11d3-03", "w11d3-05"]}
+      ],
+      "retell": "Choose two things from the list and say why you like them: Μου αρέσει να… γιατί… 60 seconds, then 45, then 30."
+    }
+  }
+}

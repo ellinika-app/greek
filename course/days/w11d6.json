@@ -1,0 +1,213 @@
+{
+  "id": "w11d6",
+  "week": 11,
+  "day": 6,
+  "kind": "review",
+  "art": "star",
+  "title": {"el": "Επανάληψη της 11ης εβδομάδας και μικρό τεστ", "en": "Week 11 review and mini-test"},
+  "canDo": {"el": "Μπορώ να περάσω μια οικογενειακή γιορτή στα ελληνικά και ξέρω κάθε τύπο άσκησης των εξετάσεων A2.", "en": "I can get through a family celebration in Greek and handle each A2 exam task type."},
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 15},
+    "listen": {
+      "minutes": 8,
+      "title": {"el": "Το πρωί μετά τον γάμο", "en": "The morning after the wedding"},
+      "setting": "The morning after the wedding, in aunt Eleni's kitchen. She wants to hear everything about the wedding.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Καλημέρα, αγόρι μου! Πώς πέρασες χθες στον γάμο;", "en": "Good morning, my boy! How was the wedding yesterday?"},
+        {"s": "B", "el": "Καλημέρα, θεία! Τέλεια! Τι ωραίος γάμος!", "en": "Good morning, auntie! Wonderful! What a lovely wedding!"},
+        {"s": "A", "el": "Είπες «Να ζήσετε!» στη νύφη και στον γαμπρό;", "en": "Did you say «Να ζήσετε!» to the bride and groom?"},
+        {"s": "B", "el": "Βέβαια! Και «Να σας ζήσουν!» στους γονείς τους. Μου είπαν «Να είσαι καλά!».", "en": "Of course! And «Να σας ζήσουν!» to their parents. They said «Να είσαι καλά!» to me."},
+        {"s": "A", "el": "Μπράβο! Με ποιον κάθισες στο τραπέζι;", "en": "Well done! Who did you sit with at the table?"},
+        {"s": "B", "el": "Με την κυρία Ρένα. Μου μίλησε όλο το βράδυ! Με ρώτησε αν έχω πάει στην Κέρκυρα.", "en": "With Mrs Rena. She talked to me all evening! She asked me if I'd been to Corfu."},
+        {"s": "A", "el": "Χα! Και χόρεψες;", "en": "Ha! And did you dance?"},
+        {"s": "B", "el": "Ναι, πρώτη φορά! Η Ρένα είπε «Πάμε να χορέψουμε;» και δεν μπορούσα να πω όχι.", "en": "Yes, for the first time! Rena said «Πάμε να χορέψουμε;» and I couldn't say no."},
+        {"s": "A", "el": "Και στην κουμπάρα; Της είπες «Πάντα άξια!»;", "en": "And to the maid of honour? Did you say «Πάντα άξια!» to her?"},
+        {"s": "B", "el": "Ε… ξέχασα! Αλλά της είπα ότι ήταν πανέμορφη.", "en": "Er… I forgot! But I told her she looked gorgeous."},
+        {"s": "A", "el": "Εντάξει, και αυτό καλό είναι. Και η θεία Βούλα, τι είπε στη Δάφνη;", "en": "OK, that's good too. And aunt Voula, what did she say to Dafni?"},
+        {"s": "B", "el": "«Και στα δικά σου!» Τρεις φορές! Και η Δάφνη είπε «Ευχαριστώ!».", "en": "«Και στα δικά σου!» Three times! And Dafni said «Ευχαριστώ!»."},
+        {"s": "A", "el": "Χα χα! Σ' το είπα! Άντε, έλα να φας πρωινό.", "en": "Ha ha! I told you so! Come on, come and have breakfast."}
+      ],
+      "gloss": [
+        {"el": "οι γονείς", "en": "parents"},
+        {"el": "δεν μπορούσα να πω όχι", "en": "I couldn't say no"},
+        {"el": "πάντα άξια", "en": "always worthy (to the maid of honour)"},
+        {"el": "άντε", "en": "come on"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Με ποια κάθισε ο Κρις στο τραπέζι;", "en": "Who did Chris sit with at the table?"}, "options": ["Με τη θεία Βούλα", "Με την κυρία Ρένα", "Με την κουμπάρα"], "answer": 1, "items": ["w11d2-03"]},
+        {"type": "tf", "q": {"el": "Ο Κρις είπε «Πάντα άξια!» στην κουμπάρα.", "en": "Chris said «Πάντα άξια!» to the maid of honour."}, "answer": false, "why": "«Ξέχασα!»", "items": ["w11d1-13", "w10d2-09"]},
+        {"type": "mc", "q": {"el": "Τι είπε η θεία Βούλα στη Δάφνη τρεις φορές;", "en": "What did aunt Voula say to Dafni three times?"}, "options": ["Να ζήσετε!", "Χρόνια πολλά!", "Και στα δικά σου!"], "answer": 2, "items": ["w11d1-05"]},
+        {"type": "tf", "q": {"el": "Ο Κρις χόρεψε στον γάμο.", "en": "Chris danced at the wedding."}, "answer": true, "items": ["w11d2-05", "w11d2-06"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "test": {
+      "minutes": 22,
+      "title": {"el": "Μικρό τεστ, 11η εβδομάδα: οι ασκήσεις των εξετάσεων", "en": "Week 11 mini-test: the exam task types"},
+      "passPercent": 60,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": {"el": "Σωστό ή λάθος", "en": "True or false"},
+          "intro": {"el": "Διάβασε τις αγγελίες. Είναι σωστό ή λάθος;", "en": "Read the adverts. True or false?"},
+          "text": [
+            {"el": "Α. Ενοικιάζεται διαμέρισμα 50 τ.μ., 1ος όροφος, Παγκράτι. 500 € τον μήνα. Κοντά στο μετρό.", "en": "A. Flat for rent, 50 m², 1st floor, Pagrati. €500 a month. Near the metro."},
+            {"el": "Β. Πωλείται μπουφάν, μαύρο, νούμερο 50. Καινούργιο. 40 €.", "en": "B. Jacket for sale, black, size 50. New. €40."},
+            {"el": "Γ. Ταβέρνα στην Πλάκα ζητάει σερβιτόρο για τα Σαββατοκύριακα. Πληροφορίες: καθημερινά, 12:00-17:00.", "en": "C. Taverna in Plaka needs a waiter for weekends. Information: daily, 12:00-17:00."},
+            {"el": "Δ. Γυμναστήριο στο Κουκάκι: ο πρώτος μήνας δωρεάν! Ανοιχτά καθημερινά, εκτός από την Κυριακή.", "en": "D. Gym in Koukaki: first month free! Open daily, except Sunday."}
+          ],
+          "questions": [
+            {"type": "tf", "q": {"el": "Το διαμέρισμα είναι στον πρώτο όροφο.", "en": "The flat is on the first floor."}, "answer": true, "items": ["w11d4-05", "w11d4-02"]},
+            {"type": "tf", "q": {"el": "Το μπουφάν είναι παλιό.", "en": "The jacket is old."}, "answer": false, "items": ["w11d4-03", "w06d2-06"]},
+            {"type": "tf", "q": {"el": "Η ταβέρνα θέλει σερβιτόρο για όλη την εβδομάδα.", "en": "The taverna wants a waiter for the whole week."}, "answer": false, "items": ["w11d4-01"]},
+            {"type": "tf", "q": {"el": "Στο γυμναστήριο, ο πρώτος μήνας δεν κοστίζει τίποτα.", "en": "At the gym, the first month costs nothing."}, "answer": true, "items": ["w11d4-10", "w11d3-11"]},
+            {"type": "tf", "q": {"el": "Το γυμναστήριο είναι ανοιχτό την Κυριακή.", "en": "The gym is open on Sunday."}, "answer": false, "items": ["w11d4-13", "w11d4-12"]}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": {"el": "Αντιστοίχιση", "en": "Matching"},
+          "intro": {"el": "Ένωσε τα δύο μισά κάθε πρότασης.", "en": "Join the two halves of each sentence."},
+          "questions": [
+            {"type": "match", "pairs": [["Στη νύφη και στον γαμπρό λέμε", "«Να ζήσετε!»"], ["Στους γονείς τους λέμε", "«Να σας ζήσουν!»"], ["Σε κάποιον που φεύγει λέμε", "«Καλό ταξίδι!»"], ["Σε κάποιον που έχει γενέθλια λέμε", "«Χρόνια πολλά!»"], ["Σε κάποιον που είναι άρρωστος λέμε", "«Περαστικά!»"], ["Πριν από τις εξετάσεις λέμε", "«Καλή επιτυχία!»"]], "items": ["w11d1-02", "w11d1-03", "w11d1-09", "w11d1-01", "w08d2-14", "w11d1-08"]}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": {"el": "Ένας φιλικός διάλογος", "en": "A friendly conversation"},
+          "intro": {"el": "Άκου τον διάλογο δύο φορές. Διάλεξε τη σωστή απάντηση.", "en": "Listen to the conversation twice. Choose the right answer."},
+          "speakers": {"A": {"name": "Δάφνη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+          "audio": [
+            {"s": "A", "el": "Έλα, Κρις! Θα βγούμε απόψε;", "en": "Hi, Chris! Are we going out tonight?"},
+            {"s": "B", "el": "Απόψε; Είμαι λίγο κουρασμένος από τον γάμο… Τι λες για αύριο;", "en": "Tonight? I'm a bit tired from the wedding… What about tomorrow?"},
+            {"s": "A", "el": "Αύριο έχω γυμναστήριο στις εφτά. Μετά, στις εννιά;", "en": "Tomorrow I've got the gym at seven. After that, at nine?"},
+            {"s": "B", "el": "Εντάξει. Πού πάμε;", "en": "OK. Where shall we go?"},
+            {"s": "A", "el": "Έχει μια καλή ταινία σε ένα σινεμά στο Θησείο. Ή πάμε για ποτό στο Κουκάκι.", "en": "There's a good film on at a cinema in Thissio. Or we go for a drink in Koukaki."},
+            {"s": "B", "el": "Θα προτιμούσα την ταινία. Και μετά μια βόλτα;", "en": "I'd prefer the film. And then a walk?"},
+            {"s": "A", "el": "Τέλεια! Κερνάω εγώ τα εισιτήρια.", "en": "Great! The tickets are on me."},
+            {"s": "B", "el": "Όχι, δεν γίνεται, κερνάω εγώ! Σου χρωστάω από την άλλη φορά.", "en": "No, no way, they're on me! I owe you from last time."},
+            {"s": "A", "el": "Καλά, καλά. Τα λέμε αύριο στις εννιά, στον σταθμό του μετρό. Φιλιά!", "en": "All right, all right. See you tomorrow at nine, at the metro station. Kisses!"}
+          ],
+          "questions": [
+            {"type": "mc", "q": {"el": "Γιατί δεν βγαίνει απόψε ο Κρις;", "en": "Why isn't Chris going out tonight?"}, "options": ["Έχει δουλειά.", "Είναι κουρασμένος.", "Είναι άρρωστος."], "answer": 1, "items": ["w11d3-09"]},
+            {"type": "mc", "q": {"el": "Τι κάνει η Δάφνη αύριο στις εφτά;", "en": "What is Dafni doing tomorrow at seven?"}, "options": ["Πάει στο γυμναστήριο.", "Πάει σινεμά.", "Δουλεύει."], "answer": 0, "items": ["w11d3-11"]},
+            {"type": "mc", "q": {"el": "Τι προτιμάει ο Κρις;", "en": "What does Chris prefer?"}, "options": ["Το ποτό", "Το ματς", "Την ταινία"], "answer": 2, "items": ["w11d3-10", "w10d3-10"]},
+            {"type": "mc", "q": {"el": "Ποιος πληρώνει τα εισιτήρια;", "en": "Who pays for the tickets?"}, "options": ["Η Δάφνη", "Ο Κρις", "Δεν το λένε"], "answer": 1, "items": ["w10d4-09", "w10d4-11"]},
+            {"type": "mc", "q": {"el": "Πού θα βρεθούν;", "en": "Where will they meet?"}, "options": ["Στο Θησείο", "Στο Κουκάκι", "Στον σταθμό του μετρό"], "answer": 2}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": {"el": "Σημειώσεις", "en": "Note-taking"},
+          "intro": {"el": "Άκου το μήνυμα δύο φορές και κράτα σημειώσεις.", "en": "Listen to the message twice and take notes."},
+          "questions": [
+            {"type": "notes", "q": {"el": "Ένα φωνητικό μήνυμα από ένα ξενοδοχείο.", "en": "A voicemail from a hotel."}, "audio": "Καλημέρα σας, κύριε. Σας παίρνω από τη ρεσεψιόν του ξενοδοχείου για την κράτησή σας. Η κράτηση είναι για δύο βράδια, Παρασκευή και Σάββατο. Το δωμάτιο είναι στον τέταρτο όροφο, με θέα στη θάλασσα. Το πρωινό είναι από τις εφτά μέχρι τις δέκα. Το ταξί από το αεροδρόμιο κοστίζει περίπου τριάντα ευρώ. Αν έχετε ερωτήσεις, πάρτε μας τηλέφωνο. Ευχαριστούμε!", "prompts": [
+              {"q": {"el": "Πόσα βράδια;", "en": "How many nights?"}, "a": "δύο (Παρασκευή και Σάββατο)"},
+              {"q": {"el": "Ποιος όροφος;", "en": "Which floor?"}, "a": "ο τέταρτος"},
+              {"q": {"el": "Τι θέα έχει το δωμάτιο;", "en": "What view does the room have?"}, "a": "θάλασσα"},
+              {"q": {"el": "Τι ώρα είναι το πρωινό;", "en": "What time is breakfast?"}, "a": "7:00-10:00"},
+              {"q": {"el": "Πόσο κάνει το ταξί από το αεροδρόμιο;", "en": "How much is the taxi from the airport?"}, "a": "περίπου 30 ευρώ"}
+            ]}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": {"el": "Ένα φιλικό γράμμα", "en": "A friendly letter"},
+          "questions": [
+            {"type": "write", "task": {"el": "Γράψε ένα γράμμα (περίπου 80 λέξεις) σε έναν φίλο. Τον καλείς στη γιορτή σου: πότε, πού, τι θα κάνετε.", "en": "Write a letter (about 80 words) to a friend. Invite them to your name-day party: when, where, what you'll do."}, "words": "80", "model": {"el": "Αγαπητέ μου Πέτρο, σου γράφω για να σε καλέσω στη γιορτή μου. Είναι την Κυριακή στις οχτώ το βράδυ, στο σπίτι μου. Θα έρθουν φίλοι και η οικογένειά μου. Θα φάμε, θα πιούμε και, αν θέλεις, θα χορέψουμε! Μην φέρεις δώρο, φέρε μόνο ένα κρασί. Επίσης, αν δεν μπορείς να έρθεις στις οχτώ, έλα αργότερα. Τέλος, πες μου αν θα έρθει και η Σοφία. Περιμένω νέα σου! Φιλιά πολλά, Κρις", "en": "My dear Petros, I'm writing to invite you to my name-day party. It's on Sunday at eight in the evening, at my place. Friends and my family are coming. We'll eat, drink and, if you like, dance! Don't bring a present, just bring a wine. Also, if you can't come at eight, come later. Finally, tell me if Sofia is coming too. I look forward to hearing from you! Lots of kisses, Chris"}, "checklist": [
+              {"el": "Αρχή και τέλος φιλικού γράμματος.", "en": "A friendly opening and closing."},
+              "When, where and what, all three.",
+              "Linking words: επίσης, τέλος, αν.",
+              "About 80 words."
+            ]}
+          ]
+        },
+        {
+          "skill": "speaking",
+          "title": {"el": "Ένα λεπτό για σένα", "en": "One minute about you"},
+          "questions": [
+            {"type": "speak", "task": {"el": "Μίλησε ένα λεπτό: τι σου αρέσει να κάνεις το Σαββατοκύριακο, και τι έκανες το τελευταίο Σαββατοκύριακο.", "en": "Speak for one minute: what you like doing at the weekend, and what you did last weekend."}, "seconds": 60, "model": {"el": "Το Σαββατοκύριακο μου αρέσει να ξεκουράζομαι. Το Σάββατο το πρωί πηγαίνω στο γυμναστήριο και το βράδυ βγαίνω με φίλους, για παράδειγμα για ποτό ή σινεμά. Την Κυριακή τρώμε όλοι μαζί με την οικογένεια. Αυτό το Σαββατοκύριακο όμως είχαμε γάμο! Η νύφη ήταν πανέμορφη και χόρεψα πολύ. Πρώτη φορά ήμουν σε ελληνικό γάμο. Πέρασα τέλεια, αλλά την Κυριακή ήμουν πολύ κουρασμένος!", "en": "At the weekend I like to rest. On Saturday morning I go to the gym and in the evening I go out with friends, for example for a drink or to the cinema. On Sunday we all eat together as a family. But this weekend we had a wedding! The bride was gorgeous and I danced a lot. It was my first time at a Greek wedding. I had a great time, but on Sunday I was very tired!"}, "rubric": [
+              {"el": "Είπα αυτό που ήθελα.", "en": "I got the message across."},
+              {"el": "Μίλησα χωρίς μεγάλες παύσεις.", "en": "I kept going without long silences."},
+              {"el": "Χρησιμοποίησα σωστό χρόνο: τώρα και χθες.", "en": "I used the right tense: present and past."},
+              {"el": "Ένωσα προτάσεις με «και», «αλλά», «γιατί».", "en": "I linked sentences with και, αλλά, γιατί."},
+              {"el": "Η προφορά μου ήταν κατανοητή.", "en": "My pronunciation was understandable."}
+            ]}
+          ]
+        }
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη, και καλεσμένοι", "who": "your aunt Eleni, 58, warm and bossy about manners, who takes you round the wedding and introduces you; she also plays the guests and the couple's parents you meet."},
+      "setting": "The wedding day: outside the church, then the party. Aunt Eleni takes you to the couple, to both sets of parents and to a table of guests.",
+      "goals": [
+        {"el": "Πες τη σωστή ευχή στο ζευγάρι και στους γονείς τους.", "en": "Give the right wish to the couple and to their parents."},
+        {"el": "Σύστησε τον εαυτό σου: «Είμαι συγγενής της νύφης» ή «του γαμπρού».", "en": "Introduce yourself: «Είμαι συγγενής της νύφης» or «του γαμπρού»."},
+        {"el": "Κάνε κουβέντα: «Τι ωραίος γάμος!», «Έχετε πάει ποτέ…;».", "en": "Make small talk: «Τι ωραίος γάμος!», «Έχετε πάει ποτέ…;»."},
+        {"el": "Κάλεσε κάποιον να χορέψετε.", "en": "Ask someone to dance."},
+        {"el": "Φύγε σωστά: ευχαριστώ, ευχή, «Καληνύχτα!».", "en": "Leave properly: thanks, a wish, «Καληνύχτα!»."}
+      ],
+      "opener": "Έλα, Κρις, γρήγορα! Βγαίνουν από την εκκλησία! Τι θα τους πεις;",
+      "twist": "An older guest Chris has never met keeps asking him personal questions, and the bride's father insists he drinks a toast with him; Chris must answer each politely and find a way to leave."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Παίξε τον γάμο με έναν συγγενή: ευχές στο ζευγάρι και στους γονείς, κουβέντα στο τραπέζι, και πώς φεύγεις.", "en": "Role-play the wedding with a relative: wishes to the couple and both sets of parents, table talk, goodbye."},
+      "phrases": [
+        {"el": "Να ζήσετε!", "en": "May you live long! (to the couple)"},
+        {"el": "Να σας ζήσουν!", "en": "May they live long for you! (to the parents)"},
+        {"el": "Από τη νύφη ή από τον γαμπρό;", "en": "From the bride's side or the groom's? (you will hear this)"},
+        {"el": "Είμαι ο Κρις, συγγενής της νύφης. Χάρηκα πολύ!", "en": "I'm Chris, a relative of the bride. Very nice to meet you!"},
+        {"el": "Τι ωραίος γάμος! Η νύφη είναι πανέμορφη!", "en": "What a lovely wedding! The bride is gorgeous!"},
+        {"el": "Πάμε να χορέψουμε;", "en": "Shall we dance?"},
+        {"el": "Ευχαριστώ για όλα. Καληνύχτα!", "en": "Thank you for everything. Good night!"}
+      ],
+      "relativeNote": {"el": "Παίζουμε τον γάμο. Εσύ είσαι το ζευγάρι, μετά οι γονείς, μετά μια κυρία στο τραπέζι. Διόρθωσέ με στις ευχές.", "en": "We're playing the wedding. You are the couple, then the parents, then a lady at the table. Correct my wishes."},
+      "selfCheck": [
+        {"el": "Είπα τη σωστή ευχή σε όλους.", "en": "I gave the right wish to everyone."},
+        {"el": "Μίλησα με «εσείς» στους μεγάλους που δεν ξέρω.", "en": "I used εσείς with older people I don't know."},
+        {"el": "Έφυγα με ευχαριστώ και καληνύχτα.", "en": "I left with thanks and good night."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Exam style: write a letter of about 80 words to a friend describing the wedding: the church, the bride, the party, one funny moment.",
+      "model": {"el": "Αγαπητέ μου Πέτρο, σου γράφω για να σου πω για τον γάμο. Η εκκλησία ήταν μικρή και πολύ ωραία. Η νύφη ήταν πανέμορφη και ο γαμπρός πολύ χαρούμενος. Μετά, στο γλέντι, έφαγα πολύ και χόρεψα μέχρι τις τρεις το πρωί! Στο τραπέζι κάθισα με μια κυρία που μιλούσε όλο το βράδυ. Είπε στην ξαδέρφη μου «Και στα δικά σου!» τρεις φορές. Πέρασα τέλεια. Περιμένω νέα σου! Φιλιά πολλά, Κρις", "en": "My dear Petros, I'm writing to tell you about the wedding. The church was small and very pretty. The bride was gorgeous and the groom very happy. Afterwards, at the party, I ate a lot and danced until three in the morning! At the table I sat with a lady who talked all evening. She said «Και στα δικά σου!» to my cousin three times. I had a great time. I look forward to hearing from you! Lots of kisses, Chris"},
+      "checklist": [
+        {"el": "Αρχή: Αγαπητέ μου… Τέλος: Φιλιά πολλά,", "en": "Opening: Αγαπητέ μου… Closing: Φιλιά πολλά,"},
+        "The past for what happened: ήταν, χόρεψα, κάθισα.",
+        "About 80 words, with one funny moment."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η Δάφνη σε έναν γάμο", "en": "Dafni at a wedding"},
+      "text": [
+        {"el": "Κρις! Γύρισα από τη Νάξο. Ήμουν σε γάμο μιας φίλης από τη δουλειά.", "en": "Chris! I'm back from Naxos. I was at a wedding, a friend's from work."},
+        {"el": "Η εκκλησία ήταν πάνω σε έναν λόφο, δίπλα στη θάλασσα. Τέλεια!", "en": "The church was on a hill, next to the sea. Perfect!"},
+        {"el": "Η νύφη φορούσε ένα απλό άσπρο φόρεμα και ήταν πανέμορφη.", "en": "The bride wore a simple white dress and looked gorgeous."},
+        {"el": "Στο γλέντι είχε ζωντανή μουσική, με βιολί και λαούτο. Χορέψαμε μέχρι το πρωί!", "en": "At the party there was live music, with violin and lute. We danced till morning!"},
+        {"el": "Μου είπε μια γιαγιά «Και στα δικά σου!» πέντε φορές. Χα!", "en": "A grandmother said «Και στα δικά σου!» to me five times. Ha!"},
+        {"el": "Την επόμενη φορά, έλα μαζί μου. Θα περάσεις τέλεια! Φιλιά!", "en": "Next time, come with me. You'll have a great time! Kisses!"}
+      ],
+      "gloss": [
+        {"el": "ο λόφος", "en": "hill"},
+        {"el": "το φόρεμα", "en": "dress"},
+        {"el": "ζωντανή μουσική", "en": "live music"},
+        {"el": "το βιολί, το λαούτο", "en": "violin, lute"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού ήταν ο γάμος;", "en": "Where was the wedding?"}, "options": ["Στην Κέρκυρα", "Στη Νάξο", "Στην Αθήνα"], "answer": 1, "items": ["w11d1-14"]},
+        {"type": "tf", "q": {"el": "Η νύφη ήταν φίλη της Δάφνης από τη δουλειά.", "en": "The bride was a friend of Dafni's from work."}, "answer": true, "items": ["w11d1-11"]},
+        {"type": "mc", "q": {"el": "Τι της είπε μια γιαγιά πέντε φορές;", "en": "What did a grandmother say to her five times?"}, "options": ["Να ζήσετε!", "Και στα δικά σου!", "Καλό ταξίδι!"], "answer": 1, "items": ["w11d1-05"]},
+        {"type": "tf", "q": {"el": "Στο γλέντι δεν χόρεψαν.", "en": "They didn't dance at the party."}, "answer": false, "why": "«Χορέψαμε μέχρι το πρωί!»", "items": ["w11d2-04", "w11d2-05"]}
+      ],
+      "retell": {"el": "Πες τον γάμο της Δάφνης με δικά σου λόγια: πού, η νύφη, η μουσική, η γιαγιά. Μετά πες τον γάμο της Μαρίνας και του Αλέξη. 60, μετά 45, μετά 30 δευτερόλεπτα.", "en": "Tell Dafni's wedding in your own words: where, the bride, the music, the grandmother. Then tell Marina and Alexis's wedding. 60, then 45, then 30 seconds."}
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "id": "w06d1",
+  "week": 6,
+  "day": 1,
+  "kind": "lesson",
+  "art": "home",
+  "title": "It, him, her, me, you",
+  "canDo": "I can refer to things and people with it, him, her, them, me and you.",
+  "grammarId": "g-w06d1",
+  "items": [
+    {"id": "w06d1-01", "type": "chunk", "el": "το θέλω", "en": "I want it"},
+    {"id": "w06d1-02", "type": "chunk", "el": "δεν το ξέρω", "en": "I don't know it", "note": "δεν goes in front of the small word: δεν το ξέρω, never το δεν ξέρω."},
+    {"id": "w06d1-03", "type": "chunk", "el": "τον ξέρεις;", "en": "do you know him?"},
+    {"id": "w06d1-04", "type": "chunk", "el": "την είδα", "en": "I saw her"},
+    {"id": "w06d1-05", "type": "word", "el": "ακούω", "en": "I hear, I listen", "ex": {"el": "Δεν σε ακούω καλά.", "en": "I can't hear you well."}},
+    {"id": "w06d1-06", "type": "chunk", "el": "με ακούς;", "en": "can you hear me?", "note": "The first thing to say on a bad phone line."},
+    {"id": "w06d1-07", "type": "chunk", "el": "σε αγαπάω", "en": "I love you", "note": "Also σ' αγαπώ, the short form in songs and texts."},
+    {"id": "w06d1-08", "type": "chunk", "el": "πώς σε λένε;", "en": "what's your name?", "note": "To an older stranger: πώς σας λένε;"},
+    {"id": "w06d1-09", "type": "chunk", "el": "με λένε Κρις", "en": "my name is Chris", "note": "Word for word: they call me Chris."},
+    {"id": "w06d1-10", "type": "word", "el": "βρίσκω", "en": "I find"},
+    {"id": "w06d1-11", "type": "chunk", "el": "το βρήκα", "en": "I found it", "note": "βρήκα is the irregular past of βρίσκω."},
+    {"id": "w06d1-12", "type": "chunk", "el": "το έχασα", "en": "I lost it", "note": "From χάνω, I lose."},
+    {"id": "w06d1-13", "type": "word", "el": "τα κλειδιά", "en": "keys", "note": "One key: το κλειδί."},
+    {"id": "w06d1-14", "type": "word", "el": "τα γυαλιά", "en": "glasses", "note": "Always plural, like 'glasses'. Sunglasses: τα γυαλιά ηλίου."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "Where are my glasses?",
+      "setting": "θεία Ελένη is about to go to the street market, but she can't find her glasses, her phone or her keys.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, έλα λίγο! Τα γυαλιά μου… Τα είδες;", "en": "Chris, come here a moment! My glasses… Have you seen them?"},
+        {"s": "B", "el": "Όχι, θεία, δεν τα είδα. Πού τα έβαλες;", "en": "No, auntie, I haven't seen them. Where did you put them?"},
+        {"s": "A", "el": "Δεν ξέρω! Και το τηλέφωνό μου… Το έχασα!", "en": "I don't know! And my phone… I've lost it!"},
+        {"s": "B", "el": "Περίμενε. Θα σε πάρω τηλέφωνο… Το ακούς;", "en": "Wait. I'll call you… Can you hear it?"},
+        {"s": "A", "el": "Ναι, το ακούω! Είναι στην κουζίνα… Το βρήκα!", "en": "Yes, I can hear it! It's in the kitchen… I found it!"},
+        {"s": "B", "el": "Τέλεια! Τι άλλο έχασες;", "en": "Perfect! What else have you lost?"},
+        {"s": "A", "el": "Τα κλειδιά μου! Πρέπει να πάω στη λαϊκή.", "en": "My keys! I have to go to the street market."},
+        {"s": "B", "el": "Τα κλειδιά; Τα έχω εγώ. Ορίστε.", "en": "The keys? I have them. Here you are."},
+        {"s": "A", "el": "Μπράβο σου! Τώρα μόνο τα γυαλιά…", "en": "Well done! Now only the glasses…"},
+        {"s": "B", "el": "Θεία… τα γυαλιά είναι εδώ. Στο κεφάλι σου!", "en": "Auntie… the glasses are here. On your head!"},
+        {"s": "A", "el": "Ωχ! Και τα ψάχνω μισή ώρα! Ευχαριστώ, αγόρι μου. Σε αγαπάω!", "en": "Oh no! And I've been looking for them for half an hour! Thank you, my boy. I love you!"},
+        {"s": "B", "el": "Κι εγώ σε αγαπάω, θεία!", "en": "I love you too, auntie!"}
+      ],
+      "gloss": [
+        {"el": "η κουζίνα", "en": "kitchen"},
+        {"el": "μπράβο σου", "en": "well done"},
+        {"el": "μόνο", "en": "only"},
+        {"el": "το κεφάλι", "en": "head"},
+        {"el": "ψάχνω", "en": "I look for"},
+        {"el": "κι εγώ", "en": "me too"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How do they find the phone?", "options": ["It is on the table.", "Grandma has it.", "Chris calls it and she hears it ring."], "answer": 2, "items": ["w06d1-05", "w06d1-11"]},
+        {"type": "mc", "q": {"el": "Ποιος έχει τα κλειδιά;", "en": "Who has the keys?"}, "options": ["Ο Κρις", "Η θεία Ελένη", "Ο θείος Νίκος"], "answer": 0, "items": ["w06d1-13"]},
+        {"type": "tf", "q": {"el": "Τα γυαλιά είναι στην κουζίνα.", "en": "The glasses are in the kitchen."}, "answer": false, "why": "«Στο κεφάλι σου!» They are on her head.", "items": ["w06d1-14"]},
+        {"type": "mc", "q": "In «Δεν τα είδα», what does τα stand for?", "options": ["the keys", "the glasses", "the phone"], "answer": 1, "why": "She has just asked about τα γυαλιά.", "items": ["w06d1-14"]},
+        {"type": "mc", "q": "How does Eleni say 'I found it!'?", "options": ["Το βρήκα!", "Το έχασα!", "Το θέλω!"], "answer": 0, "items": ["w06d1-11", "w06d1-12"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Το θέλω: η μικρή λέξη πάει μπροστά", "en": "Το θέλω: the small word goes in front"},
+      "explain": "Greek says it, him, her, me and you with a small word placed just before the verb: το θέλω (I want it), τον ξέρω, την είδα, με ακούς;, σε αγαπάω. For several: τα for neuter nouns (τα κλειδιά), τους for masculine or a mixed group, τις for feminine. Only δεν, θα and να may come before it: δεν το ξέρω, θα το πάρω, θέλω να το δω.",
+      "examples": [
+        {"el": "Τα κλειδιά; Τα έχω εγώ.", "en": "The keys? I have them."},
+        {"el": "Τη θεία; Την είδα χθες.", "en": "Aunt? I saw her yesterday."},
+        {"el": "Δεν το ξέρω.", "en": "I don't know it."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I want it.", "el": "Το θέλω.", "items": ["w06d1-01"]},
+        {"en": "I don't want it, thank you.", "el": "Δεν το θέλω, ευχαριστώ.", "items": ["w06d1-01", "w01d3-03"]},
+        {"en": "The coffee? I drank it.", "el": "Τον καφέ; Τον ήπια.", "items": ["w05d2-07", "w01d3-04"], "note": "ο καφές, so τον."},
+        {"en": "I don't know it. (a word someone asks you)", "el": "Δεν το ξέρω.", "items": ["w06d1-02"]},
+        {"en": "Do you know him?", "el": "Τον ξέρεις;", "items": ["w06d1-03"]},
+        {"en": "No, I don't know him.", "el": "Όχι, δεν τον ξέρω.", "items": ["w06d1-03", "w02d3-10"]},
+        {"en": "Aunt? I saw her yesterday.", "el": "Τη θεία; Την είδα χθες.", "items": ["w06d1-04", "w05d2-08", "w05d1-01"]},
+        {"en": "I saw her on Sunday.", "el": "Την είδα την Κυριακή.", "items": ["w06d1-04", "w04d1-07"]},
+        {"en": "Can you hear me? (bad line)", "el": "Με ακούς;", "items": ["w06d1-06"]},
+        {"en": "I can hear you very well.", "el": "Σε ακούω πολύ καλά.", "items": ["w06d1-05", "w01d1-08"]},
+        {"en": "I love you, grandma!", "el": "Σε αγαπάω, γιαγιά!", "items": ["w06d1-07"]},
+        {"en": "What's your name? (to a child)", "el": "Πώς σε λένε;", "items": ["w06d1-08"]},
+        {"en": "My name is Chris.", "el": "Με λένε Κρις.", "items": ["w06d1-09"]},
+        {"en": "I found it!", "el": "Το βρήκα!", "items": ["w06d1-11"]},
+        {"en": "I lost it yesterday.", "el": "Το έχασα χθες.", "items": ["w06d1-12", "w05d1-01"]},
+        {"en": "I can't find my keys.", "el": "Δεν βρίσκω τα κλειδιά μου.", "items": ["w06d1-10", "w06d1-13"]},
+        {"en": "The glasses? I put them on the table.", "el": "Τα γυαλιά; Τα έβαλα στο τραπέζι.", "items": ["w06d1-14", "w05d4-06", "w03d3-08"]},
+        {"en": "I gave them to grandpa. (the keys)", "el": "Τα έδωσα στον παππού.", "items": ["w05d4-05", "w06d1-13"]},
+        {"en": "I took them and then I went back home.", "el": "Τα πήρα και ύστερα γύρισα σπίτι.", "items": ["w05d4-03", "w05d4-01", "w05d4-08"]},
+        {"en": "The house? I saw it on Saturday.", "el": "Το σπίτι; Το είδα το Σάββατο.", "items": ["w05d2-08", "w04d1-06", "w02d1-06"]},
+        {"en": "What did you say? I can't hear you.", "el": "Τι είπες; Δεν σε ακούω.", "items": ["w05d2-10", "w06d1-05"]},
+        {"en": "Are we going to see it tonight? (the new flat)", "el": "Θα το δούμε απόψε;", "items": ["w04d3-07", "w04d1-12"]},
+        {"en": "I'll take it the day after tomorrow.", "el": "Θα το πάρω μεθαύριο.", "items": ["w04d1-11"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Τα κλειδιά; ___ έχω εγώ.", "options": ["Το", "Τα", "Την"], "answer": 1, "items": ["w06d1-13"]},
+        {"type": "gap", "el": "Η θεία; ___ είδα χθες.", "options": ["Τον", "Το", "Την"], "answer": 2, "items": ["w06d1-04"]},
+        {"type": "gap", "el": "Ο κύριος Στέλιος; Δεν ___ ξέρω.", "options": ["τον", "την", "τα"], "answer": 0, "items": ["w06d1-03"]},
+        {"type": "mc", "q": "'I want it.' Which is right?", "options": ["Θέλω το.", "Το θέλω.", "Θέλω αυτό το."], "answer": 1, "why": "The small word goes before the verb.", "items": ["w06d1-01"]},
+        {"type": "mc", "q": "The phone line is bad. You ask:", "options": ["Με λένε Κρις.", "Σε αγαπάω.", "Με ακούς;"], "answer": 2, "items": ["w06d1-06"]},
+        {"type": "order", "en": "I don't know it.", "tokens": ["Δεν", "το", "ξέρω."], "items": ["w06d1-02"]},
+        {"type": "order", "en": "I'll take it tomorrow.", "tokens": ["Θα", "το", "πάρω", "αύριο."], "items": ["w02d3-13"]},
+        {"type": "order", "en": "I gave them to grandma.", "tokens": ["Τα", "έδωσα", "στη", "γιαγιά."], "items": ["w05d4-05"]},
+        {"type": "transform", "q": "Replace the noun with τα.", "from": "Έβαλα τα γυαλιά στο τραπέζι.", "el": "Τα έβαλα στο τραπέζι.", "items": ["w05d4-06", "w06d1-14"]},
+        {"type": "transform", "q": "Make it negative.", "from": "Το βρήκα.", "el": "Δεν το βρήκα.", "items": ["w06d1-11"]},
+        {"type": "transform", "q": "Replace the person with τον.", "from": "Είδα τον παππού την Κυριακή.", "el": "Τον είδα την Κυριακή.", "items": ["w05d2-08", "w04d1-07"]},
+        {"type": "match", "q": "Match.", "pairs": [["το βρήκα", "I found it"], ["το έχασα", "I lost it"], ["την είδα", "I saw her"], ["τον ξέρεις;", "do you know him?"], ["σε αγαπάω", "I love you"]], "items": ["w06d1-11", "w06d1-12", "w06d1-04", "w06d1-03", "w06d1-07"]},
+        {"type": "mc", "q": {"el": "Πώς σε λένε;", "en": "What's your name?"}, "options": ["Με λένε Κρις.", "Είμαι καλά.", "Σε λένε Κρις."], "answer": 0, "items": ["w06d1-08", "w06d1-09"]},
+        {"type": "gap", "el": "Τον καφέ; ___ ήπια.", "options": ["Το", "Την", "Τον"], "answer": 2, "why": "ο καφές → τον.", "items": ["w05d2-07"]},
+        {"type": "gap", "el": "Τώρα δεν ___ τα κλειδιά μου.", "en": "Now I can't find my keys.", "options": ["βρίσκω", "ακούω", "λένε"], "answer": 0, "items": ["w06d1-10"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, a little scatter-brained this morning."},
+      "setting": "Her flat in Pagrati, just before she leaves for the street market. She has lost her glasses, her phone and her keys.",
+      "goals": [
+        {"el": "Ρώτα για κάθε πράγμα: «Το είδες;» ή «Τα είδες;»", "en": "Ask about each thing: «Το είδες;» or «Τα είδες;»"},
+        "Say for each thing whether you saw it, found it or have it, with το or τα before the verb.",
+        "Offer to call her phone and ask «Το ακούς;».",
+        "Say «Δεν το ξέρω» or «Δεν τον ξέρω» at least once."
+      ],
+      "opener": "Κρις, αγόρι μου, έλα λίγο! Τα κλειδιά μου… Τα είδες;",
+      "twist": "Once everything is found, she asks whether you know κυρία Σούλα, the neighbour who rang this morning, and whether you saw her on the stairs."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "With a relative, point at or hide five objects at home. Talk about each one only with το, τον, την or τα before the verb: «Το είδες;», «Το βρήκα!», «Δεν το ξέρω».",
+      "phrases": [
+        {"el": "Πού είναι τα κλειδιά; Τα είδες;", "en": "Where are the keys? Have you seen them?"},
+        {"el": "Το βρήκα!", "en": "I found it!"},
+        {"el": "Δεν το ξέρω.", "en": "I don't know it."},
+        {"el": "Τα γυαλιά; Τα έχω εγώ.", "en": "The glasses? I have them."},
+        {"el": "Πώς το λένε αυτό;", "en": "What is this called?"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω το, τον, την, τα. Κρύψε πέντε πράγματα και ρώτα με «Το είδες;». Διόρθωσέ με όταν λέω «θέλω το» αντί για «το θέλω».", "en": "Today I'm learning το, τον, την, τα. Hide five things and ask me 'Have you seen it?'. Correct me when I say «θέλω το» instead of «το θέλω»."},
+      "selfCheck": [
+        {"el": "Μίλησα για πέντε πράγματα.", "en": "I talked about five things."},
+        {"el": "Είπα «το θέλω», όχι «θέλω το».", "en": "I said «το θέλω», not «θέλω το»."},
+        {"el": "Ρώτησα «Το είδες;» δύο φορές.", "en": "I asked «Το είδες;» twice."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Γράψε στη θεία σου: βρήκες τα κλειδιά της, τα έχεις, θα τα φέρεις αύριο.", "en": "Text your aunt: you found her keys, you have them, you'll bring them tomorrow."},
+      "model": {"el": "Θεία, βρήκα τα κλειδιά σου! Τα έχω εγώ. Θα τα φέρω αύριο το πρωί. Τα λέμε!", "en": "Auntie, I found your keys! I have them. I'll bring them tomorrow morning. See you!"},
+      "checklist": [
+        {"el": "«Τα» πριν από «έχω» και «φέρω».", "en": "τα comes before έχω and φέρω."},
+        "τα κλειδιά σου: σου after the noun means 'your'.",
+        "Stress marks on βρήκα, κλειδιά, έχω, φέρω, αύριο."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ένα σημείωμα στο τραπέζι", "en": "A note on the kitchen table"},
+      "text": [
+        {"el": "Κρις, καλημέρα!", "en": "Chris, good morning!"},
+        {"el": "Πήγα στη λαϊκή με τον θείο. Θα είμαι σπίτι στις έντεκα.", "en": "I went to the street market with your uncle. I'll be home at eleven."},
+        {"el": "Ο καφές είναι στο τραπέζι. Τον έκανα για σένα.", "en": "The coffee is on the table. I made it for you."},
+        {"el": "Τα κλειδιά σου τα έβαλα στο τραπέζι, με το ψωμί.", "en": "I put your keys on the table, with the bread."},
+        {"el": "Το τηλέφωνό σου το βρήκα στον καναπέ!", "en": "I found your phone on the sofa!"},
+        {"el": "Τη γιαγιά την πήρα τηλέφωνο. Σε περιμένει το μεσημέρι.", "en": "I called grandma. She's expecting you at lunchtime."},
+        {"el": "Φιλιά, θεία Ελένη", "en": "Love, aunt Eleni"}
+      ],
+      "gloss": [
+        {"el": "για σένα", "en": "for you"},
+        {"el": "ο καναπές", "en": "sofa"},
+        {"el": "σε περιμένει", "en": "she's expecting you"},
+        {"el": "φιλιά", "en": "kisses; love (to sign off)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού πήγε η θεία;", "en": "Where did aunt go?"}, "options": ["Στον φούρνο", "Στη λαϊκή", "Στη γιαγιά"], "answer": 1},
+        {"type": "tf", "q": "Eleni found Chris's phone on the sofa.", "answer": true, "why": "«Το τηλέφωνό σου το βρήκα στον καναπέ!»", "items": ["w06d1-11"]},
+        {"type": "mc", "q": "Who is expecting Chris at lunchtime?", "options": ["Uncle Nikos", "Aunt Eleni", "Grandma"], "answer": 2}
+      ],
+      "retell": "Tell the morning of the lost things aloud: glasses, phone, keys, and where each one was, with το or τα before the verb. 60 seconds, then 45, then 30."
+    }
+  }
+}

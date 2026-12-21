@@ -1,0 +1,193 @@
+{
+  "id": "w01d2",
+  "week": 1,
+  "day": 2,
+  "kind": "lesson",
+  "art": "family",
+  "title": "Who is who",
+  "canDo": "I can name my close relatives and say who someone is.",
+  "grammarId": "g-w01d2",
+  "items": [
+    {"id": "w01d2-01", "type": "word", "el": "η μαμά", "en": "mum"},
+    {"id": "w01d2-02", "type": "word", "el": "ο μπαμπάς", "en": "dad", "note": "Calling him: μπαμπά! The -ς drops when you address a man."},
+    {"id": "w01d2-03", "type": "word", "el": "η γιαγιά", "en": "grandma"},
+    {"id": "w01d2-04", "type": "word", "el": "ο παππούς", "en": "grandpa", "note": "Calling him: παππού!"},
+    {"id": "w01d2-05", "type": "word", "el": "η θεία", "en": "aunt"},
+    {"id": "w01d2-06", "type": "word", "el": "ο θείος", "en": "uncle", "note": "Calling him: θείε!"},
+    {"id": "w01d2-07", "type": "word", "el": "το παιδί", "en": "child, kid"},
+    {"id": "w01d2-08", "type": "word", "el": "η οικογένεια", "en": "family", "note": "With μου it takes a second stress: η οικογένειά μου."},
+    {"id": "w01d2-09", "type": "word", "el": "είσαι", "en": "you are"},
+    {"id": "w01d2-10", "type": "word", "el": "είναι", "en": "he / she / it is; they are"},
+    {"id": "w01d2-11", "type": "word", "el": "αυτός, αυτή, αυτό", "en": "he / she / it; this one", "note": "αυτός for a man, αυτή for a woman, αυτό for a το-word."},
+    {"id": "w01d2-12", "type": "chunk", "el": "ποιος είναι;", "en": "who is it? who is he?"},
+    {"id": "w01d2-13", "type": "word", "el": "μου", "en": "my (after the noun): η μαμά μου"},
+    {"id": "w01d2-14", "type": "word", "el": "εδώ", "en": "here"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "The photos on the wall",
+      "setting": "Your aunt Eleni shows you the old family photos in her hallway.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις. Κοίτα εδώ. Η οικογένεια!", "en": "Come, Chris. Look here. The family!"},
+        {"s": "B", "el": "Ποιος είναι αυτός;", "en": "Who is this?"},
+        {"s": "A", "el": "Αυτός είναι ο παππούς μου. Και αυτή είναι η γιαγιά μου.", "en": "This is my grandfather. And this is my grandmother."},
+        {"s": "B", "el": "Και αυτό το παιδί;", "en": "And this child?"},
+        {"s": "A", "el": "Αυτό το παιδί είναι η μαμά σου!", "en": "This child is your mum!"},
+        {"s": "B", "el": "Η μαμά μου; Αλήθεια;", "en": "My mum? Really?"},
+        {"s": "A", "el": "Ναι! Και εδώ είναι ο θείος Νίκος.", "en": "Yes! And here is uncle Nikos."},
+        {"s": "B", "el": "Και αυτή; Είναι η θεία Βούλα;", "en": "And her? Is it aunt Voula?"},
+        {"s": "A", "el": "Όχι, όχι. Αυτή είμαι εγώ!", "en": "No, no. That's me!"},
+        {"s": "B", "el": "Εσύ είσαι; Πολύ ωραία!", "en": "It's you? Very nice!"}
+      ],
+      "gloss": [
+        {"el": "κοίτα", "en": "look"},
+        {"el": "και", "en": "and"},
+        {"el": "σου", "en": "your"},
+        {"el": "αλήθεια;", "en": "really?"},
+        {"el": "εγώ", "en": "I, me"},
+        {"el": "ωραία", "en": "nice, lovely"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Who is the man in the first photo?", "options": ["Eleni's grandfather", "Eleni's father", "Uncle Nikos"], "answer": 0, "items": ["w01d2-04"]},
+        {"type": "tf", "q": "The child in the photo is Chris's mum.", "answer": true, "why": "«Αυτό το παιδί είναι η μαμά σου!»", "items": ["w01d2-07", "w01d2-01"]},
+        {"type": "mc", "q": "Chris thinks one woman is aunt Voula. Who is she really?", "options": ["Grandma", "Aunt Eleni herself", "Chris's mum"], "answer": 1, "why": "«Αυτή είμαι εγώ!»", "items": ["w01d2-11"]},
+        {"type": "mc", "q": "How does Chris ask 'Who is this?' about a man?", "options": ["Τι κάνεις;", "Αυτός είναι εδώ;", "Ποιος είναι αυτός;"], "answer": 2, "items": ["w01d2-12"]}
+      ],
+      "shadow": [1, 3, 5, 9]
+    },
+    "letters": {
+      "minutes": 5,
+      "intro": "Seven more. Three of them are extra ways to write sounds you already have. Three are sounds English spells with two letters.",
+      "cards": [
+        {"g": "Η η", "sound": "i, the same sound as ι", "hint": "Trap: the capital looks like H. It is a vowel.", "word": {"el": "νησί", "en": "island"}},
+        {"g": "Υ υ", "sound": "i again, a third way to write it", "hint": "Trap: looks like u.", "word": {"el": "σύκο", "en": "fig"}},
+        {"g": "Ω ω", "sound": "o, the same sound as ο", "word": {"el": "ώρα", "en": "hour"}},
+        {"g": "Λ λ", "sound": "l", "hint": "The capital looks like an upside-down V.", "word": {"el": "καλά", "en": "well"}},
+        {"g": "Δ δ", "sound": "th as in 'this'", "hint": "Never d.", "word": {"el": "δέκα", "en": "ten"}},
+        {"g": "Γ γ", "sound": "a soft gh at the back of the mouth", "hint": "Before e and i sounds it turns into y: γεια.", "word": {"el": "γάλα", "en": "milk"}},
+        {"g": "Θ θ", "sound": "th as in 'think'", "word": {"el": "θέλω", "en": "I want"}}
+      ],
+      "readAloud": [
+        {"el": "νησί", "en": "island"},
+        {"el": "ώρα", "en": "hour"},
+        {"el": "καλά", "en": "well"},
+        {"el": "δέκα", "en": "ten"},
+        {"el": "γάλα", "en": "milk"},
+        {"el": "θέλω", "en": "I want"},
+        {"el": "δώρο", "en": "gift"},
+        {"el": "μέλι", "en": "honey"},
+        {"el": "δύο", "en": "two"},
+        {"el": "πόλη", "en": "city"}
+      ]
+    },
+    "pattern": {
+      "minutes": 4,
+      "title": "ο, η, το",
+      "explain": "Every Greek noun is one of three kinds, and the word for 'the' shows which: ο for masculine, η for feminine, το for neuter. Men are ο and women are η, but things can be any of the three, so learn each noun with its little word: ο καφές, η μέρα, το παιδί. Names take it too: ο Κρις, η Ελένη. 'My' comes after the noun: η μαμά μου.",
+      "examples": [
+        {"el": "Ο παππούς είναι εδώ.", "en": "Grandpa is here."},
+        {"el": "Η γιαγιά μου είναι καλά.", "en": "My grandma is well."},
+        {"el": "Το παιδί είναι εδώ.", "en": "The child is here."}
+      ],
+      "link": "French has le and la; Greek adds a third."
+    },
+    "sayIt": {
+      "minutes": 10,
+      "cues": [
+        {"en": "My mum.", "el": "Η μαμά μου.", "items": ["w01d2-01", "w01d2-13"]},
+        {"en": "My dad is here.", "el": "Ο μπαμπάς μου είναι εδώ.", "items": ["w01d2-02", "w01d2-10", "w01d2-14"]},
+        {"en": "This is my grandma. (pointing at a photo)", "el": "Αυτή είναι η γιαγιά μου.", "items": ["w01d2-11", "w01d2-03"]},
+        {"en": "This is my grandpa.", "el": "Αυτός είναι ο παππούς μου.", "items": ["w01d2-11", "w01d2-04"]},
+        {"en": "Who is it?", "el": "Ποιος είναι;", "items": ["w01d2-12"]},
+        {"en": "Who is this man?", "el": "Ποιος είναι αυτός;", "items": ["w01d2-12", "w01d2-11"]},
+        {"en": "My aunt is well.", "el": "Η θεία μου είναι καλά.", "items": ["w01d2-05", "w01d2-10", "w01d1-07"]},
+        {"en": "My uncle is here.", "el": "Ο θείος μου είναι εδώ.", "items": ["w01d2-06", "w01d2-14"]},
+        {"en": "The child is fine.", "el": "Το παιδί είναι καλά.", "items": ["w01d2-07", "w01d1-07"]},
+        {"en": "My family.", "el": "Η οικογένειά μου.", "items": ["w01d2-08", "w01d2-13"], "note": "Two stresses: οικογένειά μου."},
+        {"en": "Are you well? (to your grandmother)", "el": "Είσαι καλά;", "items": ["w01d2-09", "w01d1-07"]},
+        {"en": "Are you Chris?", "el": "Είσαι ο Κρις;", "items": ["w01d2-09"]},
+        {"en": "Hi, grandpa! How are you?", "el": "Γεια σου, παππού! Τι κάνεις;", "items": ["w01d2-04", "w01d1-01", "w01d1-06"], "note": "Calling a man, the -ς drops: παππού."},
+        {"en": "Good evening, uncle!", "el": "Καλησπέρα, θείε!", "items": ["w01d2-06", "w01d1-04"], "note": "θείος becomes θείε when you call him."}
+      ]
+    },
+    "build": {
+      "minutes": 8,
+      "drills": [
+        {"type": "gap", "el": "___ γιαγιά", "options": ["ο", "η", "το"], "answer": 1, "items": ["w01d2-03"]},
+        {"type": "gap", "el": "___ παππούς", "options": ["ο", "η", "το"], "answer": 0, "items": ["w01d2-04"]},
+        {"type": "gap", "el": "___ παιδί", "options": ["ο", "η", "το"], "answer": 2, "items": ["w01d2-07"]},
+        {"type": "gap", "el": "Αυτός είναι ___ θείος μου.", "options": ["η", "το", "ο"], "answer": 2, "items": ["w01d2-06"]},
+        {"type": "mc", "q": "You point at a photo of your aunt. You say:", "options": ["Αυτή είναι η θεία μου.", "Αυτός είναι η θεία μου.", "Αυτό είναι η θεία μου."], "answer": 0, "why": "A woman, so αυτή.", "items": ["w01d2-11", "w01d2-05"]},
+        {"type": "order", "en": "This is my dad.", "tokens": ["Αυτός", "είναι", "ο", "μπαμπάς", "μου."], "items": ["w01d2-11", "w01d2-02", "w01d2-13"]},
+        {"type": "order", "en": "My mum is here.", "tokens": ["Η", "μαμά", "μου", "είναι", "εδώ."], "items": ["w01d2-01", "w01d2-13", "w01d2-14"]},
+        {"type": "gap", "el": "Εσύ ___ ο Κρις;", "options": ["είμαι", "είσαι", "είναι"], "answer": 1, "items": ["w01d2-09"]},
+        {"type": "gap", "el": "Η οικογένειά μου ___ εδώ.", "options": ["είμαι", "είσαι", "είναι"], "answer": 2, "items": ["w01d2-08", "w01d2-10"]},
+        {"type": "match", "q": "Match each relative.", "pairs": [["η μαμά", "mum"], ["ο μπαμπάς", "dad"], ["η θεία", "aunt"], ["ο θείος", "uncle"], ["το παιδί", "child"]], "items": ["w01d2-01", "w01d2-02", "w01d2-05", "w01d2-06", "w01d2-07"]},
+        {"type": "transform", "q": "Now say it about your grandma.", "from": "Αυτός είναι ο παππούς μου.", "el": "Αυτή είναι η γιαγιά μου.", "items": ["w01d2-11", "w01d2-03"]},
+        {"type": "mc", "q": "Your uncle walks in at 8 in the evening. You say:", "options": ["Καληνύχτα, θείε!", "Καλησπέρα, θείε!", "Καλημέρα, θείε!"], "answer": 1, "items": ["w01d1-04"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, proud of her family photos."},
+      "setting": "She shows you the family photos on her wall, one by one, and asks about your own family.",
+      "goals": [
+        "Ask «Ποιος είναι αυτός;» or «Ποιος είναι;» at least twice.",
+        "Say who three people are with Αυτός είναι… and Αυτή είναι….",
+        "Answer when she asks whether your mum and dad are well."
+      ],
+      "opener": "Έλα, Κρις, κοίτα εδώ. Ποιος είναι αυτός;"
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "With a relative, go through photos on a phone or name people from memory. Name five family members in Greek, each with ο or η, and ask who two people are.",
+      "phrases": [
+        {"el": "Ποιος είναι αυτός;", "en": "Who is this? (a man)"},
+        {"el": "Αυτή είναι η θεία μου.", "en": "This is my aunt."},
+        {"el": "Αυτός είναι ο παππούς μου.", "en": "This is my grandpa."},
+        {"el": "Η οικογένειά μου.", "en": "My family."}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω τις λέξεις για την οικογένεια. Δείξε μου φωτογραφίες και ρώτα με «Ποιος είναι αυτός;». Διόρθωνέ με όταν λέω λάθος ο, η, το.", "en": "Today I'm learning the words for the family. Show me photos and ask me 'Who is this?'. Correct me when I get ο, η, το wrong."},
+      "selfCheck": [
+        "I named five relatives, each with ο or η.",
+        "I put μου after the noun every time.",
+        "I asked «Ποιος είναι;» twice."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write a caption for three family photos, one line each.",
+      "model": {"el": "Αυτή είναι η μαμά μου. Αυτός είναι ο μπαμπάς μου. Αυτή είναι η γιαγιά μου.", "en": "This is my mum. This is my dad. This is my grandma."},
+      "checklist": [
+        "Each relative has ο or η in front.",
+        "μου comes after the noun, not before.",
+        "Stress marks on αυτή, αυτός, είναι, μαμά, μπαμπάς, γιαγιά."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": "My family",
+      "text": [
+        {"el": "Γεια σας! Είμαι ο Κρις.", "en": "Hello! I'm Chris."},
+        {"el": "Αυτή είναι η οικογένειά μου.", "en": "This is my family."},
+        {"el": "Η μαμά μου και ο μπαμπάς μου είναι εδώ.", "en": "My mum and my dad are here."},
+        {"el": "Η γιαγιά μου είναι πολύ καλά.", "en": "My grandma is very well."},
+        {"el": "Ο παππούς μου δεν είναι εδώ.", "en": "My grandpa is not here."}
+      ],
+      "gloss": [
+        {"el": "και", "en": "and"},
+        {"el": "δεν είναι", "en": "is not"}
+      ],
+      "questions": [
+        {"type": "tf", "q": "Grandpa is here.", "answer": false, "why": "«δεν είναι εδώ»: he is not here."},
+        {"type": "mc", "q": "How is grandma?", "options": ["Very well", "Not well", "Tired"], "answer": 0}
+      ],
+      "retell": "Introduce your own family aloud in 30 seconds, starting each line with Αυτή είναι… or Αυτός είναι…. Then once more in 20."
+    }
+  }
+}

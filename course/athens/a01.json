@@ -1,0 +1,84 @@
+{
+  "id": "a01",
+  "group": "Arriving",
+  "title": { "el": "Στο αεροδρόμιο", "en": "At the airport" },
+  "canDo": { "el": "Περνάω τον έλεγχο διαβατηρίων και λέω ότι δεν ήρθε η βαλίτσα μου.", "en": "I can get through passport control and report that my suitcase hasn't arrived." },
+  "items": [
+    { "id": "a01-01", "type": "chunk", "el": "ο έλεγχος διαβατηρίων", "en": "passport control", "note": "On the signs in capitals: ΕΛΕΓΧΟΣ ΔΙΑΒΑΤΗΡΙΩΝ." },
+    { "id": "a01-02", "type": "chunk", "el": "η παραλαβή αποσκευών", "en": "baggage reclaim", "note": "οι αποσκευές = luggage, a sign word. In speech people say οι βαλίτσες." },
+    { "id": "a01-03", "type": "word", "el": "η ουρά", "en": "queue (also: tail)", "ex": { "el": "Αυτή είναι η ουρά για τον έλεγχο;", "en": "Is this the queue for passport control?" } },
+    { "id": "a01-04", "type": "chunk", "el": "ο επόμενος!", "en": "next! (called out at a counter)", "note": "Also: Ο επόμενος, παρακαλώ. Short and fast: listen for it in the queue." },
+    { "id": "a01-05", "type": "chunk", "el": "το διαβατήριό σας, παρακαλώ", "en": "your passport, please", "note": "Two stress marks, because σας follows: διαβατήριό σας. You answer: Ορίστε." },
+    { "id": "a01-06", "type": "chunk", "el": "πόσο καιρό θα μείνετε;", "en": "how long will you stay?", "note": "Answer with για: Για τρεις εβδομάδες. Για δέκα μέρες." },
+    { "id": "a01-07", "type": "word", "el": "περάστε", "en": "go ahead, go through (polite)", "note": "What staff say when you may pass. It also means 'come in' and 'cross over'." },
+    { "id": "a01-08", "type": "chunk", "el": "δεν ήρθε η βαλίτσα μου", "en": "my suitcase hasn't arrived" },
+    { "id": "a01-09", "type": "word", "el": "χάθηκε", "en": "it got lost", "note": "You know χάθηκα (I'm lost). χάθηκε = he, she or it got lost: Χάθηκε η βαλίτσα μου." },
+    { "id": "a01-10", "type": "chunk", "el": "συμπληρώστε αυτή τη φόρμα", "en": "fill in this form (polite)", "note": "η φόρμα = the form. You hear it; you answer Εντάξει, or Μπορείτε να με βοηθήσετε;" }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Έλεγχος διαβατηρίων", "en": "Passport control" },
+    "setting": { "el": "Ο Κρις μόλις έφτασε στην Αθήνα. Είναι στην ουρά για τον έλεγχο διαβατηρίων.", "en": "Chris has just landed in Athens. He is in the queue for passport control." },
+    "speakers": { "A": { "name": "υπάλληλος", "voice": "low" }, "B": { "name": "Κρις", "voice": "mid" } },
+    "lines": [
+      { "s": "A", "el": "Ο επόμενος! … Καλησπέρα. Το διαβατήριό σας, παρακαλώ.", "en": "Next! … Good evening. Your passport, please." },
+      { "s": "B", "el": "Καλησπέρα. Ορίστε.", "en": "Good evening. Here you are." },
+      { "s": "A", "el": "Βγάλτε τα γυαλιά, παρακαλώ. … Ευχαριστώ. Πόσο καιρό θα μείνετε στην Ελλάδα;", "en": "Take off your glasses, please. … Thank you. How long will you stay in Greece?" },
+      { "s": "B", "el": "Για τρεις εβδομάδες.", "en": "For three weeks." },
+      { "s": "A", "el": "Για διακοπές;", "en": "On holiday?" },
+      { "s": "B", "el": "Ναι, ήρθα να δω την οικογένειά μου. Έχω θεία στο Παγκράτι.", "en": "Yes, I've come to see my family. I have an aunt in Pagrati." },
+      { "s": "A", "el": "Α, μιλάτε και ελληνικά! Μπράβο σας. Πού θα μείνετε;", "en": "Oh, you speak Greek too! Well done. Where will you stay?" },
+      { "s": "B", "el": "Στο σπίτι της θείας μου.", "en": "At my aunt's house." },
+      { "s": "A", "el": "Ωραία. Έχετε εισιτήριο επιστροφής;", "en": "Fine. Do you have a return ticket?" },
+      { "s": "B", "el": "Ναι, εδώ, στο κινητό.", "en": "Yes, here, on my phone." },
+      { "s": "A", "el": "Εντάξει, περάστε. Καλή διαμονή!", "en": "All right, go ahead. Enjoy your stay!" },
+      { "s": "B", "el": "Ευχαριστώ. Συγγνώμη, η παραλαβή αποσκευών;", "en": "Thank you. Excuse me, baggage reclaim?" },
+      { "s": "A", "el": "Ευθεία. Ακολουθήστε τις πινακίδες.", "en": "Straight on. Follow the signs." },
+      { "s": "B", "el": "Σας ευχαριστώ!", "en": "Thank you!" }
+    ],
+    "gloss": [
+      { "el": "βγάλτε", "en": "take off (polite)" },
+      { "el": "το εισιτήριο επιστροφής", "en": "return ticket" },
+      { "el": "καλή διαμονή", "en": "enjoy your stay" },
+      { "el": "ακολουθήστε τις πινακίδες", "en": "follow the signs" }
+    ],
+    "questions": [
+      { "type": "mc", "audio": "Ο επόμενος!", "q": { "el": "Τι σημαίνει;", "en": "What does it mean?" }, "options": ["Wait here!", "Next!", "Go back!"], "answer": 1 },
+      { "type": "mc", "q": { "el": "Πόσο καιρό θα μείνει ο Κρις στην Ελλάδα;", "en": "How long will Chris stay in Greece?" }, "options": ["Τρεις μέρες", "Δύο εβδομάδες", "Τρεις εβδομάδες"], "answer": 2, "items": ["w12d2-15"] },
+      { "type": "tf", "q": { "el": "Ο υπάλληλος λέει στον Κρις να βγάλει τα γυαλιά του.", "en": "The officer tells Chris to take off his glasses." }, "answer": true, "why": "«Βγάλτε τα γυαλιά, παρακαλώ.»", "items": ["w06d1-14"] },
+      { "type": "mc", "q": { "el": "Πού θα μείνει ο Κρις;", "en": "Where will Chris stay?" }, "options": ["Στο σπίτι της θείας του", "Σε ξενοδοχείο", "Στο σπίτι της γιαγιάς του"], "answer": 0, "items": ["w07d3-03", "w10d5-06"] },
+      { "type": "tf", "q": { "el": "Ο Κρις δεν έχει εισιτήριο επιστροφής.", "en": "Chris doesn't have a return ticket." }, "answer": false, "why": "«Ναι, εδώ, στο κινητό.»", "items": ["w07d5-06"] }
+    ],
+    "shadow": [3, 5, 7, 11, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Excuse me, is this the queue for passport control?", "el": "Συγγνώμη, αυτή είναι η ουρά για τον έλεγχο διαβατηρίων;", "items": ["a01-03", "a01-01", "w01d4-06"] },
+      { "en": "Here you are, my passport.", "el": "Ορίστε το διαβατήριό μου.", "items": ["w03d2-09", "w10d5-10"] },
+      { "en": "For three weeks. I've come to see my family.", "el": "Για τρεις εβδομάδες. Ήρθα να δω την οικογένειά μου.", "items": ["w12d2-15", "w05d2-09", "w04d2-10", "w01d2-08"] },
+      { "en": "I'll stay at my aunt's house, in Pagrati.", "el": "Θα μείνω στο σπίτι της θείας μου, στο Παγκράτι.", "items": ["w07d3-03", "w02d1-06"] },
+      { "en": "Excuse me, where is baggage reclaim?", "el": "Συγγνώμη, πού είναι η παραλαβή αποσκευών;", "items": ["a01-02", "w02d3-02"] },
+      { "en": "My suitcase hasn't arrived.", "el": "Δεν ήρθε η βαλίτσα μου.", "items": ["a01-08", "w12d2-06"] },
+      { "en": "I think it got lost.", "el": "Νομίζω ότι χάθηκε.", "items": ["a01-09", "w09d3-01"] },
+      { "en": "It's a big black suitcase.", "el": "Είναι μια μεγάλη μαύρη βαλίτσα.", "items": ["w03d4-02", "w06d2-14", "w12d2-06"] },
+      { "en": "Can you help me with the form?", "el": "Μπορείτε να με βοηθήσετε με τη φόρμα;", "items": ["a01-10", "w10d5-04"] },
+      { "en": "Here's my phone number.", "el": "Ορίστε το τηλέφωνό μου.", "items": ["w03d2-09", "w02d4-09"] },
+      { "en": "When will it come? Tomorrow?", "el": "Πότε θα έρθει; Αύριο;", "items": ["w02d3-03", "w02d3-13"] },
+      { "en": "Sorry, I didn't catch that. Slower, please.", "el": "Συγγνώμη, δεν το έπιασα. Πιο σιγά, παρακαλώ.", "items": ["w10d2-02", "w01d4-04"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": { "name": "Ρούλα", "who": "a staff member at the baggage-services desk in the arrivals hall at Athens airport, about 45; patient and efficient, speaks at normal speed and always uses εσείς.", "address": "εσείς" },
+    "setting": "The baggage-services desk in the arrivals hall, after a long flight. Chris's suitcase did not come out with the others.",
+    "goals": [
+      { "el": "Πες ότι δεν ήρθε η βαλίτσα σου και πώς είναι: μεγάλη ή μικρή, τι χρώμα.", "en": "Say your suitcase hasn't arrived and what it looks like: big or small, what colour." },
+      { "el": "Πες πού θα μείνεις και δώσε ένα τηλέφωνο.", "en": "Say where you'll be staying and give a phone number (a made-up one is fine)." },
+      { "el": "Ρώτα πότε θα έρθει η βαλίτσα.", "en": "Ask when the suitcase will arrive." },
+      { "el": "Όταν δεν καταλαβαίνεις, ζήτα να το πει πιο σιγά ή αλλιώς.", "en": "When you don't understand, ask her to say it more slowly or another way." }
+    ],
+    "opener": "Καλησπέρα σας. Πώς μπορώ να σας βοηθήσω;",
+    "twist": "After taking the details she finds the suitcase in the system: it never left the airport he flew from and will come on tomorrow's flight. It will be delivered to the address he is staying at in the afternoon, so Chris must say whether someone will be at home then, or ask for another time."
+  }
+}

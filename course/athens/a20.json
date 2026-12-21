@@ -1,0 +1,127 @@
+{
+  "id": "a20",
+  "group": "Family and the wedding",
+  "title": { "el": "Στο γλέντι: τραπέζι, χορός και καληνύχτα", "en": "Table talk, dancing and goodbyes" },
+  "canDo": {
+    "el": "Μπορώ να πω «Γεια μας!», να μπω στον χορό χωρίς να ξέρω τα βήματα και να φύγω ευγενικά, ακόμα κι όταν μου λένε «Νωρίς είναι!».",
+    "en": "I can make a toast, join the dance without knowing the steps, and leave politely even when they say «It's early!»."
+  },
+  "items": [
+    { "id": "a20-01", "type": "chunk", "el": "γεια μας!", "en": "cheers!", "note": "The short form of στην υγειά μας." },
+    { "id": "a20-02", "type": "chunk", "el": "μπες στον χορό!", "en": "join the dance!", "note": "μπαίνω: to go in, to join." },
+    { "id": "a20-03", "type": "chunk", "el": "δεν ξέρω τα βήματα", "en": "I don't know the steps" },
+    { "id": "a20-04", "type": "chunk", "el": "κάνε ό,τι κάνω εγώ", "en": "do what I do" },
+    { "id": "a20-05", "type": "word", "el": "ο καλαματιανός", "en": "the kalamatianos (a circle dance)", "note": "One of the best-known circle dances, often danced at weddings: a line of dancers holding hands." },
+    { "id": "a20-06", "type": "chunk", "el": "ήταν όλα υπέροχα", "en": "everything was wonderful" },
+    { "id": "a20-07", "type": "chunk", "el": "εμείς θα πηγαίνουμε", "en": "we'll be off now", "note": "The usual way to start leaving. Alone: εγώ θα πηγαίνω. Leaving takes a few more minutes after it." },
+    { "id": "a20-08", "type": "chunk", "el": "νωρίς είναι ακόμα!", "en": "it's still early!", "note": "What hosts and older relatives say to make you stay." },
+    { "id": "a20-09", "type": "chunk", "el": "καλή αντάμωση", "en": "till we meet again", "note": "A warm goodbye to someone you won't see for a while. Reply: Καλή αντάμωση!" }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Ο παππούς στον χορό", "en": "Grandpa on the dance floor" },
+    "setting": {
+      "el": "Αργά το βράδυ, στο γλέντι του γάμου. Ο παππούς Γιώργος και ο Κρις κάθονται στο ίδιο τραπέζι. Η μουσική παίζει δυνατά.",
+      "en": "Late in the evening at the wedding party. Grandpa Giorgos and Chris are at the same table. The music is loud."
+    },
+    "speakers": {
+      "A": { "name": "παππούς Γιώργος", "voice": "low" },
+      "B": { "name": "Κρις", "voice": "mid" }
+    },
+    "lines": [
+      { "s": "A", "el": "Γεια μας, παλικάρι μου! Στην υγειά του ζευγαριού!", "en": "Cheers, my lad! To the couple's health!" },
+      { "s": "B", "el": "Γεια μας, παππού! Τι ωραίος γάμος!", "en": "Cheers, grandpa! What a lovely wedding!" },
+      { "s": "A", "el": "Ωραίος, ωραίος! Άκου, παίζουν καλαματιανό! Σήκω, μπες στον χορό!", "en": "Lovely, lovely! Listen, they're playing a kalamatianos! Get up, join the dance!" },
+      { "s": "B", "el": "Παππού, δεν ξέρω τα βήματα!", "en": "Grandpa, I don't know the steps!" },
+      { "s": "A", "el": "Δεν πειράζει! Κάνε ό,τι κάνω εγώ. Δεξί, αριστερό…", "en": "Never mind! Do what I do. Right, left…" },
+      { "s": "B", "el": "Έτσι;", "en": "Like this?" },
+      { "s": "A", "el": "Μπράβο! Όταν ήμουν νέος, χόρευα μέχρι το πρωί!", "en": "Well done! When I was young, I danced till morning!" },
+      { "s": "B", "el": "Εγώ μετά από δέκα λεπτά είμαι κουρασμένος!", "en": "After ten minutes I'm tired!" },
+      { "s": "A", "el": "Χα! Έλα, κάτσε να φας κάτι. Πάρε λίγο κρέας ακόμα.", "en": "Ha! Come, sit down and eat something. Have a bit more meat." },
+      { "s": "B", "el": "Όχι, ευχαριστώ, παππού, χόρτασα. Λοιπόν, εμείς με τη Δάφνη θα πηγαίνουμε.", "en": "No thanks, grandpa, I'm full. Well, Dafni and I will be off now." },
+      { "s": "A", "el": "Πού πας; Νωρίς είναι ακόμα! Η νύφη δεν έφυγε!", "en": "Where are you going? It's still early! The bride hasn't left!" },
+      { "s": "B", "el": "Ήταν όλα υπέροχα, παππού. Αλλά αύριο πρέπει να ξυπνήσω νωρίς.", "en": "Everything was wonderful, grandpa. But tomorrow I have to get up early." },
+      { "s": "A", "el": "Καλά, καλά. Έλα να σε φιλήσω. Πάρε με τηλέφωνο αύριο, ε;", "en": "All right, all right. Come here, let me kiss you. Call me tomorrow, eh?" },
+      { "s": "B", "el": "Σίγουρα, παππού! Καληνύχτα!", "en": "Definitely, grandpa! Good night!" }
+    ],
+    "gloss": [
+      { "el": "στην υγειά του ζευγαριού", "en": "to the couple's health" },
+      { "el": "παίζουν", "en": "they're playing (music)" },
+      { "el": "σήκω", "en": "get up" },
+      { "el": "δεξί, αριστερό", "en": "right foot, left foot" },
+      { "el": "νέος", "en": "young" },
+      { "el": "εμείς με τη Δάφνη", "en": "Dafni and I" }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": { "el": "Τι λέει ο παππούς όταν ακούει τη μουσική;", "en": "What does grandpa say when he hears the music?" },
+        "options": ["«Κάτσε να φας!»", "«Μπες στον χορό!»", "«Είναι αργά!»"],
+        "answer": 1,
+        "items": ["a20-02", "w11d2-08"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Ο Κρις ξέρει τα βήματα.", "en": "Chris knows the steps." },
+        "answer": false,
+        "why": "«Δεν ξέρω τα βήματα!»",
+        "items": ["a20-03", "w02d3-09"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Τι έκανε ο παππούς όταν ήταν νέος;", "en": "What did grandpa do when he was young?" },
+        "options": ["Δούλευε μέχρι το πρωί.", "Έτρωγε μέχρι το πρωί.", "Χόρευε μέχρι το πρωί."],
+        "answer": 2,
+        "items": ["w11d2-05", "w07d4-14"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Γιατί φεύγει ο Κρις;", "en": "Why is Chris leaving?" },
+        "options": ["Γιατί αύριο πρέπει να ξυπνήσει νωρίς.", "Γιατί δεν του αρέσει η μουσική.", "Γιατί είναι άρρωστος."],
+        "answer": 0,
+        "items": ["w02d5-11", "w02d5-13"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Ο παππούς λέει ότι είναι νωρίς ακόμα.", "en": "Grandpa says it's still early." },
+        "answer": true,
+        "items": ["a20-08", "w02d5-13"]
+      }
+    ],
+    "shadow": [1, 3, 5, 7, 9, 11, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Cheers, everyone! To the couple's health!", "el": "Γεια μας, παιδιά! Στην υγειά του ζευγαριού!", "items": ["a20-01", "w01d5-12"] },
+      { "en": "To your cousin: shall we dance? Come on, join the dance!", "el": "Πάμε να χορέψουμε; Έλα, μπες στον χορό!", "items": ["w11d2-06", "a20-02"] },
+      { "en": "I don't know the steps! Will you show me?", "el": "Δεν ξέρω τα βήματα! Μου δείχνεις;", "items": ["a20-03", "w07d1-10"] },
+      { "en": "To a child at the table: do what I do!", "el": "Κάνε ό,τι κάνω εγώ!", "items": ["a20-04"] },
+      { "en": "Is this the kalamatianos? I really like this song!", "el": "Αυτός είναι ο καλαματιανός; Μου αρέσει πολύ αυτό το τραγούδι!", "items": ["a20-05", "w03d1-01", "w11d2-07"] },
+      { "en": "We're having a really good time! What lovely music!", "el": "Περνάμε πολύ καλά! Τι ωραία μουσική!", "items": ["w11d3-14", "w11d2-08"] },
+      { "en": "No thanks, I'm full. Everything was wonderful.", "el": "Όχι, ευχαριστώ, χόρτασα. Ήταν όλα υπέροχα.", "items": ["w01d5-10", "a20-06"] },
+      { "en": "Well, we'll be off now.", "el": "Λοιπόν, εμείς θα πηγαίνουμε.", "items": ["w09d2-05", "a20-07"] },
+      { "en": "I know it's still early, but tomorrow I have to get up early.", "el": "Ξέρω, νωρίς είναι ακόμα, αλλά αύριο πρέπει να ξυπνήσω νωρίς.", "items": ["a20-08", "w04d2-05", "w02d5-11"] },
+      { "en": "It was a pleasure, Mrs Rena. Till we meet again!", "el": "Ήταν χαρά μου, κυρία Ρένα. Καλή αντάμωση!", "items": ["w12d4-12", "a20-09"] },
+      { "en": "To the couple, as you leave: may you live long! Thank you for everything.", "el": "Να ζήσετε! Σας ευχαριστώ για όλα.", "items": ["w11d1-02", "w07d1-12"] },
+      { "en": "To your aunt, as you leave: give everyone my love! Talk soon!", "el": "Δώσε φιλιά σε όλους! Τα λέμε σύντομα!", "items": ["w12d1-12", "w12d4-08"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": {
+      "name": "κυρία Ρένα",
+      "who": "a guest at Chris's table at the wedding party, about 65, a friend of the groom's family. Lively, loves dancing, talks a lot; she uses εσείς at first and soon says «Μίλα μου στον ενικό!».",
+      "address": "εσείς"
+    },
+    "setting": "Late in the evening at the party after the family wedding of Μαρίνα and Αλέξης. Plates, wine, loud music, people dancing in a circle. Chris and Rena sit at the same table; θεία Ελένη and παππούς Γιώργος are nearby.",
+    "goals": [
+      { "el": "Πες «Γεια μας!» και κάτι για το φαγητό ή τη μουσική.", "en": "Say «Γεια μας!» and something about the food or the music." },
+      { "el": "Όταν σε φωνάξει για χορό, πες ότι δεν ξέρεις τα βήματα και μετά μπες στον χορό!", "en": "When she calls you to dance, say you don't know the steps, then join in." },
+      { "el": "Πες ευγενικά όχι σε κι άλλο φαγητό ή ποτό.", "en": "Politely say no to more food or drink." },
+      { "el": "Φύγε σωστά: πες «Εγώ θα πηγαίνω», δώσε ευχές, πες «Καλή αντάμωση!».", "en": "Leave properly: say «Εγώ θα πηγαίνω», give wishes, say «Καλή αντάμωση!»." }
+    ],
+    "opener": "Γεια μας! Λοιπόν, πώς σας φαίνεται το γλέντι;",
+    "twist": "When Chris says he is leaving, she protests («Πού πας; Νωρίς είναι ακόμα!») and says the band is about to play her favourite song. He must either stay for one more dance or leave politely with a reason. Before he goes she asks him to say goodbye to the couple for her."
+  }
+}

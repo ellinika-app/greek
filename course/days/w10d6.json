@@ -1,0 +1,205 @@
+{
+  "id": "w10d6",
+  "week": 10,
+  "day": 6,
+  "kind": "review",
+  "art": "star",
+  "title": {"el": "Επανάληψη της 10ης εβδομάδας και μικρό τεστ", "en": "Week 10 review and mini-test"},
+  "canDo": {"el": "Μπορώ να συνεχίσω ένα τηλεφώνημα, ακόμα και με κακό σήμα, νέα που δεν περιμένω και αλλαγές στο σχέδιο.", "en": "I can keep a phone call going through bad lines, surprises and changes of plan."},
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 15},
+    "listen": {
+      "minutes": 8,
+      "title": {"el": "Ένα τηλεφώνημα με όλα", "en": "A call with everything in it"},
+      "setting": "Chris calls aunt Eleni. The line is bad, the news is surprising and the plan keeps changing.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Ναι; Κρις; Έλα!", "en": "Yes? Chris? Hi!"},
+        {"s": "B", "el": "Έλα, θεία! Σε ενοχλώ; Μπορείς να μιλήσεις;", "en": "Hi, auntie! Am I disturbing you? Can you talk?"},
+        {"s": "A", "el": "Ναι, ναι. Άκου νέα: ο παππούς άρχισε μαθήματα χορού!", "en": "Yes, yes. Listen to this: grandpa has started dance lessons!"},
+        {"s": "B", "el": "Τι λες τώρα! Σοβαρά; Μισό λεπτό, δεν το έπιασα. Μαθήματα τι;", "en": "You don't say! Seriously? Hang on, I didn't catch that. Lessons in what?"},
+        {"s": "A", "el": "Χορού! Για τον γάμο. Λέει ότι θέλει να χορέψει με τη γιαγιά.", "en": "Dance! For the wedding. He says he wants to dance with grandma."},
+        {"s": "B", "el": "Κόβεσαι, θεία. Δεν σε ακούω καλά.", "en": "You're breaking up, auntie. I can't hear you well."},
+        {"s": "A", "el": "Τώρα; Με ακούς; Λοιπόν, την Κυριακή κάνουμε τραπέζι. Αν βρέξει, θα φάμε μέσα.", "en": "Now? Can you hear me? So, on Sunday we're having everyone over. If it rains, we'll eat inside."},
+        {"s": "B", "el": "Θα ήταν ωραία! Τι εννοείς «τραπέζι»; Στο σπίτι σου;", "en": "That would be nice! What do you mean, «τραπέζι»? At your place?"},
+        {"s": "A", "el": "Ναι, στο σπίτι, όλοι μαζί. Θα μπορούσες να φέρεις το γλυκό;", "en": "Yes, at home, all together. Could you bring the dessert?"},
+        {"s": "B", "el": "Βέβαια. Και το κρασί; Το φέρνω εγώ, δεν γίνεται αλλιώς!", "en": "Of course. And the wine? I'll bring it, no arguments!"},
+        {"s": "A", "el": "Ξέχνα το, το πήρε ήδη ο θείος. Θα σου το δείξω την Κυριακή.", "en": "Forget it, uncle has already bought it. I'll show it to you on Sunday."},
+        {"s": "B", "el": "Εντάξει. Σε παίρνω αργότερα για την ώρα. Χαιρετίσματα στον θείο!", "en": "OK. I'll call you later about the time. Say hello to uncle!"},
+        {"s": "A", "el": "Θα του τα πω. Φιλιά, αγόρι μου!", "en": "I'll pass it on. Kisses, my boy!"}
+      ],
+      "gloss": [
+        {"el": "τα μαθήματα χορού", "en": "dance lessons"},
+        {"el": "κάνουμε τραπέζι", "en": "we're having people over for a meal"},
+        {"el": "θα του τα πω", "en": "I'll pass it on to him"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Ποια είναι τα νέα;", "en": "What's the news?"}, "options": ["Ο παππούς πήρε αυτοκίνητο.", "Ο παππούς άρχισε μαθήματα χορού.", "Η θεία πάει ταξίδι."], "answer": 1, "items": ["w10d2-12", "w10d2-10"]},
+        {"type": "tf", "q": {"el": "Αν βρέξει, θα φάνε σε ταβέρνα.", "en": "If it rains, they'll eat at a taverna."}, "answer": false, "why": "«Αν βρέξει, θα φάμε μέσα.»", "items": ["w10d3-04"]},
+        {"type": "mc", "q": {"el": "Τι θα φέρει ο Κρις;", "en": "What will Chris bring?"}, "options": ["Το κρασί", "Το ψωμί", "Το γλυκό"], "answer": 2, "items": ["w10d3-08"]},
+        {"type": "mc", "q": {"el": "Ποιος πήρε το κρασί;", "en": "Who bought the wine?"}, "options": ["Ο Κρις", "Ο θείος", "Η θεία"], "answer": 1, "items": ["w10d4-08", "w10d4-12"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "test": {
+      "minutes": 22,
+      "title": {"el": "Μικρό τεστ, 10η εβδομάδα", "en": "Week 10 mini-test"},
+      "passPercent": 70,
+      "sections": [
+        {
+          "skill": "listening",
+          "title": {"el": "Ένα τηλεφώνημα", "en": "A phone call"},
+          "intro": {"el": "Άκου το τηλεφώνημα δύο φορές. Μετά απάντησε.", "en": "Listen to the call twice. Then answer."},
+          "speakers": {"A": {"name": "θείος Νίκος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+          "audio": [
+            {"s": "A", "el": "Έλα, Κρις! Ο θείος είμαι. Σε πήρα δύο φορές, αλλά δεν απάντησες.", "en": "Hi, Chris! It's uncle. I called you twice, but you didn't answer."},
+            {"s": "B", "el": "Συγγνώμη, θείε, ήμουν σε μια συνάντηση. Τι έγινε;", "en": "Sorry, uncle, I was in a meeting. What's up?"},
+            {"s": "A", "el": "Η θεία Βούλα έρχεται από τον Πειραιά το Σάββατο. Θα μπορούσες να έρθεις για φαγητό;", "en": "Aunt Voula is coming from Piraeus on Saturday. Could you come for lunch?"},
+            {"s": "B", "el": "Μισό λεπτό, δεν σε ακούω καλά. Το Σάββατο;", "en": "Hang on, I can't hear you well. Saturday?"},
+            {"s": "A", "el": "Ναι, το Σάββατο, στις δύο. Αν βρέξει, θα φάμε μέσα.", "en": "Yes, Saturday, at two. If it rains, we'll eat inside."},
+            {"s": "B", "el": "Θα ήταν ωραία! Τι να φέρω;", "en": "That would be nice! What shall I bring?"},
+            {"s": "A", "el": "Τίποτα! Α, και κάτι άλλο: η Βούλα πήγε στην Αμερική για δύο εβδομάδες!", "en": "Nothing! Oh, and another thing: Voula went to America for two weeks!"},
+            {"s": "B", "el": "Τι λες τώρα! Σοβαρά; Πότε;", "en": "You don't say! Seriously? When?"},
+            {"s": "A", "el": "Τον Μάρτιο. Θα σου τα πει η ίδια. Μετά, κερνάω εγώ καφέ στην πλατεία.", "en": "In March. She'll tell you herself. Afterwards, I'll treat everyone to coffee in the square."},
+            {"s": "B", "el": "Εντάξει, θείε, αλλά την επόμενη φορά κερνάω εγώ! Σου το υπόσχομαι.", "en": "OK, uncle, but next time it's on me! I promise you."},
+            {"s": "A", "el": "Καλά, καλά. Χαιρετίσματα σε όλους! Φιλιά!", "en": "All right, all right. Say hello to everyone! Kisses!"}
+          ],
+          "questions": [
+            {"type": "mc", "q": {"el": "Γιατί δεν απάντησε ο Κρις;", "en": "Why didn't Chris answer?"}, "options": ["Κοιμόταν.", "Ήταν σε συνάντηση.", "Δεν είχε το κινητό του."], "answer": 1, "items": ["w10d1-08", "w09d4-02"]},
+            {"type": "mc", "q": {"el": "Ποια έρχεται το Σάββατο;", "en": "Who is coming on Saturday?"}, "options": ["Η θεία Βούλα", "Η γιαγιά", "Η Δάφνη"], "answer": 0},
+            {"type": "mc", "q": {"el": "Τι ώρα είναι το φαγητό;", "en": "What time is the meal?"}, "options": ["Στις δώδεκα", "Στις οχτώ", "Στις δύο"], "answer": 2},
+            {"type": "tf", "q": {"el": "Αν βρέξει, δεν θα φάνε μαζί.", "en": "If it rains, they won't eat together."}, "answer": false, "why": "They will eat inside.", "items": ["w10d3-04"]},
+            {"type": "mc", "q": {"el": "Ποια είναι τα νέα για τη Βούλα;", "en": "What's the news about Voula?"}, "options": ["Αγόρασε σπίτι.", "Είναι άρρωστη.", "Πήγε στην Αμερική."], "answer": 2, "items": ["w10d2-12"]},
+            {"type": "mc", "q": {"el": "Τι υπόσχεται ο Κρις;", "en": "What does Chris promise?"}, "options": ["Θα φέρει γλυκό.", "Θα κεράσει την επόμενη φορά.", "Θα πάρει τη Βούλα τηλέφωνο."], "answer": 1, "items": ["w10d4-05", "w10d4-13"]}
+          ]
+        },
+        {
+          "skill": "speaking",
+          "title": {"el": "Στο τηλέφωνο", "en": "On the phone"},
+          "intro": {"el": "Πες το στα ελληνικά, μετά άκου και βαθμολόγησε τον εαυτό σου.", "en": "Say it in Greek, then listen and mark yourself. Understandable counts as right."},
+          "questions": [
+            {"type": "say", "en": "Sorry, I didn't catch that. Can you say it another way?", "el": "Συγγνώμη, δεν το έπιασα. Μπορείς να το πεις αλλιώς;", "items": ["w10d2-02", "w10d2-03"]},
+            {"type": "say", "en": "What do you mean?", "el": "Τι εννοείς;", "items": ["w10d2-01"]},
+            {"type": "say", "en": "Hang on a second, I can't hear you well.", "el": "Μισό λεπτό, δεν σε ακούω καλά.", "items": ["w10d2-05", "w10d1-03"]},
+            {"type": "say", "en": "You're breaking up. I'll call you later.", "el": "Κόβεσαι. Σε παίρνω αργότερα.", "items": ["w10d1-04", "w10d1-05"]},
+            {"type": "say", "en": "How do you say 'wedding' in Greek?", "el": "Πώς λέγεται «wedding» στα ελληνικά;", "items": ["w10d2-04"]},
+            {"type": "say", "en": "You don't say! Seriously?", "el": "Τι λες τώρα! Σοβαρά;", "items": ["w10d2-12", "w10d2-10"]},
+            {"type": "say", "en": "I'm not sure. I don't know if he'll come.", "el": "Δεν είμαι σίγουρος. Δεν ξέρω αν θα έρθει.", "items": ["w10d2-07", "w10d2-06"]},
+            {"type": "say", "en": "Ah, got it! Thanks.", "el": "Α, κατάλαβα! Ευχαριστώ.", "items": ["w10d2-08"]},
+            {"type": "speak", "task": {"el": "Παιχνίδι ρόλων: παίρνεις τηλέφωνο ένα ξενοδοχείο. Πες ότι έχεις κάνει κράτηση, ρώτα δύο πράγματα και κλείσε ευγενικά. Ένα λεπτό.", "en": "Role play: you phone a hotel. Say you have a booking, ask two things and close politely. One minute."}, "seconds": 60, "model": {"el": "Καλησπέρα σας. Έχω κάνει κράτηση για το Σάββατο, στο όνομα Κρις. Θα ήθελα να ρωτήσω δύο πράγματα. Είναι κοντά στη θάλασσα το ξενοδοχείο; Και αν φτάσω αργά, μετά τις δέκα, είναι εντάξει; Ωραία. Σας ευχαριστώ πολύ για τη βοήθεια. Καλό απόγευμα!", "en": "Good evening. I have a booking for Saturday, under the name Chris. I'd like to ask two things. Is the hotel near the sea? And if I arrive late, after ten, is that OK? Good. Thank you very much for your help. Have a good afternoon!"}, "rubric": [
+              {"el": "Είπα αυτό που ήθελα.", "en": "I got the message across."},
+              {"el": "Συνέχισα χωρίς μεγάλες παύσεις.", "en": "I kept going without long silences."},
+              {"el": "Μίλησα με «εσείς» σε όλο το τηλεφώνημα.", "en": "I used εσείς for the whole call."},
+              {"el": "Ένωσα προτάσεις με «και», «αλλά», «αν».", "en": "I linked sentences with και, αλλά, αν."},
+              {"el": "Η προφορά μου ήταν κατανοητή.", "en": "My pronunciation was understandable."}
+            ]}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": {"el": "Ένα επίσημο email", "en": "A formal email"},
+          "intro": {"el": "Διάβασε το email και απάντησε.", "en": "Read the email and answer."},
+          "text": [
+            {"el": "Αγαπητέ κύριε,", "en": "Dear Sir,"},
+            {"el": "Σας ευχαριστούμε για το email σας και για το ενδιαφέρον σας για τα μαθήματα ελληνικών.", "en": "Thank you for your email and for your interest in our Greek lessons."},
+            {"el": "Τα μαθήματα είναι κάθε Δευτέρα και Τετάρτη, από τις έξι μέχρι τις οχτώ το βράδυ.", "en": "The lessons are every Monday and Wednesday, from six to eight in the evening."},
+            {"el": "Κάθε μάθημα κοστίζει δεκαπέντε ευρώ. Το πρώτο μάθημα δεν κοστίζει τίποτα.", "en": "Each lesson costs fifteen euros. The first lesson costs nothing."},
+            {"el": "Αν θέλετε να έρθετε, παρακαλούμε, στείλτε μας το όνομα και το κινητό σας μέχρι την Παρασκευή.", "en": "If you want to come, please send us your name and mobile number by Friday."},
+            {"el": "Περιμένουμε την απάντησή σας.", "en": "We look forward to your reply."},
+            {"el": "Με εκτίμηση, Γιάννης Οικονόμου", "en": "Yours sincerely, Giannis Oikonomou"}
+          ],
+          "questions": [
+            {"type": "tf", "q": {"el": "Τα μαθήματα είναι το πρωί.", "en": "The lessons are in the morning."}, "answer": false, "why": "From six to eight in the evening."},
+            {"type": "mc", "q": {"el": "Πόσες φορές την εβδομάδα είναι τα μαθήματα;", "en": "How many times a week are the lessons?"}, "options": ["Μία", "Δύο", "Τρεις"], "answer": 1, "items": ["w04d1-09"]},
+            {"type": "tf", "q": {"el": "Για το πρώτο μάθημα δεν πληρώνεις.", "en": "You don't pay for the first lesson."}, "answer": true, "items": ["w09d4-06"]},
+            {"type": "mc", "q": {"el": "Τι πρέπει να στείλει όποιος θέλει να έρθει;", "en": "What must anyone who wants to come send?"}, "options": ["Λεφτά", "Το διαβατήριό του", "Το όνομα και το κινητό του"], "answer": 2, "items": ["w10d1-09"]}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": {"el": "Ένα επίσημο email", "en": "A formal email"},
+          "questions": [
+            {"type": "write", "task": {"el": "Απάντησε στον κύριο Οικονόμου (60-80 λέξεις): θέλεις να έρθεις στα μαθήματα. Ρώτα δύο πράγματα.", "en": "Reply to Mr Oikonomou (60-80 words): you want to come to the lessons. Ask two things."}, "words": "60-80", "model": {"el": "Αγαπητέ κύριε Οικονόμου, σας ευχαριστώ πολύ για το email σας. Με λένε Κρις και θα ήθελα να έρθω στα μαθήματα ελληνικών από την άλλη εβδομάδα. Θα ήθελα να ρωτήσω δύο πράγματα. Μπορώ να πληρώσω με κάρτα; Και αν δεν μπορώ να έρθω μια Τετάρτη, μπορώ να έρθω την Πέμπτη; Σας ευχαριστώ εκ των προτέρων. Περιμένω την απάντησή σας. Με εκτίμηση, Κρις", "en": "Dear Mr Oikonomou, thank you very much for your email. My name is Chris and I would like to come to the Greek lessons from next week. I would like to ask two things. Can I pay by card? And if I can't come one Wednesday, can I come on Thursday? Thank you in advance. I look forward to your reply. Yours sincerely, Chris"}, "checklist": [
+              {"el": "Αρχή: Αγαπητέ κύριε Οικονόμου,", "en": "Opening: Αγαπητέ κύριε Οικονόμου,"},
+              "εσείς throughout: σας, μπορώ να…;",
+              "Two questions with ;",
+              "Closing: Σας ευχαριστώ εκ των προτέρων… Με εκτίμηση, Κρις",
+              "60 to 80 words."
+            ]}
+          ]
+        }
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, always offering coffee and food; calls you αγόρι μου."},
+      "setting": "She calls about Sunday's family meal. The reception is bad, she has surprising news, and the plan changes halfway through.",
+      "goals": [
+        {"el": "Ρώτα αν μπορεί να μιλήσει και πες της όταν δεν την ακούς.", "en": "Ask if she can talk, and tell her when you can't hear her."},
+        {"el": "Σταμάτα τη δύο φορές: «Τι εννοείς;», «Δεν το έπιασα».", "en": "Stop her twice: «Τι εννοείς;», «Δεν το έπιασα»."},
+        {"el": "Αντίδρασε στα νέα της.", "en": "React to her news."},
+        {"el": "Κάνε σχέδιο με «αν» και πρόσφερε να φέρεις κάτι.", "en": "Make a plan with «αν» and offer to bring something."},
+        {"el": "Κλείσε το τηλεφώνημα με χαιρετίσματα και φιλιά.", "en": "Close the call warmly, with regards and kisses."}
+      ],
+      "opener": "Κρις; Έλα, αγόρι μου! Μ' ακούς; Έχω νέα!",
+      "twist": "Halfway through the line breaks up and she has to call back. When she does, she has moved the meal from Sunday to Saturday, and she adds a second piece of news: grandpa wants to dance at the meal too, and Chris must dance with him."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "An eight-minute call with a relative in Greek only. Before you call, ask them to surprise you twice with news and to change one plan in the middle. Keep the call going and end with a clear plan.",
+      "phrases": [
+        {"el": "Σε ενοχλώ; Μπορείς να μιλήσεις;", "en": "Am I disturbing you? Can you talk?"},
+        {"el": "Μισό λεπτό, δεν το έπιασα.", "en": "Hang on a second, I didn't catch that."},
+        {"el": "Τι λες τώρα! Σοβαρά;", "en": "You don't say! Seriously?"},
+        {"el": "Αν δεν μπορείς το Σάββατο, θα προτιμούσα την Κυριακή.", "en": "If you can't on Saturday, I'd prefer Sunday."},
+        {"el": "Θα σου το στείλω με μήνυμα.", "en": "I'll send it to you in a message."},
+        {"el": "Χαιρετίσματα σε όλους! Φιλιά!", "en": "Say hello to everyone! Kisses!"}
+      ],
+      "relativeNote": {"el": "Θα σε πάρω τηλέφωνο για οχτώ λεπτά, μόνο ελληνικά. Πες μου δύο νέα που δεν περιμένω και άλλαξε ένα σχέδιο στη μέση.", "en": "I'll call you for eight minutes, Greek only. Tell me two pieces of news I don't expect and change one plan in the middle."},
+      "selfCheck": [
+        {"el": "Οχτώ λεπτά χωρίς αγγλικά.", "en": "Eight minutes with no English."},
+        {"el": "Αντέδρασα και στα δύο νέα.", "en": "I reacted to both pieces of news."},
+        {"el": "Κλείσαμε με σχέδιο: μέρα, ώρα, ποιος φέρνει τι.", "en": "We finished with a plan: day, time, who brings what."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Exam style, role play: write a formal email of 60 to 80 words to the tourist office in Nafplio. Imagine you will be there at the weekend; ask two things.",
+      "model": {"el": "Αγαπητή κυρία, θα ήθελα να ρωτήσω για τα μουσεία της πόλης. Θα είμαι στο Ναύπλιο το Σαββατοκύριακο, με την οικογένειά μου. Τι ώρα ανοίγουν και τι ώρα κλείνουν τα μουσεία την Κυριακή; Και κάτι ακόμα: μπορούμε να πάμε με λεωφορείο από την Αθήνα στο Ναύπλιο; Πόση ώρα κάνει; Σας ευχαριστώ εκ των προτέρων. Περιμένω την απάντησή σας. Με εκτίμηση, Κρις", "en": "Dear Madam, I would like to ask about the town's museums. I will be in Nafplio at the weekend, with my family. What time do the museums open and close on Sunday? And one more thing: can we go by bus from Athens to Nafplio? How long does it take? Thank you in advance. I look forward to your reply. Yours sincerely, Chris"},
+      "checklist": [
+        {"el": "Αρχή: Αγαπητέ κύριε / Αγαπητή κυρία,", "en": "Opening: Αγαπητέ κύριε / Αγαπητή κυρία,"},
+        {"el": "Πρώτη πρόταση: θα ήθελα να ρωτήσω…", "en": "First sentence: θα ήθελα να ρωτήσω…"},
+        "Two clear questions, each ending with ;",
+        "Closing: Σας ευχαριστώ εκ των προτέρων… Με εκτίμηση, + your name."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Αλλαγή στην κράτηση", "en": "A change to the booking"},
+      "text": [
+        {"el": "Αγαπητέ κύριε,", "en": "Dear Sir,"},
+        {"el": "Σας ευχαριστούμε για την κράτησή σας για δύο βράδια, από την Παρασκευή μέχρι την Κυριακή.", "en": "Thank you for your booking for two nights, from Friday to Sunday."},
+        {"el": "Δυστυχώς, το δωμάτιο με θέα στη θάλασσα δεν είναι ελεύθερο.", "en": "Unfortunately, the room with a sea view is not free."},
+        {"el": "Μπορούμε να σας δώσουμε ένα δωμάτιο με θέα στον κήπο, στην ίδια τιμή, και το πρωινό δωρεάν.", "en": "We can give you a room overlooking the garden, at the same price, and breakfast free of charge."},
+        {"el": "Αν θέλετε να αλλάξετε την κράτηση, παρακαλούμε, πάρτε μας τηλέφωνο μέχρι την Τετάρτη.", "en": "If you want to change the booking, please call us by Wednesday."},
+        {"el": "Λυπούμαστε πολύ και περιμένουμε την απάντησή σας.", "en": "We are very sorry and look forward to your reply."},
+        {"el": "Με εκτίμηση, Σοφία Αλεξίου", "en": "Yours sincerely, Sofia Alexiou"}
+      ],
+      "gloss": [
+        {"el": "με θέα", "en": "with a view"},
+        {"el": "δωρεάν", "en": "free of charge"},
+        {"el": "λυπούμαστε", "en": "we are sorry"}
+      ],
+      "questions": [
+        {"type": "tf", "q": {"el": "Η κράτηση είναι για τρία βράδια.", "en": "The booking is for three nights."}, "answer": false, "why": "Two nights, Friday to Sunday.", "items": ["w10d5-08"]},
+        {"type": "mc", "q": {"el": "Τι πρόβλημα υπάρχει;", "en": "What is the problem?"}, "options": ["Το ξενοδοχείο είναι κλειστό.", "Το δωμάτιο με θέα στη θάλασσα δεν είναι ελεύθερο.", "Το δωμάτιο είναι πιο ακριβό."], "answer": 1, "items": ["w10d5-07"]},
+        {"type": "mc", "q": {"el": "Τι δίνει το ξενοδοχείο για το πρόβλημα;", "en": "What does the hotel offer because of the problem?"}, "options": ["Δωρεάν πρωινό", "Ένα ταξί", "Ένα βράδυ ακόμα"], "answer": 0, "items": ["w10d5-06"]},
+        {"type": "mc", "q": {"el": "Μέχρι πότε μπορεί να αλλάξει την κράτηση;", "en": "By when can he change the booking?"}, "options": ["Μέχρι την Παρασκευή", "Μέχρι την Κυριακή", "Μέχρι την Τετάρτη"], "answer": 2, "items": ["w04d1-03"]}
+      ],
+      "retell": "Tell a relative on the phone what the hotel wrote: the problem, what they offer, and what you must do by when. 60 seconds, then 45, then 30."
+    }
+  }
+}

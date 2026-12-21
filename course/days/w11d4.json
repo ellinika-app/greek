@@ -1,0 +1,194 @@
+{
+  "id": "w11d4",
+  "week": 11,
+  "day": 4,
+  "kind": "lesson",
+  "art": "sign",
+  "title": {"el": "Αγγελίες, πινακίδες, ανακοινώσεις", "en": "Notices, adverts and announcements"},
+  "canDo": {"el": "Μπορώ να βρω αυτό που χρειάζομαι σε αγγελίες, πινακίδες και ανακοινώσεις, όπως στις εξετάσεις.", "en": "I can find the facts I need in adverts, notices and announcements, as in the exam's reading and listening papers."},
+  "grammarId": "g-w11d4",
+  "items": [
+    {"id": "w11d4-01", "type": "word", "el": "η αγγελία", "en": "advert, classified ad", "note": "Same root as άγγελος (messenger, angel): a piece of news sent out."},
+    {"id": "w11d4-02", "type": "word", "el": "ενοικιάζεται", "en": "for rent", "note": "On signs, often in capitals: ΕΝΟΙΚΙΑΖΕΤΑΙ. In speech people say νοικιάζεται."},
+    {"id": "w11d4-03", "type": "word", "el": "πωλείται", "en": "for sale", "note": "On signs: ΠΩΛΕΙΤΑΙ. Several things: πωλούνται."},
+    {"id": "w11d4-04", "type": "word", "el": "το διαμέρισμα", "en": "flat, apartment"},
+    {"id": "w11d4-05", "type": "word", "el": "ο όροφος", "en": "floor, storey", "note": "Στον τρίτο όροφο = on the third floor. Adverts write 3ος όροφος."},
+    {"id": "w11d4-06", "type": "word", "el": "η ανακοίνωση", "en": "announcement", "note": "On a building door, at a station, in the metro."},
+    {"id": "w11d4-07", "type": "word", "el": "απαγορεύεται", "en": "it is forbidden", "note": "Απαγορεύεται το κάπνισμα = no smoking."},
+    {"id": "w11d4-08", "type": "word", "el": "η είσοδος", "en": "entrance", "note": "A feminine word ending in -ος. Also 'admission': η είσοδος είναι δωρεάν."},
+    {"id": "w11d4-09", "type": "word", "el": "η έξοδος", "en": "exit", "link": "Same as English exodus: a way out."},
+    {"id": "w11d4-10", "type": "word", "el": "δωρεάν", "en": "free of charge", "note": "On signs and in speech. Very casual: τζάμπα (for nothing)."},
+    {"id": "w11d4-11", "type": "word", "el": "το ωράριο", "en": "opening hours", "note": "Also working hours: έχω καλό ωράριο."},
+    {"id": "w11d4-12", "type": "word", "el": "καθημερινά", "en": "daily", "note": "Every day. Careful: on signs, οι καθημερινές (a noun) means weekdays, Monday to Friday."},
+    {"id": "w11d4-13", "type": "chunk", "el": "εκτός από", "en": "except", "note": "Like other από-phrases, it takes τον / την / το: εκτός από την Κυριακή."},
+    {"id": "w11d4-14", "type": "word", "el": "οι πληροφορίες", "en": "information", "note": "Plural in Greek: Για πληροφορίες… = For information…"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Τι λέει εκεί;", "en": "What does that say?"},
+      "setting": "Chris and aunt Eleni walk through her building and her street in Pagrati, reading every notice they pass.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "B", "el": "Θεία, τι λέει αυτό το χαρτί στην είσοδο;", "en": "Auntie, what does this paper at the entrance say?"},
+        {"s": "A", "el": "Είναι ανακοίνωση από τον διαχειριστή. Τη Δευτέρα δεν έχει νερό, από τις εννιά μέχρι τις δώδεκα.", "en": "It's a notice from the building manager. On Monday there's no water, from nine to twelve."},
+        {"s": "B", "el": "Κατάλαβα. Κι αυτό εδώ; «Ενοικιάζεται»;", "en": "I see. And this one here? «Ενοικιάζεται»?"},
+        {"s": "A", "el": "Ενοικιάζεται το διαμέρισμα στον τρίτο όροφο. Είναι μικρό, αλλά έχει ήλιο.", "en": "The flat on the third floor is for rent. It's small, but it gets the sun."},
+        {"s": "B", "el": "Πόσο κάνει;", "en": "How much is it?"},
+        {"s": "A", "el": "Λέει τετρακόσια πενήντα τον μήνα. Για το Παγκράτι, είναι καλή τιμή!", "en": "It says four hundred and fifty a month. For Pagrati, that's a good price!"},
+        {"s": "B", "el": "Και στο ασανσέρ; «Απαγορεύεται…» τι;", "en": "And in the lift? «Απαγορεύεται…» what?"},
+        {"s": "A", "el": "«Απαγορεύεται το κάπνισμα». Δηλαδή, όχι τσιγάρο!", "en": "«No smoking». In other words, no cigarettes!"},
+        {"s": "B", "el": "Α, εύκολο. Και στο μετρό είδα «Είσοδος» και «Έξοδος».", "en": "Ah, easy. And in the metro I saw «Είσοδος» and «Έξοδος»."},
+        {"s": "A", "el": "Ναι. Και αν δεις «Δωρεάν», δεν πληρώνεις τίποτα!", "en": "Yes. And if you see «Δωρεάν», you don't pay anything!"},
+        {"s": "B", "el": "Χα! Το φαρμακείο απέναντι, τι ωράριο έχει;", "en": "Ha! The pharmacy opposite, what are its hours?"},
+        {"s": "A", "el": "Καθημερινά από τις οχτώ το πρωί μέχρι τις εννιά το βράδυ, εκτός από την Κυριακή.", "en": "Daily from eight in the morning to nine in the evening, except Sunday."},
+        {"s": "B", "el": "Ωραία. Για πληροφορίες, ρωτάω εσένα, θεία!", "en": "Great. For information, I'll ask you, auntie!"},
+        {"s": "A", "el": "Βέβαια, αγόρι μου. Εγώ ξέρω τα πάντα!", "en": "Of course, my boy. I know everything!"}
+      ],
+      "gloss": [
+        {"el": "το χαρτί", "en": "paper, a notice"},
+        {"el": "ο διαχειριστής", "en": "building manager"},
+        {"el": "το ασανσέρ", "en": "lift, elevator"},
+        {"el": "το κάπνισμα, το τσιγάρο", "en": "smoking, cigarette"},
+        {"el": "τα πάντα", "en": "everything"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι λέει η ανακοίνωση στην είσοδο;", "en": "What does the notice at the entrance say?"}, "options": ["Ενοικιάζεται διαμέρισμα.", "Το ασανσέρ δεν δουλεύει.", "Απαγορεύεται το κάπνισμα.", "Τη Δευτέρα δεν έχει νερό το πρωί."], "answer": 3, "items": ["w11d4-06", "w11d4-08"]},
+        {"type": "mc", "q": {"el": "Σε ποιον όροφο είναι το διαμέρισμα;", "en": "Which floor is the flat on?"}, "options": ["Στον πρώτο", "Στον δεύτερο", "Στον τρίτο", "Στον τέταρτο"], "answer": 2, "items": ["w11d4-04", "w11d4-05", "w11d4-02"]},
+        {"type": "tf", "q": {"el": "Στο ασανσέρ απαγορεύεται το κάπνισμα.", "en": "Smoking is not allowed in the lift."}, "answer": true, "items": ["w11d4-07"]},
+        {"type": "mc", "q": {"el": "Πότε είναι κλειστό το φαρμακείο;", "en": "When is the pharmacy closed?"}, "options": ["Τη Δευτέρα", "Το Σάββατο", "Την Κυριακή", "Κάθε απόγευμα"], "answer": 2, "items": ["w11d4-11", "w11d4-12", "w11d4-13"]},
+        {"type": "tf", "q": {"el": "«Δωρεάν» σημαίνει ότι πληρώνεις λίγα.", "en": "«Δωρεάν» means you pay a little."}, "answer": false, "why": "You pay nothing.", "items": ["w11d4-10", "w11d4-09", "w11d4-14"]}
+      ],
+      "shadow": [0, 2, 4, 6, 10, 12]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Ενοικιάζεται, πωλείται, απαγορεύεται", "en": "For rent, for sale, not allowed"},
+      "explain": "Notices use a form ending in -εται that says what is done, with no person: Ενοικιάζεται διαμέρισμα (flat for rent), Πωλείται αυτοκίνητο (car for sale), Απαγορεύεται το κάπνισμα (smoking is not allowed). Read them as 'for rent', 'for sale', 'not allowed'. You do not need to make these forms; you need to spot them fast. Small ads like these are often the first reading task of the A2 exam.",
+      "examples": [
+        {"el": "Ενοικιάζεται διαμέρισμα, 3ος όροφος.", "en": "Flat for rent, third floor."},
+        {"el": "Πωλείται αυτοκίνητο σε καλή τιμή.", "en": "Car for sale at a good price."},
+        {"el": "Απαγορεύεται η είσοδος.", "en": "No entry."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I'm calling about the advert. (polite)", "el": "Σας παίρνω για την αγγελία.", "items": ["w11d4-01"]},
+        {"en": "Is the flat still for rent?", "el": "Ενοικιάζεται ακόμα το διαμέρισμα;", "items": ["w11d4-02", "w11d4-04", "w09d2-09"]},
+        {"en": "Is the car still for sale?", "el": "Πωλείται ακόμα το αυτοκίνητο;", "items": ["w11d4-03", "w07d5-11"]},
+        {"en": "Which floor is it on?", "el": "Σε ποιον όροφο είναι;", "items": ["w11d4-05"]},
+        {"en": "Did you see the announcement?", "el": "Είδες την ανακοίνωση;", "items": ["w11d4-06"]},
+        {"en": "Here it says «No entry».", "el": "Εδώ λέει «Απαγορεύεται η είσοδος».", "items": ["w11d4-07", "w11d4-08"]},
+        {"en": "Excuse me, where is the exit?", "el": "Συγγνώμη, πού είναι η έξοδος;", "items": ["w11d4-09"]},
+        {"en": "Is entry free?", "el": "Η είσοδος είναι δωρεάν;", "items": ["w11d4-08", "w11d4-10"]},
+        {"en": "What are your opening hours? (polite)", "el": "Τι ωράριο έχετε;", "items": ["w11d4-11"]},
+        {"en": "We're open daily, except Sunday.", "el": "Είμαστε ανοιχτά καθημερινά, εκτός από την Κυριακή.", "items": ["w11d4-12", "w11d4-13", "w06d5-06"]},
+        {"en": "I'd like information about the flat.", "el": "Θα ήθελα πληροφορίες για το διαμέρισμα.", "items": ["w11d4-14", "w11d4-04"]},
+        {"en": "I'd like to ask: can I see it tomorrow?", "el": "Θα ήθελα να ρωτήσω: μπορώ να το δω αύριο;", "items": ["w10d5-03", "w04d2-10"]},
+        {"en": "Can you help me? I don't understand the advert.", "el": "Μπορείτε να με βοηθήσετε; Δεν καταλαβαίνω την αγγελία.", "items": ["w10d5-04", "w11d4-01"]},
+        {"en": "Thank you for your help, madam.", "el": "Σας ευχαριστώ για τη βοήθεια, κυρία.", "items": ["w10d5-05", "w10d5-01"]},
+        {"en": "I want a flat near my office.", "el": "Θέλω ένα διαμέρισμα κοντά στο γραφείο μου.", "items": ["w11d4-04", "w09d4-03"]},
+        {"en": "The flat is for a colleague of mine.", "el": "Το διαμέρισμα είναι για έναν συνάδελφό μου.", "items": ["w09d4-04"]},
+        {"en": "How much money a month?", "el": "Πόσα λεφτά τον μήνα;", "items": ["w09d4-06", "w09d5-08"]},
+        {"en": "I work in artificial intelligence.", "el": "Ασχολούμαι με την τεχνητή νοημοσύνη.", "items": ["w09d4-13"]},
+        {"en": "I've been to the Acropolis twice.", "el": "Έχω πάει δύο φορές στην Ακρόπολη.", "items": ["w11d2-12"]},
+        {"en": "I've never been to Thessaloniki.", "el": "Δεν έχω πάει ποτέ στη Θεσσαλονίκη.", "items": ["w11d2-13"]},
+        {"en": "It's the first time I've seen this notice.", "el": "Πρώτη φορά βλέπω αυτή την ανακοίνωση.", "items": ["w11d2-14", "w11d4-06"]},
+        {"en": "Is there music in the bar until late?", "el": "Έχει μουσική μέχρι αργά το μπαρ;", "items": ["w11d2-08", "w07d4-14"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "tf", "q": {"el": "Αγγελία: «ΕΝΟΙΚΙΑΖΕΤΑΙ διαμέρισμα 60 τ.μ., 3ος όροφος, Κουκάκι, 550 € τον μήνα.» Το διαμέρισμα πωλείται.", "en": "Advert: 'FOR RENT: flat, 60 m², 3rd floor, Koukaki, €550 a month.' The flat is for sale."}, "answer": false, "why": "ενοικιάζεται = for rent, not for sale.", "items": ["w11d4-02", "w11d4-03"]},
+        {"type": "tf", "q": {"el": "Ίδια αγγελία: Το διαμέρισμα είναι στον τρίτο όροφο.", "en": "Same advert: the flat is on the third floor."}, "answer": true, "items": ["w11d4-05", "w11d4-04"]},
+        {"type": "tf", "q": {"el": "Ανακοίνωση στο μουσείο: «Είσοδος δωρεάν κάθε πρώτη Κυριακή του μήνα.» Κάθε Κυριακή η είσοδος είναι δωρεάν.", "en": "Museum notice: 'Free entry every first Sunday of the month.' Entry is free every Sunday."}, "answer": false, "why": "Only the first Sunday of the month.", "items": ["w11d4-08", "w11d4-10"]},
+        {"type": "tf", "q": {"el": "Ωράριο φαρμακείου: «Καθημερινά 8:00-21:00, εκτός από Σάββατο απόγευμα και Κυριακή.» Το Σάββατο το πρωί είναι ανοιχτό.", "en": "Pharmacy hours: 'Daily 8:00-21:00, except Saturday afternoon and Sunday.' It is open on Saturday morning."}, "answer": true, "items": ["w11d4-11", "w11d4-12", "w11d4-13"]},
+        {"type": "match", "q": {"el": "Όπως στις εξετάσεις: ένωσε τα δύο μισά.", "en": "Exam style: join the two halves."}, "pairs": [["Ενοικιάζεται", "διαμέρισμα στο Παγκράτι."], ["Πωλείται", "αυτοκίνητο σε καλή τιμή."], ["Απαγορεύεται", "το κάπνισμα."], ["Η είσοδος", "είναι δωρεάν."], ["Για πληροφορίες,", "πάρτε τηλέφωνο."], ["Ανοιχτά καθημερινά,", "εκτός από την Κυριακή."]], "items": ["w11d4-02", "w11d4-03", "w11d4-07", "w11d4-10", "w11d4-14", "w11d4-13"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four words."}, "el": "Στο ίντερνετ υπάρχει μια ___ για ένα διαμέρισμα.", "options": ["έξοδος", "όροφος", "ωράριο", "αγγελία"], "answer": 3, "items": ["w11d4-01"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four words."}, "el": "Ο τρίτος ___ έχει ένα μικρό διαμέρισμα.", "options": ["έξοδος", "όροφος", "ωράριο", "αγγελία"], "answer": 1, "items": ["w11d4-05"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four words."}, "el": "Ποιο είναι το ___ του μουσείου; Τι ώρα ανοίγει;", "options": ["έξοδος", "όροφος", "ωράριο", "αγγελία"], "answer": 2, "items": ["w11d4-11"]},
+        {"type": "gap", "q": {"el": "Συμπλήρωσε με μία από τις τέσσερις λέξεις.", "en": "Exam style: fill the gap with one of the four words."}, "el": "Η ___ του μετρό είναι δεξιά, στην πλατεία.", "options": ["έξοδος", "όροφος", "ωράριο", "αγγελία"], "answer": 0, "items": ["w11d4-09"]},
+        {"type": "mc", "q": {"el": "Βλέπεις στο μετρό: «ΕΞΟΔΟΣ ΠΡΟΣ ΣΥΝΤΑΓΜΑ». Τι σημαίνει;", "en": "You see in the metro: «ΕΞΟΔΟΣ ΠΡΟΣ ΣΥΝΤΑΓΜΑ». What does it mean?"}, "options": ["Entrance from Syntagma", "Way out to Syntagma", "No exit", "Syntagma is closed"], "answer": 1, "items": ["w11d4-09"]},
+        {"type": "mc", "q": {"el": "Σε μια πόρτα: «ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΕΙΣΟΔΟΣ». Τι κάνεις;", "en": "On a door: «ΑΠΑΓΟΡΕΥΕΤΑΙ Η ΕΙΣΟΔΟΣ». What do you do?"}, "options": ["I go in.", "I don't go in.", "I pay first.", "I wait inside."], "answer": 1, "items": ["w11d4-07", "w11d4-08"]},
+        {"type": "notes", "q": {"el": "Όπως στις εξετάσεις: άκου την ανακοίνωση και κράτα σημειώσεις.", "en": "Exam style: listen to the announcement and take notes."}, "audio": "Αγαπητοί επιβάτες, αύριο το μετρό από το Σύνταγμα μέχρι το Μοναστηράκι δεν θα λειτουργεί, από τις δέκα το πρωί μέχρι τις τέσσερις το απόγευμα. Μπορείτε να πάρετε το λεωφορείο από την πλατεία Συντάγματος. Για πληροφορίες, ρωτήστε στον σταθμό. Ευχαριστούμε.", "prompts": [
+          {"q": {"el": "Ποια μέρα;", "en": "Which day?"}, "a": "αύριο"},
+          {"q": {"el": "Από τι ώρα;", "en": "From what time?"}, "a": "10:00 το πρωί"},
+          {"q": {"el": "Μέχρι τι ώρα;", "en": "Until what time?"}, "a": "4:00 το απόγευμα"},
+          {"q": {"el": "Τι μπορείς να πάρεις;", "en": "What can you take instead?"}, "a": "το λεωφορείο, από την πλατεία Συντάγματος"},
+          {"q": {"el": "Πού ρωτάς για πληροφορίες;", "en": "Where do you ask for information?"}, "a": "στον σταθμό"}
+        ]},
+        {"type": "order", "en": "Is the flat still for rent?", "tokens": ["Ενοικιάζεται", "ακόμα", "το", "διαμέρισμα;"], "items": ["w11d4-02", "w11d4-04"]},
+        {"type": "gap", "el": "Έχεις πάει ποτέ ___ Κυψέλη;", "options": ["στο", "στον", "στην"], "answer": 2, "items": ["w11d2-11"]},
+        {"type": "gap", "el": "Η ___ είναι τέλεια σε αυτό το μπαρ.", "en": "The music is great in this bar.", "options": ["έξοδος", "μουσική", "αγγελία"], "answer": 1, "items": ["w11d2-08"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "κύριος Παύλος", "who": "the owner of a flat for rent in Pagrati, about 60, polite and a little fast; uses εσείς.", "address": "εσείς"},
+      "setting": "You phone about a flat you saw in an advert. This is also practice for the A2 role play: ask, take notes, close politely.",
+      "goals": [
+        {"el": "Πες ότι παίρνεις τηλέφωνο για την αγγελία.", "en": "Say you're calling about the advert."},
+        {"el": "Ρώτα για τον όροφο, την τιμή και πότε μπορείς να το δεις.", "en": "Ask about the floor, the price and when you can see it."},
+        {"el": "Κράτα σημειώσεις: όροφος, τιμή, μέρα, ώρα.", "en": "Take notes: floor, price, day, time."},
+        {"el": "Κλείσε ευγενικά, με «εσείς».", "en": "Close politely, using εσείς."}
+      ],
+      "opener": "Ναι, παρακαλώ;",
+      "twist": "The advert said 450 a month, but he now says 500. And he can show the flat only tomorrow at eight in the morning, so Chris must ask politely for another time."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Στείλε σε έναν συγγενή μια φωτογραφία ή μια περιγραφή από μια ελληνική ανακοίνωση ή αγγελία. Εξήγησε στα ελληνικά τι λέει.", "en": "Send a relative a photo or a description of a Greek notice or advert, and explain in Greek what it says."},
+      "phrases": [
+        {"el": "Εδώ λέει ότι…", "en": "Here it says that…"},
+        {"el": "Ενοικιάζεται διαμέρισμα στον τρίτο όροφο.", "en": "A flat on the third floor is for rent."},
+        {"el": "Είναι ανοιχτά καθημερινά, εκτός από την Κυριακή.", "en": "It's open daily, except Sunday."},
+        {"el": "Απαγορεύεται το κάπνισμα.", "en": "Smoking is not allowed."},
+        {"el": "Κατάλαβα σωστά;", "en": "Did I understand correctly?"}
+      ],
+      "relativeNote": {"el": "Σου στέλνω μια ανακοίνωση και σου λέω τι λέει. Πες μου αν κατάλαβα σωστά.", "en": "I'm sending you a notice and telling you what it says. Tell me if I understood correctly."},
+      "selfCheck": [
+        {"el": "Εξήγησα την ανακοίνωση μόνο στα ελληνικά.", "en": "I explained the notice in Greek only."},
+        {"el": "Είπα μία λέξη σε -εται: ενοικιάζεται, πωλείται, απαγορεύεται.", "en": "I used one -εται word: ενοικιάζεται, πωλείται, απαγορεύεται."},
+        {"el": "Ο συγγενής μου είπε αν κατάλαβα σωστά.", "en": "My relative told me if I understood correctly."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write a short advert of your own: something for sale or for rent. Say what it is, what it's like, the price and how to get in touch.",
+      "model": {"el": "Πωλείται αυτοκίνητο, παλιό αλλά πολύ καλό, άσπρο. Τιμή: 2.000 ευρώ. Για πληροφορίες, πάρτε τηλέφωνο καθημερινά, εκτός από την Κυριακή.", "en": "Car for sale, old but very good, white. Price: 2,000 euros. For information, call any day except Sunday."},
+      "checklist": [
+        {"el": "Πρώτη λέξη: Πωλείται ή Ενοικιάζεται.", "en": "First word: Πωλείται or Ενοικιάζεται."},
+        "What it is, what it's like, and the price.",
+        "How to reach you: Για πληροφορίες…"
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Τρεις αγγελίες και μια ανακοίνωση", "en": "Three adverts and a notice"},
+      "text": [
+        {"el": "1. Ενοικιάζεται διαμέρισμα 70 τ.μ., 2ος όροφος, στην Κυψέλη. Κοντά στο μετρό. 600 € τον μήνα.", "en": "1. Flat for rent, 70 m², 2nd floor, in Kypseli. Near the metro. €600 a month."},
+        {"el": "2. Πωλείται τραπέζι κουζίνας με τέσσερις καρέκλες. Σαν καινούργιο. 80 €.", "en": "2. Kitchen table for sale with four chairs. As good as new. €80."},
+        {"el": "3. Μαθήματα αγγλικών για παιδιά, καθημερινά εκτός από Σάββατο και Κυριακή.", "en": "3. English lessons for children, every day except Saturday and Sunday."},
+        {"el": "ΑΝΑΚΟΙΝΩΣΗ: Το φαρμακείο είναι κλειστό από 1 μέχρι 15 Αυγούστου. Ανοιχτό φαρμακείο: απέναντι από την πλατεία.", "en": "NOTICE: The pharmacy is closed from 1 to 15 August. Open pharmacy: opposite the square."}
+      ],
+      "gloss": [
+        {"el": "τ.μ.", "en": "square metres"},
+        {"el": "η κουζίνα", "en": "kitchen"},
+        {"el": "οι καρέκλες", "en": "chairs"}
+      ],
+      "questions": [
+        {"type": "tf", "q": {"el": "Το διαμέρισμα είναι στον πρώτο όροφο.", "en": "The flat is on the first floor."}, "answer": false, "why": "2ος όροφος: the second floor.", "items": ["w11d4-05"]},
+        {"type": "tf", "q": {"el": "Το τραπέζι πωλείται με καρέκλες.", "en": "The table is sold with chairs."}, "answer": true, "items": ["w11d4-03"]},
+        {"type": "tf", "q": {"el": "Τα μαθήματα είναι και το Σάββατο.", "en": "The lessons are on Saturday too."}, "answer": false, "why": "εκτός από Σάββατο και Κυριακή", "items": ["w11d4-13", "w11d4-12"]},
+        {"type": "tf", "q": {"el": "Το διαμέρισμα είναι μακριά από το μετρό.", "en": "The flat is far from the metro."}, "answer": false, "why": "Κοντά στο μετρό.", "items": ["w11d4-04"]},
+        {"type": "mc", "q": {"el": "Πόσο καιρό είναι κλειστό το φαρμακείο;", "en": "How long is the pharmacy closed?"}, "options": ["Μία εβδομάδα", "Μία μέρα", "Έναν μήνα", "Δεκαπέντε μέρες"], "answer": 3, "items": ["w11d4-06"]}
+      ],
+      "retell": "Pick one advert and tell a relative about it on the phone: what it is, where, how much. Then do the notice. 60 seconds, then 45, then 30."
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "id": "w12d4",
+  "week": 12,
+  "day": 4,
+  "kind": "lesson",
+  "art": "phone",
+  "title": "The whole call, and the message after",
+  "canDo": "I can steer a long call: change topic, come back to a point, and close it warmly.",
+  "grammarId": "g-w12d4",
+  "items": [
+    {"id": "w12d4-01", "type": "chunk", "el": "α, και κάτι άλλο", "en": "oh, and another thing", "note": "Opens a new topic in a call or a message."},
+    {"id": "w12d4-02", "type": "chunk", "el": "να μην το ξεχάσω", "en": "before I forget", "note": "Word for word: so that I don't forget it."},
+    {"id": "w12d4-03", "type": "chunk", "el": "πού είχαμε μείνει;", "en": "where were we?", "note": "After an interruption: the doorbell, a bad line, a grandchild."},
+    {"id": "w12d4-04", "type": "chunk", "el": "τι λέγαμε;", "en": "what were we saying?", "note": "Same use, a little more casual."},
+    {"id": "w12d4-05", "type": "chunk", "el": "δεν σε κρατάω άλλο", "en": "I won't keep you any longer", "note": "The polite first step to ending a call. To several people: δεν σας κρατάω άλλο."},
+    {"id": "w12d4-06", "type": "chunk", "el": "πρέπει να κλείσω", "en": "I have to hang up", "note": "κλείνω = I close; on the phone, I hang up."},
+    {"id": "w12d4-07", "type": "chunk", "el": "χάρηκα που τα είπαμε", "en": "it was good to talk"},
+    {"id": "w12d4-08", "type": "chunk", "el": "τα λέμε σύντομα", "en": "talk soon"},
+    {"id": "w12d4-09", "type": "word", "el": "σύντομα", "en": "soon"},
+    {"id": "w12d4-10", "type": "chunk", "el": "καλή συνέχεια", "en": "enjoy the rest of your day", "note": "Said when you hang up or leave during the day."},
+    {"id": "w12d4-11", "type": "chunk", "el": "θα σου γράψω", "en": "I'll write to you"},
+    {"id": "w12d4-12", "type": "chunk", "el": "ήταν χαρά μου", "en": "it was my pleasure", "note": "A little polite: the answer to thanks («Ευχαριστώ για όλα!» «Ήταν χαρά μου!»). In the family «Τίποτα!» is more usual. To close a call, say «Χάρηκα που τα είπαμε»."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Όλο το τηλεφώνημα", "en": "The whole call"},
+      "setting": {"el": "Ένα μεγάλο τηλεφώνημα με τη θεία Ελένη: τα νέα, η δουλειά, το τραπέζι, μια διακοπή και ένα όμορφο κλείσιμο.", "en": "A long call with aunt Eleni: news, work, the dinner, an interruption and a warm ending."},
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Τι κάνεις, αγόρι μου;", "en": "Hi, Chris! How are you, my boy?"},
+        {"s": "B", "el": "Έλα, θεία! Τον τελευταίο καιρό είχα πολύ τρέξιμο, αλλά τώρα είμαι μια χαρά. Εσύ;", "en": "Hi, auntie! Lately I've had a lot of running around, but now I'm just fine. And you?"},
+        {"s": "A", "el": "Καλά, δόξα τω Θεώ. Τι έκανες χθες;", "en": "Fine, thank God. What did you do yesterday?"},
+        {"s": "B", "el": "Χθες δούλεψα όλη μέρα και μετά βγήκα για ένα ποτό με έναν φίλο.", "en": "Yesterday I worked all day and then went out for a drink with a friend."},
+        {"s": "A", "el": "Μπράβο. Και η εταιρεία σου; Πώς πάει;", "en": "Good. And your company? How is it going?"},
+        {"s": "B", "el": "Καλά πάει. Έχουμε δύο καινούργιους πελάτες. Και σε λίγο έρχομαι στην Αθήνα!", "en": "It's going well. We have two new clients. And soon I'm coming to Athens!"},
+        {"s": "A", "el": "Τέλεια! Μισό λεπτό, Κρις… χτυπάει η πόρτα.", "en": "Wonderful! Half a minute, Chris… someone's at the door."},
+        {"s": "A", "el": "Συγγνώμη! Ήταν ο θείος σου. Πού είχαμε μείνει;", "en": "Sorry! It was your uncle. Where were we?"},
+        {"s": "B", "el": "Στην Αθήνα! Α, και κάτι άλλο: το τραπέζι την Κυριακή είναι ακόμα στις δύο;", "en": "Athens! Oh, and another thing: is Sunday's dinner still at two?"},
+        {"s": "A", "el": "Ναι, στο σπίτι μου. Αλλά ο παππούς θέλει να το κάνουμε στις τρεις.", "en": "Yes, at my place. But grandpa wants us to do it at three."},
+        {"s": "B", "el": "Κανένα πρόβλημα. Στις τρεις, τότε. Να μην το ξεχάσω: θα φέρω το κρασί.", "en": "No problem. Three, then. Before I forget: I'll bring the wine."},
+        {"s": "A", "el": "Ωραία. Και να σου πω, η Δάφνη σε χαιρετάει.", "en": "Good. And by the way, Dafni says hello."},
+        {"s": "B", "el": "Δώσε της φιλιά! Λοιπόν, θεία, δεν σε κρατάω άλλο.", "en": "Give her my love! Well, auntie, I won't keep you any longer."},
+        {"s": "A", "el": "Χάρηκα που τα είπαμε, παιδί μου.", "en": "It was good to talk, my child."},
+        {"s": "B", "el": "Κι εγώ! Θα σου γράψω για την πτήση. Τα λέμε σύντομα!", "en": "Me too! I'll write to you about the flight. Talk soon!"},
+        {"s": "A", "el": "Τα λέμε! Καλή συνέχεια! Φιλιά!", "en": "Talk soon! Enjoy the rest of your day! Love!"}
+      ],
+      "gloss": [
+        {"el": "χτυπάει η πόρτα", "en": "someone's at the door (word for word: the door is knocking)"},
+        {"el": "σε χαιρετάει", "en": "says hello to you"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι έκανε ο Κρις χθες;", "en": "What did Chris do yesterday?"}, "options": ["Ξεκουράστηκε όλη μέρα.", "Δούλεψε και μετά βγήκε για ποτό.", "Πήγε στη γιαγιά."], "answer": 1},
+        {"type": "mc", "q": {"el": "Γιατί σταματάει η θεία για λίγο;", "en": "Why does aunt stop for a moment?"}, "options": ["Χτυπάει η πόρτα.", "Δεν τον ακούει καλά.", "Πρέπει να μαγειρέψει."], "answer": 0, "items": ["w12d4-03"]},
+        {"type": "mc", "q": {"el": "Τι αλλάζει για το τραπέζι;", "en": "What changes about the dinner?"}, "options": ["Η μέρα", "Το μέρος", "Η ώρα"], "answer": 2, "items": ["w12d4-01"]},
+        {"type": "tf", "q": {"el": "Ο Κρις θα φέρει γλυκό.", "en": "Chris will bring a dessert."}, "answer": false, "why": "«Να μην το ξεχάσω: θα φέρω το κρασί.»", "items": ["w12d4-02"]},
+        {"type": "mc", "q": {"el": "Πώς αρχίζει ο Κρις να κλείνει το τηλεφώνημα;", "en": "How does Chris start to end the call?"}, "options": ["«Πρέπει να φύγω τώρα!»", "«Λοιπόν, θεία, δεν σε κρατάω άλλο.»", "«Γεια!»"], "answer": 1, "items": ["w12d4-05"]}
+      ],
+      "shadow": [1, 3, 8, 10, 12, 14]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Ανοίγω, γυρίζω, κλείνω", "en": "Steering a call: open, come back, close"},
+      "explain": "Three small moves make a long call feel natural. To open a new topic: Α, και κάτι άλλο… or Να μην το ξεχάσω… To come back after an interruption: Πού είχαμε μείνει; or Τι λέγαμε; To close, go in steps, never with one word: Λοιπόν, δεν σε κρατάω άλλο. Χάρηκα που τα είπαμε. Τα λέμε σύντομα. Φιλιά! Greeks close slowly; three closing lines are normal, one sounds abrupt.",
+      "examples": [
+        {"el": "Α, και κάτι άλλο: τι να φέρω την Κυριακή;", "en": "Oh, and another thing: what shall I bring on Sunday?"},
+        {"el": "Πού είχαμε μείνει; Α, ναι, στην πτήση.", "en": "Where were we? Oh yes, the flight."},
+        {"el": "Λοιπόν, δεν σε κρατάω άλλο. Τα λέμε σύντομα!", "en": "Well, I won't keep you any longer. Talk soon!"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Oh, and another thing: is the dinner still at two?", "el": "Α, και κάτι άλλο: το τραπέζι είναι ακόμα στις δύο;", "items": ["w12d4-01", "w09d2-09"]},
+        {"en": "Before I forget: I'll bring the wine.", "el": "Να μην το ξεχάσω: θα φέρω το κρασί.", "items": ["w12d4-02", "w04d4-12"]},
+        {"en": "Sorry! Where were we?", "el": "Συγγνώμη! Πού είχαμε μείνει;", "items": ["w12d4-03"]},
+        {"en": "What were we saying? Oh yes, about the flight.", "el": "Τι λέγαμε; Α, ναι, για την πτήση.", "items": ["w12d4-04", "w12d2-02"]},
+        {"en": "Well, I won't keep you any longer.", "el": "Λοιπόν, δεν σε κρατάω άλλο.", "items": ["w12d4-05", "w09d2-05"]},
+        {"en": "Sorry, I have to hang up. I'll call you later.", "el": "Συγγνώμη, πρέπει να κλείσω. Σε παίρνω αργότερα.", "items": ["w12d4-06", "w10d1-05"]},
+        {"en": "It was good to talk. Talk soon!", "el": "Χάρηκα που τα είπαμε. Τα λέμε σύντομα!", "items": ["w12d4-07", "w12d4-08"]},
+        {"en": "I'll see you soon, grandma.", "el": "Θα σε δω σύντομα, γιαγιά.", "items": ["w12d4-09", "w04d2-10"]},
+        {"en": "Enjoy the rest of your day! Love!", "el": "Καλή συνέχεια! Φιλιά!", "items": ["w12d4-10", "w10d1-12"]},
+        {"en": "I'll write to you about the dinner.", "el": "Θα σου γράψω για το τραπέζι.", "items": ["w12d4-11"]},
+        {"en": "(Your aunt thanks you for the wine.) It was my pleasure!", "el": "Ήταν χαρά μου!", "items": ["w12d4-12"]},
+        {"en": "I'll send it to you tomorrow.", "el": "Θα σου το στείλω αύριο.", "items": ["w10d4-02"]},
+        {"en": "I promise you.", "el": "Σου το υπόσχομαι.", "items": ["w10d4-05"]},
+        {"en": "My treat! Next time it's on you.", "el": "Κερνάω εγώ! Την επόμενη φορά κερνάς εσύ.", "items": ["w10d4-09", "w10d4-13"]},
+        {"en": "I owe you one.", "el": "Σου χρωστάω.", "items": ["w10d4-11"]},
+        {"en": "(Teasing) I told you so!", "el": "Σ' το είπα!", "items": ["w10d4-06"]},
+        {"en": "Forget it, it doesn't matter.", "el": "Ξέχνα το, δεν πειράζει.", "items": ["w10d4-08", "w08d5-06"]},
+        {"en": "Dafni arrives on the tenth of April, at seven in the evening.", "el": "Η Δάφνη φτάνει στις δέκα Απριλίου, στις εφτά το βράδυ.", "items": ["w12d2-14", "w12d2-03"]},
+        {"en": "Will you come and pick me up, or shall I take a taxi?", "el": "Θα έρθεις να με πάρεις ή θα πάρω ταξί;", "items": ["w12d2-12", "w12d2-13"]},
+        {"en": "If the flight is delayed, I'll text you.", "el": "Αν η πτήση έχει καθυστέρηση, θα σου στείλω μήνυμα.", "items": ["w12d2-11", "w12d2-02"]},
+        {"en": "Dear auntie, I'm writing to thank you for the call.", "el": "Αγαπητή μου θεία, σου γράφω για να σε ευχαριστήσω για το τηλεφώνημα.", "items": ["w11d5-01", "w11d5-02"]},
+        {"en": "I wanted to tell you one more thing.", "el": "Ήθελα να σου πω και κάτι άλλο.", "items": ["w11d5-04", "w12d4-01"]},
+        {"en": "Also, thank you for the photos. Lots of love, Chris.", "el": "Επίσης, σε ευχαριστώ για τις φωτογραφίες. Φιλιά πολλά, Κρις.", "items": ["w11d5-08", "w11d5-03", "w11d5-07"]},
+        {"en": "Finally, I'm waiting for your news.", "el": "Τέλος, περιμένω νέα σου.", "items": ["w11d5-09", "w11d5-05"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "mc", "q": {"el": "Η θεία σταμάτησε για ένα λεπτό. Τώρα γυρίζει. Τι λες;", "en": "Aunt stopped for a minute. Now she's back. What do you say?"}, "options": ["Πού είχαμε μείνει;", "Καλή συνέχεια!", "Ήταν χαρά μου."], "answer": 0, "items": ["w12d4-03"]},
+        {"type": "mc", "q": {"el": "Θέλεις να πεις κάτι καινούργιο. Λες:", "en": "You want to bring up something new. You say:"}, "options": ["Τι λέγαμε;", "Α, και κάτι άλλο…", "Δεν σε κρατάω άλλο."], "answer": 1, "items": ["w12d4-01"]},
+        {"type": "order", "en": "Before I forget: I'll write to you.", "tokens": ["Να", "μην", "το", "ξεχάσω:", "θα", "σου", "γράψω."], "items": ["w12d4-02", "w12d4-11"]},
+        {"type": "order", "en": "It was good to talk.", "tokens": ["Χάρηκα", "που", "τα", "είπαμε."], "items": ["w12d4-07"]},
+        {"type": "match", "q": {"el": "Ταίριαξε.", "en": "Match."}, "pairs": [["τα λέμε σύντομα", "talk soon"], ["καλή συνέχεια", "enjoy the rest of your day"], ["πρέπει να κλείσω", "I have to hang up"], ["τι λέγαμε;", "what were we saying?"], ["δεν σε κρατάω άλλο", "I won't keep you any longer"]], "items": ["w12d4-08", "w12d4-10", "w12d4-06", "w12d4-04", "w12d4-05"]},
+        {"type": "gap", "el": "Τα λέμε ___!", "en": "Talk soon!", "options": ["χθες", "αργά", "σύντομα"], "answer": 2, "items": ["w12d4-09"]},
+        {"type": "mc", "q": {"el": "Ο θείος λέει: «Ευχαριστώ για το κρασί!» Απαντάς:", "en": "Uncle says: «Thanks for the wine!» You answer:"}, "options": ["Πρέπει να κλείσω.", "Ήταν χαρά μου!", "Πού είχαμε μείνει;"], "answer": 1, "items": ["w12d4-12"]},
+        {"type": "transform", "q": {"el": "Πες το στη γιαγιά και στον παππού μαζί.", "en": "Say it to grandma and grandpa together."}, "from": "Δεν σε κρατάω άλλο.", "el": "Δεν σας κρατάω άλλο.", "items": ["w12d4-05"]},
+        {"type": "transform", "q": {"el": "Βάλε «το» στη θέση του «το μήνυμα».", "en": "Replace «το μήνυμα» with «το»."}, "from": "Θα σου στείλω το μήνυμα.", "el": "Θα σου το στείλω.", "items": ["w10d4-02"]},
+        {"type": "gap", "el": "Πες μου ___!", "en": "Tell it to me!", "options": ["το", "τον", "της"], "answer": 0, "items": ["w10d4-04"]},
+        {"type": "mc", "q": {"el": "Στο καφέ, θέλεις να πληρώσεις εσύ. Λες:", "en": "At the café, you want to pay. You say:"}, "options": ["Σου χρωστάω.", "Ξέχνα το.", "Κερνάω εγώ!"], "answer": 2, "items": ["w10d4-09"]},
+        {"type": "gap", "el": "Σήμερα δεν γίνεται. Ίσως την ___ φορά.", "en": "It's not possible today. Maybe next time.", "options": ["επόμενη", "τελευταία", "καλή"], "answer": 0, "items": ["w10d4-13", "w10d4-12"]},
+        {"type": "gap", "el": "Η Δάφνη φτάνει στις τρεις ___.", "en": "Dafni arrives on the third of October.", "options": ["Οκτώβριο", "Οκτωβρίου", "τον Οκτώβριο"], "answer": 1, "items": ["w12d2-14"]},
+        {"type": "order", "en": "Will you come and pick me up from the airport?", "tokens": ["Θα", "έρθεις", "να", "με", "πάρεις", "από", "το", "αεροδρόμιο;"], "items": ["w12d2-12", "w12d2-01"]},
+        {"type": "mc", "q": {"el": "Ένα γράμμα σε μια φίλη. Πώς τελειώνει;", "en": "A letter to a friend. How does it end?"}, "options": ["Με εκτίμηση,", "Με αγάπη,", "Αγαπητή μου,"], "answer": 1, "items": ["w11d5-06"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm and talkative; she wants all your news and loves to plan family meals."},
+      "setting": "The full family call, as a dress rehearsal, from «Έλα!» to «Φιλιά!»: how you have been, what you did yesterday, your work and plans, the Sunday dinner, two surprises, and a warm close in several steps.",
+      "goals": [
+        {"el": "Πες πώς είσαι, τι έκανες χθες και πώς πάει η δουλειά σου.", "en": "Say how you are, what you did yesterday and how work is going."},
+        {"el": "Κανόνισε το τραπέζι της Κυριακής. Όταν κάτι αλλάζει, πες «Κανένα πρόβλημα» και πρότεινε κάτι.", "en": "Arrange Sunday's dinner. When something changes, say «Κανένα πρόβλημα» and propose something."},
+        {"el": "Πες κάτι καινούργιο με «Α, και κάτι άλλο…».", "en": "Bring up something new with «Α, και κάτι άλλο…»."},
+        {"el": "Όταν σταματήσει η κουβέντα, ρώτα «Πού είχαμε μείνει;».", "en": "When the conversation is interrupted, ask «Πού είχαμε μείνει;»."},
+        {"el": "Κλείσε σε τρία βήματα: δεν σε κρατάω άλλο, χάρηκα, τα λέμε σύντομα.", "en": "Close in three steps: I won't keep you, it was good to talk, talk soon."}
+      ],
+      "opener": "Έλα, Κρις! Τι κάνεις, αγόρι μου; Πες μου τα νέα σου!",
+      "twist": "Two surprises. Halfway through, say «Μισό λεπτό…», go silent for a moment as if someone is at the door, then come back and wait for him to restart the conversation. Later, say grandpa wants the dinner at a different time, or that one more person is coming."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Η πρόβα: ένα τηλεφώνημα 12 με 15 λεπτών με έναν συγγενή, με τα πέντε μέρη με τη σειρά: πώς είσαι, χθες, δουλειά και σχέδια, ένα τραπέζι, το κλείσιμο. Ο συγγενής γράφει τι πρέπει να διορθώσεις.", "en": "The rehearsal: a 12 to 15-minute call with a relative, with the five parts in order: how you are, yesterday, work and plans, a dinner, the close. The relative notes down what you need to fix."},
+      "phrases": [
+        {"el": "Τον τελευταίο καιρό… Χθες… Τώρα… Σε λίγο…", "en": "Lately… Yesterday… Now… Soon…"},
+        {"el": "Α, και κάτι άλλο…", "en": "Oh, and another thing…"},
+        {"el": "Πού είχαμε μείνει;", "en": "Where were we?"},
+        {"el": "Να το αλλάξουμε; Κανένα πρόβλημα.", "en": "Shall we change it? No problem."},
+        {"el": "Λοιπόν, δεν σε κρατάω άλλο. Χάρηκα που τα είπαμε!", "en": "Well, I won't keep you any longer. It was good to talk!"}
+      ],
+      "relativeNote": {"el": "Μιλάμε 15 λεπτά μόνο ελληνικά. Άλλαξε μία φορά το σχέδιο. Γράψε τρία πράγματα που πρέπει να διορθώσω πριν από το αληθινό τηλεφώνημα.", "en": "We talk for 15 minutes, in Greek only. Change the plan once. Write down three things I need to fix before the real call."},
+      "selfCheck": [
+        {"el": "Έκανα και τα πέντε μέρη.", "en": "I did all five parts."},
+        {"el": "Μετά από μια διακοπή, συνέχισα στα ελληνικά.", "en": "After an interruption, I carried on in Greek."},
+        {"el": "Έκλεισα σε τρία βήματα, με φιλιά.", "en": "I closed in three steps, with love."},
+        "I have the three things to fix written down for the real call."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Το μήνυμα μετά το τηλεφώνημα: ευχαρίστησε, γράψε πότε και πού είναι το τραπέζι, και ένα πράγμα που ξέχασες να πεις.", "en": "The message after the call: say thanks, write when and where the dinner is, and one thing you forgot to say."},
+      "model": {"el": "Καλησπέρα, θεία! Χάρηκα πολύ που τα είπαμε σήμερα. Λοιπόν, για το τραπέζι: την Κυριακή, στις τρεις, στο σπίτι σου. Θα φέρω εγώ το κρασί. Α, και κάτι άλλο που ξέχασα να σου πω: φτάνω την Παρασκευή, στις εφτά το βράδυ. Θα έρθει ο θείος να με πάρει; Τα λέμε σύντομα! Φιλιά, Κρις", "en": "Good evening, auntie! It was so good to talk today. So, about the dinner: Sunday, at three, at your place. I'll bring the wine. Oh, and another thing I forgot to tell you: I arrive on Friday at seven in the evening. Will uncle come and pick me up? Talk soon! Love, Chris"},
+      "checklist": [
+        {"el": "Ένα «χάρηκα» ή «ευχαριστώ» στην αρχή.", "en": "A «χάρηκα» or «ευχαριστώ» at the start."},
+        {"el": "Μέρα, ώρα και μέρος για το τραπέζι.", "en": "Day, time and place for the dinner."},
+        {"el": "Κάτι που ξέχασα, με «Α, και κάτι άλλο».", "en": "Something I forgot, with «Α, και κάτι άλλο»."},
+        "A warm close in two steps (τα λέμε σύντομα, φιλιά), not just one word."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Το μήνυμα της θείας", "en": "A model follow-up message from aunt Eleni"},
+      "text": [
+        {"el": "Κρις μου, καλησπέρα!", "en": "Chris dear, good evening!"},
+        {"el": "Χάρηκα πολύ που τα είπαμε. Μιλάς πολύ καλά ελληνικά πια!", "en": "It was so good to talk. You speak very good Greek now!"},
+        {"el": "Λοιπόν, να μην το ξεχάσω: το τραπέζι είναι την Κυριακή στις τρεις, όχι στις δύο.", "en": "So, before I forget: the dinner is on Sunday at three, not at two."},
+        {"el": "Ο παππούς θέλει να κοιμηθεί λίγο το μεσημέρι, γι' αυτό το αλλάξαμε.", "en": "Grandpa wants a little nap at midday, so we changed it."},
+        {"el": "Θα είμαστε δώδεκα άτομα. Έρχεται και η θεία Βούλα από τον Πειραιά!", "en": "We'll be twelve people. Aunt Voula is coming from Piraeus too!"},
+        {"el": "Α, και κάτι άλλο: ο θείος θα έρθει να σε πάρει από το αεροδρόμιο.", "en": "Oh, and another thing: uncle will come and pick you up from the airport."},
+        {"el": "Στείλε του την ώρα της πτήσης.", "en": "Send him the time of the flight."},
+        {"el": "Σου στέλνω και μια φωτογραφία. Στη φωτογραφία βλέπεις τον παππού στα είκοσί του!", "en": "I'm also sending you a photo. In the photo you can see grandpa at twenty!"},
+        {"el": "Τα λέμε σύντομα. Καλή συνέχεια!", "en": "Talk soon. Enjoy the rest of your day!"},
+        {"el": "Φιλιά πολλά, η θεία σου", "en": "Lots of love, your aunt"}
+      ],
+      "gloss": [
+        {"el": "να κοιμηθεί", "en": "to sleep (one event)"},
+        {"el": "στα είκοσί του", "en": "at the age of twenty (his age)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Γιατί άλλαξε η ώρα;", "en": "Why did the time change?"}, "options": ["Γιατί ο παππούς θέλει να κοιμηθεί το μεσημέρι.", "Γιατί η θεία Βούλα έρχεται αργά.", "Γιατί η ταβέρνα είναι κλειστή."], "answer": 0},
+        {"type": "mc", "q": {"el": "Πόσα άτομα θα είναι στο τραπέζι;", "en": "How many people will be at the dinner?"}, "options": ["Δέκα", "Δώδεκα", "Δύο"], "answer": 1},
+        {"type": "tf", "q": {"el": "Ο Κρις θα πάρει ταξί από το αεροδρόμιο.", "en": "Chris will take a taxi from the airport."}, "answer": false, "why": "«…ο θείος θα έρθει να σε πάρει από το αεροδρόμιο.»"}
+      ],
+      "retell": {"el": "Πες τι γράφει η θεία, χωρίς να κοιτάς: ένα λεπτό, μετά 45, μετά 30 δευτερόλεπτα.", "en": "Say what aunt writes, without looking: one minute, then 45, then 30 seconds."}
+    }
+  }
+}

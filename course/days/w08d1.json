@@ -1,0 +1,191 @@
+{
+  "id": "w08d1",
+  "week": 8,
+  "day": 1,
+  "kind": "lesson",
+  "art": "home",
+  "title": {"el": "Θυμάμαι, χρειάζομαι, κοιμάμαι", "en": "I remember, I need, I sleep"},
+  "canDo": {"el": "Μιλάω με τα ρήματα σε -μαι για μένα και ρωτάω τους άλλους.", "en": "I can use the common -μαι verbs about myself and ask others."},
+  "grammarId": "g-w08d1",
+  "items": [
+    {"id": "w08d1-01", "type": "word", "el": "κάθομαι", "en": "I sit; I stay in", "note": "Σήμερα κάθομαι σπίτι = I'm staying in today. κάτσε (week 1) is its 'sit down!'.", "ex": {"el": "Καθόμαστε στην πλατεία. Έλα!", "en": "We're sitting in the square. Come!"}},
+    {"id": "w08d1-02", "type": "word", "el": "κοιμάμαι", "en": "I sleep", "note": "Its past you know from week 5: κοιμήθηκα. «Κοιμήθηκες καλά;» is the morning question."},
+    {"id": "w08d1-03", "type": "word", "el": "θυμάμαι", "en": "I remember"},
+    {"id": "w08d1-04", "type": "word", "el": "θυμάσαι;", "en": "do you remember?", "ex": {"el": "Θυμάσαι το όνομά του;", "en": "Do you remember his name?"}},
+    {"id": "w08d1-05", "type": "chunk", "el": "δεν θυμάμαι", "en": "I don't remember"},
+    {"id": "w08d1-06", "type": "word", "el": "φοβάμαι", "en": "I'm afraid", "note": "Μην φοβάσαι! = Don't be afraid!"},
+    {"id": "w08d1-07", "type": "word", "el": "χρειάζομαι", "en": "I need", "ex": {"el": "Χρειάζομαι ένα λεπτό.", "en": "I need a minute."}},
+    {"id": "w08d1-08", "type": "chunk", "el": "τι χρειάζεσαι;", "en": "what do you need?"},
+    {"id": "w08d1-09", "type": "word", "el": "σκέφτομαι", "en": "I think (about)", "note": "Turning something over in your mind: Τι σκέφτεσαι; For an opinion Greeks say νομίζω (week 9)."},
+    {"id": "w08d1-10", "type": "word", "el": "χαίρομαι", "en": "I'm glad", "note": "χαίρομαι που… = I'm glad that…: Χαίρομαι που ήρθες."},
+    {"id": "w08d1-11", "type": "chunk", "el": "χαίρω πολύ", "en": "pleased to meet you", "note": "A fixed phrase, said once, on meeting someone. The answer: «Κι εγώ!» or «Επίσης!»"},
+    {"id": "w08d1-12", "type": "word", "el": "λυπάμαι", "en": "I'm sorry (to hear it)", "note": "For bad news, or to say no kindly: Λυπάμαι, αλλά δεν μπορώ. For bumping into someone, συγγνώμη."},
+    {"id": "w08d1-13", "type": "word", "el": "ετοιμάζομαι", "en": "I'm getting ready", "note": "The same root as έτοιμος (ready)."},
+    {"id": "w08d1-14", "type": "word", "el": "βιάζομαι", "en": "I'm in a hurry", "note": "Μην βιάζεσαι! = Take your time! Older relatives say it a lot."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Ένα αργό πρωινό", "en": "A slow morning"},
+      "setting": "Morning, in Aunt Eleni's kitchen in Pagrati. Today you are going to grandma's.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Καλημέρα, αγόρι μου! Κοιμήθηκες καλά;", "en": "Good morning, my boy! Did you sleep well?"},
+        {"s": "B", "el": "Καλημέρα, θεία! Ναι, πολύ καλά. Εσύ;", "en": "Good morning, auntie! Yes, very well. You?"},
+        {"s": "A", "el": "Έτσι κι έτσι. Έκανε πολλή ζέστη. Κάτσε, να σου φέρω καφέ.", "en": "So-so. It was very hot. Sit down, let me bring you coffee."},
+        {"s": "B", "el": "Ευχαριστώ. Θεία, θυμάσαι τι είπαμε χθες για σήμερα;", "en": "Thanks. Auntie, do you remember what we said yesterday about today?"},
+        {"s": "A", "el": "Ε… δεν θυμάμαι. Πες μου εσύ!", "en": "Er… I don't remember. You tell me!"},
+        {"s": "B", "el": "Πάμε στη γιαγιά, στην Κυψέλη. Στις έντεκα.", "en": "We're going to grandma's, in Kypseli. At eleven."},
+        {"s": "A", "el": "Α, ναι, σωστά! Τι χρειάζεσαι; Θέλεις κάτι από το περίπτερο;", "en": "Ah yes, right! What do you need? Do you want anything from the kiosk?"},
+        {"s": "B", "el": "Χρειάζομαι ένα εισιτήριο για το μετρό.", "en": "I need a metro ticket."},
+        {"s": "A", "el": "Έχω εγώ ένα. Κοίτα, είναι στο τραπέζι, δίπλα στα κλειδιά σου.", "en": "I've got one. Look, it's on the table, next to your keys."},
+        {"s": "B", "el": "Τέλεια! Και πώς πάω στον σταθμό;", "en": "Perfect! And how do I get to the station?"},
+        {"s": "A", "el": "Ευθεία μέχρι την πλατεία, μετά αριστερά. Είναι απέναντι από τον φούρνο.", "en": "Straight on to the square, then left. It's opposite the bakery."},
+        {"s": "B", "el": "Εντάξει. Ετοιμάζομαι τώρα.", "en": "OK. I'm getting ready now."},
+        {"s": "A", "el": "Μην βιάζεσαι! Η ώρα είναι εννιά. Φάε κάτι πρώτα. Τι σκέφτεσαι;", "en": "Don't rush! It's nine o'clock. Eat something first. What are you thinking about?"},
+        {"s": "B", "el": "Σκέφτομαι τη γιαγιά. Χαίρομαι πολύ που πάμε!", "en": "I'm thinking about grandma. I'm really glad we're going!"},
+        {"s": "A", "el": "Κι εγώ. Αλλά φοβάμαι… θα φάμε για δέκα!", "en": "Me too. But I'm afraid… we'll eat enough for ten!"}
+      ],
+      "gloss": [
+        {"el": "κοιμήθηκες", "en": "did you sleep (you know κοιμήθηκα)"},
+        {"el": "έκανε ζέστη", "en": "it was hot"},
+        {"el": "είπαμε", "en": "we said"},
+        {"el": "σωστά", "en": "right, correct"},
+        {"el": "μην βιάζεσαι", "en": "don't rush, take your time"},
+        {"el": "για δέκα", "en": "for ten (people)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Ποιος κοιμήθηκε καλά;", "en": "Who slept well?"}, "options": ["Η θεία Ελένη", "Ο Κρις", "Κανένας από τους δύο"], "answer": 1, "items": ["w08d1-02"]},
+        {"type": "tf", "q": {"el": "Η θεία θυμάται τι είπαν χθες.", "en": "Aunt Eleni remembers what they said yesterday."}, "answer": false, "why": "«Ε… δεν θυμάμαι. Πες μου εσύ!»", "items": ["w08d1-03", "w08d1-05"]},
+        {"type": "mc", "q": "What does Chris need?", "options": ["Coffee from the kiosk", "His keys", "A metro ticket"], "answer": 2, "items": ["w08d1-07", "w08d1-08"]},
+        {"type": "mc", "q": {"el": "Πού είναι ο σταθμός;", "en": "Where is the station?"}, "options": ["Απέναντι από τον φούρνο", "Δίπλα στον φούρνο", "Πίσω από την πλατεία"], "answer": 0, "items": ["w07d4-11"]},
+        {"type": "mc", "q": "Why does she say «Μην βιάζεσαι»?", "options": ["The metro is closed", "It's only nine and they go at eleven", "Grandma is asleep"], "answer": 1, "items": ["w08d1-14"]}
+      ],
+      "shadow": [3, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Ρήματα σε -μαι", "en": "Verbs ending in -μαι"},
+      "explain": "Some everyday verbs end in -μαι, not -ω. They look passive, but mostly mean plain actions: I sit, I sleep, I remember. Two families. -ομαι: έρχομαι, έρχεσαι, έρχεται, ερχόμαστε. -άμαι: θυμάμαι, θυμάσαι, θυμάται, θυμόμαστε. You already know two of them: έρχομαι (week 4) and κοιμήθηκα (week 5). δεν goes in front as usual: δεν θυμάμαι.",
+      "examples": [
+        {"el": "Δεν θυμάμαι το όνομά του.", "en": "I don't remember his name."},
+        {"el": "Τι χρειάζεσαι; Νερό;", "en": "What do you need? Water?"},
+        {"el": "Ο παππούς κάθεται στην πλατεία.", "en": "Grandpa is sitting in the square."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I don't remember.", "el": "Δεν θυμάμαι.", "items": ["w08d1-05"]},
+        {"en": "Do you remember the name of the street?", "el": "Θυμάσαι το όνομα του δρόμου;", "items": ["w08d1-04", "w07d3-13", "w07d4-08"]},
+        {"en": "Yes, I remember it.", "el": "Ναι, το θυμάμαι.", "items": ["w08d1-03"]},
+        {"en": "What do you need, auntie?", "el": "Τι χρειάζεσαι, θεία;", "items": ["w08d1-08"]},
+        {"en": "I need a coffee. Now!", "el": "Χρειάζομαι έναν καφέ. Τώρα!", "items": ["w08d1-07", "w01d3-04", "w02d1-13"]},
+        {"en": "Tell me, do you need anything from the pharmacy?", "el": "Πες μου, χρειάζεσαι κάτι από το φαρμακείο;", "items": ["w07d2-01", "w08d1-08", "w07d4-07"]},
+        {"en": "I sleep at twelve every night.", "el": "Κοιμάμαι στις δώδεκα κάθε βράδυ.", "items": ["w08d1-02", "w02d4-01", "w02d5-08"]},
+        {"en": "Grandma is sleeping. Wait!", "el": "Η γιαγιά κοιμάται. Περίμενε!", "items": ["w08d1-02", "w04d5-13"]},
+        {"en": "Today I'm staying in.", "el": "Σήμερα κάθομαι σπίτι.", "items": ["w08d1-01", "w02d3-12"]},
+        {"en": "We're sitting in the square. Come!", "el": "Καθόμαστε στην πλατεία. Έλα!", "items": ["w08d1-01", "w07d4-09", "w01d5-01"]},
+        {"en": "I'm not afraid. I know the way.", "el": "Δεν φοβάμαι. Ξέρω τον δρόμο.", "items": ["w08d1-06", "w02d3-09", "w07d4-08"]},
+        {"en": "What are you thinking about?", "el": "Τι σκέφτεσαι;", "items": ["w08d1-09"]},
+        {"en": "I'm thinking about grandma.", "el": "Σκέφτομαι τη γιαγιά.", "items": ["w08d1-09", "w01d2-03"]},
+        {"en": "I'm so glad you're here!", "el": "Χαίρομαι πολύ που είσαι εδώ!", "items": ["w08d1-10", "w01d2-14"], "note": "χαίρομαι που… = I'm glad that…"},
+        {"en": "Pleased to meet you! My name is Chris.", "el": "Χαίρω πολύ! Με λένε Κρις.", "items": ["w08d1-11", "w06d1-09"]},
+        {"en": "(to Dafni's friend) What's your name? Pleased to meet you.", "el": "Πώς σε λένε; Χαίρω πολύ.", "items": ["w06d1-08", "w08d1-11"]},
+        {"en": "I'm sorry, but I can't come today.", "el": "Λυπάμαι, αλλά δεν μπορώ να έρθω σήμερα.", "items": ["w08d1-12", "w04d5-10", "w04d2-04", "w04d2-06"]},
+        {"en": "I'm getting ready! I'll be there in five minutes.", "el": "Ετοιμάζομαι! Φτάνω σε πέντε λεπτά.", "items": ["w08d1-13", "w04d5-14"]},
+        {"en": "I'm in a hurry, I have to leave.", "el": "Βιάζομαι, πρέπει να φύγω.", "items": ["w08d1-14", "w04d2-05", "w04d2-07"]},
+        {"en": "Don't rush. Eat first.", "el": "Μην βιάζεσαι. Φάε πρώτα.", "items": ["w08d1-14", "w07d2-04", "w04d2-14"]},
+        {"en": "I lost my keys and I don't remember where.", "el": "Έχασα τα κλειδιά μου και δεν θυμάμαι πού.", "items": ["w06d1-12", "w06d1-13", "w08d1-05"]},
+        {"en": "Look, I found them! They were next to the bread.", "el": "Κοίτα, τα βρήκα! Ήταν δίπλα στο ψωμί.", "items": ["w07d2-05", "w06d1-11", "w07d4-10", "w01d5-04"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Δεν ___ το όνομά του.", "en": "I don't remember his name.", "options": ["θυμάμαι", "θυμάσαι", "θυμάται"], "answer": 0, "items": ["w08d1-03", "w08d1-05"]},
+        {"type": "gap", "el": "Τι ___, γιαγιά; Νερό;", "en": "What do you need, grandma? Water?", "options": ["χρειάζομαι", "χρειάζεται", "χρειάζεσαι"], "answer": 2, "items": ["w08d1-08"]},
+        {"type": "gap", "el": "Ο παππούς ___ στην πλατεία.", "en": "Grandpa is sitting in the square.", "options": ["κάθομαι", "κάθεται", "κάθεσαι"], "answer": 1, "items": ["w08d1-01", "w07d4-09"]},
+        {"type": "match", "q": "Match 'I' with 'you'.", "pairs": [["κάθομαι", "κάθεσαι"], ["θυμάμαι", "θυμάσαι"], ["χρειάζομαι", "χρειάζεσαι"], ["φοβάμαι", "φοβάσαι"], ["βιάζομαι", "βιάζεσαι"]], "items": ["w08d1-01", "w08d1-03", "w08d1-07", "w08d1-06", "w08d1-14"]},
+        {"type": "order", "en": "I'm glad you're here.", "tokens": ["Χαίρομαι", "που", "είσαι", "εδώ."], "items": ["w08d1-10"]},
+        {"type": "order", "en": "I'm in a hurry, I have to leave.", "tokens": ["Βιάζομαι,", "πρέπει", "να", "φύγω."], "items": ["w08d1-14", "w04d2-05", "w04d2-07"]},
+        {"type": "mc", "q": "A neighbour tells you her husband is ill. You say:", "options": ["Χαίρω πολύ.", "Χαίρομαι πολύ.", "Λυπάμαι πολύ."], "answer": 2, "items": ["w08d1-12", "w08d1-10"]},
+        {"type": "mc", "q": "You meet Dafni's friend for the first time:", "options": ["Μην φύγεις!", "Χαίρω πολύ!", "Μην ανησυχείς!"], "answer": 1, "items": ["w08d1-11", "w07d2-14", "w07d2-13"]},
+        {"type": "transform", "q": {"el": "Πες το για τη θεία.", "en": "Say it about your aunt (she)."}, "from": "Κοιμάμαι στις δώδεκα.", "el": "Κοιμάται στις δώδεκα.", "items": ["w08d1-02"]},
+        {"type": "transform", "q": {"el": "Ρώτα τον θείο.", "en": "Ask your uncle the same thing."}, "from": "Θυμάμαι τον δρόμο.", "el": "Θυμάσαι τον δρόμο;", "items": ["w08d1-04", "w07d4-08"]},
+        {"type": "gap", "el": "Τα γυαλιά μου; ___ έχασα!", "en": "My glasses? I've lost them!", "options": ["Το", "Την", "Τα"], "answer": 2, "items": ["w06d1-12", "w06d1-14"]},
+        {"type": "gap", "el": "Ο σταθμός είναι ___ στο φαρμακείο.", "en": "The station is next to the pharmacy.", "options": ["δίπλα", "απέναντι", "πίσω"], "answer": 0, "why": "δίπλα στο; απέναντι από; πίσω από.", "items": ["w07d4-10", "w07d4-07"]},
+        {"type": "mc", "q": {"el": "Η θεία λέει «Μην βιάζεσαι!». Τι σημαίνει;", "en": "Your aunt says «Μην βιάζεσαι!». What does it mean?"}, "options": ["Don't be afraid!", "Take your time!", "Don't leave!"], "answer": 1, "items": ["w08d1-14"]},
+        {"type": "order", "en": "Look, sit here, next to grandma.", "tokens": ["Κοίτα,", "κάτσε", "εδώ,", "δίπλα", "στη", "γιαγιά."], "items": ["w07d2-05", "w07d4-10", "w01d5-02"]},
+        {"type": "gap", "el": "___ τι θα φάμε απόψε.", "en": "I'm thinking about what we'll eat tonight.", "options": ["Κοιμάμαι", "Σκέφτομαι", "Φοβάμαι"], "answer": 1, "items": ["w08d1-09", "w04d1-12"]},
+        {"type": "mc", "q": {"el": "Η μαμά σου έρχεται σε δέκα λεπτά. Τι λες;", "en": "Your mum arrives in ten minutes. What do you say?"}, "options": ["Ετοιμάζομαι!", "Κοιμάμαι!", "Λυπάμαι!"], "answer": 0, "items": ["w08d1-13"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, lives in Pagrati. Warm, talkative, always offering coffee and food."},
+      "setting": "A slow morning in her kitchen. She asks how you slept, what you need today and whether you remember the plan you made last night.",
+      "goals": [
+        {"el": "Πες πώς κοιμήθηκες.", "en": "Say how you slept."},
+        {"el": "Πες δύο πράγματα που χρειάζεσαι σήμερα.", "en": "Say two things you need today, with «χρειάζομαι»."},
+        "Ask her «Θυμάσαι…;» about last night's plan.",
+        "Say you're getting ready and in a hurry, then that you're glad about the plan."
+      ],
+      "opener": "Καλημέρα, αγόρι μου! Κοιμήθηκες καλά;",
+      "twist": "She remembers the plan differently (lunch at grandma's at two, not eleven); you have to sort out which is right."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a grandparent or an older relative what they remember about a place or a person from their youth. Then tell them two things you remember.",
+      "phrases": [
+        {"el": "Τι θυμάσαι από την Αθήνα;", "en": "What do you remember about Athens?"},
+        {"el": "Θυμάσαι τον παππού σου;", "en": "Do you remember your grandfather?"},
+        {"el": "Θυμάμαι το σπίτι της γιαγιάς.", "en": "I remember grandma's house."},
+        {"el": "Δεν θυμάμαι πολλά.", "en": "I don't remember much."},
+        {"el": "Πες μου! Χαίρομαι που μου το λες.", "en": "Tell me! I'm glad you're telling me."}
+      ],
+      "relativeNote": {"el": "Πες μου κάτι που θυμάσαι από όταν ήσουν νέος ή νέα. Σήμερα διόρθωσε τα ρήματα: θυμάμαι, θυμάσαι, χρειάζομαι.", "en": "Tell me something you remember from when you were young. Today, correct these verbs: θυμάμαι, θυμάσαι, χρειάζομαι."},
+      "selfCheck": [
+        {"el": "Ρώτησα «Τι θυμάσαι;».", "en": "I asked «Τι θυμάσαι;»."},
+        {"el": "Είπα δύο πράγματα που θυμάμαι.", "en": "I said two things I remember."},
+        "I spoke only Greek for five minutes."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Στείλε μήνυμα στη Δάφνη: ετοιμάζεσαι, χρειάζεσαι δέκα λεπτά, χαίρεσαι που έρχεται.", "en": "Text Dafni: you're getting ready, you need ten minutes, you're glad she's coming."},
+      "model": {"el": "Έλα, Δάφνη! Ετοιμάζομαι τώρα. Χρειάζομαι δέκα λεπτά. Χαίρομαι πολύ που έρχεσαι! Τα λέμε σε λίγο.", "en": "Hey, Dafni! I'm getting ready now. I need ten minutes. I'm really glad you're coming! See you in a bit."},
+      "checklist": [
+        {"el": "Ετοιμάζομαι, χρειάζομαι, χαίρομαι: -ομαι για «εγώ».", "en": "ετοιμάζομαι, χρειάζομαι, χαίρομαι: -ομαι is 'I'."},
+        "«Χαίρομαι που…» for 'I'm glad that…'.",
+        "Stress marks on ετοιμάζομαι, χρειάζομαι, χαίρομαι, έρχεσαι."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ένα μήνυμα από τη θεία", "en": "A message from your aunt"},
+      "text": [
+        {"el": "Καλημέρα, Κρις! Κοιμάσαι ακόμα;", "en": "Good morning, Chris! Are you still asleep?"},
+        {"el": "Εγώ είμαι στη λαϊκή με τον θείο.", "en": "I'm at the street market with your uncle."},
+        {"el": "Χρειάζεσαι κάτι; Ψωμί, φρούτα;", "en": "Do you need anything? Bread, fruit?"},
+        {"el": "Ο καφές είναι στο τραπέζι, δίπλα στα κλειδιά σου.", "en": "The coffee is on the table, next to your keys."},
+        {"el": "Μην ξεχάσεις: στις δύο τρώμε στη γιαγιά!", "en": "Don't forget: at two we eat at grandma's!"},
+        {"el": "Μην βιάζεσαι, έχουμε χρόνο. Φιλιά!", "en": "Don't rush, we have time. Kisses!"}
+      ],
+      "gloss": [
+        {"el": "ακόμα", "en": "still"},
+        {"el": "μην ξεχάσεις", "en": "don't forget"},
+        {"el": "έχουμε χρόνο", "en": "we have time"}
+      ],
+      "questions": [
+        {"type": "tf", "q": {"el": "Η θεία είναι στο σπίτι.", "en": "Aunt Eleni is at home."}, "answer": false, "why": "«Εγώ είμαι στη λαϊκή με τον θείο.»"},
+        {"type": "mc", "q": {"el": "Πού είναι ο καφές;", "en": "Where is the coffee?"}, "options": ["Στη λαϊκή", "Στη γιαγιά", "Στο τραπέζι"], "answer": 2},
+        {"type": "mc", "q": "When do they eat at grandma's?", "options": ["At two", "At eleven", "At twelve"], "answer": 0}
+      ],
+      "retell": "Retell the message aloud in your own words: 60 seconds, then 45, then 30."
+    }
+  }
+}

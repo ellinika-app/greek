@@ -1,0 +1,196 @@
+{
+  "id": "w09d3",
+  "week": 9,
+  "day": 3,
+  "kind": "lesson",
+  "art": "opinion",
+  "title": {"el": "Νομίζω ότι…", "en": "I think that…"},
+  "canDo": {"el": "Λέω τη γνώμη μου, συμφωνώ, διαφωνώ και λέω «εξαρτάται».", "en": "I can give my opinion, agree, disagree and say it depends."},
+  "grammarId": "g-w09d3",
+  "items": [
+    {"id": "w09d3-01", "type": "chunk", "el": "νομίζω ότι", "en": "I think that", "note": "In speech also νομίζω πως. The everyday way to give an opinion."},
+    {"id": "w09d3-02", "type": "word", "el": "πιστεύω", "en": "I believe", "note": "Stronger than νομίζω. Also 'I believe in': πιστεύω σε σένα."},
+    {"id": "w09d3-03", "type": "word", "el": "συμφωνώ", "en": "I agree", "link": "From the same Greek as 'symphony': sounding together.", "ex": {"el": "Συμφωνώ μαζί σου.", "en": "I agree with you."}},
+    {"id": "w09d3-04", "type": "word", "el": "διαφωνώ", "en": "I disagree"},
+    {"id": "w09d3-05", "type": "chunk", "el": "κάνεις λάθος", "en": "you're wrong", "note": "Word for word: 'you make a mistake'. Softer: Νομίζω ότι κάνεις λάθος."},
+    {"id": "w09d3-06", "type": "word", "el": "το λάθος", "en": "mistake", "note": "κάνω λάθος = I'm wrong; δικό μου λάθος = my mistake."},
+    {"id": "w09d3-07", "type": "chunk", "el": "κατά τη γνώμη μου", "en": "in my opinion", "note": "A little formal; in family talk νομίζω ότι is more common."},
+    {"id": "w09d3-08", "type": "word", "el": "εξαρτάται", "en": "it depends", "note": "Εξαρτάται από… = it depends on…"},
+    {"id": "w09d3-09", "type": "word", "el": "μάλλον", "en": "probably"},
+    {"id": "w09d3-10", "type": "chunk", "el": "φαίνεται ότι", "en": "it seems that"},
+    {"id": "w09d3-11", "type": "word", "el": "ενδιαφέρον", "en": "interesting", "note": "For a το-word: ενδιαφέρον βιβλίο. For an η-word: ενδιαφέρουσα πόλη."},
+    {"id": "w09d3-12", "type": "word", "el": "σημαντικό", "en": "important", "note": "Agrees like καλός: σημαντικός, σημαντική, σημαντικό."},
+    {"id": "w09d3-13", "type": "word", "el": "δύσκολο", "en": "difficult"},
+    {"id": "w09d3-14", "type": "word", "el": "εύκολο", "en": "easy"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Ο θείος έχει γνώμη για όλα", "en": "Uncle has an opinion on everything"},
+      "setting": "Sunday lunch at Uncle Nikos's. A friendly argument at the table: phones, Athens or the village, football.",
+      "speakers": {"A": {"name": "θείος Νίκος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, κλείσε το κινητό! Στο τραπέζι δεν θέλω κινητά.", "en": "Chris, switch off your phone! No phones at the table."},
+        {"s": "B", "el": "Συγγνώμη, θείε. Αλλά νομίζω ότι το κινητό είναι σημαντικό για τη δουλειά μου.", "en": "Sorry, uncle. But I think the phone is important for my work."},
+        {"s": "A", "el": "Την Κυριακή; Κάνεις λάθος! Η Κυριακή είναι για την οικογένεια.", "en": "On a Sunday? You're wrong! Sunday is for the family."},
+        {"s": "B", "el": "Εντάξει, συμφωνώ. Το κλείνω.", "en": "OK, I agree. I'm switching it off."},
+        {"s": "A", "el": "Μπράβο. Λοιπόν, άλλο θέμα: πού είναι καλύτερα, στην Αθήνα ή στο χωριό;", "en": "Good. So, another topic: where is it better, in Athens or in the village?"},
+        {"s": "B", "el": "Εξαρτάται. Για δουλειά, η Αθήνα. Για το καλοκαίρι, το χωριό.", "en": "It depends. For work, Athens. For the summer, the village."},
+        {"s": "A", "el": "Εγώ πιστεύω ότι η ζωή στο χωριό είναι πιο εύκολη. Λιγότερο άγχος, καλύτερο φαγητό.", "en": "I believe life in the village is easier. Less stress, better food."},
+        {"s": "B", "el": "Μάλλον έχεις δίκιο. Αλλά κατά τη γνώμη μου, στο χωριό η δουλειά είναι πιο δύσκολη.", "en": "You're probably right. But in my opinion, work in the village is harder."},
+        {"s": "A", "el": "Χμ… Αυτό είναι ενδιαφέρον. Και η ομάδα μου; Είναι η καλύτερη, ε;", "en": "Hm… That's interesting. And my team? It's the best, right?"},
+        {"s": "B", "el": "Διαφωνώ, θείε! Χθες έχασε τρία μηδέν!", "en": "I disagree, uncle! Yesterday it lost three-nil!"},
+        {"s": "A", "el": "Ε, ήταν μια κακή μέρα. Συμβαίνουν αυτά!", "en": "Well, it was a bad day. These things happen!"},
+        {"s": "B", "el": "Φαίνεται ότι η ομάδα σου έχει πολλές κακές μέρες!", "en": "It seems your team has a lot of bad days!"},
+        {"s": "A", "el": "Χα! Δύσκολος είσαι εσύ, ε;", "en": "Ha! You're a tough one, aren't you?"},
+        {"s": "B", "el": "Όχι, θείε! Σου λέω τη γνώμη μου.", "en": "No, uncle! I'm telling you my opinion."},
+        {"s": "A", "el": "Εντάξει. Συμφωνούμε ότι διαφωνούμε! Πάμε για γλυκό;", "en": "All right. We agree to disagree! Dessert?"},
+        {"s": "B", "el": "Σε αυτό συμφωνώ!", "en": "On that I agree!"}
+      ],
+      "gloss": [
+        {"el": "το κινητό", "en": "mobile phone"},
+        {"el": "το θέμα", "en": "topic, subject"},
+        {"el": "η ζωή", "en": "life"},
+        {"el": "η ομάδα", "en": "team"},
+        {"el": "τρία μηδέν", "en": "three-nil"},
+        {"el": "συμβαίνουν αυτά", "en": "these things happen"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι δεν θέλει ο θείος στο τραπέζι;", "en": "What doesn't uncle want at the table?"}, "options": ["Κρασί", "Κινητά", "Ποδόσφαιρο"], "answer": 1},
+        {"type": "mc", "q": {"el": "Τι λέει ο Κρις για την Αθήνα και το χωριό;", "en": "What does Chris say about Athens and the village?"}, "options": ["Η Αθήνα είναι καλύτερη για όλα.", "Το χωριό είναι καλύτερο για όλα.", "Εξαρτάται: για δουλειά η Αθήνα, για το καλοκαίρι το χωριό."], "answer": 2, "items": ["w09d3-08"]},
+        {"type": "tf", "q": {"el": "Ο θείος πιστεύει ότι η ζωή στο χωριό είναι πιο δύσκολη.", "en": "Uncle believes life in the village is harder."}, "answer": false, "why": "«…η ζωή στο χωριό είναι πιο εύκολη.»", "items": ["w09d3-02", "w09d3-14", "w09d3-13"]},
+        {"type": "mc", "q": {"el": "Ο Κρις συμφωνεί για την ομάδα του θείου;", "en": "Does Chris agree about uncle's team?"}, "options": ["Όχι, διαφωνεί.", "Ναι, συμφωνεί.", "Δεν ξέρει."], "answer": 0, "items": ["w09d3-03", "w09d3-04"]},
+        {"type": "mc", "q": {"el": "Σε τι συμφωνούν στο τέλος;", "en": "What do they agree on at the end?"}, "options": ["Στο ποδόσφαιρο", "Στα κινητά", "Στο γλυκό"], "answer": 2, "items": ["w09d3-03"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 15]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Νομίζω ότι… / Λέει ότι…", "en": "ότι joins two sentences"},
+      "explain": "ότι means 'that' and joins a thought to what it says: Νομίζω ότι έχεις δίκιο. It comes after verbs of thinking and saying: νομίζω ότι, πιστεύω ότι, ξέρω ότι, λέει ότι, φαίνεται ότι. Unlike English 'that', ότι is never left out. In speech πως does the same job: Νομίζω πως βρέχει. Don't confuse it with πώς; (how?), which has a stress mark.",
+      "examples": [
+        {"el": "Νομίζω ότι έχεις δίκιο.", "en": "I think you're right."},
+        {"el": "Η γιαγιά λέει ότι θα βρέξει.", "en": "Grandma says it's going to rain."},
+        {"el": "Φαίνεται ότι ο θείος κάνει λάθος.", "en": "It seems that uncle is wrong."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I think you're right.", "el": "Νομίζω ότι έχεις δίκιο.", "items": ["w09d3-01", "w08d5-05"]},
+        {"en": "I think it's going to rain.", "el": "Νομίζω ότι θα βρέξει.", "items": ["w09d3-01", "w08d4-09"]},
+        {"en": "I believe it's important.", "el": "Πιστεύω ότι είναι σημαντικό.", "items": ["w09d3-02", "w09d3-12"]},
+        {"en": "I agree with you.", "el": "Συμφωνώ μαζί σου.", "items": ["w09d3-03", "w04d2-13"]},
+        {"en": "I disagree, uncle!", "el": "Διαφωνώ, θείε!", "items": ["w09d3-04"]},
+        {"en": "You're wrong! It isn't Nikos's.", "el": "Κάνεις λάθος! Δεν είναι του Νίκου.", "items": ["w09d3-05", "w07d3-04"]},
+        {"en": "Sorry, my mistake.", "el": "Συγγνώμη, δικό μου λάθος.", "items": ["w09d3-06"]},
+        {"en": "In my opinion, the island is nicer.", "el": "Κατά τη γνώμη μου, το νησί είναι πιο ωραίο.", "items": ["w09d3-07", "w08d4-13", "w08d4-01"]},
+        {"en": "Athens or the village? — It depends.", "el": "Αθήνα ή χωριό; — Εξαρτάται.", "items": ["w09d3-08", "w08d3-12"]},
+        {"en": "He's probably coming tomorrow.", "el": "Μάλλον έρχεται αύριο.", "items": ["w09d3-09", "w04d5-01"]},
+        {"en": "It seems that grandma knows.", "el": "Φαίνεται ότι η γιαγιά ξέρει.", "items": ["w09d3-10", "w02d3-09"]},
+        {"en": "That's interesting!", "el": "Αυτό είναι ενδιαφέρον!", "items": ["w09d3-11"]},
+        {"en": "Greek is difficult, but not very.", "el": "Τα ελληνικά είναι δύσκολα, αλλά όχι πολύ.", "items": ["w09d3-13", "w04d5-10"]},
+        {"en": "It's easy! Look.", "el": "Είναι εύκολο! Κοίτα.", "items": ["w09d3-14", "w07d2-05"]},
+        {"en": "Whose is this phone? Grandpa's.", "el": "Τίνος είναι αυτό το τηλέφωνο; Του παππού.", "items": ["w07d3-06", "w07d3-01", "w02d4-09"]},
+        {"en": "Grandma's food is the best.", "el": "Το φαγητό της γιαγιάς είναι το καλύτερο.", "items": ["w07d3-02", "w08d4-02"]},
+        {"en": "My aunt's husband thinks he's right.", "el": "Ο άντρας της θείας μου νομίζει ότι έχει δίκιο.", "items": ["w07d3-09", "w07d3-03", "w09d3-01"]},
+        {"en": "Eleni's coffee is better than mine.", "el": "Ο καφές της Ελένης είναι καλύτερος από τον δικό μου.", "items": ["w07d3-05", "w08d4-02"]},
+        {"en": "In the village there's less stress.", "el": "Στο χωριό έχει λιγότερο άγχος.", "items": ["w08d4-05", "w08d3-12"]},
+        {"en": "I thought about it. I agree.", "el": "Το σκέφτηκα. Συμφωνώ.", "items": ["w09d1-07", "w09d3-03"]},
+        {"en": "I've remembered: you're right!", "el": "Θυμήθηκα: έχεις δίκιο!", "items": ["w09d1-06", "w08d5-05"]},
+        {"en": "We met up and disagreed about everything!", "el": "Βρεθήκαμε και διαφωνήσαμε σε όλα!", "items": ["w09d1-11", "w09d3-04"]},
+        {"en": "I got up early, that's why I'm tired.", "el": "Σηκώθηκα νωρίς, γι' αυτό είμαι κουρασμένος.", "items": ["w09d1-09", "w09d2-06", "w02d2-13"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Νομίζω ___ έχεις δίκιο.", "en": "I think you're right.", "options": ["πώς", "ότι", "που"], "answer": 1, "items": ["w09d3-01"]},
+        {"type": "gap", "el": "Δεν ___ μαζί σου. Η Αθήνα είναι πιο ωραία!", "en": "I don't agree with you. Athens is nicer!", "options": ["συμφωνώ", "διαφωνώ", "εξαρτάται"], "answer": 0, "items": ["w09d3-03"]},
+        {"type": "match", "q": {"el": "Βρες το αντίθετο.", "en": "Match the opposites."}, "pairs": [["συμφωνώ", "διαφωνώ"], ["εύκολο", "δύσκολο"], ["έχεις δίκιο", "κάνεις λάθος"], ["καλύτερος", "χειρότερος"]], "items": ["w09d3-03", "w09d3-04", "w09d3-14", "w09d3-13", "w09d3-05", "w08d4-02", "w08d4-03"]},
+        {"type": "mc", "q": "«Αθήνα ή χωριό;» Your answer is 'both, it depends':", "options": ["Μάλλον.", "Διαφωνώ.", "Εξαρτάται."], "answer": 2, "items": ["w09d3-08", "w09d3-09", "w09d3-04"]},
+        {"type": "mc", "q": {"el": "«Μάλλον θα βρέξει.» Τι σημαίνει;", "en": "«Μάλλον θα βρέξει.» What does it mean?"}, "options": ["It will definitely rain.", "It will probably rain.", "It's raining a lot."], "answer": 1, "items": ["w09d3-09"]},
+        {"type": "transform", "q": {"el": "Ξεκίνα με «Νομίζω ότι».", "en": "Start with «Νομίζω ότι»."}, "from": "Η Δάφνη έρχεται.", "el": "Νομίζω ότι η Δάφνη έρχεται.", "items": ["w09d3-01"]},
+        {"type": "transform", "q": {"el": "Πες το σαν γνώμη σου.", "en": "Give it as your opinion, with «κατά τη γνώμη μου»."}, "from": "Το χωριό είναι πιο ωραίο.", "el": "Κατά τη γνώμη μου, το χωριό είναι πιο ωραίο.", "items": ["w09d3-07", "w08d4-01"]},
+        {"type": "order", "en": "It seems that grandpa is right.", "tokens": ["Φαίνεται", "ότι", "ο", "παππούς", "έχει", "δίκιο."], "items": ["w09d3-10", "w08d5-05"]},
+        {"type": "order", "en": "That's interesting!", "tokens": ["Αυτό", "είναι", "ενδιαφέρον!"], "items": ["w09d3-11"]},
+        {"type": "gap", "el": "Συγγνώμη, έκανα ένα ___.", "en": "Sorry, I made a mistake.", "options": ["λάθος", "δίκιο", "σημαντικό"], "answer": 0, "items": ["w09d3-06"]},
+        {"type": "gap", "el": "Τα ελληνικά δεν είναι ___, αλλά μου αρέσουν!", "en": "Greek isn't easy, but I like it!", "options": ["εύκολο", "εύκολα", "εύκολος"], "answer": 1, "why": "τα ελληνικά is plural: -α.", "items": ["w09d3-14"]},
+        {"type": "gap", "el": "Αυτό είναι το σπίτι ___ παππού.", "en": "This is grandpa's house.", "options": ["της", "τον", "του"], "answer": 2, "items": ["w07d3-01"]},
+        {"type": "gap", "el": "Αυτή είναι η τσάντα ___ Ελένης.", "en": "This is Eleni's bag.", "options": ["του", "της", "τη"], "answer": 1, "items": ["w07d3-05"]},
+        {"type": "mc", "q": {"el": "Η Δάφνη λέει: «Χαθήκαμε!». Τι εννοεί;", "en": "Dafni says «Χαθήκαμε!». What does she mean?"}, "options": ["We're lost.", "Long time no see!", "We met yesterday."], "answer": 1, "items": ["w09d1-12"]},
+        {"type": "gap", "el": "Χθες ___ στις έξι και ήμουν κουρασμένος όλη μέρα.", "en": "Yesterday I got up at six and was tired all day.", "options": ["κάθισα", "σηκώθηκα", "ξεκουράστηκα"], "answer": 1, "items": ["w09d1-09"]},
+        {"type": "gap", "el": "Η Αθήνα είναι πιο μεγάλη ___ την Κέρκυρα.", "en": "Athens is bigger than Corfu.", "options": ["με", "για", "από"], "answer": 2, "items": ["w08d4-01"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θείος Νίκος", "who": "your uncle, 62, retired from a bank. Strong opinions, teasing, enjoys being contradicted."},
+      "setting": "Sunday lunch at his flat. He has strong views on Athens and the village, phones at the table and football.",
+      "goals": [
+        {"el": "Συμφώνησε μαζί του σε ένα θέμα.", "en": "Agree with him on one topic."},
+        {"el": "Διαφώνησε ευγενικά σε ένα άλλο.", "en": "Disagree politely on another."},
+        "Say «Εξαρτάται» once and explain on what.",
+        "Use «νομίζω ότι» or «πιστεύω ότι» at least three times."
+      ],
+      "opener": "Κρις, κλείσε το κινητό! Στο τραπέζι δεν θέλω κινητά.",
+      "twist": "Halfway through, he suddenly agrees with everything you say, to test you; get him to give his real opinion again."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Διάλεξε ένα εύκολο θέμα με έναν συγγενή (καφές, καιρός, ποδόσφαιρο) και διαφώνησε ευγενικά για τρία λεπτά.", "en": "Pick a harmless topic with a relative (coffee, the weather, football) and disagree politely in Greek for three minutes."},
+      "phrases": [
+        {"el": "Τι λες εσύ;", "en": "What do you think?"},
+        {"el": "Νομίζω ότι…", "en": "I think that…"},
+        {"el": "Συμφωνώ, αλλά…", "en": "I agree, but…"},
+        {"el": "Διαφωνώ, γιατί…", "en": "I disagree, because…"},
+        {"el": "Εξαρτάται.", "en": "It depends."}
+      ],
+      "relativeNote": {"el": "Θέλω να διαφωνήσουμε για κάτι μικρό, για τρία λεπτά. Μην μου χαρίζεσαι! Διόρθωσε το «νομίζω ότι» και το «συμφωνώ μαζί σου».", "en": "I want us to disagree about something small for three minutes. Don't go easy on me! Correct «νομίζω ότι» and «συμφωνώ μαζί σου»."},
+      "selfCheck": [
+        {"el": "Διαφώνησα ευγενικά.", "en": "I disagreed politely."},
+        {"el": "Είπα «νομίζω ότι» τρεις φορές.", "en": "I said «νομίζω ότι» three times."},
+        "I gave a reason with γιατί at least once."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Η γνώμη σου σε τρεις προτάσεις: πόλη ή χωριό;", "en": "Your opinion in three sentences: city or village?"},
+      "model": {"el": "Κατά τη γνώμη μου, η πόλη είναι πιο ενδιαφέρουσα, γιατί έχει πολλή δουλειά και πολλά μαγαζιά. Όμως νομίζω ότι η ζωή στο χωριό είναι πιο εύκολη. Γι' αυτό θέλω να μένω στην πόλη και να πηγαίνω στο χωριό το καλοκαίρι.", "en": "In my opinion, the city is more interesting, because there's a lot of work and lots of shops. But I think life in the village is easier. That's why I want to live in the city and go to the village in summer."},
+      "checklist": [
+        {"el": "Τρεις προτάσεις.", "en": "Three sentences."},
+        "One of κατά τη γνώμη μου, νομίζω ότι, πιστεύω ότι.",
+        "One reason with γιατί, and one 'but' with όμως or αλλά.",
+        "ενδιαφέρον goes with a το-word; with η πόλη it is ενδιαφέρουσα."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Δύο γνώμες για την Αθήνα", "en": "Two opinions about Athens"},
+      "text": [
+        {"el": "Η Κατερίνα, 25:", "en": "Katerina, 25:"},
+        {"el": "«Κατά τη γνώμη μου, η Αθήνα είναι η πιο ενδιαφέρουσα πόλη της Ευρώπης. Έχει θάλασσα, βουνά, ιστορία, και πάντα κάτι να κάνεις.", "en": "'In my opinion, Athens is the most interesting city in Europe. It has the sea, mountains, history, and always something to do."},
+        {"el": "Ναι, το νοίκι είναι ακριβό, όμως αξίζει!»", "en": "Yes, the rent is expensive, but it's worth it!'"},
+        {"el": "Ο κύριος Στέλιος, 64:", "en": "Mr Stelios, 64:"},
+        {"el": "«Εγώ διαφωνώ. Παλιά η Αθήνα ήταν πιο ήσυχη. Τώρα έχει πολλή κίνηση και πολύ κόσμο.", "en": "'I disagree. In the old days Athens was quieter. Now there's a lot of traffic and a lot of people."},
+        {"el": "Νομίζω ότι η ζωή στο χωριό είναι καλύτερη. Μάλλον θα γυρίσω εκεί όταν σταματήσω τη δουλειά.»", "en": "I think life in the village is better. I'll probably go back there when I stop working.'"}
+      ],
+      "gloss": [
+        {"el": "τα βουνά", "en": "mountains"},
+        {"el": "η ιστορία", "en": "history; story"},
+        {"el": "το νοίκι", "en": "rent"},
+        {"el": "αξίζει", "en": "it's worth it"},
+        {"el": "ήσυχη", "en": "quiet"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι πιστεύει η Κατερίνα για την Αθήνα;", "en": "What does Katerina think of Athens?"}, "options": ["Είναι ακριβή και δεν αξίζει.", "Είναι η πιο ενδιαφέρουσα πόλη.", "Ήταν καλύτερη παλιά."], "answer": 1, "items": ["w09d3-07", "w09d3-11"]},
+        {"type": "tf", "q": {"el": "Ο κύριος Στέλιος συμφωνεί με την Κατερίνα.", "en": "Mr Stelios agrees with Katerina."}, "answer": false, "why": "«Εγώ διαφωνώ.»", "items": ["w09d3-03", "w09d3-04"]},
+        {"type": "mc", "q": {"el": "Πού θα πάει μάλλον ο κύριος Στέλιος όταν σταματήσει τη δουλειά;", "en": "Where will Mr Stelios probably go when he stops working?"}, "options": ["Σε ένα νησί", "Στο χωριό", "Στην Αθήνα"], "answer": 1, "items": ["w09d3-09"]}
+      ],
+      "retell": "Give both opinions aloud, then your own: «Η Κατερίνα νομίζει ότι… Ο κύριος Στέλιος… Εγώ…». 60 seconds, then 45, then 30."
+    }
+  }
+}

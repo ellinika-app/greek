@@ -1,0 +1,208 @@
+{
+  "id": "w02d3",
+  "week": 2,
+  "day": 3,
+  "kind": "lesson",
+  "art": "question",
+  "title": "Asking questions",
+  "canDo": "I can ask who, what, where, when, how, why and how much.",
+  "grammarId": "g-w02d3",
+  "items": [
+    {"id": "w02d3-01", "type": "word", "el": "τι;", "en": "what?", "note": "Also inside a sentence: Τι θέλεις;"},
+    {"id": "w02d3-02", "type": "word", "el": "πού;", "en": "where?", "note": "With the mark it asks 'where?'. Without it, που means 'that, who'."},
+    {"id": "w02d3-03", "type": "word", "el": "πότε;", "en": "when?", "note": "πότε; = when? ποτέ = never. Only the stress mark tells them apart."},
+    {"id": "w02d3-04", "type": "word", "el": "πώς;", "en": "how?", "note": "With the mark it asks 'how?'."},
+    {"id": "w02d3-05", "type": "word", "el": "γιατί", "en": "why? / because", "note": "One word for both: Γιατί; Γιατί είμαι κουρασμένος!"},
+    {"id": "w02d3-06", "type": "word", "el": "πόσο;", "en": "how much?", "note": "Πόσο είναι; = How much is it?"},
+    {"id": "w02d3-07", "type": "word", "el": "ποιος; ποια;", "en": "who? (a man, a woman)", "note": "One syllable each, so no stress mark."},
+    {"id": "w02d3-08", "type": "chunk", "el": "τι είναι αυτό;", "en": "what is this?"},
+    {"id": "w02d3-09", "type": "word", "el": "ξέρω", "en": "I know"},
+    {"id": "w02d3-10", "type": "chunk", "el": "δεν ξέρω", "en": "I don't know"},
+    {"id": "w02d3-11", "type": "word", "el": "ξέρεις;", "en": "do you know?", "note": "Ξέρεις πού είναι; = Do you know where it is?"},
+    {"id": "w02d3-12", "type": "word", "el": "σήμερα", "en": "today"},
+    {"id": "w02d3-13", "type": "word", "el": "αύριο", "en": "tomorrow", "note": "Read AV-ri-o: αυ is av here."},
+    {"id": "w02d3-14", "type": "word", "el": "μετά", "en": "after, later", "note": "Also 'then, afterwards'. μετά το φαγητό = after the meal."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Η φωτογραφία", "en": "The photo"},
+      "setting": "Grandpa Giorgos's living room in Kypseli. He shows you an old photo and gives you only half the story each time.",
+      "speakers": {"A": {"name": "παππούς Γιώργος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, ξέρεις τι είναι αυτό;", "en": "Chris, do you know what this is?"},
+        {"s": "B", "el": "Όχι, παππού, δεν ξέρω. Τι είναι;", "en": "No, grandpa, I don't know. What is it?"},
+        {"s": "A", "el": "Το σπίτι μας στην Κυψέλη. Πριν από πολλά χρόνια!", "en": "Our house in Kypseli. Many years ago!"},
+        {"s": "B", "el": "Πότε, παππού;", "en": "When, grandpa?"},
+        {"s": "A", "el": "Πολύ παλιά! Και αυτός εδώ είμαι εγώ!", "en": "Long ago! And this one here is me!"},
+        {"s": "B", "el": "Και ποια είναι αυτή;", "en": "And who is she?"},
+        {"s": "A", "el": "Αυτή; Η γιαγιά σου! Όμορφη, ε;", "en": "Her? Your grandma! Beautiful, eh?"},
+        {"s": "B", "el": "Πολύ! Και αυτό; Πού είναι;", "en": "Very! And this one? Where is it?"},
+        {"s": "A", "el": "Στο χωριό, όχι εδώ.", "en": "In the village, not here."},
+        {"s": "B", "el": "Γιατί στο χωριό;", "en": "Why in the village?"},
+        {"s": "A", "el": "Γιατί η γιαγιά σου είναι από εκεί! Ξέρεις πού είναι το χωριό;", "en": "Because your grandma is from there! Do you know where the village is?"},
+        {"s": "B", "el": "Δεν ξέρω. Είναι μακριά;", "en": "I don't know. Is it far?"},
+        {"s": "A", "el": "Λίγο μακριά. Αύριο, μετά το φαγητό, σου λέω όλη την ιστορία.", "en": "A bit far. Tomorrow, after the meal, I'll tell you the whole story."},
+        {"s": "B", "el": "Γιατί όχι σήμερα, παππού;", "en": "Why not today, grandpa?"},
+        {"s": "A", "el": "Γιατί σήμερα είμαι κουρασμένος, παλικάρι μου!", "en": "Because today I'm tired, my lad!"},
+        {"s": "B", "el": "Εντάξει. Αύριο, μετά το φαγητό!", "en": "OK. Tomorrow, after the meal!"}
+      ],
+      "gloss": [
+        {"el": "πριν από πολλά χρόνια", "en": "many years ago"},
+        {"el": "πολύ παλιά", "en": "long ago"},
+        {"el": "όμορφη", "en": "beautiful"},
+        {"el": "το χωριό", "en": "the village"},
+        {"el": "σου λέω όλη την ιστορία", "en": "I'll tell you the whole story"},
+        {"el": "παλικάρι μου", "en": "my lad (warm, from older men)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What is in the first photo?", "options": ["Grandma's village", "Their old house in Kypseli", "Corfu"], "answer": 1, "items": ["w02d3-08"]},
+        {"type": "mc", "q": "Who is the woman in the photo?", "options": ["Aunt Eleni", "Mrs Soula", "Grandma"], "answer": 2, "items": ["w02d3-07"]},
+        {"type": "mc", "q": "Why is the second photo from the village?", "options": ["Grandma is from there", "Grandpa works there", "It is near Kypseli"], "answer": 0, "items": ["w02d3-05"]},
+        {"type": "tf", "q": "Grandpa tells the whole story today.", "answer": false, "why": "«Αύριο, μετά το φαγητό…»", "items": ["w02d3-12", "w02d3-13", "w02d3-14"]},
+        {"type": "mc", "q": "Why not today?", "options": ["He is hungry", "He is tired", "He doesn't know"], "answer": 1, "items": ["w02d3-05", "w02d3-10"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13, 15]
+    },
+    "letters": {
+      "minutes": 5,
+      "intro": "Long words are easy in pieces: read one syllable at a time, then join them and put the voice on the marked one. Two more signs: ; at the end is a question mark, so the voice rises; and a ν at the end of a word is always said.",
+      "cards": [
+        {"g": "κα-τα-λα-βαί-νω", "sound": "five pieces; the voice goes on the fourth", "word": {"el": "καταλαβαίνω", "en": "I understand"}},
+        {"g": "οι-κο-γέ-νει-α", "sound": "i-ko-YE-ni-a, said quickly: i-ko-YE-nya", "hint": "After a consonant, ι + α often run together into one quick 'ya'.", "word": {"el": "οικογένεια", "en": "family"}},
+        {"g": "σή-με-ρα", "sound": "SI-me-ra: the voice on the first of three", "word": {"el": "σήμερα", "en": "today"}},
+        {"g": ";", "sound": "the Greek question mark: the voice rises", "hint": "It looks like an English semicolon.", "word": {"el": "Πού είσαι;", "en": "Where are you?"}},
+        {"g": "-ν", "sound": "a final ν is said and joins the next word", "hint": "δεν ξέρω sounds like one word: then-KSE-ro.", "word": {"el": "δεν ξέρω", "en": "I don't know"}}
+      ],
+      "readAloud": [
+        {"el": "καταλαβαίνω", "en": "I understand"},
+        {"el": "οικογένεια", "en": "family"},
+        {"el": "ευχαριστώ", "en": "thank you"},
+        {"el": "καληνύχτα", "en": "good night"},
+        {"el": "κουρασμένος", "en": "tired"},
+        {"el": "νοημοσύνη", "en": "intelligence"},
+        {"el": "Ελληνίδα", "en": "Greek woman"},
+        {"el": "Πού μένεις;", "en": "Where do you live?"},
+        {"el": "Τι είναι αυτό;", "en": "What is this?"},
+        {"el": "Δεν ξέρω.", "en": "I don't know."}
+      ]
+    },
+    "pattern": {
+      "minutes": 4,
+      "title": {"el": "Τι; Πού; Πότε; Πώς;", "en": "Question words"},
+      "explain": "Put the question word first and the verb straight after it: Πού μένεις; Τι θέλεις; Πότε είναι; The words: τι what, πού where, πότε when, πώς how, ποιος / ποια who (a man / a woman), πόσο how much, γιατί why. γιατί also gives the answer: Γιατί; Γιατί είμαι κουρασμένος! = Why? Because I'm tired!",
+      "examples": [
+        {"el": "Πού είναι ο παππούς;", "en": "Where is grandpa?"},
+        {"el": "Πότε είναι το φαγητό;", "en": "When is the meal?"},
+        {"el": "Γιατί δεν θέλεις καφέ;", "en": "Why don't you want coffee?"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 10,
+      "cues": [
+        {"en": "What is this?", "el": "Τι είναι αυτό;", "items": ["w02d3-08"]},
+        {"en": "Where is grandma?", "el": "Πού είναι η γιαγιά;", "items": ["w02d3-02", "w01d2-03"]},
+        {"en": "When is the meal?", "el": "Πότε είναι το φαγητό;", "items": ["w02d3-03"]},
+        {"en": "What is this called?", "el": "Πώς το λένε αυτό;", "items": ["w02d3-04", "w01d4-08"]},
+        {"en": "Why not today?", "el": "Γιατί όχι σήμερα;", "items": ["w02d3-05", "w02d3-12"]},
+        {"en": "Because I'm tired.", "el": "Γιατί είμαι κουρασμένος.", "items": ["w02d3-05", "w02d2-13"]},
+        {"en": "How much is it?", "el": "Πόσο είναι;", "items": ["w02d3-06"]},
+        {"en": "Who is he?", "el": "Ποιος είναι αυτός;", "items": ["w02d3-07"]},
+        {"en": "Who is she?", "el": "Ποια είναι αυτή;", "items": ["w02d3-07"]},
+        {"en": "I don't know.", "el": "Δεν ξέρω.", "items": ["w02d3-10"]},
+        {"en": "Do you know where uncle is?", "el": "Ξέρεις πού είναι ο θείος;", "items": ["w02d3-11", "w02d3-02"]},
+        {"en": "I know! He's at home.", "el": "Ξέρω! Είναι στο σπίτι.", "items": ["w02d3-09", "w02d1-07"]},
+        {"en": "Today? No, tomorrow.", "el": "Σήμερα; Όχι, αύριο.", "items": ["w02d3-12", "w02d3-13"]},
+        {"en": "Tomorrow, after the meal.", "el": "Αύριο, μετά το φαγητό.", "items": ["w02d3-13", "w02d3-14"]},
+        {"en": "Where are you from, grandpa?", "el": "Από πού είσαι, παππού;", "items": ["w02d1-01"]},
+        {"en": "Where do you live now?", "el": "Πού μένεις τώρα;", "items": ["w02d1-04", "w02d1-13"]},
+        {"en": "Is it far? I don't know.", "el": "Είναι μακριά; Δεν ξέρω.", "items": ["w02d1-11", "w02d3-10"]},
+        {"en": "Sorry, what does «χωριό» mean?", "el": "Συγγνώμη, τι σημαίνει «χωριό»;", "items": ["w01d4-06", "w01d4-07", "w02d3-01"]},
+        {"en": "I don't understand. Again, please.", "el": "Δεν καταλαβαίνω. Ξανά, παρακαλώ.", "items": ["w01d4-02", "w01d4-05"]}
+      ]
+    },
+    "build": {
+      "minutes": 8,
+      "drills": [
+        {"type": "match", "q": "Match the question words.", "pairs": [["τι;", "what?"], ["πού;", "where?"], ["πότε;", "when?"], ["πώς;", "how?"], ["γιατί;", "why?"], ["πόσο;", "how much?"]], "items": ["w02d3-01", "w02d3-02", "w02d3-03", "w02d3-04", "w02d3-05", "w02d3-06"]},
+        {"type": "gap", "el": "___ μένεις; Στο Παγκράτι.", "options": ["Πότε", "Πού", "Τι"], "answer": 1, "items": ["w02d3-02", "w02d1-04"]},
+        {"type": "gap", "el": "___ είναι το φαγητό; Μετά.", "options": ["Πότε", "Ποια", "Πού"], "answer": 0, "items": ["w02d3-03", "w02d3-14"]},
+        {"type": "gap", "el": "___ είναι αυτή; Η θεία μου.", "options": ["Ποιος", "Τι", "Ποια"], "answer": 2, "why": "ποια for a woman.", "items": ["w02d3-07"]},
+        {"type": "mc", "q": "Grandma asks «Γιατί δεν τρως;» (Why aren't you eating?). You answer:", "options": ["Αύριο.", "Στο σπίτι.", "Γιατί χόρτασα!"], "answer": 2, "items": ["w02d3-05", "w01d5-10"]},
+        {"type": "order", "en": "Do you know where grandma is?", "tokens": ["Ξέρεις", "πού", "είναι", "η", "γιαγιά;"], "items": ["w02d3-11", "w02d3-02"]},
+        {"type": "transform", "q": "Say you don't know.", "from": "Ξέρω.", "el": "Δεν ξέρω.", "items": ["w02d3-10", "w02d3-09"]},
+        {"type": "gap", "el": "Σήμερα όχι. ___!", "en": "Not today. Tomorrow!", "options": ["Αύριο", "Τώρα", "Εδώ"], "answer": 0, "items": ["w02d3-13", "w02d1-13"]},
+        {"type": "order", "en": "What is this called?", "tokens": ["Πώς", "το", "λένε", "αυτό;"], "items": ["w01d4-08", "w02d3-04"]},
+        {"type": "mc", "q": "Which one asks 'when?'", "options": ["ποτέ", "πότε;"], "answer": 1, "why": "ποτέ, with the mark at the end, means 'never'.", "items": ["w02d3-03"]},
+        {"type": "gap", "el": "Η κυρία Σούλα είναι ___ την Κέρκυρα.", "options": ["στην", "από", "στο"], "answer": 1, "items": ["w02d1-09", "w02d1-02"]},
+        {"type": "mc", "q": "You hear a word you don't know. You ask:", "options": ["Τι σημαίνει;", "Πού είναι;", "Πόσο είναι;"], "answer": 0, "items": ["w01d4-07"]},
+        {"type": "transform", "q": "Ask your aunt the question that gets this answer.", "from": "Μένω στο Παγκράτι.", "el": "Πού μένεις;", "items": ["w02d1-04", "w02d3-02"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "παππούς Γιώργος", "who": "your grandfather, 82, from Kypseli in Athens. Speaks fast, loves old stories, calls you παλικάρι μου."},
+      "setting": "His living room in Kypseli. He tells a story about the old neighbourhood but gives only half the information each time, until you ask.",
+      "goals": [
+        "Ask at least five questions, each with a different question word.",
+        "Ask «Γιατί;» and understand his «Γιατί…» answer.",
+        "Say «Δεν ξέρω» when he asks you something you don't know.",
+        "Ask what one word means."
+      ],
+      "opener": "Παλικάρι μου, ξέρεις τι είναι αυτό;"
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Interview a relative with five questions, each starting with a different question word (τι, πού, πότε, πώς, ποιος / ποια, πόσο, γιατί). Note one word from each answer.",
+      "phrases": [
+        {"el": "Πού μένεις;", "en": "Where do you live?"},
+        {"el": "Τι κάνεις σήμερα;", "en": "What are you doing today?"},
+        {"el": "Πότε είναι το φαγητό;", "en": "When is the meal?"},
+        {"el": "Ποιος είναι αυτός;", "en": "Who is he?"},
+        {"el": "Γιατί;", "en": "Why?"}
+      ],
+      "relativeNote": {"el": "Σου κάνω πέντε ερωτήσεις. Απάντα σιγά και με απλά λόγια.", "en": "I'll ask you five questions. Answer slowly and in simple words."},
+      "selfCheck": [
+        "Five questions, five different question words.",
+        "I understood at least three answers.",
+        "I wrote down one word from each answer."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text grandma three questions about tomorrow: what she is doing, where she will be, and when the meal is.",
+      "model": {"el": "Γεια σου, γιαγιά! Τι κάνεις αύριο; Πού είσαι, στο σπίτι; Πότε είναι το φαγητό;", "en": "Hi, grandma! What are you doing tomorrow? Where will you be, at home? When is the meal?"},
+      "checklist": [
+        "Each question ends with ;",
+        "πού keeps its stress mark when it asks.",
+        "The question word comes first."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Αύριο", "en": "Tomorrow: a note from aunt Eleni"},
+      "text": [
+        {"el": "Κρις, αύριο:", "en": "Chris, tomorrow:"},
+        {"el": "Πρώτα καφές με τη γιαγιά, στην Κυψέλη.", "en": "First, coffee with grandma, in Kypseli."},
+        {"el": "Μετά φαγητό στο σπίτι, με τον θείο Νίκο.", "en": "Then a meal at home, with uncle Nikos."},
+        {"el": "Ο παππούς δεν είναι εκεί. Γιατί; Είναι στο χωριό!", "en": "Grandpa isn't there. Why? He's in the village!"},
+        {"el": "Πότε γυρνάει; Δεν ξέρω!", "en": "When is he coming back? I don't know!"},
+        {"el": "Φιλιά, θεία Ελένη", "en": "Love, aunt Eleni"}
+      ],
+      "gloss": [
+        {"el": "πρώτα", "en": "first"},
+        {"el": "γυρνάει", "en": "he comes back"},
+        {"el": "φιλιά", "en": "kisses: a warm way to sign off"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What comes first tomorrow?", "options": ["A meal at home", "Coffee with grandma", "A trip to the village"], "answer": 1},
+        {"type": "tf", "q": "Grandpa will be at the coffee.", "answer": false, "why": "«Ο παππούς δεν είναι εκεί.»"},
+        {"type": "mc", "q": "When is grandpa back?", "options": ["Tomorrow", "After the meal", "Eleni doesn't know"], "answer": 2}
+      ],
+      "retell": "Tell tomorrow's plan aloud from memory: 60 seconds, then 45. Then ask three questions about it, each with a different question word, in 20."
+    }
+  }
+}

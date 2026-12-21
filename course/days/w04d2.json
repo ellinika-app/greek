@@ -1,0 +1,188 @@
+{
+  "id": "w04d2",
+  "week": 4,
+  "day": 2,
+  "kind": "lesson",
+  "art": "cafe",
+  "title": "I want to, I can, I must",
+  "canDo": "I can say what I want to do, can do and have to do.",
+  "grammarId": "g-w04d2",
+  "items": [
+    {"id": "w04d2-01", "type": "chunk", "el": "θέλω να πάω", "en": "I want to go", "note": "Both verbs carry the person: θέλεις να πας, θέλουμε να πάμε."},
+    {"id": "w04d2-02", "type": "word", "el": "μπορώ", "en": "I can", "note": "μπορώ, μπορείς, μπορεί: like ευχαριστώ."},
+    {"id": "w04d2-03", "type": "word", "el": "μπορείς;", "en": "can you?"},
+    {"id": "w04d2-04", "type": "chunk", "el": "δεν μπορώ", "en": "I can't"},
+    {"id": "w04d2-05", "type": "chunk", "el": "πρέπει να", "en": "must, have to", "note": "πρέπει never changes: πρέπει να φύγω, πρέπει να φύγεις."},
+    {"id": "w04d2-06", "type": "chunk", "el": "να έρθω", "en": "(to) come", "note": "Θέλω να έρθω = I want to come. To 'you': να έρθεις."},
+    {"id": "w04d2-07", "type": "chunk", "el": "να φύγω", "en": "(to) leave", "note": "Πρέπει να φύγω = I have to go now."},
+    {"id": "w04d2-08", "type": "chunk", "el": "να φάω", "en": "(to) eat", "note": "The short form of τρώω."},
+    {"id": "w04d2-09", "type": "chunk", "el": "να πιω", "en": "(to) drink", "note": "The short form of πίνω. One syllable, so no stress mark."},
+    {"id": "w04d2-10", "type": "chunk", "el": "να δω", "en": "(to) see"},
+    {"id": "w04d2-11", "type": "chunk", "el": "θέλω να σε δω", "en": "I want to see you", "note": "σε = you, placed before the verb."},
+    {"id": "w04d2-12", "type": "chunk", "el": "θέλεις να πάμε για καφέ;", "en": "do you want to go for a coffee?", "note": "The everyday invitation. πάμε = we go."},
+    {"id": "w04d2-13", "type": "word", "el": "μαζί", "en": "together"},
+    {"id": "w04d2-14", "type": "word", "el": "πρώτα", "en": "first", "link": "As in 'proto-' and 'prototype'."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Θέλεις να πάμε για καφέ;", "en": "Do you want to go for a coffee?"},
+      "setting": "Your cousin Dafni calls on a Saturday. She wants to go for a coffee in Koukaki right now. You can, but you have to work first.",
+      "speakers": {"A": {"name": "ξαδέρφη Δάφνη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Θέλεις να πάμε για καφέ; Τώρα, στο Κουκάκι!", "en": "Hey, Chris! Do you want to go for a coffee? Now, in Koukaki!"},
+        {"s": "B", "el": "Γεια σου, Δάφνη! Τώρα δεν μπορώ. Δουλεύω.", "en": "Hi, Dafni! I can't now. I'm working."},
+        {"s": "A", "el": "Σοβαρά; Είναι Σάββατο!", "en": "Seriously? It's Saturday!"},
+        {"s": "B", "el": "Ξέρω, ξέρω! Πρώτα πρέπει να κάνω λίγη δουλειά.", "en": "I know, I know! First I have to do a bit of work."},
+        {"s": "A", "el": "Εντάξει. Τι ώρα μπορείς;", "en": "OK. What time can you?"},
+        {"s": "B", "el": "Στις έξι μπορώ. Μπορείς εσύ;", "en": "At six I can. Can you?"},
+        {"s": "A", "el": "Στις έξι, ναι. Και μετά; Θέλεις να φάμε κάτι μαζί;", "en": "At six, yes. And after? Do you want to eat something together?"},
+        {"s": "B", "el": "Ναι, θέλω να φάω σουβλάκι! Πεινάω πολύ.", "en": "Yes, I want to eat souvlaki! I'm very hungry."},
+        {"s": "A", "el": "Πάντα πεινάς εσύ! Εγώ θέλω να πιω μια μπίρα.", "en": "You're always hungry! I want to drink a beer."},
+        {"s": "B", "el": "Ωραία. Στις εννιά πρέπει να φύγω, γιατί αύριο δουλεύω.", "en": "Good. At nine I have to leave, because I work tomorrow."},
+        {"s": "A", "el": "Καλά, καλά. Θέλω να σε δω, Κρις! Στις έξι, λοιπόν.", "en": "Fine, fine. I want to see you, Chris! At six, then."},
+        {"s": "B", "el": "Στις έξι, στο Κουκάκι. Γεια!", "en": "At six, in Koukaki. Bye!"}
+      ],
+      "gloss": [
+        {"el": "σοβαρά;", "en": "seriously?"},
+        {"el": "λίγη δουλειά", "en": "a bit of work"},
+        {"el": "κάτι", "en": "something"},
+        {"el": "πάντα", "en": "always"},
+        {"el": "καλά, καλά", "en": "fine, fine (giving in)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Why can't Chris go now?", "options": ["He is tired", "He is working", "He is eating"], "answer": 1, "items": ["w04d2-04"]},
+        {"type": "mc", "q": "What time do they meet?", "options": ["At five", "At nine", "At six"], "answer": 2, "items": ["w04d2-02", "w04d2-03"]},
+        {"type": "tf", "q": "Dafni wants to eat something together after the coffee.", "answer": true, "why": "«Θέλεις να φάμε κάτι μαζί;»", "items": ["w04d2-08", "w04d2-13"]},
+        {"type": "mc", "q": "What does Dafni want to drink?", "options": ["A beer", "A coffee", "Water"], "answer": 0, "items": ["w04d2-09"]},
+        {"type": "mc", "q": "Why must Chris leave at nine?", "options": ["Grandma is waiting", "He works tomorrow", "He is tired"], "answer": 1, "items": ["w04d2-05", "w04d2-07"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "θέλω να πάω", "en": "I want to go"},
+      "explain": "English says 'I want to go'. Greek has no 'to go': both verbs carry the person, joined by να. θέλω να πάω, θέλεις να πας, θέλουμε να πάμε. μπορώ works the same way: μπορώ να έρθω. πρέπει να never changes: πρέπει να φύγω, πρέπει να φύγεις. The verb after να often has a short form (να φάω from τρώω, να πιω from πίνω). Learn these as whole phrases for now; week 6 shows the system.",
+      "examples": [
+        {"el": "Θέλω να πάω για καφέ.", "en": "I want to go for a coffee."},
+        {"el": "Μπορείς να έρθεις αύριο;", "en": "Can you come tomorrow?"},
+        {"el": "Δεν μπορώ, πρέπει να φύγω.", "en": "I can't, I have to leave."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I want to go.", "el": "Θέλω να πάω.", "items": ["w04d2-01"]},
+        {"en": "Do you want to go for a coffee?", "el": "Θέλεις να πάμε για καφέ;", "items": ["w04d2-12"]},
+        {"en": "I can.", "el": "Μπορώ.", "items": ["w04d2-02"]},
+        {"en": "Can you?", "el": "Μπορείς;", "items": ["w04d2-03"]},
+        {"en": "I can't now. I'm working.", "el": "Τώρα δεν μπορώ. Δουλεύω.", "items": ["w04d2-04", "w02d2-02"]},
+        {"en": "I have to leave.", "el": "Πρέπει να φύγω.", "items": ["w04d2-05", "w04d2-07"]},
+        {"en": "I want to come.", "el": "Θέλω να έρθω.", "items": ["w04d2-06"]},
+        {"en": "Can you come at six?", "el": "Μπορείς να έρθεις στις έξι;", "items": ["w04d2-03", "w04d2-06"]},
+        {"en": "First I have to do a bit of work.", "el": "Πρώτα πρέπει να κάνω λίγη δουλειά.", "items": ["w04d2-14", "w04d2-05", "w02d2-04", "w02d2-01"]},
+        {"en": "I want to see you, grandma!", "el": "Θέλω να σε δω, γιαγιά!", "items": ["w04d2-11"]},
+        {"en": "I want to see the Acropolis.", "el": "Θέλω να δω την Ακρόπολη.", "items": ["w04d2-10"]},
+        {"en": "I want to eat fish.", "el": "Θέλω να φάω ψάρι.", "items": ["w04d2-08", "w03d1-07"]},
+        {"en": "I'm thirsty. I want to drink water.", "el": "Διψάω. Θέλω να πιω νερό.", "items": ["w03d3-04", "w04d2-09"]},
+        {"en": "Do you want us to go together?", "el": "Θέλεις να πάμε μαζί;", "items": ["w04d2-12", "w04d2-13"]},
+        {"en": "First I have to go to the street market.", "el": "Πρώτα πρέπει να πάω στη λαϊκή.", "items": ["w04d2-14", "w04d2-05", "w03d5-10"]},
+        {"en": "Half a kilo of olives, please.", "el": "Μισό κιλό ελιές, παρακαλώ.", "items": ["w03d5-07", "w03d5-04"]},
+        {"en": "Are the tomatoes fresh?", "el": "Οι ντομάτες είναι φρέσκες;", "items": ["w03d5-01", "w03d4-06"]},
+        {"en": "I can't come. I have a lot of work.", "el": "Δεν μπορώ να έρθω. Έχω πολλή δουλειά.", "items": ["w04d2-04", "w04d2-06", "w02d2-12"]},
+        {"en": "I'm a bit tired. I want to go home.", "el": "Είμαι λίγο κουρασμένος. Θέλω να πάω σπίτι.", "items": ["w02d2-14", "w04d2-01"]},
+        {"en": "How's work going? It's going well.", "el": "Πώς πάει η δουλειά; Καλά πάει.", "items": ["w02d2-10", "w02d2-11"]},
+        {"en": "A table for four, please.", "el": "Ένα τραπέζι για τέσσερις, παρακαλώ.", "items": ["w03d3-09"]},
+        {"en": "A beer for me.", "el": "Μια μπίρα για μένα.", "items": ["w03d3-13", "w03d3-12"]},
+        {"en": "Can you speak more slowly?", "el": "Μπορείς να μιλάς πιο σιγά;", "items": ["w04d2-03", "w01d4-04"], "note": "να μιλάς, not a short form: 'keep speaking slowly'."}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Θέλω να ___ για καφέ.", "en": "I want to go for a coffee.", "options": ["πάω", "πας", "πάει"], "answer": 0, "why": "Both verbs say 'I': θέλω να πάω.", "items": ["w04d2-01"]},
+        {"type": "gap", "el": "Θέλεις να ___;", "en": "Do you want to come?", "options": ["έρθω", "έρθεις", "φύγω"], "answer": 1, "why": "θέλεις is 'you', so έρθεις too.", "items": ["w04d2-06"]},
+        {"type": "gap", "el": "___ να φύγω. Είναι αργά.", "en": "I have to leave. It's late.", "options": ["Μπορείς", "Πρέπει", "Θέλεις"], "answer": 1, "items": ["w04d2-05", "w04d2-07", "w02d5-14"]},
+        {"type": "order", "en": "I want to see you.", "tokens": ["Θέλω", "να", "σε", "δω."], "items": ["w04d2-11"]},
+        {"type": "order", "en": "Do you want to go for a coffee?", "tokens": ["Θέλεις", "να", "πάμε", "για", "καφέ;"], "items": ["w04d2-12"]},
+        {"type": "match", "q": "Match the phrase to its meaning.", "pairs": [["να φάω", "to eat"], ["να πιω", "to drink"], ["να δω", "to see"], ["να φύγω", "to leave"], ["να έρθω", "to come"]], "items": ["w04d2-08", "w04d2-09", "w04d2-10", "w04d2-07", "w04d2-06"]},
+        {"type": "mc", "q": "Dafni: «Μπορείς στις πέντε;» You can't.", "options": ["Ναι, μπορώ.", "Μπορείς;", "Δεν μπορώ, συγγνώμη."], "answer": 2, "items": ["w04d2-04", "w04d2-02", "w04d2-03"]},
+        {"type": "transform", "q": {"el": "Ρώτα την ξαδέρφη σου.", "en": "Ask your cousin."}, "from": "Μπορώ να έρθω.", "el": "Μπορείς να έρθεις;", "items": ["w04d2-02", "w04d2-03", "w04d2-06"]},
+        {"type": "transform", "q": "Make it negative.", "from": "Μπορώ να φάω.", "el": "Δεν μπορώ να φάω.", "items": ["w04d2-04", "w04d2-08"]},
+        {"type": "mc", "q": "Which one means 'together'?", "options": ["μαζί", "πρώτα", "μετά"], "answer": 0, "items": ["w04d2-13", "w04d2-14"]},
+        {"type": "gap", "el": "___ τρώμε, μετά πίνουμε καφέ.", "en": "First we eat, then we drink coffee.", "options": ["Μαζί", "Μπορώ", "Πρώτα"], "answer": 2, "items": ["w04d2-14", "w03d3-05", "w03d3-06"]},
+        {"type": "gap", "el": "Θέλω να ___ λίγο νερό. Διψάω!", "options": ["φάω", "πιω", "δω"], "answer": 1, "items": ["w04d2-09", "w03d3-04"]},
+        {"type": "gap", "el": "Πόσο ___ οι ντομάτες;", "options": ["κάνει", "κάνω", "κάνουν"], "answer": 2, "why": "Several things: πόσο κάνουν;", "items": ["w03d5-08", "w03d5-01"]},
+        {"type": "mc", "q": "Your aunt asks «Τι δουλειά κάνεις;». You answer:", "options": ["Καλά πάει.", "Έχω δική μου εταιρεία.", "Πολλή δουλειά."], "answer": 1, "items": ["w02d2-03", "w02d2-07"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "ξαδέρφη Δάφνη", "who": "your cousin, 30, lives in Koukaki and works in marketing. Quick and casual: έλα ρε, τέλεια, σοβαρά;"},
+      "setting": "A phone call on a Saturday afternoon. She suggests things to do today and tonight; you say what you want to do, what you can and what you must do first.",
+      "goals": [
+        "Say one thing you want to do with «Θέλω να…».",
+        "Say one thing you can't do with «Δεν μπορώ…».",
+        {"el": "Πες ένα «Πρώτα πρέπει να…».", "en": "Say one thing you must do first."},
+        "Agree on a time to meet."
+      ],
+      "opener": "Έλα ρε Κρις! Τι κάνεις; Θέλεις να πάμε για καφέ;",
+      "twist": "Once you agree a time, she remembers she has to leave early tonight and asks to meet an hour sooner."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Tell a relative, in person, on a call or by voice note, one thing you want to do today, one you can't do and one you must do. Then ask them the same three things.",
+      "phrases": [
+        {"el": "Σήμερα θέλω να πάω για καφέ.", "en": "Today I want to go for a coffee."},
+        {"el": "Δεν μπορώ να έρθω το βράδυ.", "en": "I can't come in the evening."},
+        {"el": "Πρώτα πρέπει να κάνω λίγη δουλειά.", "en": "First I have to do a bit of work."},
+        {"el": "Εσύ τι θέλεις να κάνεις σήμερα;", "en": "What do you want to do today?"},
+        {"el": "Μπορείς να έρθεις αύριο;", "en": "Can you come tomorrow?"}
+      ],
+      "relativeNote": {"el": "Μαθαίνω «θέλω να», «μπορώ να» και «πρέπει να». Ρώτα με τι θέλω να κάνω σήμερα και διόρθωσέ με.", "en": "I'm learning 'I want to', 'I can' and 'I must'. Ask me what I want to do today and correct me."},
+      "selfCheck": [
+        {"el": "Θέλω να, μπορώ, πρέπει να: και τα τρία!", "en": "I want to, I can, I must: all three!"},
+        "I asked them the same three things.",
+        "Both verbs carried the person: θέλω να πάω, not θέλω να πάει."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "A text to your cousin Dafni: you want to come, but first you have to work. Say what time you can.",
+      "model": {"el": "Έλα, Δάφνη! Θέλω να έρθω! Πρώτα πρέπει να κάνω λίγη δουλειά. Μπορώ στις εφτά. Εντάξει;", "en": "Hey, Dafni! I want to come! First I have to do a bit of work. I can at seven. OK?"},
+      "checklist": [
+        "Both verbs carry the person: θέλω να έρθω.",
+        "πρέπει stays the same.",
+        "The question ends with ;"
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Μηνύματα με τη Δάφνη", "en": "Texts with Dafni"},
+      "text": [
+        {"el": "Δάφνη: Έλα! Θέλεις να πάμε σινεμά απόψε;", "en": "Dafni: Hey! Do you want to go to the cinema tonight?"},
+        {"el": "Κρις: Απόψε δεν μπορώ, έχω πολλή δουλειά.", "en": "Chris: I can't tonight, I have a lot of work."},
+        {"el": "Δάφνη: Ωχ! Και αύριο;", "en": "Dafni: Oh no! And tomorrow?"},
+        {"el": "Κρις: Αύριο μπορώ. Θέλω να σε δω!", "en": "Chris: Tomorrow I can. I want to see you!"},
+        {"el": "Δάφνη: Τέλεια! Πρώτα σινεμά και μετά να φάμε κάτι;", "en": "Dafni: Perfect! First the cinema and then shall we eat something?"},
+        {"el": "Κρις: Ναι, μαζί! Στις οχτώ;", "en": "Chris: Yes, together! At eight?"},
+        {"el": "Δάφνη: Στις οχτώ, στο Κουκάκι. Φιλιά!", "en": "Dafni: At eight, in Koukaki. Love!"}
+      ],
+      "gloss": [
+        {"el": "σινεμά", "en": "cinema"},
+        {"el": "ωχ", "en": "oh no"},
+        {"el": "τέλεια", "en": "perfect"},
+        {"el": "φιλιά", "en": "kisses: a warm sign-off"}
+      ],
+      "questions": [
+        {"type": "tf", "q": "Chris can go to the cinema tonight.", "answer": false, "why": "«Απόψε δεν μπορώ.»"},
+        {"type": "mc", "q": "When do they go?", "options": ["Tonight", "Tomorrow", "On Sunday"], "answer": 1},
+        {"type": "mc", "q": "What do they do after the cinema?", "options": ["Go home", "Drink coffee", "Eat something"], "answer": 2}
+      ],
+      "retell": "Tell the plan aloud as Chris: what you can't do tonight, what you want to do tomorrow, and when. 60 seconds, then 45, then 30."
+    }
+  }
+}

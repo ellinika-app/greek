@@ -1,0 +1,191 @@
+{
+  "id": "w05d1",
+  "week": 5,
+  "day": 1,
+  "kind": "lesson",
+  "art": "yesterday",
+  "title": "I was, I had",
+  "canDo": "I can say where I was and how something was.",
+  "grammarId": "g-w05d1",
+  "items": [
+    {"id": "w05d1-01", "type": "word", "el": "χθες", "en": "yesterday", "note": "One syllable, so no stress mark."},
+    {"id": "w05d1-02", "type": "word", "el": "ήμουν", "en": "I was"},
+    {"id": "w05d1-03", "type": "word", "el": "ήσουν;", "en": "were you?"},
+    {"id": "w05d1-04", "type": "word", "el": "ήταν", "en": "he / she / it was; they were", "note": "One form for 'he, she, it' and 'they'."},
+    {"id": "w05d1-05", "type": "word", "el": "ήμασταν", "en": "we were"},
+    {"id": "w05d1-06", "type": "word", "el": "είχα", "en": "I had", "note": "είχα, είχες, είχε, είχαμε: the past of έχω."},
+    {"id": "w05d1-07", "type": "word", "el": "είχε", "en": "he / she had; there was", "ex": {"el": "Η ταβέρνα είχε πολύ καλό ψάρι.", "en": "The taverna had very good fish."}},
+    {"id": "w05d1-08", "type": "chunk", "el": "πού ήσουν;", "en": "where were you?"},
+    {"id": "w05d1-09", "type": "chunk", "el": "πώς ήταν;", "en": "how was it?"},
+    {"id": "w05d1-10", "type": "chunk", "el": "ήταν ωραία", "en": "it was nice", "note": "ωραία here means 'nicely': a nice time. About one thing you can also say ήταν ωραίο (το φαγητό)."},
+    {"id": "w05d1-11", "type": "word", "el": "προχθές", "en": "the day before yesterday"},
+    {"id": "w05d1-12", "type": "word", "el": "πέρσι", "en": "last year"},
+    {"id": "w05d1-13", "type": "chunk", "el": "πριν από δύο μέρες", "en": "two days ago", "note": "Also πριν από μία εβδομάδα, a week ago."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Πού ήσουν χθες;", "en": "Where were you yesterday?"},
+      "setting": "Grandma Maria called you yesterday and you didn't answer. Today she calls again.",
+      "speakers": {"A": {"name": "γιαγιά Μαρία", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Κρις! Πού ήσουν χθες; Σε πήρα τηλέφωνο δύο φορές!", "en": "Chris! Where were you yesterday? I called you twice!"},
+        {"s": "B", "el": "Συγγνώμη, γιαγιά! Χθες ήμουν στη δουλειά. Είχα πολλή δουλειά.", "en": "Sorry, grandma! Yesterday I was at work. I had a lot of work."},
+        {"s": "A", "el": "Και το βράδυ; Πού ήσουν το βράδυ;", "en": "And in the evening? Where were you in the evening?"},
+        {"s": "B", "el": "Το βράδυ ήμουν με τη Δάφνη στο Κουκάκι.", "en": "In the evening I was with Dafni in Koukaki."},
+        {"s": "A", "el": "Α, ωραία! Και πώς ήταν;", "en": "Ah, nice! And how was it?"},
+        {"s": "B", "el": "Ήταν ωραία. Ήμασταν σε μια ταβέρνα.", "en": "It was nice. We were at a taverna."},
+        {"s": "A", "el": "Είχε καλό φαγητό;", "en": "Was the food good?"},
+        {"s": "B", "el": "Ναι, πολύ νόστιμο! Αλλά ήταν λίγο ακριβή.", "en": "Yes, very tasty! But it was a bit expensive."},
+        {"s": "A", "el": "Ακριβή; Έλα σπίτι να φας! Εγώ μαγειρεύω κάθε μέρα.", "en": "Expensive? Come home and eat! I cook every day."},
+        {"s": "B", "el": "Το ξέρω, γιαγιά! Προχθές ήμουν σπίτι σου.", "en": "I know, grandma! The day before yesterday I was at your place."},
+        {"s": "A", "el": "Ναι, ναι. Ο παππούς ήταν άρρωστος πριν από δύο μέρες.", "en": "Yes, yes. Grandpa was ill two days ago."},
+        {"s": "B", "el": "Ωχ! Και τώρα πώς είναι;", "en": "Oh no! And how is he now?"},
+        {"s": "A", "el": "Τώρα μια χαρά, δόξα τω Θεώ. Έλα αύριο, έχω φαγητό!", "en": "Fine now, thank God. Come tomorrow, I've got food!"},
+        {"s": "B", "el": "Θα έρθω, γιαγιά. Τα λέμε αύριο!", "en": "I'll come, grandma. See you tomorrow!"}
+      ],
+      "gloss": [
+        {"el": "σε πήρα τηλέφωνο", "en": "I called you"},
+        {"el": "δύο φορές", "en": "twice"},
+        {"el": "να φας", "en": "(to) eat (said to you)"},
+        {"el": "μαγειρεύω", "en": "I cook"},
+        {"el": "άρρωστος", "en": "ill"},
+        {"el": "δόξα τω Θεώ", "en": "thank God (a fixed old phrase)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού ήταν ο Κρις χθες;", "en": "Where was Chris yesterday?"}, "options": ["Στη δουλειά", "Στη γιαγιά", "Στο χωριό"], "answer": 0, "items": ["w05d1-01", "w05d1-04"]},
+        {"type": "mc", "q": "Who was he with in the evening?", "options": ["Uncle Nikos", "Grandpa", "Dafni"], "answer": 2, "items": ["w05d1-02"]},
+        {"type": "mc", "q": {"el": "Πώς ήταν η ταβέρνα;", "en": "How was the taverna?"}, "options": ["Φτηνή", "Κρύα", "Ωραία, αλλά λίγο ακριβή"], "answer": 2, "items": ["w05d1-09", "w05d1-10", "w05d1-07"]},
+        {"type": "tf", "q": {"el": "Ο Κρις ήταν στη γιαγιά προχθές.", "en": "Chris was at grandma's the day before yesterday."}, "answer": true, "why": "«Προχθές ήμουν σπίτι σου.»", "items": ["w05d1-11"]},
+        {"type": "tf", "q": "Grandpa is still ill today.", "answer": false, "why": "«Τώρα μια χαρά, δόξα τω Θεώ.»", "items": ["w05d1-13"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "ήμουν, είχα", "en": "I was, I had"},
+      "explain": "The past of είμαι has its own forms: ήμουν (I was), ήσουν (you were), ήταν (he, she, it was, and also they were), ήμασταν (we were). The past of έχω takes the usual past endings: είχα, είχες, είχε, είχαμε. Questions and 'not' work as in the present: Ήσουν σπίτι; Δεν ήμουν εκεί. In all of them the stress sits on the first syllable.",
+      "examples": [
+        {"el": "Χθες ήμουν στη δουλειά.", "en": "Yesterday I was at work."},
+        {"el": "Πού ήσουν, παιδί μου;", "en": "Where were you, my dear?"},
+        {"el": "Είχα πολλή δουλειά.", "en": "I had a lot of work."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Yesterday I was at work.", "el": "Χθες ήμουν στη δουλειά.", "items": ["w05d1-01", "w05d1-02", "w02d2-01"]},
+        {"en": "Where were you, grandma?", "el": "Πού ήσουν, γιαγιά;", "items": ["w05d1-08"]},
+        {"en": "Were you at home?", "el": "Ήσουν σπίτι;", "items": ["w05d1-03"]},
+        {"en": "How was it?", "el": "Πώς ήταν;", "items": ["w05d1-09"]},
+        {"en": "It was nice.", "el": "Ήταν ωραία.", "items": ["w05d1-10"]},
+        {"en": "We were all together.", "el": "Ήμασταν όλοι μαζί.", "items": ["w05d1-05", "w04d4-08"]},
+        {"en": "I had a lot of work.", "el": "Είχα πολλή δουλειά.", "items": ["w05d1-06", "w02d2-12"]},
+        {"en": "The taverna had very good fish.", "el": "Η ταβέρνα είχε πολύ καλό ψάρι.", "items": ["w05d1-07", "w03d1-07"]},
+        {"en": "The day before yesterday I was in Piraeus.", "el": "Προχθές ήμουν στον Πειραιά.", "items": ["w05d1-11", "w05d1-02"]},
+        {"en": "Last year grandpa was in Corfu.", "el": "Πέρσι ο παππούς ήταν στην Κέρκυρα.", "items": ["w05d1-12", "w05d1-04"]},
+        {"en": "Two days ago I was at the street market.", "el": "Πριν από δύο μέρες ήμουν στη λαϊκή.", "items": ["w05d1-13", "w05d1-02"]},
+        {"en": "Did you have a lot of work yesterday?", "el": "Είχες πολλή δουλειά χθες;", "items": ["w05d1-06", "w05d1-01"]},
+        {"en": "I was tired.", "el": "Ήμουν κουρασμένος.", "items": ["w05d1-02", "w02d2-13"]},
+        {"en": "The coffee was cold!", "el": "Ο καφές ήταν κρύος!", "items": ["w05d1-04", "w03d4-05"]},
+        {"en": "Where were you two days ago?", "el": "Πού ήσουν πριν από δύο μέρες;", "items": ["w05d1-08", "w05d1-13"]},
+        {"en": "The day before yesterday we were at grandma's.", "el": "Προχθές ήμασταν στη γιαγιά.", "items": ["w05d1-11", "w05d1-05"]},
+        {"en": "Do you like the taverna?", "el": "Σου αρέσει η ταβέρνα;", "items": ["w03d1-03", "w03d3-07"]},
+        {"en": "I like fish very much, but I don't like meat.", "el": "Μου αρέσει πάρα πολύ το ψάρι, αλλά δεν μου αρέσει το κρέας.", "items": ["w03d1-01", "w03d1-14", "w03d1-04", "w03d1-06"]},
+        {"en": "How about we all eat together on Saturday?", "el": "Τι λες να φάμε όλοι μαζί το Σάββατο;", "items": ["w04d4-02"]},
+        {"en": "Where shall we meet? At my place?", "el": "Πού θα βρεθούμε; Στο σπίτι μου;", "items": ["w04d4-05", "w04d4-06"]},
+        {"en": "Agreed! What should I bring?", "el": "Σύμφωνοι! Τι να φέρω;", "items": ["w04d4-11", "w04d4-13"]},
+        {"en": "I want to see you, grandma!", "el": "Θέλω να σε δω, γιαγιά!", "items": ["w04d2-11"]},
+        {"en": "First I have to eat.", "el": "Πρώτα πρέπει να φάω.", "items": ["w04d2-14", "w04d2-05", "w04d2-08"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Χθες ___ στη δουλειά.", "en": "Yesterday I was at work.", "options": ["είμαι", "ήμουν", "ήσουν"], "answer": 1, "items": ["w05d1-02", "w05d1-01"]},
+        {"type": "gap", "el": "Πού ___, γιαγιά;", "en": "Where were you, grandma?", "options": ["ήσουν", "ήμουν", "ήταν"], "answer": 0, "items": ["w05d1-08", "w05d1-03"]},
+        {"type": "gap", "el": "Η Δάφνη και ο Νίκος ___ στην ταβέρνα.", "options": ["ήμασταν", "ήσουν", "ήταν"], "answer": 2, "why": "ήταν is both 'he / she was' and 'they were'.", "items": ["w05d1-04"]},
+        {"type": "transform", "q": {"el": "Πες το για χθες.", "en": "Say it about yesterday."}, "from": "Σήμερα είμαι στο σπίτι.", "el": "Χθες ήμουν στο σπίτι.", "items": ["w05d1-01", "w05d1-02"]},
+        {"type": "transform", "q": {"el": "Πες το για χθες.", "en": "Say it about yesterday."}, "from": "Έχω πολλή δουλειά.", "el": "Χθες είχα πολλή δουλειά.", "items": ["w05d1-06"]},
+        {"type": "match", "q": "Now and then.", "pairs": [["είμαι", "ήμουν"], ["είσαι", "ήσουν"], ["είναι", "ήταν"], ["είμαστε", "ήμασταν"], ["έχω", "είχα"]], "items": ["w05d1-02", "w05d1-03", "w05d1-04", "w05d1-05", "w05d1-06", "w02d4-11"]},
+        {"type": "order", "en": "How was it? It was nice.", "tokens": ["Πώς", "ήταν;", "Ήταν", "ωραία."], "items": ["w05d1-09", "w05d1-10"]},
+        {"type": "mc", "q": "Today is Friday. «Προχθές» was:", "options": ["Thursday", "Wednesday", "Saturday"], "answer": 1, "items": ["w05d1-11", "w04d1-05", "w04d1-03"]},
+        {"type": "mc", "q": {"el": "«Πέρσι» σημαίνει:", "en": "«Πέρσι» means:"}, "options": ["last year", "last week", "two days ago"], "answer": 0, "items": ["w05d1-12", "w05d1-13"]},
+        {"type": "gap", "el": "Η ταβέρνα ___ πολύ καλό ψάρι.", "options": ["ήταν", "είχα", "είχε"], "answer": 2, "items": ["w05d1-07"]},
+        {"type": "mc", "q": "Grandma asks «Πώς ήταν;». You say:", "options": ["Ήταν ωραία!", "Ήμουν εκεί.", "Πού ήσουν;"], "answer": 0, "items": ["w05d1-10", "w05d1-09"]},
+        {"type": "gap", "el": "Τι ___ να φάμε όλοι μαζί;", "options": ["λες", "λέω", "πάμε"], "answer": 0, "items": ["w04d4-02"]},
+        {"type": "mc", "q": "You agree to the plan:", "options": ["Τι λες;", "Σύμφωνοι!", "Πού θα βρεθούμε;"], "answer": 1, "items": ["w04d4-11", "w04d4-01", "w04d4-05"]},
+        {"type": "gap", "el": "Δεν μου ___ το κρέας.", "options": ["αρέσουν", "αρέσω", "αρέσει"], "answer": 2, "items": ["w03d1-04", "w03d1-06"]},
+        {"type": "gap", "el": "Μου ___ τα φρούτα.", "options": ["αρέσει", "αρέσουν", "αγαπάω"], "answer": 1, "why": "Several things: μου αρέσουν.", "items": ["w03d1-02", "w03d1-10"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "γιαγιά Μαρία", "who": "your grandmother, 80, from Kypseli in Athens. Cooks for ten, says παιδί μου and πουλάκι μου, worries that you are too thin."},
+      "setting": "She calls. She rang you yesterday and you didn't answer. She asks where you were yesterday, who with, and how it was.",
+      "goals": [
+        {"el": "Πες πού ήσουν χθες.", "en": "Say where you were yesterday."},
+        "Say who you were with and how it was.",
+        "Ask grandma where she was: «Εσύ πού ήσουν;»",
+        "Use προχθές or πριν από δύο μέρες once."
+      ],
+      "opener": "Κρις, παιδί μου! Πού ήσουν χθες; Σε πήρα τηλέφωνο!",
+      "twist": "She is sure you were at a party all night; correct her kindly: «Όχι, γιαγιά, ήμουν…»."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative where they were yesterday and how it was. Then tell them the same about you: where you were, who with, and how it was.",
+      "phrases": [
+        {"el": "Πού ήσουν χθες;", "en": "Where were you yesterday?"},
+        {"el": "Πώς ήταν;", "en": "How was it?"},
+        {"el": "Χθες ήμουν στη δουλειά.", "en": "Yesterday I was at work."},
+        {"el": "Ήταν ωραία.", "en": "It was nice."},
+        {"el": "Είχα πολλή δουλειά.", "en": "I had a lot of work."},
+        {"el": "Προχθές ήμασταν όλοι μαζί.", "en": "The day before yesterday we were all together."}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω «ήμουν» και «είχα». Ρώτα με πού ήμουν χθες και διόρθωσέ με.", "en": "Today I'm learning «ήμουν» and «είχα». Ask me where I was yesterday and correct me."},
+      "selfCheck": [
+        {"el": "«Πού ήσουν;» και «Πώς ήταν;»: ναι!", "en": "I asked «Πού ήσουν;» and «Πώς ήταν;»."},
+        "I said where I was and who with.",
+        "I used ήμουν, not είμαι, for yesterday."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Μήνυμα στη γιαγιά: συγγνώμη, χθες ήμουν στη δουλειά.", "en": "A text to grandma: sorry, yesterday you were at work and had a lot to do."},
+      "model": {"el": "Γιαγιά, συγγνώμη! Χθες ήμουν στη δουλειά και είχα πάρα πολλή δουλειά. Θα σε πάρω τηλέφωνο απόψε.", "en": "Grandma, sorry! Yesterday I was at work and I had loads of work. I'll call you tonight."},
+      "checklist": [
+        "ήμουν and είχα, both in the past.",
+        "πολλή with δουλειά: δουλειά is feminine.",
+        "A promise with θα at the end."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ένα μήνυμα από τη γιαγιά", "en": "A message from grandma"},
+      "text": [
+        {"el": "Κρις, πού ήσουν; Σε πήρα τηλέφωνο δύο φορές!", "en": "Chris, where were you? I called you twice!"},
+        {"el": "Ήσουν στη δουλειά;", "en": "Were you at work?"},
+        {"el": "Χθες ήμασταν όλοι εδώ: ο παππούς, η θεία Ελένη, η Δάφνη.", "en": "Yesterday we were all here: grandpa, aunt Eleni, Dafni."},
+        {"el": "Είχα γεμιστά και γλυκό.", "en": "I had stuffed vegetables and a dessert."},
+        {"el": "Ήταν πολύ ωραία, αλλά εσύ δεν ήσουν εδώ!", "en": "It was very nice, but you weren't here!"},
+        {"el": "Πάρε με τηλέφωνο, παιδί μου.", "en": "Call me, my dear."}
+      ],
+      "gloss": [
+        {"el": "σε πήρα τηλέφωνο", "en": "I called you"},
+        {"el": "δύο φορές", "en": "twice"},
+        {"el": "γεμιστά", "en": "tomatoes and peppers stuffed with rice"},
+        {"el": "πάρε με", "en": "call me"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How many times did grandma call?", "options": ["Once", "Twice", "Three times"], "answer": 1},
+        {"type": "tf", "q": {"el": "Ο παππούς ήταν εκεί χθες.", "en": "Grandpa was there yesterday."}, "answer": true},
+        {"type": "mc", "q": {"el": "Τι είχε η γιαγιά;", "en": "What food did grandma have?"}, "options": ["Ψάρι και σαλάτα", "Γεμιστά και γλυκό", "Παστίτσιο"], "answer": 1}
+      ],
+      "retell": "Answer grandma aloud from memory: where you were, what you had to do, and that you'll call. 60 seconds, then 45, then 30."
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "id": "a17",
+  "group": "Family and the wedding",
+  "title": {
+    "el": "Γνωριμία με τους συγγενείς",
+    "en": "Meeting relatives for the first time"
+  },
+  "canDo": {
+    "el": "Μπορώ να γνωρίσω νέους συγγενείς, να ξέρω πότε λέω «εσείς» και πότε «εσύ», να γνωρίσω κάποιον σε κάποιον και να απαντήσω στις ερωτήσεις τους.",
+    "en": "I can meet new relatives, know when to use εσείς and when εσύ, introduce people to each other and answer their questions."
+  },
+  "items": [
+    {
+      "id": "a17-01",
+      "type": "chunk",
+      "el": "να σου γνωρίσω…",
+      "en": "let me introduce you to…",
+      "say": "να σου γνωρίσω",
+      "note": "To an older stranger: να σας γνωρίσω…",
+      "ex": {
+        "el": "Να σου γνωρίσω τη θεία μου, την Ελένη.",
+        "en": "Let me introduce you to my aunt, Eleni."
+      }
+    },
+    {
+      "id": "a17-02",
+      "type": "chunk",
+      "el": "έλα να σε φιλήσω!",
+      "en": "come here, let me kiss you!",
+      "note": "What older relatives say on meeting you. A kiss on each cheek."
+    },
+    {
+      "id": "a17-03",
+      "type": "chunk",
+      "el": "επιτέλους γνωριστήκαμε!",
+      "en": "at last we meet!"
+    },
+    {
+      "id": "a17-04",
+      "type": "chunk",
+      "el": "έχω ακούσει πολλά για σένα",
+      "en": "I've heard a lot about you",
+      "note": "Polite: έχω ακούσει πολλά για εσάς."
+    },
+    {
+      "id": "a17-05",
+      "type": "chunk",
+      "el": "τι σου είναι…;",
+      "en": "how is … related to you?",
+      "say": "τι σου είναι",
+      "ex": {
+        "el": "Τι σου είναι ο Νίκος; — Θείος μου.",
+        "en": "How is Nikos related to you? — He's my uncle."
+      }
+    },
+    {
+      "id": "a17-06",
+      "type": "chunk",
+      "el": "μοιάζεις στον…",
+      "en": "you look like…",
+      "say": "μοιάζεις στον",
+      "note": "μοιάζω σε: to look like.",
+      "ex": {
+        "el": "Μοιάζεις στον παππού σου!",
+        "en": "You look like your grandfather!"
+      }
+    },
+    {
+      "id": "a17-07",
+      "type": "chunk",
+      "el": "να με λες…",
+      "en": "call me…",
+      "say": "να με λες",
+      "note": "How someone older offers εσύ: Θεία να με λες! Γιαγιά να με λες!"
+    },
+    {
+      "id": "a17-08",
+      "type": "chunk",
+      "el": "πόσο καιρό θα μείνεις;",
+      "en": "how long are you staying?",
+      "note": "You will hear it at every table. Answer with your own length of stay; the sample in this lesson is Δύο εβδομάδες, περίπου."
+    }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": {
+      "el": "Η θεία του γαμπρού",
+      "en": "The groom's aunt"
+    },
+    "setting": {
+      "el": "Στο σπίτι της θείας Ελένης, δύο μέρες πριν από τον γάμο. Οι δύο οικογένειες πίνουν καφέ. Ο Κρις γνωρίζει την κυρία Σοφία, τη θεία του γαμπρού, για πρώτη φορά.",
+      "en": "At aunt Eleni's house, two days before the wedding. The two families are having coffee. Chris meets Mrs Sofia, the groom's aunt, for the first time."
+    },
+    "speakers": {
+      "A": {
+        "name": "κυρία Σοφία",
+        "voice": "mid"
+      },
+      "B": {
+        "name": "Κρις",
+        "voice": "low"
+      }
+    },
+    "lines": [
+      {
+        "s": "A",
+        "el": "Αυτός είναι ο Κρις; Επιτέλους γνωριστήκαμε!",
+        "en": "Is this Chris? At last we meet!"
+      },
+      {
+        "s": "B",
+        "el": "Καλησπέρα σας, κυρία Σοφία. Χάρηκα πολύ.",
+        "en": "Good evening, Mrs Sofia. Very nice to meet you."
+      },
+      {
+        "s": "A",
+        "el": "Τι «κυρία Σοφία» και «σας»; Τώρα είμαστε συγγενείς! Θεία να με λες! Έλα να σε φιλήσω!",
+        "en": "What's all this «Mrs Sofia» and «σας»? We're family now! Call me auntie! Come here, let me kiss you!"
+      },
+      {
+        "s": "B",
+        "el": "Εντάξει, θεία Σοφία!",
+        "en": "OK, aunt Sofia!"
+      },
+      {
+        "s": "A",
+        "el": "Έχω ακούσει πολλά για σένα. Η Ελένη μιλάει για σένα όλη μέρα!",
+        "en": "I've heard a lot about you. Eleni talks about you all day!"
+      },
+      {
+        "s": "B",
+        "el": "Αλήθεια; Καλά πράγματα, ελπίζω!",
+        "en": "Really? Good things, I hope!"
+      },
+      {
+        "s": "A",
+        "el": "Μόνο καλά! Για στάσου… Μοιάζεις στον παππού σου, στον Γιώργο! Τον γνώρισα πριν από λίγο.",
+        "en": "Only good! Wait a second… You look like your grandfather, Giorgos! I met him a little while ago."
+      },
+      {
+        "s": "B",
+        "el": "Αυτό μου λένε όλοι!",
+        "en": "Everyone tells me that!"
+      },
+      {
+        "s": "A",
+        "el": "Και πόσο καιρό θα μείνεις;",
+        "en": "And how long are you staying?"
+      },
+      {
+        "s": "B",
+        "el": "Δύο εβδομάδες, περίπου.",
+        "en": "Two weeks, roughly."
+      },
+      {
+        "s": "A",
+        "el": "Λίγο είναι! Να έρθεις να μας δεις. Θα κάνω τραπέζι!",
+        "en": "That's not long! Come and see us. I'll have everyone over for a meal!"
+      },
+      {
+        "s": "B",
+        "el": "Ευχαριστώ, θεία! Πες μου, ποιος είναι αυτός, με το άσπρο πουκάμισο;",
+        "en": "Thank you, auntie! Tell me, who's that, in the white shirt?"
+      },
+      {
+        "s": "A",
+        "el": "Ο άντρας μου, ο Στάθης! Δεν τον ξέρεις; Έλα να σου τον γνωρίσω!",
+        "en": "My husband, Stathis! You don't know him? Come, let me introduce him to you!"
+      },
+      {
+        "s": "B",
+        "el": "Πάμε! Πρώτη φορά τον βλέπω.",
+        "en": "Let's go! It's the first time I've seen him."
+      }
+    ],
+    "gloss": [
+      {
+        "el": "τι «κυρία Σοφία»;",
+        "en": "what's this «Mrs Sofia»?"
+      },
+      {
+        "el": "τώρα είμαστε συγγενείς",
+        "en": "we're family now"
+      },
+      {
+        "el": "θεία να με λες",
+        "en": "call me auntie"
+      },
+      {
+        "el": "για στάσου",
+        "en": "wait a second"
+      },
+      {
+        "el": "θα κάνω τραπέζι",
+        "en": "I'll have everyone over for a meal"
+      },
+      {
+        "el": "να σου τον γνωρίσω",
+        "en": "let me introduce him to you"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": {
+          "el": "Πώς μιλάει ο Κρις στην κυρία Σοφία στην αρχή;",
+          "en": "How does Chris speak to Mrs Sofia at first?"
+        },
+        "options": [
+          "Στον ενικό: «Γεια σου, θεία!»",
+          "Στον πληθυντικό: «Καλησπέρα σας, κυρία Σοφία.»",
+          "Δεν μιλάει."
+        ],
+        "answer": 1,
+        "items": [
+          "w01d1-04",
+          "w09d1-05"
+        ]
+      },
+      {
+        "type": "tf",
+        "q": {
+          "el": "Η κυρία Σοφία θέλει ο Κρις να της μιλάει στον ενικό.",
+          "en": "Mrs Sofia wants Chris to use εσύ with her."
+        },
+        "answer": true,
+        "why": "«Θεία να με λες!»",
+        "items": [
+          "a17-07"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": {
+          "el": "Σε ποιον μοιάζει ο Κρις, λέει η κυρία Σοφία;",
+          "en": "Who does Chris look like, according to Mrs Sofia?"
+        },
+        "options": [
+          "Στον θείο Νίκο",
+          "Στη γιαγιά Μαρία",
+          "Στον παππού Γιώργο"
+        ],
+        "answer": 2,
+        "items": [
+          "a17-06",
+          "w01d2-04"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": {
+          "el": "Πόσο καιρό θα μείνει ο Κρις;",
+          "en": "How long is Chris staying?"
+        },
+        "options": [
+          "Δύο εβδομάδες, περίπου",
+          "Μία εβδομάδα",
+          "Έναν μήνα"
+        ],
+        "answer": 0,
+        "items": [
+          "a17-08",
+          "w04d1-09",
+          "w09d2-13"
+        ]
+      },
+      {
+        "type": "mc",
+        "q": {
+          "el": "Ποιος είναι ο άντρας με το άσπρο πουκάμισο;",
+          "en": "Who is the man in the white shirt?"
+        },
+        "options": [
+          "Ο κουμπάρος",
+          "Ο γαμπρός",
+          "Ο άντρας της, ο Στάθης"
+        ],
+        "answer": 2,
+        "items": [
+          "w07d3-09",
+          "w06d2-03"
+        ]
+      }
+    ],
+    "shadow": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+    ]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      {
+        "en": "At last we meet! Very nice to meet you.",
+        "el": "Επιτέλους γνωριστήκαμε! Χάρηκα πολύ.",
+        "items": [
+          "a17-03",
+          "w09d1-05"
+        ]
+      },
+      {
+        "en": "I've heard a lot about you, auntie.",
+        "el": "Έχω ακούσει πολλά για σένα, θεία.",
+        "items": [
+          "a17-04",
+          "w01d2-05"
+        ]
+      },
+      {
+        "en": "The same to an older guest you have just met (polite).",
+        "el": "Έχω ακούσει πολλά για εσάς.",
+        "items": [
+          "a17-04"
+        ]
+      },
+      {
+        "en": "To a friend your age: let me introduce you to my aunt, Eleni.",
+        "el": "Να σου γνωρίσω τη θεία μου, την Ελένη.",
+        "items": [
+          "a17-01",
+          "w01d2-05",
+          "w01d2-13"
+        ]
+      },
+      {
+        "en": "To an older stranger: let me introduce my grandmother.",
+        "el": "Να σας γνωρίσω τη γιαγιά μου.",
+        "items": [
+          "a17-01",
+          "w01d2-03"
+        ]
+      },
+      {
+        "en": "Ask a woman your age at the party how the groom is related to her.",
+        "el": "Τι σου είναι ο γαμπρός;",
+        "items": [
+          "a17-05",
+          "w11d1-12"
+        ]
+      },
+      {
+        "en": "Who do I look like? My grandfather?",
+        "el": "Σε ποιον μοιάζω; Στον παππού μου;",
+        "items": [
+          "a17-06",
+          "w01d2-04"
+        ]
+      },
+      {
+        "en": "Ask a guest your age who has come from abroad how long he is staying.",
+        "el": "Πόσο καιρό θα μείνεις;",
+        "items": [
+          "a17-08"
+        ]
+      },
+      {
+        "en": "You are asked how long you're staying. Sample answer: about two weeks. (Then say your own.)",
+        "el": "Δύο εβδομάδες, περίπου.",
+        "items": [
+          "w04d1-09",
+          "w09d2-13"
+        ]
+      },
+      {
+        "en": "Tell someone your age to call you Chris.",
+        "el": "Να με λες Κρις!",
+        "items": [
+          "a17-07",
+          "w06d1-09"
+        ]
+      },
+      {
+        "en": "Uncle, who's that, in the black jacket?",
+        "el": "Θείε, ποιος είναι αυτός, με το μαύρο μπουφάν;",
+        "items": [
+          "w01d2-12",
+          "w06d2-06",
+          "w06d2-14"
+        ]
+      },
+      {
+        "en": "To an older guest: very nice to meet you, Mrs Frosso. I'm Chris, a relative of the bride.",
+        "el": "Χάρηκα πολύ, κυρία Φρόσω. Είμαι ο Κρις, συγγενής της νύφης.",
+        "items": [
+          "w09d1-05",
+          "w11d2-01"
+        ]
+      }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": {
+      "name": "κυρία Φρόσω",
+      "who": "the groom's grandmother, 78, from Κέρκυρα. Sharp, warm and a little nosy. She meets Chris for the first time. She starts with εσείς like him, then soon says «Γιαγιά να με λες!» and moves to εσύ.",
+      "address": "εσείς"
+    },
+    "setting": "θεία Ελένη's house in Παγκράτι, two days before the family wedding of Μαρίνα and Αλέξης. The two families meet over coffee and sweets. θεία Ελένη introduces Chris to the groom's grandmother. Chris is a guest and close family of the bride.",
+    "goals": [
+      {
+        "el": "Χαιρέτησε ευγενικά και πες ποιος είσαι.",
+        "en": "Greet her politely and say who you are."
+      },
+      {
+        "el": "Ρώτα τι της είναι ο γαμπρός. Μετά γνώρισέ της κάποιον: «Να σας γνωρίσω…».",
+        "en": "Ask how the groom is related to her. Then introduce someone to her: «Να σας γνωρίσω…»."
+      },
+      {
+        "el": "Απάντησε στις ερωτήσεις της με απλά λόγια: πόσο καιρό θα μείνεις, τι δουλειά κάνεις.",
+        "en": "Answer her questions simply: how long you're staying, what you do."
+      },
+      {
+        "el": "Όταν σου πει «Γιαγιά να με λες», πέρνα στον ενικό.",
+        "en": "When she says «Γιαγιά να με λες», switch to εσύ."
+      }
+    ],
+    "opener": "Καλησπέρα σας! Εσείς πρέπει να είστε ο Κρις. Χάρηκα πολύ!",
+    "twist": "After a while she says he looks exactly like someone in her own family and asks if they are related; Chris must explain politely that they are not. Then she insists he eat another sweet («Φάε, παιδί μου!») after he has said he is full: he must refuse kindly, or give in with good grace."
+  }
+}

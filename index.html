@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ελληνικά</title>
+<meta name="description" content="A 12-week course in everyday Athenian Greek.">
+<meta name="theme-color" content="#F5F2EC">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Ελληνικά">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="app/style.css">
+<script>
+// Apply the saved theme before the first paint.
+try { var t = JSON.parse(localStorage.getItem('greek.v1') || '{}').settings; if (t && t.theme && t.theme !== 'auto') document.documentElement.setAttribute('data-theme', t.theme); } catch (e) {}
+</script>
+</head>
+<body>
+<div id="app"><div class="loading"><div class="spin"></div></div></div>
+<noscript><p style="padding:24px">This course needs JavaScript switched on.</p></noscript>
+<script src="app/translit.js"></script>
+<script src="app/srs.js"></script>
+<script src="app/prompt.js"></script>
+<script src="app/core.js"></script>
+<script src="app/audio.js"></script>
+<script src="app/art.js"></script>
+<script src="app/ui.js"></script>
+<script src="app/questions.js"></script>
+<script src="app/flows.js"></script>
+<script src="app/steps.js"></script>
+<script src="app/app.js"></script>
+</body>
+</html>

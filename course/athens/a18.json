@@ -1,0 +1,126 @@
+{
+  "id": "a18",
+  "group": "Family and the wedding",
+  "title": { "el": "Η μέρα πριν από τον γάμο", "en": "The day before the wedding" },
+  "canDo": {
+    "el": "Μπορώ να προσφέρω βοήθεια, να καταλάβω γρήγορες οδηγίες, να ρωτήσω τι να φορέσω και να πω την ευχή πριν από τον γάμο.",
+    "en": "I can offer help, understand quick instructions, ask what to wear and give the wish before the wedding."
+  },
+  "items": [
+    { "id": "a18-01", "type": "chunk", "el": "να βοηθήσω σε κάτι;", "en": "can I help with anything?" },
+    { "id": "a18-02", "type": "chunk", "el": "πού να το βάλω;", "en": "where shall I put it?", "note": "Plural things: πού να τα βάλω; feminine plural: πού να τις βάλω;" },
+    { "id": "a18-03", "type": "word", "el": "πρόσεχε!", "en": "careful!", "note": "Polite or to several: προσέχετε!" },
+    { "id": "a18-04", "type": "word", "el": "οι μπομπονιέρες", "en": "wedding favours", "note": "Traditionally a small gift for every guest: sugared almonds in tulle or in a little box." },
+    { "id": "a18-05", "type": "word", "el": "τα κουφέτα", "en": "sugared almonds", "note": "Traditionally an odd number in each favour." },
+    { "id": "a18-06", "type": "word", "el": "το κοστούμι", "en": "suit" },
+    { "id": "a18-07", "type": "word", "el": "η γραβάτα", "en": "tie" },
+    { "id": "a18-08", "type": "chunk", "el": "τι να φορέσω;", "en": "what shall I wear?" },
+    { "id": "a18-09", "type": "chunk", "el": "καλά στέφανα!", "en": "good crowns! (to a couple before their wedding)", "note": "Before the wedding. Afterwards it is Να ζήσετε! Reply: Ευχαριστούμε!" }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Πολλή δουλειά!", "en": "Lots to do!" },
+    "setting": {
+      "el": "Στο σπίτι της θείας Ελένης, την παραμονή του γάμου. Παντού κουτιά, κουφέτα και ρούχα.",
+      "en": "At aunt Eleni's house, the day before the wedding. Boxes, sugared almonds and clothes everywhere."
+    },
+    "speakers": {
+      "A": { "name": "θεία Ελένη", "voice": "high" },
+      "B": { "name": "Κρις", "voice": "low" }
+    },
+    "lines": [
+      { "s": "A", "el": "Κρις, ήρθες; Μπράβο! Έχουμε πολλή δουλειά σήμερα.", "en": "Chris, you're here? Good! We've got a lot to do today." },
+      { "s": "B", "el": "Γεια σου, θεία! Να βοηθήσω σε κάτι;", "en": "Hi, auntie! Can I help with anything?" },
+      { "s": "A", "el": "Ναι! Τις μπομπονιέρες. Βάζεις πέντε κουφέτα σε κάθε μία. Πέντε, όχι τέσσερα!", "en": "Yes! The favours. You put five sugared almonds in each one. Five, not four!" },
+      { "s": "B", "el": "Γιατί πέντε;", "en": "Why five?" },
+      { "s": "A", "el": "Έτσι λέει το έθιμο. Το πέντε δεν μοιράζεται στα δύο, όπως το ζευγάρι!", "en": "That's the custom. Five can't be split in two, like the couple!" },
+      { "s": "B", "el": "Ωραίο! Και μετά, πού να τις βάλω;", "en": "Nice! And afterwards, where shall I put them?" },
+      { "s": "A", "el": "Στο μεγάλο κουτί, εκεί. Πρόσεχε, μην πέσουν!", "en": "In the big box, there. Careful, don't drop them!" },
+      { "s": "B", "el": "Εντάξει. Θεία, τι να φορέσω αύριο; Το μαύρο κοστούμι είναι εντάξει;", "en": "OK. Auntie, what shall I wear tomorrow? Is the black suit all right?" },
+      { "s": "A", "el": "Το μαύρο, βέβαια, με άσπρο πουκάμισο. Γραβάτα έχεις;", "en": "The black one, of course, with a white shirt. Have you got a tie?" },
+      { "s": "B", "el": "Ωχ! Ξέχασα να αγοράσω!", "en": "Oh no! I forgot to buy one!" },
+      { "s": "A", "el": "Δεν πειράζει, ο θείος σου έχει πολλές. Και φέρε μου το πουκάμισο, να σου το σιδερώσω.", "en": "Never mind, your uncle has plenty. And bring me the shirt, so I can iron it for you." },
+      { "s": "B", "el": "Ευχαριστώ, θεία! Α, με πήρε τηλέφωνο η Μαρίνα. Είναι λίγο αγχωμένη.", "en": "Thanks, auntie! Oh, Marina called me. She's a bit stressed." },
+      { "s": "A", "el": "Βέβαια, αύριο είναι η μεγάλη μέρα! Πάρ' την κι εσύ ένα τηλέφωνο και πες της «Καλά στέφανα!».", "en": "Of course, tomorrow's the big day! Give her a call too and say «Καλά στέφανα!»." },
+      { "s": "B", "el": "Θα την πάρω τώρα! Και μετά, τα κουφέτα.", "en": "I'll call her now! And then, the sugared almonds." }
+    ],
+    "gloss": [
+      { "el": "έτσι λέει το έθιμο", "en": "that's the custom, that's tradition" },
+      { "el": "δεν μοιράζεται στα δύο", "en": "can't be split in two" },
+      { "el": "το ζευγάρι", "en": "the couple" },
+      { "el": "μην πέσουν", "en": "don't let them fall" },
+      { "el": "να σου το σιδερώσω", "en": "so I can iron it for you" },
+      { "el": "η μεγάλη μέρα", "en": "the big day" }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": { "el": "Πόσα κουφέτα βάζει ο Κρις σε κάθε μπομπονιέρα;", "en": "How many sugared almonds does Chris put in each favour?" },
+        "options": ["Τέσσερα", "Πέντε", "Δύο"],
+        "answer": 1,
+        "items": ["a18-05", "a18-04", "w01d4-12"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Γιατί πέντε, λέει η θεία;", "en": "Why five, according to aunt Eleni?" },
+        "options": ["Είναι έθιμο: το πέντε δεν μοιράζεται στα δύο", "Γιατί είναι φτηνά", "Γιατί το θέλει η νύφη"],
+        "answer": 0,
+        "items": ["w02d3-05"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Ο Κρις έχει γραβάτα.", "en": "Chris has a tie." },
+        "answer": false,
+        "why": "«Ξέχασα να αγοράσω!»",
+        "items": ["a18-07", "w10d2-09"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Τι θα κάνει η θεία με το πουκάμισο;", "en": "What will aunt do with the shirt?" },
+        "options": ["Θα το πλύνει.", "Θα το αγοράσει.", "Θα το σιδερώσει."],
+        "answer": 2,
+        "items": ["w06d2-03"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Η Μαρίνα είναι λίγο αγχωμένη.", "en": "Marina is a bit stressed." },
+        "answer": true,
+        "items": ["w08d5-02"]
+      }
+    ],
+    "shadow": [1, 3, 5, 7, 9, 11, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Auntie, can I help with anything?", "el": "Θεία, να βοηθήσω σε κάτι;", "items": ["a18-01", "w01d2-05"] },
+      { "en": "Where shall I put the favours?", "el": "Πού να βάλω τις μπομπονιέρες;", "items": ["a18-02", "a18-04"] },
+      { "en": "Careful! It's hot!", "el": "Πρόσεχε! Είναι ζεστό!", "items": ["a18-03", "w03d4-04"] },
+      { "en": "How many sugared almonds in each one? Five?", "el": "Πόσα κουφέτα σε κάθε μία; Πέντε;", "items": ["a18-05", "w01d4-12"] },
+      { "en": "What shall I wear tomorrow? A suit?", "el": "Τι να φορέσω αύριο; Κοστούμι;", "items": ["a18-08", "w02d3-13", "a18-06"] },
+      { "en": "I forgot to buy a tie!", "el": "Ξέχασα να αγοράσω γραβάτα!", "items": ["w10d2-09", "w06d3-01", "a18-07"] },
+      { "en": "Can I try on uncle's tie?", "el": "Μπορώ να δοκιμάσω τη γραβάτα του θείου;", "items": ["w06d2-09", "a18-07"] },
+      { "en": "The suit doesn't fit me. It's a bit big.", "el": "Το κοστούμι δεν μου κάνει. Είναι λίγο μεγάλο.", "items": ["a18-06", "w06d2-11", "w03d4-02"] },
+      { "en": "To the bride: Marina, good crowns! Tomorrow's the big day!", "el": "Μαρίνα, καλά στέφανα! Αύριο είναι η μεγάλη μέρα!", "items": ["a18-09", "w02d5-09"] },
+      { "en": "To the groom, the wish for a wedding ahead.", "el": "Αλέξη, η ώρα η καλή!", "items": ["w11d1-04"] },
+      { "en": "To the bride: don't worry, everything will be fine!", "el": "Μην ανησυχείς, όλα θα πάνε καλά!", "items": ["w07d2-13", "w08d5-13"] },
+      { "en": "I'm getting ready. I'll be there in five minutes.", "el": "Ετοιμάζομαι. Φτάνω σε πέντε λεπτά.", "items": ["w08d1-13", "w04d5-14"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": {
+      "name": "θεία Ελένη",
+      "who": "your aunt, 58, from Παγκράτι. Today she is in charge of everything: warm but busy, gives quick orders («Φέρε», «Βάλε», «Πρόσεχε!», «Άσ' το εκεί»), calls you αγόρι μου."
+    },
+    "setting": "Her house the day before the family wedding of Μαρίνα and Αλέξης. Favours to fill, boxes to carry, clothes to check for tomorrow. Chris arrives to help.",
+    "goals": [
+      { "el": "Ρώτα πώς να βοηθήσεις και κάνε ό,τι σου λέει.", "en": "Ask how you can help and do what she says." },
+      { "el": "Ρώτα πού να βάλεις τα πράγματα.", "en": "Ask where to put things." },
+      { "el": "Ρώτα τι να φορέσεις αύριο και πες τι έχεις.", "en": "Ask what to wear tomorrow and say what you have." },
+      { "el": "Πες τη σωστή ευχή για τη νύφη και τον γαμπρό πριν από τον γάμο.", "en": "Give the right wish for the bride and groom before the wedding." }
+    ],
+    "opener": "Έλα, αγόρι μου, μπες! Έχουμε πολλή δουλειά! Πάρε αυτό το κουτί.",
+    "twist": "In the middle she gets a phone call: the flowers for the church will be late and θείος Νίκος has the car. She asks Chris to go with Δάφνη to pick something up from a shop in Κολωνάκι, and he must ask exactly what, where and by what time."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "a07",
+  "group": "Eating and drinking",
+  "title": { "el": "Στον φούρνο και στο περίπτερο", "en": "At the bakery and the kiosk" },
+  "canDo": { "el": "Αγοράζω ψωμί και πίτες στον φούρνο, και ό,τι χρειάζομαι από το περίπτερο.", "en": "I can buy bread and pies at the bakery, and what I need from the kiosk." },
+  "items": [
+    { "id": "a07-01", "type": "word", "el": "η τυρόπιτα", "en": "cheese pie" },
+    { "id": "a07-02", "type": "word", "el": "η σπανακόπιτα", "en": "spinach pie" },
+    { "id": "a07-03", "type": "word", "el": "το κουλούρι", "en": "sesame bread ring", "note": "A favourite quick breakfast. Plural: τα κουλούρια." },
+    { "id": "a07-04", "type": "chunk", "el": "να σας το κόψω;", "en": "shall I slice it for you?", "note": "The question about your loaf of bread. Answer: Ναι, παρακαλώ. or Όχι, ευχαριστώ." },
+    { "id": "a07-05", "type": "chunk", "el": "ένα μπουκάλι νερό", "en": "a bottle of water", "note": "το μπουκάλι = bottle. You may hear: Μικρό ή μεγάλο;" },
+    { "id": "a07-06", "type": "word", "el": "ο φορτιστής", "en": "charger (for a phone)", "ex": { "el": "Έχετε φορτιστή για κινητό;", "en": "Do you have a phone charger?" } },
+    { "id": "a07-07", "type": "word", "el": "η εφημερίδα", "en": "newspaper" },
+    { "id": "a07-08", "type": "chunk", "el": "πόσο πάει;", "en": "how much is it? (casual)", "reg": "casual", "passive": true, "note": "Shop talk you will hear, often at the λαϊκή: Πόσο πάει το κιλό; For you, πόσο κάνει; works everywhere." }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Πρωινό από τον φούρνο", "en": "Breakfast from the bakery" },
+    "setting": { "el": "Ένας φούρνος στο Παγκράτι, νωρίς το πρωί. Ο Κρις παίρνει πρωινό για όλο το σπίτι.", "en": "A bakery in Pagrati, early in the morning. Chris is buying breakfast for the whole house." },
+    "speakers": { "A": { "name": "κυρία Βάσω", "voice": "high" }, "B": { "name": "Κρις", "voice": "mid" } },
+    "lines": [
+      { "s": "A", "el": "Καλημέρα! Ορίστε;", "en": "Good morning! Yes, please?" },
+      { "s": "B", "el": "Καλημέρα σας. Ένα ψωμί, παρακαλώ. Αυτό εκεί, το μεγάλο.", "en": "Good morning. A loaf of bread, please. That one there, the big one." },
+      { "s": "A", "el": "Αυτό; Να σας το κόψω;", "en": "This one? Shall I slice it for you?" },
+      { "s": "B", "el": "Ναι, παρακαλώ. Έχετε τυρόπιτες;", "en": "Yes, please. Do you have cheese pies?" },
+      { "s": "A", "el": "Έχουμε τυρόπιτες, σπανακόπιτες, κουλούρια… Όλα ζεστά, μόλις βγήκαν.", "en": "We have cheese pies, spinach pies, sesame rings… All hot, just out of the oven." },
+      { "s": "B", "el": "Τέλεια! Δύο τυρόπιτες, μία σπανακόπιτα και τρία κουλούρια.", "en": "Perfect! Two cheese pies, one spinach pie and three sesame rings." },
+      { "s": "A", "el": "Αμέσως. Κάτι άλλο;", "en": "Right away. Anything else?" },
+      { "s": "B", "el": "Όχι, αυτά. Πόσο κάνουν;", "en": "No, that's all. How much are they?" },
+      { "s": "A", "el": "Δέκα ευρώ, όλα μαζί.", "en": "Ten euros, all together." },
+      { "s": "B", "el": "Ορίστε. Συγγνώμη, έχω πενήντα.", "en": "Here you are. Sorry, I've got a fifty." },
+      { "s": "A", "el": "Ωχ, πενήντα; Δεν έχω ρέστα τόσο πρωί… Έχετε κάρτα;", "en": "Oh, a fifty? I don't have change this early… Do you have a card?" },
+      { "s": "B", "el": "Ναι, έχω. Με κάρτα, τότε.", "en": "Yes, I do. By card, then." },
+      { "s": "A", "el": "Ωραία. Ορίστε η σακούλα σας. Καλή σας μέρα!", "en": "Good. Here's your bag. Have a good day!" },
+      { "s": "B", "el": "Ευχαριστώ, επίσης!", "en": "Thanks, you too!" }
+    ],
+    "gloss": [
+      { "el": "μόλις βγήκαν", "en": "just out (of the oven)" },
+      { "el": "τόσο πρωί", "en": "this early in the morning" },
+      { "el": "καλή σας μέρα", "en": "have a good day (polite)" }
+    ],
+    "questions": [
+      { "type": "mc", "audio": "Να σας το κόψω;", "q": { "el": "Τι ρωτάει η κυρία Βάσω;", "en": "What is Mrs Vaso asking?" }, "options": ["Is it for here?", "Shall I wrap it for you?", "Shall I slice it for you?"], "answer": 2 },
+      { "type": "mc", "q": { "el": "Πόσες τυρόπιτες παίρνει ο Κρις;", "en": "How many cheese pies does Chris get?" }, "options": ["Μία", "Δύο", "Τρεις"], "answer": 1 },
+      { "type": "tf", "q": { "el": "Οι πίτες είναι κρύες.", "en": "The pies are cold." }, "answer": false, "why": "«Όλα ζεστά, μόλις βγήκαν.»", "items": ["w03d4-04", "w03d4-05"] },
+      { "type": "mc", "q": { "el": "Πόσο κάνουν όλα μαζί;", "en": "How much is it all together?" }, "options": ["Δέκα ευρώ", "Πενήντα ευρώ", "Δεκαπέντε ευρώ"], "answer": 0, "items": ["w03d5-08"] },
+      { "type": "mc", "q": { "el": "Γιατί πληρώνει με κάρτα;", "en": "Why does he pay by card?" }, "options": ["Γιατί δεν έχει μετρητά", "Γιατί ο φούρνος δεν έχει ρέστα", "Γιατί είναι πιο εύκολο"], "answer": 1, "items": ["w06d5-04", "w03d2-11"] },
+      { "type": "mc", "audio": "Πόσο πάει το κιλό;", "q": { "el": "Τι ρωτάει ο πελάτης στη λαϊκή;", "en": "What is the customer at the street market asking?" }, "options": ["Where is the kilo?", "How much is it a kilo?", "Is it a full kilo?"], "answer": 1, "items": ["w03d5-06"] }
+    ],
+    "shadow": [1, 3, 5, 7, 11, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "A loaf of bread: that one there, the big one.", "el": "Ένα ψωμί: αυτό εκεί, το μεγάλο.", "items": ["w01d5-04", "w02d1-12", "w03d4-02"] },
+      { "en": "Two cheese pies and one spinach pie.", "el": "Δύο τυρόπιτες και μία σπανακόπιτα.", "items": ["a07-01", "a07-02"] },
+      { "en": "Are the pies hot?", "el": "Είναι ζεστές οι πίτες;", "items": ["w03d4-04"] },
+      { "en": "Three sesame rings, for the kids.", "el": "Τρία κουλούρια, για τα παιδιά.", "items": ["a07-03", "w01d2-07"] },
+      { "en": "That's all. How much are they?", "el": "Αυτά. Πόσο κάνουν;", "items": ["w03d5-13", "w03d5-08"] },
+      { "en": "Sorry, I've only got a fifty.", "el": "Συγγνώμη, έχω μόνο πενήντα ευρώ.", "items": ["w02d4-04", "w03d2-10"] },
+      { "en": "A bottle of water, a small one.", "el": "Ένα μπουκάλι νερό, μικρό.", "items": ["a07-05", "w03d4-03"] },
+      { "en": "Do you have a phone charger?", "el": "Έχετε φορτιστή για κινητό;", "items": ["a07-06", "w10d1-09"] },
+      { "en": "And a newspaper, for my grandpa.", "el": "Και μια εφημερίδα, για τον παππού μου.", "items": ["a07-07", "w01d2-04"] },
+      { "en": "Can I pay by card? I don't have cash.", "el": "Μπορώ να πληρώσω με κάρτα; Δεν έχω μετρητά.", "items": ["w06d5-05", "w03d2-12"] },
+      { "en": "Are you open on Sunday?", "el": "Είστε ανοιχτά την Κυριακή;", "items": ["w06d5-06", "w04d1-07"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": { "name": "κύριος Στέλιος", "who": "runs the kiosk (περίπτερο) on the corner in Pagrati, about 65; knows everyone, talks fast in short clipped phrases, and uses εσείς with customers.", "address": "εσείς" },
+    "setting": "The kiosk on the corner near Aunt Eleni's flat, in the morning. Chris needs water, the newspaper for his grandfather, and a phone charger.",
+    "goals": [
+      { "el": "Αγόρασε νερό και την εφημερίδα για τον παππού.", "en": "Buy water and the newspaper for Grandpa." },
+      { "el": "Ρώτα αν έχει φορτιστή για το κινητό σου.", "en": "Ask if he has a charger for your phone." },
+      { "el": "Ρώτα πόσο κάνουν όλα και πλήρωσε.", "en": "Ask how much it all is and pay." },
+      { "el": "Όταν μιλάει γρήγορα, πες «Πιο σιγά, παρακαλώ» ή «Ορίστε;».", "en": "When he talks fast, say «Πιο σιγά, παρακαλώ» or «Ορίστε;»." }
+    ],
+    "opener": "Καλημέρα! Τι θα πάρουμε;",
+    "twist": "He has chargers, but not the right type for Chris's phone. He says there is a phone shop two streets away that closes soon, and gives quick directions (left at the corner, then the second street on the right, opposite the pharmacy). Chris must repeat the directions back to check them."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "w12d6",
+  "week": 12,
+  "day": 6,
+  "kind": "review",
+  "art": "star",
+  "title": "The speaking paper and the final call",
+  "canDo": "I can hold an unscripted 15-minute call in Greek with a relative and write to them afterwards.",
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 10},
+    "exam": {"minutes": 15, "test": "mock-a2", "skills": ["speaking"]}
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 15,
+      "character": {"name": "Άννα", "who": "the other candidate in the speaking paper of a Greek A2 exam, about Chris's age, friendly and quick. After the role play she steps out of it and becomes the examiner: calm, polite, using εσείς."},
+      "setting": "The speaking paper of the mock A2 exam. First Part C, the role play: you and Άννα have a friend, Άρης, whose birthday is next week, and you plan a party and a present together. Her role card: a party at a taverna on Friday, and concert tickets as the present. His role card: a party at his place on Saturday, and a nice shirt. Agree on one plan: where, when, which present, who brings what. Then she becomes the examiner and asks him six to eight simple personal questions with εσείς, one at a time (his work, a usual day, yesterday, free time, food, why he learns Greek, tomorrow), each needing two or three sentences.",
+      "goals": [
+        {"el": "Πρότεινε το δικό σου σχέδιο και πες γιατί.", "en": "Propose your own plan and say why."},
+        {"el": "Άκου το σχέδιο της Άννας και πες ευγενικά τι προτιμάς.", "en": "Listen to Anna's plan and say politely what you prefer."},
+        {"el": "Συμφώνησε με την Άννα σε ένα σχέδιο: πού, πότε, τι δώρο, ποιος φέρνει τι.", "en": "Agree on one plan: where, when, which present, who brings what."},
+        {"el": "Μετά, απάντησε σε κάθε ερώτηση με δύο ή τρεις προτάσεις.", "en": "Then answer the examiner's questions with two or three sentences each."}
+      ],
+      "opener": "Γεια σου! Λοιπόν, ο Άρης έχει γενέθλια την άλλη εβδομάδα. Τι λες, πού να κάνουμε το πάρτι;",
+      "twist": "When the plan is almost agreed, say that you can't make that day after all, so he has to find another solution with you."
+    },
+    "mission": {
+      "minutes": 25,
+      "task": {"el": "Το τελικό τηλεφώνημα. Πάρε τηλέφωνο έναν συγγενή και μίλα 15 λεπτά, μόνο ελληνικά, χωρίς χαρτί: πώς είσαι, τι έκανες χθες, η δουλειά σου και τα σχέδιά σου, ένα τραπέζι για όλη την οικογένεια. Ο συγγενής θα σου κάνει δύο εκπλήξεις. Στο τέλος, ρώτα τι να διορθώσεις και γράψ' το.", "en": "The final call. Call a relative and talk for 15 minutes, in Greek only, with no notes: how you are, what you did yesterday, your work and your plans, a dinner for the whole family. They will surprise you twice. At the end, ask what to fix and write it down."},
+      "phrases": [
+        {"el": "Τον τελευταίο καιρό… Τώρα… Σε λίγο…", "en": "Lately… Now… Soon…"},
+        {"el": "Χθες πρώτα… μετά… στο τέλος…", "en": "Yesterday first… then… in the end…"},
+        {"el": "Έχω δική μου εταιρεία. Ασχολούμαι με την τεχνητή νοημοσύνη.", "en": "I have my own company. I work in artificial intelligence."},
+        {"el": "Να το αλλάξουμε; Κανένα πρόβλημα. Ας…", "en": "Shall we change it? No problem. Let's…"},
+        {"el": "Συγγνώμη, τι εννοείς; Πού είχαμε μείνει;", "en": "Sorry, what do you mean? Where were we?"},
+        {"el": "Λοιπόν, δεν σε κρατάω άλλο. Χάρηκα πολύ που τα είπαμε!", "en": "Well, I won't keep you any longer. It was so good to talk!"},
+        {"el": "Τι να διορθώσω;", "en": "What should I fix?"}
+      ],
+      "relativeNote": {"el": "Σήμερα είναι το μεγάλο τηλεφώνημα: 15 λεπτά μόνο ελληνικά. Κάνε μου δύο εκπλήξεις: άλλαξε ένα σχέδιο και ρώτα κάτι που δεν περιμένω. Στο τέλος πες μου τι να διορθώσω.", "en": "Today is the big call: 15 minutes in Greek only. Surprise me twice: change a plan and ask something I don't expect. At the end, tell me what to fix."},
+      "selfCheck": [
+        {"el": "Μίλησα 15 λεπτά χωρίς αγγλικά.", "en": "I talked for 15 minutes without English."},
+        {"el": "Μίλησα για χθες, για τώρα και για μετά.", "en": "I talked about yesterday, now and later."},
+        {"el": "Στις δύο εκπλήξεις δεν σταμάτησα.", "en": "I didn't freeze at either surprise."},
+        "I wrote down what they told me to fix."
+      ]
+    },
+    "write": {
+      "minutes": 10,
+      "task": {"el": "Γράψε στον συγγενή σου μετά το τηλεφώνημα: ένα ευχαριστώ, μία διόρθωση που κράτησες, και το σχέδιο για το τραπέζι.", "en": "Write to the relative after the call: thank them, write one correction you are keeping, and the plan for the dinner."},
+      "model": {"el": "Καλησπέρα, θεία! Σε ευχαριστώ πολύ για το τηλεφώνημα. Χάρηκα πάρα πολύ που τα είπαμε. Μιλήσαμε δεκαπέντε λεπτά στα ελληνικά! Κράτησα τη διόρθωσή σου: λέμε «πεινάω», όχι «έχω πείνα». Λοιπόν, για το τραπέζι: την Κυριακή στις τρεις, στο σπίτι σου. Θα φέρω εγώ το κρασί. Μου λείπετε πολύ και ανυπομονώ να σας δω. Τα λέμε σύντομα! Φιλιά σε όλους, Κρις", "en": "Good evening, auntie! Thank you so much for the call. It was so good to talk. We spoke for fifteen minutes in Greek! I've kept your correction: we say «πεινάω», not «έχω πείνα». So, about the dinner: Sunday at three, at your place. I'll bring the wine. I miss you all a lot and I can't wait to see you. Talk soon! Love to everyone, Chris"},
+      "checklist": [
+        {"el": "Ένα «ευχαριστώ» και ένα «χάρηκα».", "en": "A «thank you» and an «it was good to talk»."},
+        {"el": "Μία διόρθωση, γραμμένη σωστά.", "en": "One correction, written correctly."},
+        {"el": "Το σχέδιο: μέρα, ώρα, μέρος.", "en": "The plan: day, time, place."},
+        "A warm close: μου λείπετε, τα λέμε σύντομα, φιλιά."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Τι γίνεται τώρα;", "en": "What happens now?"},
+      "text": [
+        {"el": "Συγχαρητήρια, Κρις! Τελείωσες και τις δώδεκα εβδομάδες.", "en": "Congratulations, Chris! You have finished all twelve weeks."},
+        {"el": "Από αύριο, στην εφαρμογή ανοίγει το «Athens mode».", "en": "From tomorrow, the app opens on Athens mode."},
+        {"el": "Τι κάνεις εκεί; Δύο πράγματα, κάθε μέρα.", "en": "What do you do there? Two things, every day."},
+        {"el": "Πρώτα, την επανάληψη: δέκα λεπτά με τις κάρτες σου, όπως πάντα.", "en": "First, the review: ten minutes with your cards, as always."},
+        {"el": "Μετά, μία ιστορία από την Ελλάδα: στο αεροδρόμιο, στο ταξί, στην ταβέρνα, στον γάμο.", "en": "Then one story from Greece: at the airport, in a taxi, at the taverna, at the wedding."},
+        {"el": "Κάθε ιστορία έχει καινούργιες φράσεις, έναν διάλογο και μια κουβέντα με την τεχνητή νοημοσύνη.", "en": "Each story has new phrases, a dialogue and a conversation with the AI."},
+        {"el": "Είναι περίπου δεκαπέντε λεπτά. Κάνε μία ή δύο τη μέρα.", "en": "It takes about fifteen minutes. Do one or two a day."},
+        {"el": "Και μην σταματήσεις να μιλάς με την οικογένεια: ένα τηλεφώνημα την εβδομάδα, στα ελληνικά!", "en": "And don't stop talking with the family: one call a week, in Greek!"},
+        {"el": "Μπράβο σου. Καλή συνέχεια!", "en": "Well done. All the best for what comes next!"}
+      ],
+      "gloss": [
+        {"el": "και τις δώδεκα", "en": "all twelve"},
+        {"el": "η επανάληψη", "en": "review, revision"},
+        {"el": "η φράση, οι φράσεις", "en": "phrase, phrases"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι κάνεις κάθε μέρα, μετά τις δώδεκα εβδομάδες;", "en": "What do you do every day after the twelve weeks?"}, "options": ["Μόνο τεστ", "Επανάληψη και μία ιστορία από την Ελλάδα", "Τίποτα, τελείωσε"], "answer": 1},
+        {"type": "tf", "q": {"el": "Κάθε ιστορία είναι περίπου μία ώρα.", "en": "Each story takes about an hour."}, "answer": false, "why": "«Είναι περίπου δεκαπέντε λεπτά.»"}
+      ],
+      "retell": {"el": "Πες με δικά σου λόγια τι θα κάνεις από αύριο: ένα λεπτό, μετά 45, μετά 30 δευτερόλεπτα.", "en": "In your own words, say what you'll do from tomorrow: one minute, then 45, then 30 seconds."}
+    }
+  }
+}

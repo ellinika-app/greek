@@ -1,0 +1,126 @@
+{
+  "id": "a16",
+  "group": "Corfu",
+  "title": { "el": "Στην παραλία", "en": "At the beach" },
+  "canDo": {
+    "el": "Μπορώ να πάρω ξαπλώστρες και ομπρέλα, να ρωτήσω πόσο κάνουν και να νοικιάσω ένα μηχανάκι ή κάτι άλλο.",
+    "en": "I can get sunbeds and an umbrella, ask what they cost, and rent a scooter or something else."
+  },
+  "items": [
+    { "id": "a16-01", "type": "word", "el": "η ξαπλώστρα", "en": "sunbed, lounger" },
+    { "id": "a16-02", "type": "word", "el": "η ομπρέλα", "en": "umbrella (also the beach kind)" },
+    { "id": "a16-03", "type": "chunk", "el": "πάμε για μπάνιο;", "en": "shall we go for a swim?", "note": "το μπάνιο: a swim in the sea, and also the bathroom." },
+    { "id": "a16-04", "type": "word", "el": "κολυμπάω", "en": "I swim", "note": "Like μιλάω: κολυμπάς, κολυμπάει." },
+    { "id": "a16-05", "type": "word", "el": "το αντηλιακό", "en": "sunscreen" },
+    { "id": "a16-06", "type": "chunk", "el": "είναι μέσα στην τιμή;", "en": "is it included in the price?", "note": "Everyday way to ask what you pay extra for. Το κράνος είναι μέσα στην τιμή;" },
+    { "id": "a16-07", "type": "word", "el": "νοικιάζω → να νοικιάσω", "en": "rent: in general → once", "say": "νοικιάζω, να νοικιάσω", "note": "The ενοικιάζεται on signs is the same verb." },
+    { "id": "a16-08", "type": "word", "el": "το μηχανάκι", "en": "scooter, small motorbike (everyday word)" },
+    { "id": "a16-09", "type": "word", "el": "το κράνος", "en": "helmet" },
+    { "id": "a16-10", "type": "word", "el": "το δίπλωμα", "en": "driving licence" }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Ξαπλώστρες και μηχανάκι", "en": "Sunbeds and a scooter" },
+    "setting": {
+      "el": "Μια παραλία στην Κέρκυρα, το πρωί. Ο Κρις είναι με τη θεία και τον θείο. Ο Άρης δουλεύει στις ξαπλώστρες.",
+      "en": "A beach in Corfu, in the morning. Chris is with his aunt and uncle. Aris looks after the sunbeds."
+    },
+    "speakers": {
+      "A": { "name": "Άρης", "voice": "low" },
+      "B": { "name": "Κρις", "voice": "mid" }
+    },
+    "lines": [
+      { "s": "A", "el": "Καλημέρα! Ξαπλώστρες θέλετε;", "en": "Morning! Do you want sunbeds?" },
+      { "s": "B", "el": "Καλημέρα. Ναι, τρεις ξαπλώστρες και μια ομπρέλα. Πόσο κάνουν;", "en": "Morning. Yes, three sunbeds and an umbrella. How much are they?" },
+      { "s": "A", "el": "Δεκαπέντε ευρώ όλα μαζί, για όλη τη μέρα. Εκεί μπροστά, στην πρώτη σειρά, είναι ελεύθερες.", "en": "Fifteen euros for everything, for the whole day. There in front, in the first row, they're free." },
+      { "s": "B", "el": "Τέλεια. Μπορώ να πληρώσω με κάρτα;", "en": "Great. Can I pay by card?" },
+      { "s": "A", "el": "Βέβαια. Θέλετε και κάτι να πιείτε;", "en": "Of course. Would you like something to drink as well?" },
+      { "s": "B", "el": "Τρία νερά, ευχαριστώ. Α, μήπως έχετε αντηλιακό; Το ξέχασα στο ξενοδοχείο.", "en": "Three waters, thanks. Oh, do you have sunscreen, by any chance? I forgot it at the hotel." },
+      { "s": "A", "el": "Στο μπαρ έχουμε. Και πετσέτες, αν θέλετε.", "en": "We have some at the bar. And towels, if you like." },
+      { "s": "B", "el": "Πετσέτες έχουμε. Πού μπορώ να νοικιάσω ένα μηχανάκι για αύριο;", "en": "We have towels. Where can I rent a scooter for tomorrow?" },
+      { "s": "A", "el": "Στο χωριό, δίπλα στον φούρνο, έχει ένα μαγαζί. Θα σας ζητήσουν δίπλωμα.", "en": "In the village, next to the bakery, there's a shop. They'll ask you for a driving licence." },
+      { "s": "B", "el": "Εντάξει. Και κράνος δίνουν;", "en": "OK. And do they give you a helmet?" },
+      { "s": "A", "el": "Ναι, ναι, το κράνος είναι μέσα στην τιμή.", "en": "Yes, yes, the helmet is included in the price." },
+      { "s": "B", "el": "Ωραία, ευχαριστώ! Η θάλασσα είναι κρύα;", "en": "Great, thanks! Is the sea cold?" },
+      { "s": "A", "el": "Λίγο, το πρωί. Αλλά μετά από πέντε λεπτά, είναι τέλεια!", "en": "A little, in the morning. But after five minutes, it's perfect!" },
+      { "s": "B", "el": "Θεία, θείε, πάμε για μπάνιο!", "en": "Aunt, uncle, let's go for a swim!" }
+    ],
+    "gloss": [
+      { "el": "στην πρώτη σειρά", "en": "in the first row" },
+      { "el": "ελεύθερες", "en": "free, not taken" },
+      { "el": "έχει ένα μαγαζί", "en": "there's a shop" },
+      { "el": "θα σας ζητήσουν", "en": "they'll ask you for" }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": { "el": "Τι θέλει ο Κρις;", "en": "What does Chris want?" },
+        "options": ["Δύο ξαπλώστρες", "Τρεις ξαπλώστρες και μια ομπρέλα", "Μια ομπρέλα και πετσέτες"],
+        "answer": 1,
+        "items": ["a16-01", "a16-02"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Πόσο κάνουν όλα μαζί;", "en": "How much is everything together?" },
+        "options": ["Δέκα ευρώ", "Είκοσι ευρώ", "Δεκαπέντε ευρώ"],
+        "answer": 2,
+        "items": ["w03d5-08", "w03d2-10"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Ο Κρις ξέχασε το αντηλιακό στο ξενοδοχείο.", "en": "Chris forgot the sunscreen at the hotel." },
+        "answer": true,
+        "items": ["w10d2-09", "w10d5-06"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Πού νοικιάζουν μηχανάκια;", "en": "Where do they rent scooters?" },
+        "options": ["Στο χωριό, δίπλα στον φούρνο", "Στο μπαρ της παραλίας", "Στο ξενοδοχείο"],
+        "answer": 0,
+        "items": ["w03d5-09", "w07d4-10"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Για το κράνος πληρώνεις κι άλλα λεφτά.", "en": "You pay extra for the helmet." },
+        "answer": false,
+        "why": "«Το κράνος είναι μέσα στην τιμή.»",
+        "items": ["a16-06", "a16-09", "w09d4-06"]
+      }
+    ],
+    "shadow": [1, 3, 5, 7, 9, 11, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Two sunbeds and an umbrella, please. How much are they?", "el": "Δύο ξαπλώστρες και μια ομπρέλα, παρακαλώ. Πόσο κάνουν;", "items": ["a16-01", "a16-02", "w03d5-08"] },
+      { "en": "Are these free?", "el": "Είναι ελεύθερες αυτές;", "items": ["w04d1-13", "a16-01"] },
+      { "en": "Shall we go for a swim? The sea is perfect.", "el": "Πάμε για μπάνιο; Η θάλασσα είναι τέλεια.", "items": ["a16-03", "w08d4-11", "w04d5-05"] },
+      { "en": "Do you swim every day, aunt?", "el": "Κολυμπάς κάθε μέρα, θεία;", "items": ["a16-04", "w02d5-10"] },
+      { "en": "Do you have sunscreen? It's very sunny.", "el": "Έχεις αντηλιακό; Έχει πολύ ήλιο.", "items": ["a16-05", "w08d4-10"] },
+      { "en": "To your uncle: give me a towel, please.", "el": "Δώσε μου μια πετσέτα, σε παρακαλώ.", "items": ["w07d2-02", "a04-07"] },
+      { "en": "I'd like to rent a scooter for two days.", "el": "Θα ήθελα να νοικιάσω ένα μηχανάκι για δύο μέρες.", "items": ["w03d2-01", "a16-07", "a16-08"] },
+      { "en": "Is the helmet included in the price?", "el": "Το κράνος είναι μέσα στην τιμή;", "items": ["a16-09", "a16-06", "w06d5-02"] },
+      { "en": "Do you need my driving licence?", "el": "Χρειάζεστε το δίπλωμά μου;", "items": ["w08d1-07", "a16-10"] },
+      { "en": "If it rains, we'll rent a car.", "el": "Αν βρέξει, θα νοικιάσουμε αυτοκίνητο.", "items": ["w10d3-04", "a16-07", "w07d5-11"] },
+      { "en": "I'm hot! I'm going for a swim.", "el": "Ζεσταίνομαι! Πάω για μπάνιο.", "items": ["w08d4-15", "w02d5-12", "a16-03"] },
+      { "en": "Tomorrow morning we're going to the beach on the scooter.", "el": "Αύριο το πρωί πάμε στην παραλία με το μηχανάκι.", "items": ["w02d3-13", "w08d4-12", "a16-08"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": {
+      "name": "κύριος Τάκης",
+      "who": "owns a small shop in a village in Κέρκυρα that rents scooters, bicycles and small cars, about 55. Easy-going, talkative, proud of the island; uses εσείς.",
+      "address": "εσείς"
+    },
+    "setting": "Chris walks in from the beach. He wants something to get around the island for two or three days. All prices and conditions are the owner's own, invented and round; he states no real rules.",
+    "goals": [
+      { "el": "Πες τι θέλεις να νοικιάσεις και για πόσες μέρες.", "en": "Say what you want to rent and for how many days." },
+      { "el": "Ρώτα πόσο κάνει, τι είναι μέσα στην τιμή και πού το αφήνεις στο τέλος.", "en": "Ask the price, what's included and where you leave it at the end." },
+      { "el": "Ρώτα τι χρειάζεται: δίπλωμα, διαβατήριο, κράνος;", "en": "Ask what's needed: licence, passport, helmet?" },
+      { "el": "Ρώτα για μια ωραία παραλία κοντά.", "en": "Ask about a nice beach nearby." }
+    ],
+    "opener": "Καλημέρα σας! Τι θα θέλατε; Μηχανάκι, ποδήλατο, αυτοκίνητο;",
+    "twist": "He has no scooters left today: only bicycles or one small car, which costs more. Chris must choose, ask the new price and agree a time to pick it up. Later, when Chris asks about a beach, he says the road there is closed today and suggests another one with simple directions."
+  }
+}

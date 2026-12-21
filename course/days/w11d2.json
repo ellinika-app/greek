@@ -1,0 +1,198 @@
+{
+  "id": "w11d2",
+  "week": 11,
+  "day": 2,
+  "kind": "lesson",
+  "art": "glass",
+  "title": {"el": "Στο τραπέζι του γάμου", "en": "At the wedding table"},
+  "canDo": {"el": "Μπορώ να πω ποιος είμαι, να κάνω κουβέντα με άγνωστους καλεσμένους και να μπω στον χορό.", "en": "I can introduce myself as family, make small talk with strangers and join the dancing."},
+  "grammarId": "g-w11d2",
+  "items": [
+    {"id": "w11d2-01", "type": "chunk", "el": "είμαι συγγενής της νύφης", "en": "I'm a relative of the bride", "note": "The first question at every table is Από τη νύφη ή από τον γαμπρό; Answer with your side: συγγενής της νύφης or συγγενής του γαμπρού."},
+    {"id": "w11d2-02", "type": "word", "el": "ο συγγενής", "en": "relative", "note": "Same form for a woman: η συγγενής. Plural: οι συγγενείς."},
+    {"id": "w11d2-03", "type": "word", "el": "οι καλεσμένοι", "en": "guests", "note": "From καλώ, to invite. One guest: ο καλεσμένος, η καλεσμένη."},
+    {"id": "w11d2-04", "type": "word", "el": "το γλέντι", "en": "the party, the celebration", "note": "Food, music and dancing till late. Τι γλέντι! = What a party!"},
+    {"id": "w11d2-05", "type": "word", "el": "χορεύω", "en": "I dance", "note": "Past: χόρεψα. One-event form: να χορέψω."},
+    {"id": "w11d2-06", "type": "chunk", "el": "πάμε να χορέψουμε;", "en": "shall we dance?", "note": "To one person or to the whole table."},
+    {"id": "w11d2-07", "type": "word", "el": "το τραγούδι", "en": "song"},
+    {"id": "w11d2-08", "type": "word", "el": "η μουσική", "en": "music", "link": "Same word as music, French musique."},
+    {"id": "w11d2-09", "type": "word", "el": "πανέμορφη", "en": "gorgeous (of a woman)", "note": "παν (all) + όμορφη: 'all-beautiful'. For a man: πανέμορφος; for a place: πανέμορφο."},
+    {"id": "w11d2-10", "type": "chunk", "el": "τι ωραίος γάμος!", "en": "what a lovely wedding!", "note": "τι + describing word + noun = what a…!: τι ωραίο τραγούδι!"},
+    {"id": "w11d2-11", "type": "chunk", "el": "έχεις πάει ποτέ στην Κέρκυρα;", "en": "have you ever been to Corfu?", "note": "The question everyone asks. Swap in any place: Έχεις πάει ποτέ στη Θεσσαλονίκη;"},
+    {"id": "w11d2-12", "type": "chunk", "el": "έχω πάει", "en": "I have been", "note": "Ναι, έχω πάει δύο φορές."},
+    {"id": "w11d2-13", "type": "chunk", "el": "δεν έχω πάει ποτέ", "en": "I have never been", "note": "With ποτέ you still need δεν."},
+    {"id": "w11d2-14", "type": "chunk", "el": "πρώτη φορά", "en": "first time", "note": "Πρώτη φορά είμαι σε ελληνικό γάμο = it's my first time at a Greek wedding."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Η κυρία Ρένα", "en": "Mrs Rena"},
+      "setting": "The wedding party. Chris sits at a round table next to a guest he has never met.",
+      "speakers": {"A": {"name": "κυρία Ρένα", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Καλησπέρα! Δεν σας ξέρω. Από τη νύφη είστε ή από τον γαμπρό;", "en": "Good evening! I don't know you. Are you from the bride's side or the groom's?"},
+        {"s": "B", "el": "Καλησπέρα σας. Είμαι ο Κρις. Είμαι συγγενής της νύφης.", "en": "Good evening. I'm Chris. I'm a relative of the bride."},
+        {"s": "A", "el": "Α, χάρηκα πολύ! Εγώ είμαι η Ρένα, φίλη της μαμάς του γαμπρού. Και μίλα μου στον ενικό!", "en": "Oh, very nice to meet you! I'm Rena, a friend of the groom's mother. And call me εσύ!"},
+        {"s": "B", "el": "Εντάξει, κυρία Ρένα!", "en": "OK, Mrs Rena!"},
+        {"s": "A", "el": "Σκέτο Ρένα! Λοιπόν, τι ωραίος γάμος, ε; Και η νύφη, πανέμορφη!", "en": "Just Rena! So, what a lovely wedding, eh? And the bride, gorgeous!"},
+        {"s": "B", "el": "Ναι, τι ωραίος γάμος! Και η μουσική είναι τέλεια.", "en": "Yes, what a lovely wedding! And the music is great."},
+        {"s": "A", "el": "Μιλάς πολύ καλά ελληνικά, Κρις!", "en": "You speak Greek very well, Chris!"},
+        {"s": "B", "el": "Ευχαριστώ! Μαθαίνω ακόμα. Πρώτη φορά είμαι σε ελληνικό γάμο.", "en": "Thank you! I'm still learning. It's my first time at a Greek wedding."},
+        {"s": "A", "el": "Σοβαρά; Και πες μου, έχεις πάει ποτέ στην Κέρκυρα;", "en": "Really? So tell me, have you ever been to Corfu?"},
+        {"s": "B", "el": "Όχι, δεν έχω πάει ποτέ. Εσύ;", "en": "No, I've never been. Have you?"},
+        {"s": "A", "el": "Εγώ έχω πάει πολλές φορές! Ο γαμπρός είναι από εκεί.", "en": "I've been many times! The groom is from there."},
+        {"s": "B", "el": "Αλήθεια; Δεν το ήξερα.", "en": "Really? I didn't know that."},
+        {"s": "A", "el": "Α, ακούς; Αυτό το τραγούδι είναι για χορό! Πάμε να χορέψουμε;", "en": "Oh, do you hear that? This song is for dancing! Shall we dance?"},
+        {"s": "B", "el": "Δεν χορεύω καλά, αλλά… πάμε!", "en": "I don't dance well, but… let's go!"},
+        {"s": "A", "el": "Μπράβο, παλικάρι μου! Έτσι είναι το γλέντι!", "en": "Well done, my lad! That's what a party is!"}
+      ],
+      "gloss": [
+        {"el": "φίλη της μαμάς του γαμπρού", "en": "a friend of the groom's mum"},
+        {"el": "μίλα μου στον ενικό", "en": "use εσύ with me"},
+        {"el": "σκέτο Ρένα", "en": "just Rena"},
+        {"el": "δεν το ήξερα", "en": "I didn't know that"},
+        {"el": "για χορό", "en": "for dancing"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Ποια είναι η κυρία Ρένα;", "en": "Who is Mrs Rena?"}, "options": ["Θεία της νύφης", "Φίλη της μαμάς του γαμπρού", "Η κουμπάρα"], "answer": 1, "items": ["w11d1-12", "w11d1-13"]},
+        {"type": "mc", "q": {"el": "Τι λέει ο Κρις στην αρχή;", "en": "What does Chris say at the start?"}, "options": ["Είμαι φίλος του γαμπρού.", "Είμαι ο κουμπάρος.", "Είμαι συγγενής της νύφης."], "answer": 2, "items": ["w11d2-01", "w11d2-02"]},
+        {"type": "tf", "q": {"el": "Ο Κρις έχει πάει στην Κέρκυρα.", "en": "Chris has been to Corfu."}, "answer": false, "why": "«Δεν έχω πάει ποτέ.»", "items": ["w11d2-13", "w11d2-11"]},
+        {"type": "mc", "q": {"el": "Τι λέει η Ρένα για τη νύφη;", "en": "What does Rena say about the bride?"}, "options": ["Ότι είναι πανέμορφη", "Ότι είναι κουρασμένη", "Ότι είναι από την Κέρκυρα"], "answer": 0, "items": ["w11d2-09"]},
+        {"type": "tf", "q": {"el": "Στο τέλος πάνε να χορέψουν.", "en": "At the end they go to dance."}, "answer": true, "items": ["w11d2-05", "w11d2-06", "w11d2-07"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Έχεις πάει ποτέ…;", "en": "Have you ever been…?"},
+      "explain": "To say 'have done', use έχω + a form ending in -ει: έχω πάει (I have been), έχεις φάει; (have you eaten?), δεν έχω δει (I haven't seen). Only έχω changes; the -ει word stays the same for everyone. Its main use for you is 'have you ever…?': Έχεις πάει ποτέ…; Answer Ναι, έχω πάει, or Όχι, δεν έχω πάει ποτέ.",
+      "examples": [
+        {"el": "Έχεις πάει ποτέ στην Κέρκυρα;", "en": "Have you ever been to Corfu?"},
+        {"el": "Ναι, έχω πάει δύο φορές.", "en": "Yes, I've been twice."},
+        {"el": "Όχι, δεν έχω πάει ποτέ.", "en": "No, I've never been."}
+      ],
+      "link": "Built like English 'I have been' and French 'j'ai été': have + a fixed second word."
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I'm a relative of the bride.", "el": "Είμαι συγγενής της νύφης.", "items": ["w11d2-01"]},
+        {"en": "Are you from the bride's side or the groom's? (polite)", "el": "Από τη νύφη είστε ή από τον γαμπρό;", "items": ["w11d1-11", "w11d1-12"]},
+        {"en": "How many guests are there?", "el": "Πόσοι είναι οι καλεσμένοι;", "items": ["w11d2-03"]},
+        {"en": "What a party!", "el": "Τι γλέντι!", "items": ["w11d2-04"]},
+        {"en": "I don't dance well.", "el": "Δεν χορεύω καλά.", "items": ["w11d2-05"]},
+        {"en": "Shall we dance?", "el": "Πάμε να χορέψουμε;", "items": ["w11d2-06"]},
+        {"en": "I like this song!", "el": "Μου αρέσει αυτό το τραγούδι!", "items": ["w11d2-07", "w03d1-01"]},
+        {"en": "The music is great.", "el": "Η μουσική είναι τέλεια.", "items": ["w11d2-08"]},
+        {"en": "The bride is gorgeous!", "el": "Η νύφη είναι πανέμορφη!", "items": ["w11d2-09", "w11d1-11"]},
+        {"en": "What a lovely wedding!", "el": "Τι ωραίος γάμος!", "items": ["w11d2-10"]},
+        {"en": "Have you ever been to Corfu?", "el": "Έχεις πάει ποτέ στην Κέρκυρα;", "items": ["w11d2-11"]},
+        {"en": "Yes, I've been twice.", "el": "Ναι, έχω πάει δύο φορές.", "items": ["w11d2-12"]},
+        {"en": "No, I've never been.", "el": "Όχι, δεν έχω πάει ποτέ.", "items": ["w11d2-13"]},
+        {"en": "It's my first time at a Greek wedding!", "el": "Πρώτη φορά είμαι σε ελληνικό γάμο!", "items": ["w11d2-14"]},
+        {"en": "Excuse me, madam, may I sit here?", "el": "Συγγνώμη, κυρία, μπορώ να κάτσω εδώ;", "items": ["w10d5-01"]},
+        {"en": "Can you help me? Where is table five?", "el": "Μπορείτε να με βοηθήσετε; Πού είναι το τραπέζι πέντε;", "items": ["w10d5-04", "w03d3-08"]},
+        {"en": "I'd like to ask: who is the best man?", "el": "Θα ήθελα να ρωτήσω: ποιος είναι ο κουμπάρος;", "items": ["w10d5-03", "w11d1-13"]},
+        {"en": "The other side: I'm a relative of the groom.", "el": "Είμαι συγγενής του γαμπρού.", "items": ["w11d2-02", "w11d1-12"], "note": "Say whichever side is true for you."},
+        {"en": "If you want, we'll dance later.", "el": "Αν θέλεις, χορεύουμε αργότερα.", "items": ["w10d3-01", "w11d2-05", "w10d1-06"]},
+        {"en": "I'd prefer to sit for a bit.", "el": "Θα προτιμούσα να κάτσω λίγο.", "items": ["w10d3-10"]},
+        {"en": "It would be nice to go to Corfu one day.", "el": "Θα ήταν ωραία να πάω στην Κέρκυρα μια μέρα.", "items": ["w10d3-06"]},
+        {"en": "Suddenly the music started and everyone got up.", "el": "Ξαφνικά άρχισε η μουσική και σηκώθηκαν όλοι.", "items": ["w09d2-03", "w11d2-08", "w05d3-08"]},
+        {"en": "In the end, I danced too!", "el": "Τελικά χόρεψα κι εγώ!", "items": ["w09d2-04", "w11d2-05"]},
+        {"en": "While we were eating, the bride came to our table.", "el": "Ενώ τρώγαμε, ήρθε η νύφη στο τραπέζι μας.", "items": ["w09d2-02", "w11d1-11"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Έχεις ___ ποτέ στην Κέρκυρα;", "options": ["πας", "πάει", "πήγες"], "answer": 1, "why": "έχω / έχεις + the -ει form, which never changes.", "items": ["w11d2-11"]},
+        {"type": "gap", "el": "Όχι, ___ έχω πάει ποτέ.", "options": ["θα", "δεν", "να"], "answer": 1, "why": "ποτέ needs δεν.", "items": ["w11d2-13"]},
+        {"type": "transform", "q": {"el": "Ρώτα με «Έχεις… ποτέ;».", "en": "Ask with «Έχεις… ποτέ;» (have you ever)."}, "from": "Πήγες στη Σαντορίνη;", "el": "Έχεις πάει ποτέ στη Σαντορίνη;", "items": ["w11d2-11"]},
+        {"type": "transform", "q": {"el": "Ρώτα με «Έχεις… ποτέ;».", "en": "Ask with «Έχεις… ποτέ;» (have you ever)."}, "from": "Έφαγες χταπόδι;", "el": "Έχεις φάει ποτέ χταπόδι;", "items": ["w11d2-12"]},
+        {"type": "order", "en": "I'm a relative of the bride.", "tokens": ["Είμαι", "συγγενής", "της", "νύφης."], "items": ["w11d2-01"]},
+        {"type": "mc", "q": {"el": "Στο τραπέζι, μια κυρία λέει: «Μίλα μου στον ενικό!» Τι θέλει;", "en": "A lady tells you: «Μίλα μου στον ενικό!» What does she want?"}, "options": ["Speak more slowly.", "Use εσύ with me, not εσείς.", "Speak to me in Greek."], "answer": 1, "items": ["w10d5-01"]},
+        {"type": "match", "q": {"el": "Ένωσε τα ελληνικά με τα αγγλικά.", "en": "Match the Greek to the English."}, "pairs": [["το γλέντι", "the party"], ["οι καλεσμένοι", "the guests"], ["το τραγούδι", "song"], ["η μουσική", "music"], ["ο συγγενής", "relative"], ["πρώτη φορά", "first time"]], "items": ["w11d2-04", "w11d2-03", "w11d2-07", "w11d2-08", "w11d2-02", "w11d2-14"]},
+        {"type": "mc", "q": {"el": "Θέλεις να χορέψεις με τη Ρένα. Λες:", "en": "You want to dance with Rena. You say:"}, "options": ["Χόρεψες;", "Δεν χορεύω.", "Πάμε να χορέψουμε;"], "answer": 2, "items": ["w11d2-06"]},
+        {"type": "gap", "el": "Τι ωραίος ___!", "options": ["νύφη", "γάμος", "μουσική"], "answer": 1, "why": "ωραίος goes with a ο-word: ο γάμος.", "items": ["w11d2-10"]},
+        {"type": "gap", "el": "Η νύφη είναι ___!", "options": ["πανέμορφη", "πανέμορφος", "πανέμορφο"], "answer": 0, "items": ["w11d2-09"]},
+        {"type": "gap", "el": "Αν ___, πάμε να χορέψουμε.", "en": "If you want, let's dance.", "options": ["θέλεις", "θα θέλεις", "ήθελες"], "answer": 0, "items": ["w10d3-01", "w11d2-06"]},
+        {"type": "gap", "el": "___ τρώγαμε, άρχισε η μουσική.", "en": "While we were eating, the music started.", "options": ["Τελικά", "Γι' αυτό", "Ενώ"], "answer": 2, "items": ["w09d2-02", "w11d2-08"]},
+        {"type": "mc", "q": {"el": "Μιλάς σε έναν μεγάλο κύριο που δεν ξέρεις:", "en": "You're talking to an older man you don't know:"}, "options": ["Είσαι συγγενής;", "Είστε συγγενής;", "Είσαι φίλος;"], "answer": 1, "items": ["w11d2-02", "w10d5-01"]},
+        {"type": "order", "en": "In the end, I danced too!", "tokens": ["Τελικά", "χόρεψα", "κι", "εγώ!"], "items": ["w09d2-04", "w11d2-05"]},
+        {"type": "gap", "el": "Θα ___ ωραία να μείνουμε μέχρι το πρωί!", "en": "It would be nice to stay till morning!", "options": ["ήταν", "είναι", "ήμουν"], "answer": 0, "items": ["w10d3-06"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "κυρία Ρένα", "who": "a guest at your table at the wedding, about 65, a friend of the groom's family. Talkative and curious. She starts with εσείς and soon says «Μίλα μου στον ενικό!».", "address": "εσείς"},
+      "setting": "The wedding party, at a round table. You have never met her. Music is playing.",
+      "goals": [
+        {"el": "Πες ποιος είσαι: συγγενής της νύφης ή του γαμπρού.", "en": "Say who you are: a relative of the bride or of the groom."},
+        {"el": "Ξεκίνα με «εσείς» και πέρνα σε «εσύ» όταν σου το πει.", "en": "Start with εσείς and switch to εσύ when she asks."},
+        {"el": "Απάντησε στο «Έχεις πάει ποτέ…;» και ρώτα κι εσύ.", "en": "Answer «Έχεις πάει ποτέ…;» and ask her too."},
+        {"el": "Πες κάτι ωραίο για τον γάμο, τη νύφη ή τη μουσική.", "en": "Say something nice about the wedding, the bride or the music."},
+        {"el": "Δέξου ή αρνήσου ευγενικά έναν χορό.", "en": "Accept or politely turn down a dance."}
+      ],
+      "opener": "Καλησπέρα σας! Εσείς από ποια πλευρά είστε, της νύφης ή του γαμπρού;",
+      "twist": "She mixes Chris up with another guest («Εσύ δεν είσαι ο γιος της Κατίνας;») and he has to correct her politely. Later she pulls him up to dance to a song he doesn't know."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Ο συγγενής σου παίζει τρεις διαφορετικούς καλεσμένους που ρωτάνε ποιος είσαι. Απάντησε κάθε φορά αλλιώς.", "en": "Your relative plays three different wedding guests who ask who you are. Answer each one differently."},
+      "phrases": [
+        {"el": "Είμαι ο Κρις, συγγενής της νύφης.", "en": "I'm Chris, a relative of the bride."},
+        {"el": "Είμαι συγγενής του γαμπρού.", "en": "I'm a relative of the groom."},
+        {"el": "Χάρηκα πολύ!", "en": "Very nice to meet you!"},
+        {"el": "Πρώτη φορά είμαι σε ελληνικό γάμο.", "en": "It's my first time at a Greek wedding."},
+        {"el": "Όχι, δεν έχω πάει ποτέ. Εσείς;", "en": "No, I've never been. Have you?"},
+        {"el": "Πάμε να χορέψουμε;", "en": "Shall we dance?"}
+      ],
+      "relativeNote": {"el": "Παίξε τρεις καλεσμένους στον γάμο: μια μεγάλη κυρία, έναν θείο, μια νέα κοπέλα. Ρώτα με ποιος είμαι. Διόρθωσέ με στο «εσύ» και στο «εσείς».", "en": "Play three wedding guests: an older lady, an uncle, a young woman. Ask me who I am. Correct my εσύ and εσείς."},
+      "selfCheck": [
+        {"el": "Μίλησα με «εσείς» στη μεγάλη κυρία.", "en": "I used εσείς with the older lady."},
+        {"el": "Είπα «συγγενής της νύφης» ή «του γαμπρού» χωρίς λάθος.", "en": "I said «συγγενής της νύφης» or «του γαμπρού» without a mistake."},
+        {"el": "Απάντησα με «έχω πάει» ή «δεν έχω πάει ποτέ».", "en": "I answered with «έχω πάει» or «δεν έχω πάει ποτέ»."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "The day after the wedding, send a message to the bride and groom.",
+      "model": {"el": "Καλημέρα! Τι ωραίος γάμος! Μαρίνα, ήσουν πανέμορφη, και το γλέντι ήταν τέλειο. Χόρεψα μέχρι το πρωί! Σας ευχαριστώ για όλα. Να ζήσετε! Φιλιά.", "en": "Good morning! What a lovely wedding! Marina, you looked gorgeous, and the party was perfect. I danced till morning! Thank you for everything. May you live long! Kisses."},
+      "checklist": [
+        {"el": "Η ευχή: Να ζήσετε!", "en": "The wish: Να ζήσετε!"},
+        "Two things you liked, in the past: ήταν, χόρεψα.",
+        "σας, because you are writing to two people."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ευχαριστώ από το ζευγάρι", "en": "Thank you from the couple"},
+      "text": [
+        {"el": "Αγαπημένοι μας φίλοι και συγγενείς,", "en": "Our dear friends and relatives,"},
+        {"el": "σας ευχαριστούμε πολύ που ήρθατε στον γάμο μας!", "en": "thank you very much for coming to our wedding!"},
+        {"el": "Ήταν η πιο ωραία μέρα της ζωής μας.", "en": "It was the most beautiful day of our lives."},
+        {"el": "Χορέψαμε, φάγαμε και γελάσαμε μέχρι τις τέσσερις το πρωί.", "en": "We danced, ate and laughed until four in the morning."},
+        {"el": "Ευχαριστούμε και για τα ωραία δώρα.", "en": "Thank you also for the lovely presents."},
+        {"el": "Τώρα φεύγουμε για την Κέρκυρα, για το ταξίδι του μέλιτος!", "en": "Now we're leaving for Corfu, for our honeymoon!"},
+        {"el": "Θα σας στείλουμε τις φωτογραφίες σύντομα.", "en": "We'll send you the photos soon."},
+        {"el": "Φιλιά σε όλους, Μαρίνα και Αλέξης", "en": "Kisses to everyone, Marina and Alexis"}
+      ],
+      "gloss": [
+        {"el": "αγαπημένοι μας", "en": "our dear"},
+        {"el": "της ζωής μας", "en": "of our lives"},
+        {"el": "γελάσαμε", "en": "we laughed"},
+        {"el": "το ταξίδι του μέλιτος", "en": "honeymoon"},
+        {"el": "σύντομα", "en": "soon"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Μέχρι τι ώρα χόρεψαν;", "en": "Until what time did they dance?"}, "options": ["Μέχρι τις δύο", "Μέχρι τις τέσσερις", "Μέχρι τις έξι"], "answer": 1, "items": ["w11d2-05"]},
+        {"type": "tf", "q": {"el": "Η νύφη και ο γαμπρός πάνε ταξίδι στην Κρήτη.", "en": "The bride and groom are going on a trip to Crete."}, "answer": false, "why": "To Corfu.", "items": ["w11d1-11", "w11d1-12"]},
+        {"type": "mc", "q": {"el": "Τι θα στείλουν σύντομα;", "en": "What will they send soon?"}, "options": ["Δώρα", "Γλυκά", "Φωτογραφίες"], "answer": 2, "items": ["w10d4-02"]}
+      ],
+      "retell": "Tell a cousin what the couple wrote, in your own words: the day, the party, the trip, the photos. 60 seconds, then 45, then 30."
+    }
+  }
+}

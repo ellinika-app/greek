@@ -1,0 +1,194 @@
+{
+  "id": "w07d5",
+  "week": 7,
+  "day": 5,
+  "kind": "lesson",
+  "art": "taxi",
+  "title": "Metro, bus, taxi",
+  "canDo": "I can buy a ticket, ask where to get off, and tell a taxi driver where to go.",
+  "grammarId": "g-w07d5",
+  "items": [
+    {"id": "w07d5-01", "type": "word", "el": "το μετρό", "en": "metro", "note": "Never changes: με το μετρό, ο σταθμός του μετρό."},
+    {"id": "w07d5-02", "type": "word", "el": "το λεωφορείο", "en": "bus"},
+    {"id": "w07d5-03", "type": "word", "el": "το ταξί", "en": "taxi", "note": "Often without the article: πάμε με ταξί."},
+    {"id": "w07d5-04", "type": "word", "el": "η στάση", "en": "stop"},
+    {"id": "w07d5-05", "type": "word", "el": "ο σταθμός", "en": "station"},
+    {"id": "w07d5-06", "type": "word", "el": "το εισιτήριο", "en": "ticket"},
+    {"id": "w07d5-07", "type": "pattern", "el": "ένα εισιτήριο για…", "en": "a ticket to…", "say": "ένα εισιτήριο για τον Πειραιά", "ex": {"el": "Ένα εισιτήριο για το αεροδρόμιο, παρακαλώ.", "en": "A ticket to the airport, please."}},
+    {"id": "w07d5-08", "type": "chunk", "el": "πού κατεβαίνω;", "en": "where do I get off?"},
+    {"id": "w07d5-09", "type": "chunk", "el": "η επόμενη στάση", "en": "the next stop", "note": "You'll hear it on every train: «Επόμενη στάση: Σύνταγμα»."},
+    {"id": "w07d5-10", "type": "chunk", "el": "με τα πόδια", "en": "on foot", "note": "Word for word 'with the feet'."},
+    {"id": "w07d5-11", "type": "word", "el": "το αυτοκίνητο", "en": "car"},
+    {"id": "w07d5-12", "type": "chunk", "el": "πόση ώρα κάνει;", "en": "how long does it take?"},
+    {"id": "w07d5-13", "type": "pattern", "el": "θέλω να πάω στο…", "en": "I want to go to…", "say": "θέλω να πάω στο αεροδρόμιο", "note": "στο, στη or στον, like the place: θέλω να πάω στον Πειραιά."},
+    {"id": "w07d5-14", "type": "chunk", "el": "εδώ είναι καλά", "en": "here is fine (to a driver)"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "A taxi in Piraeus",
+      "setting": "Outside the metro station in Piraeus. Chris takes a taxi to aunt Voula's in Kastella; the driver, κύριος Μάκης, loves to chat.",
+      "speakers": {"A": {"name": "κύριος Μάκης", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Καλησπέρα σας! Πού πάμε;", "en": "Good evening! Where are we going?"},
+        {"s": "B", "el": "Καλησπέρα. Θέλω να πάω στην Καστέλλα, παρακαλώ.", "en": "Good evening. I want to go to Kastella, please."},
+        {"s": "A", "el": "Στην Καστέλλα. Ωραία. Από πού έρχεστε;", "en": "To Kastella. Fine. Where are you coming from?"},
+        {"s": "B", "el": "Από το Παγκράτι. Ήρθα με το μετρό μέχρι τον Πειραιά.", "en": "From Pagrati. I came by metro as far as Piraeus."},
+        {"s": "A", "el": "Και από τον σταθμό, γιατί όχι με το λεωφορείο;", "en": "And from the station, why not by bus?"},
+        {"s": "B", "el": "Δεν ξέρω πού κατεβαίνω! Και δεν μιλάω καλά ελληνικά.", "en": "I don't know where to get off! And I don't speak Greek well."},
+        {"s": "A", "el": "Μια χαρά μιλάτε! Πρώτη φορά στον Πειραιά;", "en": "You speak just fine! First time in Piraeus?"},
+        {"s": "B", "el": "Ναι. Η θεία μου η Βούλα μένει εδώ. Είναι η αδερφή του θείου μου. Πόση ώρα κάνει;", "en": "Yes. My aunt Voula lives here. She's my uncle's sister. How long does it take?"},
+        {"s": "A", "el": "Δέκα λεπτά, αν δεν έχει κίνηση. Με τα πόδια, μισή ώρα.", "en": "Ten minutes, if there's no traffic. On foot, half an hour."},
+        {"s": "B", "el": "Μισή ώρα; Όχι, όχι, με το ταξί!", "en": "Half an hour? No, no, by taxi!"},
+        {"s": "A", "el": "Χα! Ορίστε, φτάσαμε. Πού να σταματήσω;", "en": "Ha! Here we are. Where shall I stop?"},
+        {"s": "B", "el": "Εδώ είναι καλά, ευχαριστώ. Πόσο κάνει;", "en": "Here is fine, thanks. How much is it?"},
+        {"s": "A", "el": "Εννιά ευρώ.", "en": "Nine euros."},
+        {"s": "B", "el": "Ορίστε δέκα. Κρατήστε τα ρέστα!", "en": "Here's ten. Keep the change!"},
+        {"s": "A", "el": "Ευχαριστώ πολύ! Καλή συνέχεια!", "en": "Thanks a lot! Have a good evening!"}
+      ],
+      "gloss": [
+        {"el": "έρχεστε", "en": "you come (polite)"},
+        {"el": "αν", "en": "if"},
+        {"el": "η κίνηση", "en": "traffic"},
+        {"el": "πού να σταματήσω;", "en": "where shall I stop?"},
+        {"el": "κρατήστε τα ρέστα", "en": "keep the change"},
+        {"el": "καλή συνέχεια", "en": "have a good rest of the day"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού θέλει να πάει ο Κρις;", "en": "Where does Chris want to go?"}, "options": ["Στο Παγκράτι", "Στην Καστέλλα", "Στο Σύνταγμα"], "answer": 1, "items": ["w07d5-13"]},
+        {"type": "mc", "q": "How did Chris get to Piraeus?", "options": ["By bus", "On foot", "By metro"], "answer": 2, "items": ["w07d5-01"]},
+        {"type": "tf", "q": "Chris doesn't take the bus because he doesn't know where to get off.", "answer": true, "why": "«Δεν ξέρω πού κατεβαίνω!»", "items": ["w07d5-08", "w07d5-02"]},
+        {"type": "mc", "q": {"el": "Πόση ώρα κάνει με τα πόδια;", "en": "How long does it take on foot?"}, "options": ["Μισή ώρα", "Δέκα λεπτά", "Μία ώρα"], "answer": 0, "items": ["w07d5-12", "w07d5-10"]},
+        {"type": "mc", "q": "What does Chris say to stop the taxi?", "options": ["Η επόμενη στάση.", "Εδώ είναι καλά.", "Με τα πόδια."], "answer": 1, "items": ["w07d5-14"]}
+      ],
+      "shadow": [1, 3, 5, 7, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Με το μετρό, με τα πόδια", "en": "How you travel: με + το / τα"},
+      "explain": "To say how you travel, use με and the article: με το μετρό, με το λεωφορείο, με το αυτοκίνητο, με τα πόδια (on foot). With a taxi people often drop the article: με ταξί. πηγαίνω is the longer form of πάω; in the present both work: πηγαίνω στη δουλειά με το μετρό. After θα or να they differ: θα πηγαίνω (regularly), θα πάω (once).",
+      "examples": [
+        {"el": "Πηγαίνω στη δουλειά με το μετρό.", "en": "I go to work by metro."},
+        {"el": "Πάμε με τα πόδια; Είναι κοντά.", "en": "Shall we walk? It's close."},
+        {"el": "Ένα εισιτήριο για τον Πειραιά, παρακαλώ.", "en": "A ticket to Piraeus, please."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I'll go by metro.", "el": "Θα πάω με το μετρό.", "items": ["w07d5-01", "w04d3-01"]},
+        {"en": "I take the bus every day.", "el": "Παίρνω το λεωφορείο κάθε μέρα.", "items": ["w07d5-02", "w02d5-10"]},
+        {"en": "Shall we take a taxi?", "el": "Να πάρουμε ταξί;", "items": ["w07d5-03"]},
+        {"en": "Where is the bus stop?", "el": "Πού είναι η στάση του λεωφορείου;", "items": ["w07d5-04", "w07d5-02"]},
+        {"en": "Where is the metro station?", "el": "Πού είναι ο σταθμός του μετρό;", "items": ["w07d5-05", "w07d5-01"]},
+        {"en": "One ticket, please.", "el": "Ένα εισιτήριο, παρακαλώ.", "items": ["w07d5-06", "w01d1-13"]},
+        {"en": "A ticket to Piraeus, please.", "el": "Ένα εισιτήριο για τον Πειραιά, παρακαλώ.", "items": ["w07d5-07"]},
+        {"en": "Where do I get off?", "el": "Πού κατεβαίνω;", "items": ["w07d5-08"]},
+        {"en": "Excuse me, where do I get off for the Acropolis?", "el": "Συγγνώμη, πού κατεβαίνω για την Ακρόπολη;", "items": ["w07d5-08", "w01d4-06"]},
+        {"en": "Is the next stop Syntagma?", "el": "Η επόμενη στάση είναι το Σύνταγμα;", "items": ["w07d5-09"]},
+        {"en": "I'm getting off at the next stop.", "el": "Κατεβαίνω στην επόμενη στάση.", "items": ["w07d5-09", "w07d5-08"]},
+        {"en": "Shall we walk? It's close.", "el": "Πάμε με τα πόδια; Είναι κοντά.", "items": ["w07d5-10", "w04d4-03", "w02d1-10"]},
+        {"en": "Grandpa's car is very old.", "el": "Το αυτοκίνητο του παππού είναι πολύ παλιό.", "items": ["w07d5-11", "w07d3-01", "w03d4-10"]},
+        {"en": "How long does it take?", "el": "Πόση ώρα κάνει;", "items": ["w07d5-12"]},
+        {"en": "How long does it take by metro?", "el": "Πόση ώρα κάνει με το μετρό;", "items": ["w07d5-12", "w07d5-01"]},
+        {"en": "I want to go to Piraeus.", "el": "Θέλω να πάω στον Πειραιά.", "items": ["w07d5-13", "w04d2-01"]},
+        {"en": "I want to go to the airport. (to the driver)", "el": "Θέλω να πάω στο αεροδρόμιο.", "items": ["w07d5-13"]},
+        {"en": "Here is fine, thank you.", "el": "Εδώ είναι καλά, ευχαριστώ.", "items": ["w07d5-14", "w01d1-12"]},
+        {"en": "Grandma's house is near the station.", "el": "Το σπίτι της γιαγιάς είναι κοντά στον σταθμό.", "items": ["w07d3-02", "w07d5-05"]},
+        {"en": "Whose is the car?", "el": "Τίνος είναι το αυτοκίνητο;", "items": ["w07d3-06", "w07d5-11"]},
+        {"en": "I sent her a message from the metro.", "el": "Της έστειλα μήνυμα από το μετρό.", "items": ["w07d1-04", "w07d5-01"]},
+        {"en": "Will you show me the stop?", "el": "Μου δείχνεις τη στάση;", "items": ["w07d1-10", "w07d5-04"]},
+        {"en": "What did he tell you? At the next stop?", "el": "Τι σου είπε; Στην επόμενη στάση;", "items": ["w07d1-13", "w07d5-09"]},
+        {"en": "Really? You came on foot?", "el": "Αλήθεια; Ήρθες με τα πόδια;", "items": ["w05d5-14", "w07d5-10"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Πάω στη δουλειά ___ το μετρό.", "en": "I go to work by metro.", "options": ["με", "στο", "για"], "answer": 0, "items": ["w07d5-01", "w02d5-12"]},
+        {"type": "gap", "el": "Πάμε με ___ πόδια;", "en": "Shall we walk?", "options": ["το", "τα", "τις"], "answer": 1, "items": ["w07d5-10"]},
+        {"type": "gap", "el": "Ένα εισιτήριο ___ τον Πειραιά, παρακαλώ.", "en": "A ticket to Piraeus, please.", "options": ["με", "από", "για"], "answer": 2, "items": ["w07d5-07", "w07d5-06"]},
+        {"type": "gap", "el": "Κάθε μέρα ___ στη δουλειά με το λεωφορείο.", "en": "Every day I go to work by bus.", "options": ["πηγαίνω", "θα πάω", "πήγα"], "answer": 0, "why": "κάθε μέρα: a habit, in the present.", "items": ["w07d5-02"]},
+        {"type": "mc", "q": "On the bus, you want to know where to get off. You ask:", "options": ["Πόσο κοστίζει;", "Πού κατεβαίνω;", "Τίνος είναι;"], "answer": 1, "items": ["w07d5-08"]},
+        {"type": "mc", "q": {"el": "«Επόμενη στάση: Σύνταγμα.» Τι σημαίνει;", "en": "«Επόμενη στάση: Σύνταγμα.» What does it mean?"}, "options": ["Last stop: Syntagma.", "This is Syntagma.", "Next stop: Syntagma."], "answer": 2, "items": ["w07d5-09"]},
+        {"type": "mc", "q": "The taxi reaches the door. You say:", "options": ["Εδώ είναι καλά.", "Με τα πόδια.", "Θέλω να πάω."], "answer": 0, "items": ["w07d5-14"]},
+        {"type": "match", "q": "Match.", "pairs": [["το μετρό", "metro"], ["το λεωφορείο", "bus"], ["η στάση", "stop"], ["ο σταθμός", "station"], ["το εισιτήριο", "ticket"], ["το αυτοκίνητο", "car"]], "items": ["w07d5-01", "w07d5-02", "w07d5-04", "w07d5-05", "w07d5-06", "w07d5-11"]},
+        {"type": "order", "en": "How long does it take by bus?", "tokens": ["Πόση", "ώρα", "κάνει", "με", "το", "λεωφορείο;"], "items": ["w07d5-12", "w07d5-02"]},
+        {"type": "order", "en": "I want to go to the station.", "tokens": ["Θέλω", "να", "πάω", "στον", "σταθμό."], "items": ["w07d5-13", "w07d5-05"]},
+        {"type": "transform", "q": "Say you go on foot instead.", "from": "Πάω με ταξί.", "el": "Πάω με τα πόδια.", "items": ["w07d5-10", "w07d5-03"]},
+        {"type": "transform", "q": "Ask how long it takes by taxi.", "from": "Πόση ώρα κάνει;", "el": "Πόση ώρα κάνει με ταξί;", "items": ["w07d5-12", "w07d5-03"]},
+        {"type": "mc", "q": "Your cousin asks «Πώς πέρασες στον Πειραιά;». She wants to know:", "options": ["how you got there", "whether you had a good time", "where you got off"], "answer": 1, "items": ["w05d5-12"]},
+        {"type": "gap", "el": "Τι νέα; ___ καλά;", "en": "What's new? All good?", "options": ["Όλα", "Πολλά", "Τα ίδια"], "answer": 0, "items": ["w05d5-01", "w05d5-03"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "κύριος Μάκης", "who": "a chatty Athens taxi driver, about 55. Talks about traffic and football, and asks you lots of questions.", "address": "εσείς"},
+      "setting": "His taxi outside the metro station in Piraeus. You are going to aunt Voula's in Kastella.",
+      "goals": [
+        {"el": "Πες πού θέλεις να πας: «Θέλω να πάω στο…».", "en": "Say where you want to go: «Θέλω να πάω στο…»."},
+        "Say how you came: by metro, by bus or on foot.",
+        {"el": "Ρώτα «Πόση ώρα κάνει;» και απάντησε σε δύο ερωτήσεις του.", "en": "Ask «Πόση ώρα κάνει;» and answer two of his questions about you."},
+        {"el": "Σταμάτα το ταξί με «Εδώ είναι καλά» και πλήρωσε.", "en": "Stop the taxi with «Εδώ είναι καλά» and pay."}
+      ],
+      "opener": "Καλησπέρα σας! Πού πάμε;",
+      "twist": "Halfway there he says the road is closed for roadworks and offers to drop you a few minutes' walk away; agree and ask him the way on foot."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative how they get to work, to the shops and to the centre, and how long each takes. Then say how you get around.",
+      "phrases": [
+        {"el": "Πώς πηγαίνεις στη δουλειά;", "en": "How do you get to work?"},
+        {"el": "Με το μετρό ή με το αυτοκίνητο;", "en": "By metro or by car?"},
+        {"el": "Πόση ώρα κάνει;", "en": "How long does it take?"},
+        {"el": "Εγώ πηγαίνω με τα πόδια.", "en": "I go on foot."},
+        {"el": "Πού κατεβαίνεις;", "en": "Where do you get off?"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω «με το μετρό», «με τα πόδια». Πες μου πώς πηγαίνεις στη δουλειά και στα μαγαζιά, και διόρθωσέ με.", "en": "Today I'm learning 'by metro', 'on foot'. Tell me how you get to work and to the shops, and correct me."},
+      "selfCheck": [
+        {"el": "Ρώτησα για τρία μέρη.", "en": "I asked about three places."},
+        {"el": "Ρώτησα «Πόση ώρα κάνει;».", "en": "I asked «Πόση ώρα κάνει;»."},
+        "I said how I travel, with με το or με τα."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text your aunt from the metro: you're on the metro, you get off at the next stop, you'll be there in ten minutes.",
+      "model": {"el": "Θεία, είμαι στο μετρό! Κατεβαίνω στην επόμενη στάση. Μετά έρχομαι με τα πόδια. Φτάνω σε δέκα λεπτά!", "en": "Auntie, I'm on the metro! I get off at the next stop. Then I'll walk. I'll be there in ten minutes!"},
+      "checklist": [
+        {"el": "Πού είσαι, πού κατεβαίνεις, πότε φτάνεις.", "en": "Where you are, where you get off, when you arrive."},
+        "στην επόμενη στάση: σε + την = στην.",
+        "με τα πόδια, with τα."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Μήνυμα για το μετρό", "en": "A message about the metro"},
+      "text": [
+        {"el": "Κρις, για αύριο, με το μετρό:", "en": "Chris, for tomorrow, by metro:"},
+        {"el": "Πάρε εισιτήριο από το μηχάνημα στον σταθμό.", "en": "Get a ticket from the machine at the station."},
+        {"el": "Στο μετρό άκου: «Επόμενη στάση: Σύνταγμα». Εκεί κατεβαίνεις.", "en": "On the metro, listen: «Next stop: Syntagma». You get off there."},
+        {"el": "Θα σε περιμένω στον σταθμό, δίπλα στο περίπτερο.", "en": "I will wait for you at the station, next to the kiosk."},
+        {"el": "Μετά πάμε στο Κουκάκι με τα πόδια. Είναι κοντά.", "en": "Then we walk to Koukaki. It is close."},
+        {"el": "Αν χαθείς, πάρε με τηλέφωνο!", "en": "If you get lost, call me!"},
+        {"el": "Δάφνη", "en": "Dafni"}
+      ],
+      "gloss": [
+        {"el": "το μηχάνημα", "en": "the (ticket) machine"},
+        {"el": "κατεβαίνεις", "en": "you get off"},
+        {"el": "αν χαθείς", "en": "if you get lost"},
+        {"el": "πάρε με τηλέφωνο", "en": "call me"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού κατεβαίνει ο Κρις;", "en": "Where does Chris get off?"}, "options": ["Στον Πειραιά", "Στο Σύνταγμα", "Στο Μοναστηράκι"], "answer": 1, "items": ["w07d5-08", "w07d5-09"]},
+        {"type": "mc", "q": "Where does Chris get his ticket?", "options": ["From the driver", "From the kiosk", "From the machine at the station"], "answer": 2, "items": ["w07d5-06", "w07d5-05"]},
+        {"type": "tf", "q": {"el": "Η Δάφνη θα περιμένει τον Κρις στον σταθμό.", "en": "Dafni will wait for Chris at the station."}, "answer": true, "why": "«Θα σε περιμένω στον σταθμό»", "items": ["w07d5-05"]},
+        {"type": "mc", "q": "How do they get from the station to Koukaki?", "options": ["On foot", "By taxi", "By bus"], "answer": 0, "items": ["w07d5-10"]}
+      ],
+      "retell": {"el": "Πες όλο το ταξίδι από το Παγκράτι στον Πειραιά: μετρό, σταθμός, ταξί. 60 δευτερόλεπτα, μετά 45, μετά 30.", "en": "Tell the whole trip from Pagrati to Piraeus: metro, station, taxi. 60 seconds, then 45, then 30."}
+    }
+  }
+}

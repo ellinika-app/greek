@@ -1,0 +1,190 @@
+{
+  "id": "w05d3",
+  "week": 5,
+  "day": 3,
+  "kind": "lesson",
+  "art": "shopping",
+  "title": "I worked, I bought, I paid",
+  "canDo": "I can talk about a normal day in the past with regular verbs.",
+  "grammarId": "g-w05d3",
+  "items": [
+    {"id": "w05d3-01", "type": "word", "el": "δούλεψα", "en": "I worked", "note": "δουλεύω: ευ + σ is written ψ."},
+    {"id": "w05d3-02", "type": "word", "el": "μίλησα", "en": "I spoke, I talked", "note": "From μιλάω."},
+    {"id": "w05d3-03", "type": "word", "el": "αγοράζω", "en": "I buy"},
+    {"id": "w05d3-04", "type": "word", "el": "αγόρασα", "en": "I bought"},
+    {"id": "w05d3-05", "type": "word", "el": "πληρώνω", "en": "I pay"},
+    {"id": "w05d3-06", "type": "word", "el": "πλήρωσα", "en": "I paid"},
+    {"id": "w05d3-07", "type": "word", "el": "τελείωσα", "en": "I finished"},
+    {"id": "w05d3-08", "type": "word", "el": "άρχισα", "en": "I started"},
+    {"id": "w05d3-09", "type": "word", "el": "ρώτησα", "en": "I asked", "note": "From ρωτάω."},
+    {"id": "w05d3-10", "type": "word", "el": "ξύπνησα", "en": "I woke up", "note": "From ξυπνάω."},
+    {"id": "w05d3-11", "type": "word", "el": "κοιμήθηκα", "en": "I slept", "note": "A different pattern (-θηκα): learn it as a word."},
+    {"id": "w05d3-12", "type": "word", "el": "έμεινα", "en": "I stayed", "note": "From μένω."},
+    {"id": "w05d3-13", "type": "word", "el": "περίμενα", "en": "I waited", "note": "Compare περίμενε! = wait!"},
+    {"id": "w05d3-14", "type": "chunk", "el": "όλη μέρα", "en": "all day", "note": "Also heard: όλη τη μέρα."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Τι αγόρασες;", "en": "What did you buy?"},
+      "setting": "Uncle Nikos meets you in the evening. He asks about your working day and the bag in your hand.",
+      "speakers": {"A": {"name": "θείος Νίκος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Γεια σου, Κρις! Από τη δουλειά έρχεσαι;", "en": "Hi, Chris! Are you coming from work?"},
+        {"s": "B", "el": "Ναι, θείε. Δούλεψα όλη μέρα. Άρχισα στις εννιά και τελείωσα στις έξι.", "en": "Yes, uncle. I worked all day. I started at nine and finished at six."},
+        {"s": "A", "el": "Είσαι κουρασμένος. Πότε ξύπνησες;", "en": "You're tired. When did you wake up?"},
+        {"s": "B", "el": "Ξύπνησα στις έξι. Κοιμήθηκα μόνο πέντε ώρες!", "en": "I woke up at six. I only slept five hours!"},
+        {"s": "A", "el": "Ωχ! Και τι είναι αυτό; Αγόρασες κάτι;", "en": "Oh dear! And what's this? Did you buy something?"},
+        {"s": "B", "el": "Ναι, αγόρασα παπούτσια στην Ερμού.", "en": "Yes, I bought shoes on Ermou street."},
+        {"s": "A", "el": "Ωραία! Πόσο πλήρωσες;", "en": "Nice! How much did you pay?"},
+        {"s": "B", "el": "Πλήρωσα ογδόντα ευρώ.", "en": "I paid eighty euros."},
+        {"s": "A", "el": "Ογδόντα; Ακριβά! Μίλησες ελληνικά στο μαγαζί;", "en": "Eighty? Expensive! Did you speak Greek in the shop?"},
+        {"s": "B", "el": "Ναι, μίλησα ελληνικά! Ρώτησα «Πόσο κάνουν;» και περίμενα λίγο.", "en": "Yes, I spoke Greek! I asked 'How much are they?' and waited a little."},
+        {"s": "A", "el": "Και; Σε κατάλαβαν;", "en": "And? Did they understand you?"},
+        {"s": "B", "el": "Ναι! Μετά έμεινα λίγο στο Σύνταγμα και ήρθα εδώ.", "en": "Yes! Then I stayed in Syntagma for a bit and came here."},
+        {"s": "A", "el": "Μπράβο, παλικάρι μου! Τα πρώτα σου ελληνικά παπούτσια!", "en": "Well done, my lad! Your first Greek shoes!"}
+      ],
+      "gloss": [
+        {"el": "μόνο", "en": "only"},
+        {"el": "παπούτσια", "en": "shoes"},
+        {"el": "ακριβά!", "en": "expensive!"},
+        {"el": "το μαγαζί", "en": "the shop"},
+        {"el": "σε κατάλαβαν;", "en": "did they understand you?"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι ώρα τελείωσε ο Κρις;", "en": "What time did Chris finish?"}, "options": ["Στις εννιά", "Στις έξι", "Στις πέντε"], "answer": 1, "items": ["w05d3-07", "w05d3-08"]},
+        {"type": "mc", "q": "How many hours did he sleep?", "options": ["Five", "Six", "Eight"], "answer": 0, "items": ["w05d3-11", "w05d3-10"]},
+        {"type": "mc", "q": {"el": "Τι αγόρασε;", "en": "What did he buy?"}, "options": ["Ένα τηλέφωνο", "Ένα κρασί", "Παπούτσια"], "answer": 2, "items": ["w05d3-04"]},
+        {"type": "tf", "q": {"el": "Ο Κρις πλήρωσε ογδόντα ευρώ.", "en": "Chris paid eighty euros."}, "answer": true, "items": ["w05d3-06"]},
+        {"type": "tf", "q": "Chris spoke English in the shop.", "answer": false, "why": "«Μίλησα ελληνικά!»", "items": ["w05d3-02", "w05d3-09"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "αγόρασα, πλήρωσα", "en": "The regular past"},
+      "explain": "Most verbs make the past with a σ before the endings: αγοράζω → αγόρασα, μιλάω → μίλησα, πληρώνω → πλήρωσα. After π, β, φ or ευ the σ shows as ψ: δουλεύω → δούλεψα. The stress jumps back to the third syllable from the end: αγόρασα, μίλησα, τελείωσα. If the word is too short for that, an έ goes in front: έμεινα, έφαγα. The endings are the ones you know: -α, -ες, -ε, -αμε, -ατε, -αν.",
+      "examples": [
+        {"el": "Χθες δούλεψα όλη μέρα.", "en": "Yesterday I worked all day."},
+        {"el": "Τι αγόρασες στη λαϊκή;", "en": "What did you buy at the street market?"},
+        {"el": "Πλήρωσα με κάρτα.", "en": "I paid by card."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Yesterday I worked all day.", "el": "Χθες δούλεψα όλη μέρα.", "items": ["w05d3-01", "w05d3-14", "w05d1-01"]},
+        {"en": "I talked with grandma.", "el": "Μίλησα με τη γιαγιά.", "items": ["w05d3-02"]},
+        {"en": "I buy bread every day.", "el": "Αγοράζω ψωμί κάθε μέρα.", "items": ["w05d3-03"]},
+        {"en": "What did you buy?", "el": "Τι αγόρασες;", "items": ["w05d3-04"]},
+        {"en": "I bought oranges at the street market.", "el": "Αγόρασα πορτοκάλια στη λαϊκή.", "items": ["w05d3-04", "w03d5-02"]},
+        {"en": "I pay by card.", "el": "Πληρώνω με κάρτα.", "items": ["w05d3-05", "w03d2-11"]},
+        {"en": "I paid twenty euros.", "el": "Πλήρωσα είκοσι ευρώ.", "items": ["w05d3-06", "w02d4-03"]},
+        {"en": "I finished at six.", "el": "Τελείωσα στις έξι.", "items": ["w05d3-07"]},
+        {"en": "I started at nine.", "el": "Άρχισα στις εννιά.", "items": ["w05d3-08"]},
+        {"en": "I asked: «How much is it?»", "el": "Ρώτησα: «Πόσο κάνει;»", "items": ["w05d3-09", "w03d2-07"]},
+        {"en": "I woke up early.", "el": "Ξύπνησα νωρίς.", "items": ["w05d3-10"]},
+        {"en": "I slept well.", "el": "Κοιμήθηκα καλά.", "items": ["w05d3-11"]},
+        {"en": "I stayed at home.", "el": "Έμεινα σπίτι.", "items": ["w05d3-12"]},
+        {"en": "I waited twenty minutes.", "el": "Περίμενα είκοσι λεπτά.", "items": ["w05d3-13"]},
+        {"en": "Where were you? I waited an hour!", "el": "Πού ήσουν; Περίμενα μία ώρα!", "items": ["w05d1-08", "w05d3-13"]},
+        {"en": "It was nice, but I was tired.", "el": "Ήταν ωραία, αλλά ήμουν κουρασμένος.", "items": ["w05d1-10", "w05d1-02"]},
+        {"en": "The day before yesterday I had a lot of work.", "el": "Προχθές είχα πολλή δουλειά.", "items": ["w05d1-11", "w05d1-06"]},
+        {"en": "Did you speak Greek at the taverna?", "el": "Μίλησες ελληνικά στην ταβέρνα;", "items": ["w05d3-02", "w03d3-07"]},
+        {"en": "I paid for everyone.", "el": "Πλήρωσα για όλους.", "items": ["w05d3-06", "w03d3-14"]},
+        {"en": "I ate at a taverna and paid by card.", "el": "Έφαγα σε μια ταβέρνα και πλήρωσα με κάρτα.", "items": ["w05d2-06", "w05d3-06", "w03d2-11"]},
+        {"en": "Agreed: Saturday evening, at my place!", "el": "Σύμφωνοι: το Σάββατο το βράδυ, στο σπίτι μου!", "items": ["w04d4-11", "w04d4-14", "w04d4-06"]},
+        {"en": "What should I bring? I'll bring wine.", "el": "Τι να φέρω; Θα φέρω κρασί.", "items": ["w04d4-13", "w04d4-12"]},
+        {"en": "Do you speak Greek? A little.", "el": "Μιλάς ελληνικά; Λίγο.", "items": ["w03d3-01"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "match", "q": "Now and then.", "pairs": [["δουλεύω", "δούλεψα"], ["μιλάω", "μίλησα"], ["αγοράζω", "αγόρασα"], ["πληρώνω", "πλήρωσα"], ["ξυπνάω", "ξύπνησα"]], "items": ["w05d3-01", "w05d3-02", "w05d3-03", "w05d3-04", "w05d3-05", "w05d3-06", "w05d3-10"]},
+        {"type": "gap", "el": "Χθες ___ όλη μέρα.", "en": "Yesterday I worked all day.", "options": ["δουλεύω", "δούλεψα", "δουλεύεις"], "answer": 1, "items": ["w05d3-01", "w05d3-14"]},
+        {"type": "gap", "el": "Πόσο ___; Είκοσι ευρώ;", "en": "How much did you pay? Twenty euros?", "options": ["πλήρωσα", "πληρώνω", "πλήρωσες"], "answer": 2, "items": ["w05d3-06"]},
+        {"type": "transform", "q": {"el": "Πες το για χθες.", "en": "Say it about yesterday."}, "from": "Ξυπνάω στις εφτά.", "el": "Χθες ξύπνησα στις εφτά.", "items": ["w05d3-10"]},
+        {"type": "transform", "q": {"el": "Πες το για χθες.", "en": "Say it about yesterday."}, "from": "Μένω σπίτι.", "el": "Χθες έμεινα σπίτι.", "items": ["w05d3-12"]},
+        {"type": "mc", "q": "In the past the stress jumps back. Which one means 'I spoke'?", "options": ["μιλάω", "μιλάμε", "μίλησα"], "answer": 2, "why": "μιλάω → μίλησα: the stress moves back to the third syllable from the end.", "items": ["w05d3-02", "w03d3-02"]},
+        {"type": "order", "en": "I started at nine and finished at five.", "tokens": ["Άρχισα", "στις", "εννιά", "και", "τελείωσα", "στις", "πέντε."], "items": ["w05d3-08", "w05d3-07"]},
+        {"type": "gap", "el": "Περίμενα ___ μέρα!", "en": "I waited all day!", "options": ["όλη", "όλο", "όλα"], "answer": 0, "why": "μέρα is feminine: όλη μέρα.", "items": ["w05d3-14", "w05d3-13"]},
+        {"type": "mc", "q": {"el": "«Κοιμήθηκα» σημαίνει:", "en": "«Κοιμήθηκα» means:"}, "options": ["I stayed", "I woke up", "I slept"], "answer": 2, "items": ["w05d3-11", "w05d3-10", "w05d3-12"]},
+        {"type": "gap", "el": "Χθες ___ στη δουλειά.", "en": "Yesterday I was at work.", "options": ["είχα", "ήσουν", "ήμουν"], "answer": 2, "items": ["w05d1-02"]},
+        {"type": "mc", "q": "Grandma asks «Πού ήσουν χθες;». Best answer:", "options": ["Είμαι σπίτι.", "Ήμουν στη δουλειά.", "Θα είμαι εκεί."], "answer": 1, "items": ["w05d1-08", "w05d1-02"]},
+        {"type": "mc", "q": "At the taverna you want the menu:", "options": ["Τον κατάλογο, παρακαλώ.", "Τον λογαριασμό, παρακαλώ.", "Για όλους."], "answer": 0, "items": ["w03d3-10"]},
+        {"type": "order", "en": "I paid for everyone.", "tokens": ["Πλήρωσα", "για", "όλους."], "items": ["w05d3-06", "w03d3-14"]},
+        {"type": "gap", "el": "Πότε ___; Στις έξι;", "en": "When did you wake up? At six?", "options": ["ξυπνάς", "ξύπνησα", "ξύπνησες"], "answer": 2, "items": ["w05d3-10"]},
+        {"type": "mc", "q": "«Ρώτησα» is the past of:", "options": ["ρωτάω", "ξυπνάω", "αγαπάω"], "answer": 0, "items": ["w05d3-09", "w03d3-03"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θείος Νίκος", "who": "your uncle, 62, retired from a bank, now helps at a friend's shop. Teases you, loves the islands."},
+      "setting": "In the evening at his kitchen table. He asks when you woke up, how long you worked, what you bought and how much you paid.",
+      "goals": [
+        {"el": "Πες πότε ξύπνησες και πότε τελείωσες.", "en": "Say when you woke up and when you finished work."},
+        "Say one thing you bought and how much you paid.",
+        "Ask him what he did yesterday.",
+        "Use at least five different past verbs."
+      ],
+      "opener": "Έλα, Κρις! Κουρασμένο σε βλέπω. Πώς ήταν η μέρα σου;",
+      "twist": "When you say the price, he says it was far too expensive and he knows a cheaper shop; ask him where it is."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Tell a relative about your working day yesterday in five past-tense sentences: when you woke up, started and finished, what you bought and what you paid. Then ask about theirs.",
+      "phrases": [
+        {"el": "Χθες ξύπνησα στις εφτά.", "en": "Yesterday I woke up at seven."},
+        {"el": "Άρχισα στις εννιά και τελείωσα στις έξι.", "en": "I started at nine and finished at six."},
+        {"el": "Δούλεψα όλη μέρα.", "en": "I worked all day."},
+        {"el": "Αγόρασα ψωμί και πλήρωσα δύο ευρώ.", "en": "I bought bread and paid two euros."},
+        {"el": "Εσύ; Τι έκανες χθες;", "en": "And you? What did you do yesterday?"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω «δούλεψα, αγόρασα, πλήρωσα». Άκου πού βάζω τον τόνο και διόρθωσέ με.", "en": "Today I'm learning 'I worked, I bought, I paid'. Listen to where I put the stress and correct me."},
+      "selfCheck": [
+        {"el": "Πέντε φορές «-σα»!", "en": "Five -σα past verbs!"},
+        "The stress was on the third syllable from the end: αγόρασα, μίλησα.",
+        "I asked about their day: «Εσύ τι έκανες;»"
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Χθες στη δουλειά: τέσσερις γραμμές.", "en": "Yesterday's working day in four lines."},
+      "model": {"el": "Χθες ξύπνησα στις εφτά. Δούλεψα όλη μέρα και τελείωσα στις έξι. Μετά αγόρασα ψωμί στον φούρνο. Πλήρωσα με κάρτα.", "en": "Yesterday I woke up at seven. I worked all day and finished at six. Then I bought bread at the bakery. I paid by card."},
+      "checklist": [
+        "Four different past verbs.",
+        "Stress marks in the right place: δούλεψα, τελείωσα, αγόρασα.",
+        "στον φούρνο: after σε, ο φούρνος becomes τον φούρνο."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η Δευτέρα του θείου Νίκου", "en": "Uncle Nikos's Monday"},
+      "text": [
+        {"el": "Τη Δευτέρα ξύπνησα στις έξι, όπως πάντα.", "en": "On Monday I woke up at six, as always."},
+        {"el": "Ήπια τον καφέ μου στο μπαλκόνι.", "en": "I drank my coffee on the balcony."},
+        {"el": "Στις εννιά πήγα στο μαγαζί. Δούλεψα μέχρι τις δύο.", "en": "At nine I went to the shop. I worked until two."},
+        {"el": "Μίλησα με πολύ κόσμο.", "en": "I talked with lots of people."},
+        {"el": "Μετά αγόρασα ψάρι στη λαϊκή. Πλήρωσα δεκαπέντε ευρώ.", "en": "Then I bought fish at the street market. I paid fifteen euros."},
+        {"el": "Το απόγευμα κοιμήθηκα μία ώρα.", "en": "In the afternoon I slept for an hour."},
+        {"el": "Το βράδυ περίμενα την Ελένη για φαγητό, αλλά άργησε!", "en": "In the evening I waited for Eleni for dinner, but she was late!"}
+      ],
+      "gloss": [
+        {"el": "όπως πάντα", "en": "as always"},
+        {"el": "το μαγαζί", "en": "the shop"},
+        {"el": "μέχρι", "en": "until"},
+        {"el": "πολύ κόσμο", "en": "lots of people"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού ήπιε τον καφέ του;", "en": "Where did he drink his coffee?"}, "options": ["Στο μαγαζί", "Στο μπαλκόνι", "Στη λαϊκή"], "answer": 1},
+        {"type": "mc", "q": {"el": "Πόσο πλήρωσε το ψάρι;", "en": "How much did he pay for the fish?"}, "options": ["Δεκαπέντε ευρώ", "Πέντε ευρώ", "Πενήντα ευρώ"], "answer": 0},
+        {"type": "tf", "q": "Eleni was on time for dinner.", "answer": false, "why": "«…αλλά άργησε!»"}
+      ],
+      "retell": "Tell uncle Nikos's Monday aloud from memory, as him: «Ξύπνησα στις έξι…». 60 seconds, then 45, then 30."
+    }
+  }
+}

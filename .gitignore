@@ -1,0 +1,7 @@
+PRIVATE.md
+DECISIONS.md
+docs/research/
+.DS_Store
+node_modules/
+.shots/
+.private-terms

@@ -1,0 +1,196 @@
+{
+  "id": "w09d2",
+  "week": 9,
+  "day": 2,
+  "kind": "lesson",
+  "art": "metro",
+  "title": {"el": "Ξαφνικά, τελικά, γι' αυτό", "en": "Suddenly, in the end, that's why"},
+  "canDo": {"el": "Λέω μια μικρή ιστορία με αρχή, μέση και τέλος.", "en": "I can tell a short story that hangs together, with background and events."},
+  "grammarId": "g-w09d2",
+  "items": [
+    {"id": "w09d2-01", "type": "word", "el": "όταν", "en": "when", "note": "Not for questions: 'when?' is πότε;"},
+    {"id": "w09d2-02", "type": "word", "el": "ενώ", "en": "while", "ex": {"el": "Ενώ περίμενα, άρχισε να βρέχει.", "en": "While I was waiting, it started to rain."}},
+    {"id": "w09d2-03", "type": "word", "el": "ξαφνικά", "en": "suddenly"},
+    {"id": "w09d2-04", "type": "word", "el": "τελικά", "en": "in the end, after all", "note": "Also 'so in the end…?': Τελικά έρχεσαι;"},
+    {"id": "w09d2-05", "type": "word", "el": "λοιπόν", "en": "so, well", "note": "Opens a story or moves it on: Λοιπόν, άκου…"},
+    {"id": "w09d2-06", "type": "chunk", "el": "γι' αυτό", "en": "that's why", "note": "Short for για αυτό, said as one word."},
+    {"id": "w09d2-07", "type": "word", "el": "όμως", "en": "but, however", "note": "A little stronger than αλλά, and it can come second: Εγώ όμως δεν ήθελα."},
+    {"id": "w09d2-08", "type": "word", "el": "μόλις", "en": "just; as soon as", "ex": {"el": "Μόλις ήρθα.", "en": "I've just arrived."}},
+    {"id": "w09d2-09", "type": "word", "el": "ακόμα", "en": "still; yet", "note": "Όχι ακόμα = not yet. Είμαι ακόμα εδώ = I'm still here."},
+    {"id": "w09d2-10", "type": "word", "el": "ήδη", "en": "already"},
+    {"id": "w09d2-11", "type": "word", "el": "πια", "en": "any more; by now", "note": "With δεν: Δεν μένω εκεί πια. One syllable, no stress mark."},
+    {"id": "w09d2-12", "type": "word", "el": "σχεδόν", "en": "almost"},
+    {"id": "w09d2-13", "type": "word", "el": "περίπου", "en": "about, roughly", "ex": {"el": "Περίπου δέκα λεπτά.", "en": "About ten minutes."}},
+    {"id": "w09d2-14", "type": "word", "el": "δηλαδή", "en": "I mean; that is", "note": "Also to check: Δηλαδή, δεν έρχεσαι; = So you mean you're not coming?"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Μια κακή μέρα της Δάφνης", "en": "Dafni's bad morning"},
+      "setting": "Evening, a phone call. Your cousin Dafni tells you about her journey to work this morning.",
+      "speakers": {"A": {"name": "ξαδέρφη Δάφνη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, άκου τι έγινε σήμερα!", "en": "Chris, listen to what happened today!"},
+        {"s": "B", "el": "Τι έγινε; Πες μου!", "en": "What happened? Tell me!"},
+        {"s": "A", "el": "Λοιπόν. Περίμενα το λεωφορείο στη στάση, στις οχτώ.", "en": "So. I was waiting for the bus at the stop, at eight."},
+        {"s": "B", "el": "Και μετά;", "en": "And then?"},
+        {"s": "A", "el": "Ενώ περίμενα, ξαφνικά άρχισε να βρέχει. Και δεν είχα ομπρέλα!", "en": "While I was waiting, it suddenly started to rain. And I didn't have an umbrella!"},
+        {"s": "B", "el": "Ωχ! Και ήρθε το λεωφορείο;", "en": "Oh no! And did the bus come?"},
+        {"s": "A", "el": "Ήρθε μετά από περίπου είκοσι λεπτά, και ήταν γεμάτο. Δεν μπορούσα να μπω!", "en": "It came after about twenty minutes, and it was full. I couldn't get on!"},
+        {"s": "B", "el": "Αλήθεια; Και τι έκανες;", "en": "Really? And what did you do?"},
+        {"s": "A", "el": "Πήρα ταξί. Όμως είχε πολλή κίνηση.", "en": "I took a taxi. But there was a lot of traffic."},
+        {"s": "B", "el": "Και τελικά; Έφτασες στη δουλειά;", "en": "And in the end? Did you get to work?"},
+        {"s": "A", "el": "Έφτασα στις εννιά και μισή. Άργησα σχεδόν μία ώρα! Το αφεντικό ήταν ήδη εκεί.", "en": "I got there at half past nine. I was almost an hour late! My boss was already there."},
+        {"s": "B", "el": "Ωχ. Και τι σου είπε;", "en": "Oh dear. And what did he say to you?"},
+        {"s": "A", "el": "Τίποτα! Μόλις με είδε, γέλασε. Ήμουν μούσκεμα!", "en": "Nothing! As soon as he saw me, he laughed. I was soaking wet!"},
+        {"s": "B", "el": "Χα! Δηλαδή, όλα καλά τελικά;", "en": "Ha! So, all fine in the end?"},
+        {"s": "A", "el": "Ναι. Γι' αυτό από αύριο παίρνω το μετρό. Λεωφορείο, όχι πια!", "en": "Yes. That's why from tomorrow I'm taking the metro. No more buses!"},
+        {"s": "B", "el": "Έχεις δίκιο! Το μετρό είναι πιο σίγουρο.", "en": "You're right! The metro is more reliable."}
+      ],
+      "gloss": [
+        {"el": "η ομπρέλα", "en": "umbrella"},
+        {"el": "γεμάτο", "en": "full"},
+        {"el": "να μπω", "en": "to get in, to get on"},
+        {"el": "η κίνηση", "en": "traffic"},
+        {"el": "γέλασε", "en": "he laughed"},
+        {"el": "μούσκεμα", "en": "soaking wet"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι έγινε ενώ περίμενε η Δάφνη;", "en": "What happened while Dafni was waiting?"}, "options": ["Ήρθε ο Κρις.", "Άρχισε να βρέχει.", "Έχασε το εισιτήριο."], "answer": 1, "items": ["w09d2-02", "w09d2-03"]},
+        {"type": "tf", "q": {"el": "Η Δάφνη μπήκε στο λεωφορείο.", "en": "Dafni got on the bus."}, "answer": false, "why": "«Δεν μπορούσα να μπω!»"},
+        {"type": "mc", "q": {"el": "Πόσο άργησε;", "en": "How late was she?"}, "options": ["Περίπου είκοσι λεπτά", "Δύο ώρες", "Σχεδόν μία ώρα"], "answer": 2, "items": ["w09d2-12"]},
+        {"type": "mc", "q": {"el": "Τι έκανε το αφεντικό μόλις την είδε;", "en": "What did her boss do as soon as he saw her?"}, "options": ["Γέλασε.", "Δεν είπε «καλημέρα».", "Έφυγε."], "answer": 0, "items": ["w09d2-08"]},
+        {"type": "mc", "q": {"el": "Γι' αυτό, από αύριο η Δάφνη…", "en": "That's why, from tomorrow, Dafni…"}, "options": ["…παίρνει ταξί.", "…παίρνει το μετρό.", "…πηγαίνει με τα πόδια."], "answer": 1, "items": ["w09d2-06", "w09d2-11"]}
+      ],
+      "shadow": [1, 3, 7, 9, 13, 15]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Ενώ περίμενα, ξαφνικά…", "en": "Background and event in one story"},
+      "explain": "A story mixes the two pasts. The 'was doing' form paints the background: έτρωγα, πήγαινα, έβρεχε. The one-event form moves the story on: ήρθε, άρχισε, έφυγε. Linking words hold it together: όταν and ενώ (when, while), ξαφνικά, μετά, όμως, τελικά, γι' αυτό. A background verb usually sits next to όταν or ενώ; the event follows.",
+      "examples": [
+        {"el": "Όταν έτρωγα, ήρθε ο Νίκος.", "en": "When I was eating, Nikos came."},
+        {"el": "Ενώ περίμενα το λεωφορείο, άρχισε να βρέχει.", "en": "While I was waiting for the bus, it started to rain."},
+        {"el": "Άργησα, γι' αυτό πήρα ταξί.", "en": "I was late, that's why I took a taxi."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "When I was eating, Nikos came.", "el": "Όταν έτρωγα, ήρθε ο Νίκος.", "items": ["w09d2-01", "w08d3-05"]},
+        {"en": "While I was waiting, it started to rain.", "el": "Ενώ περίμενα, άρχισε να βρέχει.", "items": ["w09d2-02", "w08d4-09"]},
+        {"en": "Suddenly I saw Dafni.", "el": "Ξαφνικά είδα τη Δάφνη.", "items": ["w09d2-03", "w05d2-08"]},
+        {"en": "In the end we didn't go.", "el": "Τελικά δεν πήγαμε.", "items": ["w09d2-04", "w05d2-05"]},
+        {"en": "So, what shall we do?", "el": "Λοιπόν, τι κάνουμε;", "items": ["w09d2-05"]},
+        {"en": "I was late, that's why I took a taxi.", "el": "Άργησα, γι' αυτό πήρα ταξί.", "items": ["w09d2-06", "w04d5-12", "w05d4-03"]},
+        {"en": "I want to come. But I'm busy.", "el": "Θέλω να έρθω. Όμως έχω δουλειά.", "items": ["w09d2-07", "w04d5-07"]},
+        {"en": "I've just arrived.", "el": "Μόλις ήρθα.", "items": ["w09d2-08", "w05d2-09"]},
+        {"en": "I'm still at the stop.", "el": "Είμαι ακόμα στη στάση.", "items": ["w09d2-09", "w07d5-04"]},
+        {"en": "Have you eaten? — Not yet.", "el": "Έφαγες; — Όχι ακόμα.", "items": ["w09d2-09", "w05d2-06"]},
+        {"en": "I've already eaten, thanks.", "el": "Έφαγα ήδη, ευχαριστώ.", "items": ["w09d2-10", "w05d2-06"]},
+        {"en": "I don't live there any more.", "el": "Δεν μένω εκεί πια.", "items": ["w09d2-11", "w02d1-03", "w02d1-12"]},
+        {"en": "It's almost eight.", "el": "Είναι σχεδόν οχτώ.", "items": ["w09d2-12"]},
+        {"en": "We'll be there in about ten minutes.", "el": "Φτάνουμε σε περίπου δέκα λεπτά.", "items": ["w09d2-13", "w04d5-14"]},
+        {"en": "So you mean you're not coming?", "el": "Δηλαδή, δεν έρχεσαι;", "items": ["w09d2-14", "w04d5-02"]},
+        {"en": "Back then I took the bus. Now, not any more.", "el": "Τότε έπαιρνα το λεωφορείο. Τώρα όχι πια.", "items": ["w08d3-14", "w09d2-11"]},
+        {"en": "While grandma was cooking, I was playing.", "el": "Ενώ η γιαγιά μαγείρευε, εγώ έπαιζα.", "items": ["w09d2-02", "w08d3-04"]},
+        {"en": "Calm down! What happened in the end?", "el": "Ηρέμησε! Τι έγινε τελικά;", "items": ["w08d5-10", "w08d5-07", "w09d2-04"]},
+        {"en": "Don't be upset. You're right.", "el": "Μην στενοχωριέσαι. Έχεις δίκιο.", "items": ["w08d5-09", "w08d5-05"]},
+        {"en": "I'm sure, I've already seen it.", "el": "Είμαι σίγουρος, το είδα ήδη.", "items": ["w08d5-04", "w09d2-10", "w05d2-08"]},
+        {"en": "Tell me! And then?", "el": "Πες μου! Και μετά;", "items": ["w07d2-01", "w02d3-14"]},
+        {"en": "Listen: I'm almost ready.", "el": "Άκου: είμαι σχεδόν έτοιμος.", "items": ["w07d2-06", "w09d2-12", "w08d5-03"]},
+        {"en": "Look, it's still raining! Wait.", "el": "Κοίτα, βρέχει ακόμα! Περίμενε.", "items": ["w07d2-05", "w09d2-09", "w08d4-09"]},
+        {"en": "Don't leave yet!", "el": "Μην φύγεις ακόμα!", "items": ["w07d2-14", "w09d2-09"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "___ περίμενα το λεωφορείο, άρχισε να βρέχει.", "en": "While I was waiting for the bus, it started to rain.", "options": ["Ενώ", "Γι' αυτό", "Τελικά"], "answer": 0, "items": ["w09d2-02"]},
+        {"type": "gap", "el": "Άργησα, ___ πήρα ταξί.", "en": "I was late, that's why I took a taxi.", "options": ["ενώ", "γι' αυτό", "ακόμα"], "answer": 1, "items": ["w09d2-06"]},
+        {"type": "gap", "el": "Περίμενα μία ώρα και ___ δεν ήρθε κανείς!", "en": "I waited an hour and in the end nobody came!", "options": ["ήδη", "σχεδόν", "τελικά"], "answer": 2, "items": ["w09d2-04"]},
+        {"type": "match", "q": {"el": "Τι σημαίνει;", "en": "What does it mean?"}, "pairs": [["ξαφνικά", "suddenly"], ["όμως", "but, however"], ["ήδη", "already"], ["πια", "any more"], ["σχεδόν", "almost"], ["περίπου", "about, roughly"]], "items": ["w09d2-03", "w09d2-07", "w09d2-10", "w09d2-11", "w09d2-12", "w09d2-13"]},
+        {"type": "gap", "el": "Έφαγες; — Όχι ___.", "en": "Have you eaten? — Not yet.", "options": ["ακόμα", "ήδη", "πια"], "answer": 0, "items": ["w09d2-09"]},
+        {"type": "gap", "el": "Δεν μένω εκεί ___.", "en": "I don't live there any more.", "options": ["ακόμα", "πια", "ήδη"], "answer": 1, "items": ["w09d2-11"]},
+        {"type": "gap", "el": "Ενώ ___ τηλεόραση, ήρθε ο Νίκος.", "en": "While I was watching TV, Nikos came.", "options": ["είδα", "θα δω", "έβλεπα"], "answer": 2, "why": "Background: the 'was doing' form.", "items": ["w09d2-02", "w06d3-08"]},
+        {"type": "gap", "el": "Όταν έτρωγα, ξαφνικά ___ ο θείος.", "en": "When I was eating, suddenly my uncle arrived.", "options": ["ήρθε", "ερχόταν", "έρχεται"], "answer": 0, "why": "The event: the one-event form.", "items": ["w09d2-01", "w09d2-03"]},
+        {"type": "order", "en": "That's why I was late.", "tokens": ["Γι'", "αυτό", "άργησα."], "items": ["w09d2-06", "w04d5-12"]},
+        {"type": "order", "en": "I've just arrived at the station.", "tokens": ["Μόλις", "έφτασα", "στον", "σταθμό."], "items": ["w09d2-08", "w07d5-05"]},
+        {"type": "transform", "q": {"el": "Κάνε μία πρόταση με «ενώ».", "en": "Join them into one sentence with «ενώ»."}, "from": "Μαγείρευα. Ήρθε η Δάφνη.", "el": "Ενώ μαγείρευα, ήρθε η Δάφνη.", "items": ["w09d2-02"]},
+        {"type": "mc", "q": {"el": "«Δηλαδή, δεν έρχεσαι;» Τι σημαίνει;", "en": "«Δηλαδή, δεν έρχεσαι;» What does it mean?"}, "options": ["Why aren't you coming?", "So you mean you're not coming?", "You're not coming yet?"], "answer": 1, "items": ["w09d2-14"]},
+        {"type": "mc", "audio": "Μην στενοχωριέσαι, όλα θα πάνε καλά.", "options": ["Don't worry, it doesn't matter.", "Calm down, you're right.", "Don't be upset, everything will be fine."], "answer": 2, "items": ["w08d5-09", "w08d5-13"]},
+        {"type": "gap", "el": "Η Δάφνη είναι πολύ ___ σήμερα. Πήρε αύξηση!", "en": "Dafni is very happy today. She got a pay rise!", "options": ["αγχωμένη", "χαρούμενη", "χαρούμενος"], "answer": 1, "items": ["w08d5-01"]},
+        {"type": "gap", "el": "Παλιά ___ στο χωριό κάθε καλοκαίρι.", "en": "In the old days I went to the village every summer.", "options": ["πήγαινα", "πήγα", "πάω"], "answer": 0, "items": ["w08d3-03", "w08d3-13"]},
+        {"type": "mc", "q": "Your aunt is leaving too early. You say:", "options": ["Φάε!", "Μην φύγεις ακόμα!", "Άσ' το!"], "answer": 1, "items": ["w07d2-14", "w07d2-04", "w07d2-09"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "ξαδέρφη Δάφνη", "who": "your cousin, 30, lives in Koukaki, works in marketing. Talks fast and casually, loves a dramatic story."},
+      "setting": "A taverna in Koukaki. She tells her bus disaster, then wants a story from you and keeps asking «Και μετά;».",
+      "goals": [
+        {"el": "Πες μια ιστορία με αρχή και τέλος.", "en": "Tell a story with a beginning and an end."},
+        {"el": "Πες «ενώ», «ξαφνικά» και «τελικά».", "en": "Use ενώ, ξαφνικά and τελικά."},
+        "Mix the 'was doing' past (background) with the one-event past.",
+        "Ask «Και μετά;» twice during her story."
+      ],
+      "opener": "Κρις, άκου τι έγινε σήμερα! Δεν θα το πιστέψεις!",
+      "twist": "Halfway through your story she stops you: «Στάσου, στάσου! Ενώ… τι έκανες;» You tell the background again, more slowly."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Πες σε έναν συγγενή μια αληθινή ιστορία δύο λεπτών, για κάτι που πήγε στραβά. Μετά ζήτα μια δική του ιστορία.", "en": "Tell a relative a true two-minute story about something that went wrong. Then ask for one of theirs."},
+      "phrases": [
+        {"el": "Άκου τι έγινε…", "en": "Listen to what happened…"},
+        {"el": "Ενώ…, ξαφνικά…", "en": "While…, suddenly…"},
+        {"el": "Τελικά…", "en": "In the end…"},
+        {"el": "Γι' αυτό…", "en": "That's why…"},
+        {"el": "Πες μου κι εσύ μια ιστορία!", "en": "You tell me a story too!"}
+      ],
+      "relativeNote": {"el": "Θα σου πω μια ιστορία δύο λεπτών. Ρώτα με «και μετά;» και διόρθωσέ με όταν λέω «ενώ περίμενα» και «ξαφνικά ήρθε».", "en": "I'll tell you a two-minute story. Ask me «and then?» and correct me when I say «ενώ περίμενα» and «ξαφνικά ήρθε»."},
+      "selfCheck": [
+        {"el": "Η ιστορία μου είχε αρχή και τέλος.", "en": "My story had a beginning and an end."},
+        {"el": "Είπα «ενώ», «ξαφνικά», «τελικά».", "en": "I used ενώ, ξαφνικά and τελικά."},
+        "I asked for one of their stories and followed it."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Μια ιστορία 50 λέξεων: κάτι που σου έγινε αυτόν τον μήνα.", "en": "A 50-word story about something that happened to you this month."},
+      "model": {"el": "Την Τρίτη πήγα στο σούπερ μάρκετ. Ενώ πλήρωνα, ξαφνικά θυμήθηκα: η κάρτα μου ήταν στο σπίτι! Ήμουν πολύ αγχωμένος. Η κυρία ήταν πολύ καλή: «Δεν πειράζει!» Γύρισα σπίτι, πήρα την κάρτα και πήγα ξανά. Τελικά όλα πήγαν καλά!", "en": "On Tuesday I went to the supermarket. While I was paying, I suddenly remembered: my card was at home! I was really stressed. The lady was very kind: 'Never mind!' I went home, got my card and went back. In the end everything was fine!"},
+      "checklist": [
+        {"el": "Περίπου 50 λέξεις.", "en": "About 50 words."},
+        "Background in the 'was doing' form (πλήρωνα), events in the one-event form (θυμήθηκα, γύρισα).",
+        "At least three linking words: ενώ, ξαφνικά, τελικά, γι' αυτό."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Η Δάφνη ξανά, σε μήνυμα", "en": "Dafni again, by text"},
+      "text": [
+        {"el": "Κρις!! Τι μέρα σήμερα…", "en": "Chris!! What a day…"},
+        {"el": "Ενώ πήγαινα στη δουλειά με το μετρό, ξαφνικά σταμάτησε.", "en": "While I was going to work on the metro, it suddenly stopped."},
+        {"el": "Είκοσι λεπτά στο σκοτάδι! Όλοι ήταν αγχωμένοι.", "en": "Twenty minutes in the dark! Everyone was stressed."},
+        {"el": "Ένας κύριος δίπλα μου έλεγε ανέκδοτα, γι' αυτό στο τέλος γελούσαμε όλοι.", "en": "A man next to me was telling jokes, so in the end we were all laughing."},
+        {"el": "Τελικά έφτασα στη δουλειά σχεδόν στις δέκα.", "en": "In the end I got to work at almost ten."},
+        {"el": "Και το αφεντικό μου; Ήταν στο ίδιο βαγόνι! Χα χα", "en": "And my boss? He was in the same carriage! Haha"}
+      ],
+      "gloss": [
+        {"el": "το σκοτάδι", "en": "the dark"},
+        {"el": "τα ανέκδοτα", "en": "jokes"},
+        {"el": "γελούσαμε", "en": "we were laughing"},
+        {"el": "στο ίδιο", "en": "in the same"},
+        {"el": "το βαγόνι", "en": "carriage (of a train)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι έγινε ενώ η Δάφνη πήγαινε στη δουλειά;", "en": "What happened while Dafni was going to work?"}, "options": ["Το μετρό σταμάτησε.", "Άρχισε να βρέχει.", "Έχασε το εισιτήριο."], "answer": 0, "items": ["w09d2-02", "w09d2-03"]},
+        {"type": "tf", "q": {"el": "Στο μετρό όλοι ήταν χαρούμενοι από την αρχή.", "en": "On the metro everyone was happy from the start."}, "answer": false, "why": "«Όλοι ήταν αγχωμένοι.»", "items": ["w08d5-02"]},
+        {"type": "mc", "q": {"el": "Πού ήταν το αφεντικό της;", "en": "Where was her boss?"}, "options": ["Στη δουλειά", "Στο σπίτι", "Στο ίδιο βαγόνι"], "answer": 2}
+      ],
+      "retell": "Tell Dafni's metro story aloud with ενώ, ξαφνικά, γι' αυτό and τελικά: 60 seconds, then 45, then 30."
+    }
+  }
+}

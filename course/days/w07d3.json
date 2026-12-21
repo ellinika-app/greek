@@ -1,0 +1,191 @@
+{
+  "id": "w07d3",
+  "week": 7,
+  "day": 3,
+  "kind": "lesson",
+  "art": "family",
+  "title": "Whose is it? The family tree",
+  "canDo": "I can say whose something is and explain how relatives are related.",
+  "grammarId": "g-w07d3",
+  "items": [
+    {"id": "w07d3-01", "type": "chunk", "el": "του παππού", "en": "grandpa's, of grandpa", "ex": {"el": "το σπίτι του παππού", "en": "grandpa's house"}},
+    {"id": "w07d3-02", "type": "chunk", "el": "της γιαγιάς", "en": "grandma's", "note": "Also 'at grandma's': πάμε στης γιαγιάς."},
+    {"id": "w07d3-03", "type": "chunk", "el": "της θείας μου", "en": "my aunt's"},
+    {"id": "w07d3-04", "type": "chunk", "el": "του Νίκου", "en": "Nikos's", "note": "-ος names change to -ου: του Γιώργου, του Νίκου."},
+    {"id": "w07d3-05", "type": "chunk", "el": "της Ελένης", "en": "Eleni's", "note": "-η and -α names add ς: της Ελένης, της Μαρίας."},
+    {"id": "w07d3-06", "type": "chunk", "el": "τίνος είναι;", "en": "whose is it?", "ex": {"el": "Τίνος είναι αυτά τα γυαλιά;", "en": "Whose glasses are these?"}},
+    {"id": "w07d3-07", "type": "word", "el": "ο γιος", "en": "son", "note": "One syllable, no stress mark. 'My son': ο γιος μου."},
+    {"id": "w07d3-08", "type": "word", "el": "η κόρη", "en": "daughter"},
+    {"id": "w07d3-09", "type": "word", "el": "ο άντρας", "en": "man; husband", "note": "Her husband: ο άντρας της."},
+    {"id": "w07d3-10", "type": "word", "el": "η γυναίκα", "en": "woman; wife", "note": "His wife: η γυναίκα του."},
+    {"id": "w07d3-11", "type": "word", "el": "ο εγγονός, η εγγονή", "en": "grandson, granddaughter", "note": "γγ sounds like the 'ng' in 'finger'."},
+    {"id": "w07d3-12", "type": "word", "el": "ο ανιψιός, η ανιψιά", "en": "nephew, niece"},
+    {"id": "w07d3-13", "type": "word", "el": "το όνομα", "en": "name", "note": "With μου it takes a second stress: το όνομά μου."},
+    {"id": "w07d3-14", "type": "chunk", "el": "το όνομα της μαμάς μου", "en": "my mum's name"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "The family tree on a napkin",
+      "setting": "Grandpa Giorgos's kitchen table in Kypseli. He draws the family tree on a paper napkin.",
+      "speakers": {"A": {"name": "παππούς Γιώργος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Κάτσε, παλικάρι μου. Πάρε μια χαρτοπετσέτα. Θα σου δείξω την οικογένεια.", "en": "Sit down, my lad. Take a napkin. I'll show you the family."},
+        {"s": "B", "el": "Ωραία, παππού! Πες μου.", "en": "Great, grandpa! Tell me."},
+        {"s": "A", "el": "Εδώ είμαι εγώ, και εδώ η γιαγιά, η γυναίκα μου. Πενήντα χρόνια μαζί!", "en": "Here I am, and here's grandma, my wife. Fifty years together!"},
+        {"s": "B", "el": "Πενήντα χρόνια; Αλήθεια;", "en": "Fifty years? Really?"},
+        {"s": "A", "el": "Αλήθεια. Έχουμε δύο κόρες: τη θεία σου την Ελένη και τη μαμά σου.", "en": "Really. We have two daughters: your aunt Eleni and your mum."},
+        {"s": "B", "el": "Και ο θείος Νίκος είναι ο άντρας της Ελένης.", "en": "And uncle Nikos is Eleni's husband."},
+        {"s": "A", "el": "Μπράβο! Και η Δάφνη; Τίνος κόρη είναι;", "en": "Well done! And Dafni? Whose daughter is she?"},
+        {"s": "B", "el": "Η Δάφνη είναι η κόρη του Νίκου και της Ελένης.", "en": "Dafni is Nikos and Eleni's daughter."},
+        {"s": "A", "el": "Σωστά! Κι εσύ είσαι ο γιος της κόρης μου… ο εγγονός μου!", "en": "Right! And you're my daughter's son… my grandson!"},
+        {"s": "B", "el": "Και η θεία Βούλα; Τίνος αδερφή είναι;", "en": "And aunt Voula? Whose sister is she?"},
+        {"s": "A", "el": "Η Βούλα είναι η αδερφή του Νίκου. Μένει στον Πειραιά.", "en": "Voula is Nikos's sister. She lives in Piraeus."},
+        {"s": "B", "el": "Και αυτό το όνομα εδώ; Τίνος είναι;", "en": "And this name here? Whose is it?"},
+        {"s": "A", "el": "Αυτό είναι το όνομα της μαμάς μου, της προγιαγιάς σου. Ήταν από το χωριό.", "en": "That's my mother's name, your great-grandmother. She was from the village."},
+        {"s": "B", "el": "Παππού, μου δίνεις τη χαρτοπετσέτα;", "en": "Grandpa, will you give me the napkin?"}
+      ],
+      "gloss": [
+        {"el": "η χαρτοπετσέτα", "en": "paper napkin"},
+        {"el": "θα σου δείξω", "en": "I'll show you"},
+        {"el": "τίνος κόρη;", "en": "whose daughter?"},
+        {"el": "σωστά", "en": "right, correct"},
+        {"el": "η προγιαγιά", "en": "great-grandmother"},
+        {"el": "το χωριό", "en": "the village"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πόσες κόρες έχει ο παππούς;", "en": "How many daughters does grandpa have?"}, "options": ["Μία", "Δύο", "Τρεις"], "answer": 1, "items": ["w07d3-08"]},
+        {"type": "mc", "q": {"el": "Ποιος είναι ο άντρας της Ελένης;", "en": "Who is Eleni's husband?"}, "options": ["Ο θείος Νίκος", "Ο παππούς Γιώργος", "Ο Κρις"], "answer": 0, "items": ["w07d3-09", "w07d3-05"]},
+        {"type": "mc", "q": "Whose daughter is Dafni?", "options": ["Voula's", "Grandma's", "Nikos and Eleni's"], "answer": 2, "items": ["w07d3-04", "w07d3-08"]},
+        {"type": "tf", "q": {"el": "Η θεία Βούλα είναι η αδερφή του Νίκου.", "en": "Aunt Voula is Nikos's sister."}, "answer": true, "items": ["w07d3-04"]},
+        {"type": "mc", "q": "Whose name is on the napkin at the end?", "options": ["Grandpa's mother's", "Grandma's", "Dafni's"], "answer": 0, "items": ["w07d3-13"]}
+      ],
+      "shadow": [1, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Του παππού, της γιαγιάς", "en": "'Of' and 's: του and της"},
+      "explain": "Greek says 'grandpa's house' as 'the house of the grandpa': το σπίτι του παππού. ο and το become του; η becomes της. The noun changes too: -ος becomes -ου (ο Νίκος → του Νίκου); -ας, -ης and -ούς drop the ς (ο παππούς → του παππού); -α and -η add ς (η γιαγιά → της γιαγιάς, η Ελένη → της Ελένης). Whose? Τίνος;",
+      "examples": [
+        {"el": "Αυτό είναι το σπίτι της γιαγιάς.", "en": "This is grandma's house."},
+        {"el": "Η Δάφνη είναι η κόρη του Νίκου.", "en": "Dafni is Nikos's daughter."},
+        {"el": "Τίνος είναι αυτά τα κλειδιά;", "en": "Whose keys are these?"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Grandpa's house.", "el": "Το σπίτι του παππού.", "items": ["w07d3-01", "w02d1-06"]},
+        {"en": "Grandma's food is delicious.", "el": "Το φαγητό της γιαγιάς είναι πολύ νόστιμο.", "items": ["w07d3-02", "w01d5-05"]},
+        {"en": "My aunt's house is in Pagrati.", "el": "Το σπίτι της θείας μου είναι στο Παγκράτι.", "items": ["w07d3-03", "w02d1-06"]},
+        {"en": "Nikos's phone.", "el": "Το τηλέφωνο του Νίκου.", "items": ["w07d3-04", "w02d4-09"]},
+        {"en": "Eleni's keys.", "el": "Τα κλειδιά της Ελένης.", "items": ["w07d3-05", "w06d1-13"]},
+        {"en": "Whose is it?", "el": "Τίνος είναι;", "items": ["w07d3-06"]},
+        {"en": "Whose glasses are these?", "el": "Τίνος είναι αυτά τα γυαλιά;", "items": ["w07d3-06", "w06d1-14"]},
+        {"en": "Dafni is Nikos's daughter.", "el": "Η Δάφνη είναι η κόρη του Νίκου.", "items": ["w07d3-08", "w07d3-04"]},
+        {"en": "I'm grandma's grandson.", "el": "Είμαι ο εγγονός της γιαγιάς.", "items": ["w07d3-11", "w07d3-02"]},
+        {"en": "Nikos is Eleni's husband.", "el": "Ο Νίκος είναι ο άντρας της Ελένης.", "items": ["w07d3-09", "w07d3-05"]},
+        {"en": "Grandma is grandpa's wife.", "el": "Η γιαγιά είναι η γυναίκα του παππού.", "items": ["w07d3-10", "w07d3-01"]},
+        {"en": "I'm my aunt's nephew.", "el": "Είμαι ο ανιψιός της θείας μου.", "items": ["w07d3-12", "w07d3-03"]},
+        {"en": "Do you have a son?", "el": "Έχεις γιο;", "items": ["w07d3-07", "w02d2-05"]},
+        {"en": "What's your granddaughter called?", "el": "Πώς τη λένε την εγγονή σου;", "items": ["w07d3-11", "w06d1-08"]},
+        {"en": "My mum's name is Anna. (then say your own)", "el": "Το όνομα της μαμάς μου είναι Άννα.", "items": ["w07d3-14", "w07d3-13"], "note": "In conversation people also say: Τη μαμά μου τη λένε Άννα."},
+        {"en": "I spoke with grandpa's sister.", "el": "Μίλησα με την αδερφή του παππού.", "items": ["w05d3-02", "w07d3-01"]},
+        {"en": "I waited for my aunt's husband.", "el": "Περίμενα τον άντρα της θείας μου.", "items": ["w05d3-13", "w07d3-09", "w07d3-03"]},
+        {"en": "I bought a gift for Eleni's daughter.", "el": "Αγόρασα ένα δώρο για την κόρη της Ελένης.", "items": ["w05d3-04", "w07d3-08", "w07d3-05"]},
+        {"en": "I stayed at grandma's house.", "el": "Έμεινα στο σπίτι της γιαγιάς.", "items": ["w05d3-12", "w07d3-02"]},
+        {"en": "Will you tell me grandpa's name?", "el": "Μου λες το όνομα του παππού;", "items": ["w07d1-01", "w07d3-13", "w07d3-01"]},
+        {"en": "Will you show me grandpa's house?", "el": "Μου δείχνεις το σπίτι του παππού;", "items": ["w07d1-10", "w07d3-01"]},
+        {"en": "I sent a message to my aunt's daughter.", "el": "Έστειλα μήνυμα στην κόρη της θείας μου.", "items": ["w07d1-05", "w07d1-06", "w07d3-08"]},
+        {"en": "How often do you see your granddaughter?", "el": "Κάθε πότε βλέπεις την εγγονή σου;", "items": ["w06d4-05", "w07d3-11"]},
+        {"en": "Sometimes I stay at my aunt's house.", "el": "Μερικές φορές μένω στο σπίτι της θείας μου.", "items": ["w06d4-04", "w07d3-03"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Το σπίτι ___ γιαγιάς.", "en": "Grandma's house.", "options": ["του", "της", "τη"], "answer": 1, "items": ["w07d3-02"]},
+        {"type": "gap", "el": "Η κόρη ___ Νίκου.", "en": "Nikos's daughter.", "options": ["του", "της", "το"], "answer": 0, "items": ["w07d3-04"]},
+        {"type": "gap", "el": "Τα κλειδιά της ___.", "en": "Eleni's keys.", "options": ["Ελένη", "Ελένες", "Ελένης"], "answer": 2, "items": ["w07d3-05"]},
+        {"type": "gap", "el": "Το τηλέφωνο του ___.", "en": "Nikos's phone.", "options": ["Νίκος", "Νίκου", "Νίκο"], "answer": 1, "items": ["w07d3-04"]},
+        {"type": "mc", "q": "You find a pair of glasses on the table. You ask:", "options": ["Τίνος είναι;", "Πού είναι;", "Τι είναι;"], "answer": 0, "items": ["w07d3-06"]},
+        {"type": "mc", "q": {"el": "Η κόρη της κόρης μου είναι…", "en": "My daughter's daughter is my…"}, "options": ["η ανιψιά μου", "η εγγονή μου", "η γυναίκα μου"], "answer": 1, "items": ["w07d3-11", "w07d3-08"]},
+        {"type": "mc", "q": {"el": "Ο γιος της αδερφής μου είναι…", "en": "My sister's son is my…"}, "options": ["ο εγγονός μου", "ο άντρας μου", "ο ανιψιός μου"], "answer": 2, "items": ["w07d3-12", "w07d3-07"]},
+        {"type": "match", "q": "Match.", "pairs": [["ο γιος", "son"], ["η κόρη", "daughter"], ["ο άντρας", "husband"], ["η γυναίκα", "wife"], ["το όνομα", "name"]], "items": ["w07d3-07", "w07d3-08", "w07d3-09", "w07d3-10", "w07d3-13"]},
+        {"type": "order", "en": "This is my aunt's house.", "tokens": ["Αυτό", "είναι", "το", "σπίτι", "της", "θείας", "μου."], "items": ["w07d3-03"]},
+        {"type": "order", "en": "My mum's name is Anna.", "tokens": ["Το", "όνομα", "της", "μαμάς", "μου", "είναι", "Άννα."], "items": ["w07d3-14"]},
+        {"type": "transform", "q": "Say whose it is: grandpa's (ο παππούς).", "from": "Το σπίτι.", "el": "Το σπίτι του παππού.", "items": ["w07d3-01", "w02d1-06"]},
+        {"type": "transform", "q": "Say whose they are: grandma's (η γιαγιά).", "from": "Τα γυαλιά.", "el": "Τα γυαλιά της γιαγιάς.", "items": ["w07d3-02", "w06d1-14"]},
+        {"type": "gap", "el": "Δεν βλέπω ___ τον ανιψιό μου. Μένει μακριά.", "en": "I never see my nephew. He lives far away.", "options": ["πάντα", "ποτέ", "συχνά"], "answer": 1, "items": ["w06d4-02", "w07d3-12"]},
+        {"type": "gap", "el": "Χθες ___ όλη μέρα.", "en": "Yesterday I worked all day.", "options": ["δούλεψα", "δουλεύω", "δουλέψω"], "answer": 0, "items": ["w05d3-01", "w05d3-14"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "παππούς Γιώργος", "who": "your grandfather, 82, lives in Kypseli. Speaks fast, loves old stories, calls you παλικάρι μου; proud you are learning Greek."},
+      "setting": "His kitchen table in Kypseli. He draws the family tree on a paper napkin and quizzes you.",
+      "goals": [
+        {"el": "Πες πέντε σχέσεις με «του» ή «της».", "en": "Say five relationships with του or της (η κόρη του…, ο άντρας της…)."},
+        {"el": "Ρώτα «Τίνος είναι;» δύο φορές.", "en": "Ask «Τίνος είναι;» twice."},
+        "When he asks your mum's name, answer with «Το όνομα της μαμάς μου είναι…».",
+        "Say whose house or whose phone something is."
+      ],
+      "opener": "Κάτσε, παλικάρι μου. Για να δούμε: η Δάφνη, τίνος κόρη είναι;",
+      "twist": "He mixes two people up on purpose (he says Βούλα is Ελένη's sister); correct him politely with του or της."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Draw the family tree with a relative and explain six relationships in Greek with του and της.",
+      "phrases": [
+        {"el": "Αυτή είναι η κόρη της θείας μου.", "en": "This is my aunt's daughter."},
+        {"el": "Ο γιος του θείου μου.", "en": "My uncle's son."},
+        {"el": "Τίνος γιος είναι;", "en": "Whose son is he?"},
+        {"el": "Πώς τη λένε τη γυναίκα του;", "en": "What's his wife called?"},
+        {"el": "Το όνομα της μαμάς μου είναι…", "en": "My mum's name is…"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω «του παππού», «της γιαγιάς». Φτιάξε μαζί μου το οικογενειακό δέντρο και διόρθωσε το «του» και το «της».", "en": "Today I'm learning 'grandpa's', 'grandma's'. Do the family tree with me and correct my του and της."},
+      "selfCheck": [
+        {"el": "Είπα έξι σχέσεις.", "en": "I explained six relationships."},
+        {"el": "Ρώτησα «Τίνος είναι;».", "en": "I asked «Τίνος είναι;»."},
+        "I got the name endings right: του Νίκου, της Ελένης."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write five lines about the course family (θεία Ελένη, θείος Νίκος, Δάφνη, the grandparents), each with του or της.",
+      "model": {"el": "Ο παππούς Γιώργος είναι ο άντρας της γιαγιάς Μαρίας. Η θεία Ελένη είναι η κόρη τους. Ο θείος Νίκος είναι ο άντρας της Ελένης. Η Δάφνη είναι η κόρη του Νίκου και της Ελένης. Η θεία Βούλα είναι η αδερφή του Νίκου.", "en": "Grandpa Giorgos is grandma Maria's husband. Aunt Eleni is their daughter. Uncle Nikos is Eleni's husband. Dafni is Nikos and Eleni's daughter. Aunt Voula is Nikos's sister."},
+      "checklist": [
+        {"el": "«Του» ή «της» σε κάθε γραμμή.", "en": "του or της in every line."},
+        "Names change too: Νίκου, Ελένης, Μαρίας.",
+        "η κόρη τους: τους after the noun means 'their'."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Το τραπέζι της Κυριακής", "en": "The Sunday table"},
+      "text": [
+        {"el": "Κάθε Κυριακή τρώμε στο σπίτι της γιαγιάς, στην Κυψέλη.", "en": "Every Sunday we eat at grandma's house in Kypseli."},
+        {"el": "Ο παππούς κάθεται πάντα στην άκρη του τραπεζιού.", "en": "Grandpa always sits at the end of the table."},
+        {"el": "Η θεία Ελένη, η κόρη του, φέρνει πάντα γλυκό.", "en": "Aunt Eleni, his daughter, always brings a dessert."},
+        {"el": "Ο άντρας της, ο θείος Νίκος, μιλάει για ποδόσφαιρο.", "en": "Her husband, uncle Nikos, talks about football."},
+        {"el": "Η Δάφνη στέλνει μηνύματα στο τηλέφωνό της.", "en": "Dafni sends messages on her phone."},
+        {"el": "Και η γιαγιά λέει σε όλους: «Φάτε, παιδιά!»", "en": "And grandma says to everyone: 'Eat, children!'"}
+      ],
+      "gloss": [
+        {"el": "κάθεται", "en": "he sits"},
+        {"el": "η άκρη", "en": "the end, the edge"},
+        {"el": "το ποδόσφαιρο", "en": "football"},
+        {"el": "φάτε", "en": "eat! (to several)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού τρώνε κάθε Κυριακή;", "en": "Where do they eat every Sunday?"}, "options": ["Στο σπίτι της θείας", "Στο σπίτι της γιαγιάς", "Σε μια ταβέρνα"], "answer": 1, "items": ["w07d3-02"]},
+        {"type": "mc", "q": {"el": "Ποιος φέρνει γλυκό;", "en": "Who brings dessert?"}, "options": ["Η κόρη του παππού", "Ο άντρας της Ελένης", "Η Δάφνη"], "answer": 0, "items": ["w07d3-08", "w07d3-01"]},
+        {"type": "tf", "q": "Dafni talks about football.", "answer": false, "why": "It's her father: «Ο άντρας της, ο θείος Νίκος, μιλάει για ποδόσφαιρο.»", "items": ["w07d3-09"]}
+      ],
+      "retell": {"el": "Πες ποιος είναι ποιος στο τραπέζι, με «του» και «της». 60 δευτερόλεπτα, μετά 45, μετά 30.", "en": "Describe the Sunday table aloud: who is who, with του and της. 60 seconds, then 45, then 30."}
+    }
+  }
+}

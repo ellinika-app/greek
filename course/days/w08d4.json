@@ -1,0 +1,192 @@
+{
+  "id": "w08d4",
+  "week": 8,
+  "day": 4,
+  "kind": "lesson",
+  "art": "weather",
+  "title": {"el": "Καλύτερο, χειρότερο, ο καιρός", "en": "Better, worse, more; the weather and the seasons"},
+  "canDo": {"el": "Συγκρίνω δύο πράγματα και μιλάω για τον καιρό και τις εποχές.", "en": "I can compare two things and talk about the weather and the seasons."},
+  "grammarId": "g-w08d4",
+  "items": [
+    {"id": "w08d4-01", "type": "pattern", "el": "πιο … από", "say": "πιο μεγάλος από", "en": "more … than", "ex": {"el": "Η Αθήνα είναι πιο μεγάλη από την Κέρκυρα.", "en": "Athens is bigger than Corfu."}},
+    {"id": "w08d4-02", "type": "word", "el": "καλύτερος", "en": "better", "note": "Never πιο καλύτερος: the word already means 'better'. ο καλύτερος = the best."},
+    {"id": "w08d4-03", "type": "word", "el": "χειρότερος", "en": "worse", "note": "ο χειρότερος = the worst."},
+    {"id": "w08d4-04", "type": "word", "el": "περισσότερο", "en": "more", "ex": {"el": "Μου αρέσει περισσότερο η θάλασσα.", "en": "I like the sea more."}},
+    {"id": "w08d4-05", "type": "word", "el": "λιγότερο", "en": "less", "ex": {"el": "Θέλω να δουλεύω λιγότερο.", "en": "I want to work less."}},
+    {"id": "w08d4-06", "type": "word", "el": "ο χειμώνας", "en": "winter", "note": "τον χειμώνα = in winter."},
+    {"id": "w08d4-07", "type": "word", "el": "η άνοιξη", "en": "spring", "note": "την άνοιξη = in spring. It comes from ανοίγω (I open): the year opens."},
+    {"id": "w08d4-08", "type": "word", "el": "το φθινόπωρο", "en": "autumn", "note": "το φθινόπωρο = in autumn."},
+    {"id": "w08d4-09", "type": "word", "el": "βρέχει", "en": "it's raining", "note": "Like κάνει κρύο: no 'it' word in Greek."},
+    {"id": "w08d4-10", "type": "chunk", "el": "έχει ήλιο", "en": "it's sunny", "note": "Word for word: 'it has sun'."},
+    {"id": "w08d4-11", "type": "word", "el": "η θάλασσα", "en": "sea", "link": "As in French thalasso (sea-water spa)."},
+    {"id": "w08d4-12", "type": "word", "el": "η παραλία", "en": "beach"},
+    {"id": "w08d4-13", "type": "word", "el": "το νησί", "en": "island", "note": "Plural τα νησιά. «Πάμε στα νησιά» = we're going to the islands (on holiday)."},
+    {"id": "w08d4-14", "type": "word", "el": "η πόλη", "en": "city, town", "link": "As in metropolis and Constantinople. Τρίπολη means 'three cities'."},
+    {"id": "w08d4-15", "type": "word", "el": "ζεσταίνομαι", "en": "I'm hot (a person)", "note": "A -μαι verb. Never είμαι ζεστός. Its pair: κρυώνω (I'm cold)."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Νησί ή Αθήνα;", "en": "Island or Athens?"},
+      "setting": "Uncle Nikos's balcony in Pagrati on a hot summer evening. He loves the islands and wants an argument.",
+      "speakers": {"A": {"name": "θείος Νίκος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Να σου πω, Κρις: τα νησιά είναι πιο ωραία από την Αθήνα. Τελεία και παύλα!", "en": "Let me tell you, Chris: the islands are nicer than Athens. End of story!"},
+        {"s": "B", "el": "Γιατί, θείε; Η Αθήνα είναι πολύ ωραία πόλη!", "en": "Why, uncle? Athens is a really nice city!"},
+        {"s": "A", "el": "Ωραία, αλλά έχει πολύ κόσμο. Στο νησί έχεις θάλασσα, παραλία, και το φαγητό είναι καλύτερο.", "en": "Nice, but it's very crowded. On the island you have the sea, the beach, and the food is better."},
+        {"s": "B", "el": "Και ο καιρός; Είναι καλύτερος στο νησί;", "en": "And the weather? Is it better on the island?"},
+        {"s": "A", "el": "Το καλοκαίρι, ναι. Στην Αθήνα κάνει πιο πολλή ζέστη. Τον Ιούλιο ζεσταίνομαι πολύ!", "en": "In summer, yes. In Athens it's hotter. In July I get very hot!"},
+        {"s": "B", "el": "Κι εγώ ζεσταίνομαι εδώ. Αλλά τον χειμώνα; Πώς είναι το νησί;", "en": "I get hot here too. But in winter? What's the island like?"},
+        {"s": "A", "el": "Α, ο χειμώνας είναι χειρότερος. Βρέχει, έχει αέρα και τα μαγαζιά είναι κλειστά.", "en": "Ah, winter is worse. It rains, it's windy and the shops are closed."},
+        {"s": "B", "el": "Βλέπεις; Τον χειμώνα η Αθήνα είναι καλύτερη!", "en": "You see? In winter Athens is better!"},
+        {"s": "A", "el": "Χμ… Καλά. Αλλά την άνοιξη στο νησί; Δεν υπάρχει πιο ωραίο πράγμα!", "en": "Hm… All right. But spring on the island? There's nothing more beautiful!"},
+        {"s": "B", "el": "Και τι σου αρέσει περισσότερο, θείε: η άνοιξη ή το καλοκαίρι;", "en": "And what do you like more, uncle: spring or summer?"},
+        {"s": "A", "el": "Η άνοιξη. Έχει ήλιο, αλλά δεν κάνει πολλή ζέστη. Εσύ;", "en": "Spring. It's sunny, but not too hot. You?"},
+        {"s": "B", "el": "Εμένα μου αρέσει το φθινόπωρο. Έχει λιγότερο κόσμο και δεν κάνει ζέστη.", "en": "I like autumn. There are fewer people and it isn't hot."},
+        {"s": "A", "el": "Σωστά. Λοιπόν, μια μέρα πάμε όλοι μαζί στο νησί. Σύμφωνοι;", "en": "True. So, one day we all go to the island together. Agreed?"},
+        {"s": "B", "el": "Σύμφωνοι! Αλλά μετά γυρίζουμε στην Αθήνα.", "en": "Agreed! But afterwards we come back to Athens."},
+        {"s": "A", "el": "Χα! Θα δούμε, θα δούμε!", "en": "Ha! We'll see, we'll see!"}
+      ],
+      "gloss": [
+        {"el": "τελεία και παύλα", "en": "end of story (literally: full stop and dash)"},
+        {"el": "ο κόσμος", "en": "people, crowds"},
+        {"el": "τον Ιούλιο", "en": "in July"},
+        {"el": "ο αέρας", "en": "wind; air"},
+        {"el": "δεν υπάρχει", "en": "there isn't"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι λέει ο θείος Νίκος στην αρχή;", "en": "What does Uncle Nikos say at the start?"}, "options": ["Η Αθήνα είναι πιο ωραία από τα νησιά.", "Τα νησιά είναι πιο ωραία από την Αθήνα.", "Η Αθήνα και τα νησιά είναι το ίδιο."], "answer": 1, "items": ["w08d4-01", "w08d4-13"]},
+        {"type": "tf", "q": {"el": "Ο θείος ζεσταίνεται στην Αθήνα το καλοκαίρι.", "en": "Uncle gets hot in Athens in summer."}, "answer": true, "why": "«Τον Ιούλιο ζεσταίνομαι πολύ!»", "items": ["w08d4-15"]},
+        {"type": "mc", "q": "What is the island like in winter?", "options": ["Sunny and quiet", "Full of people", "Rainy and windy, with the shops closed"], "answer": 2, "items": ["w08d4-06", "w08d4-03", "w08d4-09"]},
+        {"type": "mc", "q": {"el": "Τι αρέσει στον Κρις;", "en": "What does Chris like?"}, "options": ["Το φθινόπωρο", "Η άνοιξη", "Το καλοκαίρι"], "answer": 0, "items": ["w08d4-08"]},
+        {"type": "mc", "q": "What do they agree on at the end?", "options": ["To stay in Athens all year", "To go to the island together one day", "To go to the beach tomorrow"], "answer": 1}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Πιο μεγάλος από…", "en": "Bigger than…"},
+      "explain": "To compare, put πιο before the describing word and από after it: Η Αθήνα είναι πιο μεγάλη από την Κέρκυρα. After από comes τον, την, το. For 'the most', put the article in front: το πιο ωραίο νησί. Good and bad have their own words: καλύτερος (better), χειρότερος (worse), never with πιο. With verbs use περισσότερο and λιγότερο: μου αρέσει περισσότερο.",
+      "examples": [
+        {"el": "Η Αθήνα είναι πιο μεγάλη από την Κέρκυρα.", "en": "Athens is bigger than Corfu."},
+        {"el": "Ο χειμώνας στο νησί είναι χειρότερος.", "en": "Winter on the island is worse."},
+        {"el": "Για μένα, η Κέρκυρα είναι το πιο ωραίο νησί.", "en": "For me, Corfu is the most beautiful island."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Athens is bigger than Corfu.", "el": "Η Αθήνα είναι πιο μεγάλη από την Κέρκυρα.", "items": ["w08d4-01", "w03d4-02"]},
+        {"en": "The island is smaller than Athens.", "el": "Το νησί είναι πιο μικρό από την Αθήνα.", "items": ["w08d4-13", "w08d4-01", "w03d4-03"]},
+        {"en": "The coffee here is better.", "el": "Ο καφές εδώ είναι καλύτερος.", "items": ["w08d4-02", "w01d3-04"]},
+        {"en": "The weather is worse today.", "el": "Ο καιρός είναι χειρότερος σήμερα.", "items": ["w08d4-03", "w03d4-12"]},
+        {"en": "I like summer more.", "el": "Μου αρέσει περισσότερο το καλοκαίρι.", "items": ["w08d4-04", "w03d1-01", "w08d3-09"]},
+        {"en": "I want to work less.", "el": "Θέλω να δουλεύω λιγότερο.", "items": ["w08d4-05", "w06d3-03"]},
+        {"en": "In winter it's cold and it rains.", "el": "Τον χειμώνα κάνει κρύο και βρέχει.", "items": ["w08d4-06", "w03d4-14", "w08d4-09"]},
+        {"en": "In spring it's sunny, but it isn't hot.", "el": "Την άνοιξη έχει ήλιο, αλλά δεν κάνει ζέστη.", "items": ["w08d4-07", "w08d4-10", "w03d4-13"]},
+        {"en": "I like autumn more than summer.", "el": "Μου αρέσει το φθινόπωρο περισσότερο από το καλοκαίρι.", "items": ["w08d4-08", "w08d4-04", "w08d3-09"]},
+        {"en": "It's raining! Take the bus.", "el": "Βρέχει! Πάρε το λεωφορείο.", "items": ["w08d4-09", "w07d2-03", "w07d5-02"]},
+        {"en": "It's sunny. Shall we go to the beach?", "el": "Έχει ήλιο. Πάμε στην παραλία;", "items": ["w08d4-10", "w08d4-12", "w04d4-03"]},
+        {"en": "The sea is warmer in summer.", "el": "Η θάλασσα είναι πιο ζεστή το καλοκαίρι.", "items": ["w08d4-11", "w08d4-01", "w03d4-04"]},
+        {"en": "Which island is the most beautiful?", "el": "Ποιο νησί είναι το πιο ωραίο;", "items": ["w08d4-13", "w08d4-01"]},
+        {"en": "I'm hot. Is there a beach near here?", "el": "Ζεσταίνομαι. Έχει παραλία εδώ κοντά;", "items": ["w08d4-15", "w08d4-12", "w02d1-10"]},
+        {"en": "Athens is a big city.", "el": "Η Αθήνα είναι μεγάλη πόλη.", "items": ["w08d4-14", "w03d4-02"]},
+        {"en": "The metro is cheaper than a taxi.", "el": "Το μετρό είναι πιο φτηνό από το ταξί.", "items": ["w07d5-01", "w07d5-03", "w08d4-01", "w03d4-08"]},
+        {"en": "How long does it take by bus?", "el": "Πόση ώρα κάνει με το λεωφορείο;", "items": ["w07d5-12", "w07d5-02"]},
+        {"en": "Where do I get off for the beach?", "el": "Πού κατεβαίνω για την παραλία;", "items": ["w07d5-08", "w08d4-12"]},
+        {"en": "I always get hot on the bus.", "el": "Πάντα ζεσταίνομαι στο λεωφορείο.", "items": ["w06d4-01", "w08d4-15", "w07d5-02"]},
+        {"en": "How often do you go to the island? — Sometimes.", "el": "Κάθε πότε πας στο νησί; — Μερικές φορές.", "items": ["w06d4-05", "w06d4-04", "w08d4-13"]},
+        {"en": "I never go to the beach in winter.", "el": "Δεν πάω ποτέ στην παραλία τον χειμώνα.", "items": ["w06d4-02", "w08d4-12", "w08d4-06"]},
+        {"en": "My head hurts from the sun.", "el": "Πονάει το κεφάλι μου από τον ήλιο.", "items": ["w08d2-01", "w08d2-02", "w08d4-10"]},
+        {"en": "My feet hurt. The beach is far!", "el": "Πονάνε τα πόδια μου. Η παραλία είναι μακριά!", "items": ["w08d2-06", "w08d4-12", "w02d1-11"]},
+        {"en": "(at the pharmacy, for your uncle) Do you have something for the back?", "el": "Έχετε κάτι για την πλάτη;", "items": ["w08d2-11", "w08d2-05"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Η Αθήνα είναι ___ μεγάλη από την Κέρκυρα.", "en": "Athens is bigger than Corfu.", "options": ["πολύ", "πιο", "περισσότερο"], "answer": 1, "items": ["w08d4-01"]},
+        {"type": "gap", "el": "Το νησί είναι πιο ωραίο ___ την πόλη.", "en": "The island is nicer than the city.", "options": ["με", "για", "από"], "answer": 2, "items": ["w08d4-01", "w08d4-14"]},
+        {"type": "gap", "el": "Ο καφές εδώ είναι ___ από τον καφέ στο σπίτι.", "en": "The coffee here is better than the coffee at home.", "options": ["καλύτερος", "πιο καλύτερος", "καλύτερη"], "answer": 0, "why": "καλύτερος already means 'better', so no πιο; and ο καφές takes -ος.", "items": ["w08d4-02"]},
+        {"type": "match", "q": "Match the opposites.", "pairs": [["καλύτερος", "χειρότερος"], ["περισσότερο", "λιγότερο"], ["το καλοκαίρι", "ο χειμώνας"], ["η άνοιξη", "το φθινόπωρο"], ["κάνει ζέστη", "κάνει κρύο"]], "items": ["w08d4-02", "w08d4-03", "w08d4-04", "w08d4-05", "w08d4-06", "w08d4-07", "w08d4-08"]},
+        {"type": "mc", "audio": "Βρέχει. Πάρε ομπρέλα!", "options": ["It's sunny. Take a hat!", "It's raining. Take an umbrella!", "It's cold. Take a jacket!"], "answer": 1, "items": ["w08d4-09"]},
+        {"type": "mc", "q": {"el": "Έχει ήλιο και κάνει πολλή ζέστη. Τι εποχή είναι;", "en": "It's sunny and very hot. What time of year is it?"}, "options": ["Ο χειμώνας", "Το φθινόπωρο", "Το καλοκαίρι"], "answer": 2, "items": ["w08d4-10", "w08d3-09"]},
+        {"type": "transform", "q": {"el": "Πες το με «πιο … από την πόλη».", "en": "Compare it with the city, using «πιο … από»."}, "from": "Το νησί είναι ωραίο.", "el": "Το νησί είναι πιο ωραίο από την πόλη.", "items": ["w08d4-01", "w08d4-13", "w08d4-14"]},
+        {"type": "transform", "q": {"el": "Πες το για τον θείο.", "en": "Say it about your uncle (he)."}, "from": "Ζεσταίνομαι.", "el": "Ο θείος ζεσταίνεται.", "items": ["w08d4-15"]},
+        {"type": "order", "en": "I like the sea more than the city.", "tokens": ["Μου", "αρέσει", "η", "θάλασσα", "περισσότερο", "από", "την", "πόλη."], "items": ["w08d4-04", "w08d4-11", "w08d4-14"]},
+        {"type": "order", "en": "Which island is the most beautiful?", "tokens": ["Ποιο", "νησί", "είναι", "το", "πιο", "ωραίο;"], "items": ["w08d4-13", "w08d4-01"]},
+        {"type": "gap", "el": "Δεν πάω ___ στην παραλία τον χειμώνα.", "en": "I never go to the beach in winter.", "options": ["πάντα", "ποτέ", "συχνά"], "answer": 1, "why": "δεν … ποτέ = never.", "items": ["w06d4-02", "w08d4-12", "w08d4-06"]},
+        {"type": "mc", "q": "Your uncle answers «Κάθε καλοκαίρι». What did you ask?", "options": ["Πόση ώρα κάνει;", "Κάθε πότε πας στο νησί;", "Πού κατεβαίνω;"], "answer": 1, "items": ["w06d4-05", "w07d5-12", "w07d5-08"]},
+        {"type": "gap", "el": "Πονάνε ___ μου.", "en": "My feet hurt.", "options": ["το κεφάλι", "η πλάτη", "τα πόδια"], "answer": 2, "why": "πονάνε: several, so τα πόδια.", "items": ["w08d2-06"]},
+        {"type": "mc", "q": "At the pharmacy, for your aunt's back:", "options": ["Έχετε κάτι για την πλάτη;", "Έχεις κάτι για την πλάτη;", "Πονάει την πλάτη."], "answer": 0, "items": ["w08d2-11", "w08d2-05"]},
+        {"type": "gap", "el": "Με το μετρό ή με το ___; Το μετρό είναι πιο φτηνό.", "en": "By metro or by taxi? The metro is cheaper.", "options": ["εισιτήριο", "ταξί", "στάση"], "answer": 1, "items": ["w07d5-03", "w07d5-01"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θείος Νίκος", "who": "your uncle, 62, retired from a bank. Teasing, loves the islands, enjoys a friendly argument."},
+      "setting": "His balcony in Pagrati on a hot evening. He insists the islands beat Athens in every way: the sea, the food, the weather.",
+      "goals": [
+        {"el": "Σύγκρινε δύο μέρη με «πιο … από».", "en": "Compare two places with «πιο … από»."},
+        {"el": "Πες ποια εποχή σου αρέσει περισσότερο και γιατί.", "en": "Say which season you like most and why."},
+        "Use καλύτερος or χειρότερος at least twice.",
+        "Describe the weather in two seasons."
+      ],
+      "opener": "Να σου πω, Κρις: τα νησιά είναι πιο ωραία από την Αθήνα. Τελεία και παύλα!",
+      "twist": "A sudden summer shower starts; he changes sides and says Athens is better after all, so now you must argue for the islands."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative to compare two places they know well (two neighbourhoods, two islands, the village and Athens). Then give your own comparison of two cities.",
+      "phrases": [
+        {"el": "Τι είναι πιο ωραίο: το χωριό ή η Αθήνα;", "en": "Which is nicer: the village or Athens?"},
+        {"el": "Πού είναι καλύτερος ο καιρός;", "en": "Where is the weather better?"},
+        {"el": "Η Αθήνα είναι πιο μεγάλη από…", "en": "Athens is bigger than…"},
+        {"el": "Μου αρέσει περισσότερο…", "en": "I like … more."},
+        {"el": "Τον χειμώνα βρέχει πιο πολύ εκεί.", "en": "In winter it rains more there."}
+      ],
+      "relativeNote": {"el": "Σύγκρινε δύο μέρη που ξέρεις καλά. Μετά άκου τη δική μου σύγκριση και διόρθωσε το «πιο … από».", "en": "Compare two places you know well. Then listen to my comparison and correct «πιο … από»."},
+      "selfCheck": [
+        {"el": "Έκανα δύο ερωτήσεις με «πιο».", "en": "I asked two questions with «πιο»."},
+        {"el": "Σύγκρινα δύο πόλεις.", "en": "I compared two cities."},
+        "After από I used τον, την or το."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Γράψε τρεις συγκρίσεις: η πόλη σου και η Αθήνα.", "en": "Write three comparisons between the place where you live and Athens."},
+      "model": {"el": "Η Αθήνα είναι πιο μεγάλη από την πόλη μου. Ο καιρός στην Αθήνα είναι καλύτερος: έχει περισσότερο ήλιο. Αλλά εδώ ο καφές είναι πιο φτηνός!", "en": "Athens is bigger than my town. The weather in Athens is better: it has more sun. But here the coffee is cheaper!"},
+      "checklist": [
+        {"el": "Τρεις φορές «πιο» ή «καλύτερος».", "en": "Three comparisons with πιο or καλύτερος."},
+        "After από: τον, την or το.",
+        "καλύτερος and χειρότερος never take πιο."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ο καιρός αύριο", "en": "Tomorrow's weather"},
+      "text": [
+        {"el": "Ο καιρός αύριο, Σάββατο.", "en": "The weather tomorrow, Saturday."},
+        {"el": "Αθήνα: ήλιος το πρωί, 31 βαθμοί. Το απόγευμα θα κάνει πιο πολλή ζέστη, μέχρι 34.", "en": "Athens: sun in the morning, 31 degrees. In the afternoon it will be hotter, up to 34."},
+        {"el": "Νησιά: ήλιος και λίγος αέρας. Στην Κέρκυρα, βροχή το βράδυ.", "en": "Islands: sun and a little wind. In Corfu, rain in the evening."},
+        {"el": "Η θάλασσα είναι ζεστή, 25 βαθμοί. Ωραία μέρα για παραλία!", "en": "The sea is warm, 25 degrees. A lovely day for the beach!"},
+        {"el": "Την Κυριακή ο καιρός θα είναι χειρότερος: βροχές σε όλη τη χώρα.", "en": "On Sunday the weather will be worse: rain all over the country."}
+      ],
+      "gloss": [
+        {"el": "οι βαθμοί", "en": "degrees"},
+        {"el": "η βροχή, οι βροχές", "en": "rain, showers"},
+        {"el": "ο αέρας", "en": "wind"},
+        {"el": "η χώρα", "en": "country"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού θα βρέξει αύριο το βράδυ;", "en": "Where will it rain tomorrow evening?"}, "options": ["Στην Αθήνα", "Στην Κέρκυρα", "Στη θάλασσα"], "answer": 1, "items": ["w08d4-09"]},
+        {"type": "tf", "q": {"el": "Την Κυριακή ο καιρός θα είναι καλύτερος.", "en": "On Sunday the weather will be better."}, "answer": false, "why": "«Την Κυριακή ο καιρός θα είναι χειρότερος»", "items": ["w08d4-02", "w08d4-03"]},
+        {"type": "mc", "q": "Is Saturday a good day for the beach?", "options": ["No, it rains everywhere", "Yes, the sea is warm", "No, it's too windy"], "answer": 1, "items": ["w08d4-12"]}
+      ],
+      "retell": "Give tomorrow's forecast aloud from memory, as if on the radio: 60 seconds, then 45, then 30."
+    }
+  }
+}

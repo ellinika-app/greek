@@ -1,0 +1,123 @@
+{
+  "id": "a13",
+  "group": "Corfu",
+  "title": { "el": "Εισιτήρια για το καράβι", "en": "Ferry tickets" },
+  "canDo": {
+    "el": "Μπορώ να αγοράσω εισιτήρια για το καράβι, να ρωτήσω πότε και από πού φεύγει και να αλλάξω πρόγραμμα αν είναι γεμάτο.",
+    "en": "I can buy ferry tickets, ask when and where it leaves from, and change plan if it is full."
+  },
+  "items": [
+    { "id": "a13-01", "type": "word", "el": "το πρακτορείο", "en": "ticket office (at a port)", "note": "Where you buy ferry tickets." },
+    { "id": "a13-02", "type": "word", "el": "το καράβι", "en": "ship, ferry (everyday word)", "note": "Same as το πλοίο, but this is what people say: Τι ώρα φεύγει το καράβι;" },
+    { "id": "a13-03", "type": "chunk", "el": "με επιστροφή", "en": "return (ticket)", "note": "In casual speech also: πήγαινε-έλα." },
+    { "id": "a13-04", "type": "chunk", "el": "μόνο πήγαινε", "en": "one way", "note": "The clerk asks: Με επιστροφή ή μόνο πήγαινε;" },
+    { "id": "a13-05", "type": "chunk", "el": "δεν έχει θέση", "en": "there's no room, no space left", "note": "For seats, cars, tables: Δεν έχει θέση για αυτοκίνητο. Ask: Έχει θέση;" },
+    { "id": "a13-06", "type": "chunk", "el": "το καράβι των εφτά", "en": "the seven o'clock ferry", "note": "των + hour: το λεωφορείο των οχτώ, the eight o'clock bus." },
+    { "id": "a13-07", "type": "chunk", "el": "ο αριθμός κυκλοφορίας", "en": "registration number (of a car)", "note": "What clerks ask for. The plates themselves are οι πινακίδες." },
+    { "id": "a13-08", "type": "chunk", "el": "από πού φεύγει;", "en": "where does it leave from?" },
+    { "id": "a13-09", "type": "word", "el": "η επιβίβαση", "en": "boarding", "note": "On signs and in announcements. Η επιβίβαση αρχίζει: boarding starts." }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Στο πρακτορείο", "en": "At the ticket office" },
+    "setting": {
+      "el": "Το λιμάνι της Ηγουμενίτσας, νωρίς το πρωί. Ο θείος Νίκος παρκάρει και ο Κρις αγοράζει τα εισιτήρια για την Κέρκυρα.",
+      "en": "The port of Igoumenitsa, early in the morning. Uncle Nikos is parking and Chris buys the tickets to Corfu."
+    },
+    "speakers": {
+      "A": { "name": "υπάλληλος", "voice": "mid" },
+      "B": { "name": "Κρις", "voice": "low" }
+    },
+    "lines": [
+      { "s": "A", "el": "Καλημέρα σας. Για Κέρκυρα;", "en": "Good morning. For Corfu?" },
+      { "s": "B", "el": "Καλημέρα. Ναι, για Κέρκυρα. Τρία εισιτήρια, για το καράβι των εφτά.", "en": "Good morning. Yes, for Corfu. Three tickets, for the seven o'clock ferry." },
+      { "s": "A", "el": "Με επιστροφή ή μόνο πήγαινε;", "en": "Return or one way?" },
+      { "s": "B", "el": "Με επιστροφή. Έχουμε κι ένα αυτοκίνητο.", "en": "Return. We have a car too." },
+      { "s": "A", "el": "Ωχ… Το καράβι των εφτά είναι γεμάτο. Δεν έχει θέση για αυτοκίνητο. Το επόμενο φεύγει στις οχτώ και μισή.", "en": "Oh… The seven o'clock ferry is full. There's no space for a car. The next one leaves at half past eight." },
+      { "s": "B", "el": "Στις οχτώ και μισή; Εντάξει. Και πότε φτάνει;", "en": "At half past eight? OK. And when does it arrive?" },
+      { "s": "A", "el": "Στις δέκα, περίπου.", "en": "At about ten." },
+      { "s": "B", "el": "Πόσο κάνουν όλα μαζί;", "en": "How much is it all together?" },
+      { "s": "A", "el": "Εκατό ευρώ, με το αυτοκίνητο. Τον αριθμό κυκλοφορίας, παρακαλώ;", "en": "A hundred euros, with the car. The registration number, please?" },
+      { "s": "B", "el": "Μισό λεπτό, να ρωτήσω τον θείο μου… Και μπορώ να πληρώσω με κάρτα;", "en": "Hang on, let me ask my uncle… And can I pay by card?" },
+      { "s": "A", "el": "Ναι, βέβαια. Ορίστε τα εισιτήρια. Η επιβίβαση αρχίζει στις οχτώ.", "en": "Yes, of course. Here are the tickets. Boarding starts at eight." },
+      { "s": "B", "el": "Από πού φεύγει;", "en": "Where does it leave from?" },
+      { "s": "A", "el": "Από εκεί, δεξιά. Θα το δείτε. Καλό ταξίδι!", "en": "From over there, on the right. You'll see it. Have a good trip!" },
+      { "s": "B", "el": "Ευχαριστώ! Καλή συνέχεια!", "en": "Thank you! Have a good day!" }
+    ],
+    "gloss": [
+      { "el": "αρχίζει", "en": "it starts" },
+      { "el": "θα το δείτε", "en": "you'll see it (polite)" }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": { "el": "Πόσα εισιτήρια θέλει ο Κρις;", "en": "How many tickets does Chris want?" },
+        "options": ["Δύο", "Τρία", "Τέσσερα"],
+        "answer": 1,
+        "items": ["w07d5-06"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Ο Κρις θέλει εισιτήρια μόνο πήγαινε.", "en": "Chris wants one-way tickets." },
+        "answer": false,
+        "why": "«Με επιστροφή.»",
+        "items": ["a13-04", "a13-03"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Γιατί δεν παίρνουν το καράβι των εφτά;", "en": "Why don't they take the seven o'clock ferry?" },
+        "options": ["Έχει καθυστέρηση.", "Είναι πολύ ακριβό.", "Δεν έχει θέση για το αυτοκίνητο."],
+        "answer": 2,
+        "items": ["a13-05", "a13-06", "w07d5-11"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Τι ώρα φεύγει το επόμενο;", "en": "What time does the next one leave?" },
+        "options": ["Στις οχτώ και μισή", "Στις οχτώ", "Στις δέκα"],
+        "answer": 0,
+        "items": ["w02d5-04", "w12d2-09"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Ο Κρις πληρώνει με κάρτα.", "en": "Chris pays by card." },
+        "answer": true,
+        "items": ["w06d5-05"]
+      }
+    ],
+    "shadow": [1, 3, 5, 7, 9, 11]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Three tickets to Corfu, please.", "el": "Τρία εισιτήρια για Κέρκυρα, παρακαλώ.", "items": ["w07d5-07", "w07d5-06"] },
+      { "en": "Return, please. Not one way.", "el": "Με επιστροφή, παρακαλώ. Όχι μόνο πήγαινε.", "items": ["a13-03", "a13-04"] },
+      { "en": "Three people and a car.", "el": "Τρία άτομα κι ένα αυτοκίνητο.", "items": ["w12d3-13", "w07d5-11"] },
+      { "en": "When does the next ferry leave?", "el": "Πότε φεύγει το επόμενο καράβι;", "items": ["a13-02", "w12d2-09"] },
+      { "en": "The seven o'clock ferry is full? What a pity.", "el": "Το καράβι των εφτά είναι γεμάτο; Κρίμα.", "items": ["a13-06", "a03-07", "w04d5-09"] },
+      { "en": "Where does it leave from? And where is the ticket office?", "el": "Από πού φεύγει; Και πού είναι το πρακτορείο;", "items": ["a13-08", "a13-01"] },
+      { "en": "One moment, I'll ask my uncle about the registration number.", "el": "Ένα λεπτό, θα ρωτήσω τον θείο μου για τον αριθμό κυκλοφορίας.", "items": ["w03d2-13", "w06d3-05", "a13-07"] },
+      { "en": "What time does boarding start?", "el": "Τι ώρα αρχίζει η επιβίβαση;", "items": ["a13-09", "w04d4-04"] },
+      { "en": "Is there a delay today?", "el": "Έχει καθυστέρηση σήμερα;", "items": ["w12d2-11", "w02d3-12"] },
+      { "en": "How much is it all together? Can I pay by card?", "el": "Πόσο κάνουν όλα μαζί; Μπορώ να πληρώσω με κάρτα;", "items": ["w03d5-08", "w06d5-05"] },
+      { "en": "We'll be here half an hour before.", "el": "Θα είμαστε εδώ μισή ώρα πριν.", "items": ["w04d3-04", "w01d2-14"] },
+      { "en": "Uncle, there's no room for the car on this ferry. Shall we take the next one?", "el": "Θείε, σε αυτό το καράβι δεν έχει θέση για το αυτοκίνητο. Να πάρουμε το επόμενο;", "items": ["a13-05", "a13-02", "w06d3-06"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": {
+      "name": "κυρία Βάσω",
+      "who": "the clerk at a ferry ticket office at the port of Ηγουμενίτσα, about 45. Quick and efficient, a little rushed because of the queue; uses εσείς and clipped questions («Για πού;», «Πόσα άτομα;», «Με αυτοκίνητο;», «Επιστροφή;»).",
+      "address": "εσείς"
+    },
+    "setting": "Early morning at the port of Ηγουμενίτσα. Chris buys ferry tickets to Κέρκυρα for himself, θεία Ελένη and θείος Νίκος, with the car; his uncle is parking. All times and prices are hers, invented and round.",
+    "goals": [
+      { "el": "Ζήτα εισιτήρια: πόσα άτομα, με αυτοκίνητο, με επιστροφή ή όχι.", "en": "Ask for tickets: how many people, with a car, return or not." },
+      { "el": "Ρώτα πότε φεύγει, πότε φτάνει και από πού φεύγει.", "en": "Ask when it leaves, when it arrives and where it leaves from." },
+      { "el": "Ρώτα πόσο κάνουν και πλήρωσε.", "en": "Ask how much it is and pay." },
+      { "el": "Πες ξανά την ώρα, για να είσαι σίγουρος.", "en": "Say the time back to her, to be sure." }
+    ],
+    "opener": "Καλημέρα σας. Για πού;",
+    "twist": "The ferry he asks for has no space left for cars, or is an hour late because of the wind («έχει αέρα»). She offers a later one. Chris must decide, check the new departure and arrival times, and say he will tell his uncle."
+  }
+}

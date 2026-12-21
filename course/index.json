@@ -1,0 +1,813 @@
+{
+ "weeks": [
+  {
+   "week": 1,
+   "title": "Γεια σου!",
+   "en": "First words with the family",
+   "greekShare": 10,
+   "translit": true,
+   "days": [
+    {
+     "id": "w01d1",
+     "kind": "lesson",
+     "title": "Hello and how are you",
+     "ready": true
+    },
+    {
+     "id": "w01d2",
+     "kind": "lesson",
+     "title": "Who is who",
+     "ready": true
+    },
+    {
+     "id": "w01d3",
+     "kind": "lesson",
+     "title": "Do you want a coffee?",
+     "ready": true
+    },
+    {
+     "id": "w01d4",
+     "kind": "lesson",
+     "title": "Slower, please",
+     "ready": true
+    },
+    {
+     "id": "w01d5",
+     "kind": "lesson",
+     "title": "At the table",
+     "ready": true
+    },
+    {
+     "id": "w01d6",
+     "kind": "review",
+     "title": "Week 1 review and mini-test",
+     "ready": true
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "title": "Εγώ κι εσύ",
+   "en": "About me, about you",
+   "greekShare": 15,
+   "translit": true,
+   "days": [
+    {
+     "id": "w02d1",
+     "kind": "lesson",
+     "title": "Where I'm from, where I live",
+     "ready": true
+    },
+    {
+     "id": "w02d2",
+     "kind": "lesson",
+     "title": "What I do",
+     "ready": true
+    },
+    {
+     "id": "w02d3",
+     "kind": "lesson",
+     "title": "Asking questions",
+     "ready": true
+    },
+    {
+     "id": "w02d4",
+     "kind": "lesson",
+     "title": "Numbers, age, and the polite 'you'",
+     "ready": true
+    },
+    {
+     "id": "w02d5",
+     "kind": "lesson",
+     "title": "What time, and my day",
+     "ready": true
+    },
+    {
+     "id": "w02d6",
+     "kind": "review",
+     "title": "Week 2 review and mini-test",
+     "ready": true
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "title": "Στο τραπέζι",
+   "en": "Food, coffee and shopping",
+   "greekShare": 20,
+   "translit": false,
+   "days": [
+    {
+     "id": "w03d1",
+     "kind": "lesson",
+     "title": "What I like",
+     "ready": true
+    },
+    {
+     "id": "w03d2",
+     "kind": "lesson",
+     "title": "A coffee to order",
+     "ready": true
+    },
+    {
+     "id": "w03d3",
+     "kind": "lesson",
+     "title": "At the taverna",
+     "ready": true
+    },
+    {
+     "id": "w03d4",
+     "kind": "lesson",
+     "title": "Hot, cold, big, small",
+     "ready": true
+    },
+    {
+     "id": "w03d5",
+     "kind": "lesson",
+     "title": "At the street market",
+     "ready": true
+    },
+    {
+     "id": "w03d6",
+     "kind": "review",
+     "title": "Week 3 review and mini-test",
+     "ready": true
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "title": "Πάμε;",
+   "en": "Plans and arranging to meet",
+   "greekShare": 25,
+   "translit": false,
+   "days": [
+    {
+     "id": "w04d1",
+     "kind": "lesson",
+     "title": "The days of the week",
+     "ready": true
+    },
+    {
+     "id": "w04d2",
+     "kind": "lesson",
+     "title": "I want to, I can, I must",
+     "ready": true
+    },
+    {
+     "id": "w04d3",
+     "kind": "lesson",
+     "title": "Tomorrow and later",
+     "ready": true
+    },
+    {
+     "id": "w04d4",
+     "kind": "lesson",
+     "title": "Let's all eat together",
+     "ready": true
+    },
+    {
+     "id": "w04d5",
+     "kind": "lesson",
+     "title": "Yes, no, another time",
+     "ready": true
+    },
+    {
+     "id": "w04d6",
+     "kind": "review",
+     "title": "Week 4 review and Checkpoint 1",
+     "ready": true
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "title": "Τι έκανες χθες;",
+   "en": "Yesterday and the past",
+   "greekShare": 30,
+   "translit": false,
+   "days": [
+    {
+     "id": "w05d1",
+     "kind": "lesson",
+     "title": "I was, I had",
+     "ready": true
+    },
+    {
+     "id": "w05d2",
+     "kind": "lesson",
+     "title": "I went, I ate, I saw",
+     "ready": true
+    },
+    {
+     "id": "w05d3",
+     "kind": "lesson",
+     "title": "I worked, I bought, I paid",
+     "ready": true
+    },
+    {
+     "id": "w05d4",
+     "kind": "lesson",
+     "title": "First, then, in the end",
+     "ready": true
+    },
+    {
+     "id": "w05d5",
+     "kind": "lesson",
+     "title": "What's new?",
+     "ready": true
+    },
+    {
+     "id": "w05d6",
+     "kind": "review",
+     "title": "Week 5 review and mini-test",
+     "ready": true
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "title": "Το θέλω, θα το πάρω",
+   "en": "It, him, her; and the two verb stems",
+   "greekShare": 35,
+   "translit": false,
+   "days": [
+    {
+     "id": "w06d1",
+     "kind": "lesson",
+     "title": "It, him, her, me, you",
+     "ready": true
+    },
+    {
+     "id": "w06d2",
+     "kind": "lesson",
+     "title": "Clothes",
+     "ready": true
+    },
+    {
+     "id": "w06d3",
+     "kind": "lesson",
+     "title": "Two forms for every verb",
+     "ready": true
+    },
+    {
+     "id": "w06d4",
+     "kind": "lesson",
+     "title": "Always, never, sometimes",
+     "ready": true
+    },
+    {
+     "id": "w06d5",
+     "kind": "lesson",
+     "title": "Paying and small problems",
+     "ready": true
+    },
+    {
+     "id": "w06d6",
+     "kind": "review",
+     "title": "Week 6 review and mini-test",
+     "ready": true
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "title": "Πες μου, δώσε μου",
+   "en": "To me, to you; asking people to do things; finding the way",
+   "greekShare": 40,
+   "translit": false,
+   "days": [
+    {
+     "id": "w07d1",
+     "kind": "lesson",
+     "title": "To me, to you, to him, to her",
+     "ready": true
+    },
+    {
+     "id": "w07d2",
+     "kind": "lesson",
+     "title": "Come, tell me, wait",
+     "ready": true
+    },
+    {
+     "id": "w07d3",
+     "kind": "lesson",
+     "title": "Whose is it? The family tree",
+     "ready": true
+    },
+    {
+     "id": "w07d4",
+     "kind": "lesson",
+     "title": "Where is it? Straight, left, right",
+     "ready": true
+    },
+    {
+     "id": "w07d5",
+     "kind": "lesson",
+     "title": "Metro, bus, taxi",
+     "ready": true
+    },
+    {
+     "id": "w07d6",
+     "kind": "review",
+     "title": "Week 7 review and mini-test",
+     "ready": true
+    }
+   ]
+  },
+  {
+   "week": 8,
+   "title": "Όταν ήμουν μικρός",
+   "en": "How I feel, how things were",
+   "greekShare": 45,
+   "translit": false,
+   "days": [
+    {
+     "id": "w08d1",
+     "kind": "lesson",
+     "title": {
+      "el": "Θυμάμαι, χρειάζομαι, κοιμάμαι",
+      "en": "I remember, I need, I sleep"
+     },
+     "ready": true
+    },
+    {
+     "id": "w08d2",
+     "kind": "lesson",
+     "title": {
+      "el": "Στο φαρμακείο",
+      "en": "At the pharmacy"
+     },
+     "ready": true
+    },
+    {
+     "id": "w08d3",
+     "kind": "lesson",
+     "title": {
+      "el": "Όταν ήμουν μικρός",
+      "en": "When I was little"
+     },
+     "ready": true
+    },
+    {
+     "id": "w08d4",
+     "kind": "lesson",
+     "title": {
+      "el": "Καλύτερο, χειρότερο, ο καιρός",
+      "en": "Better, worse, more; the weather and the seasons"
+     },
+     "ready": true
+    },
+    {
+     "id": "w08d5",
+     "kind": "lesson",
+     "title": {
+      "el": "Πώς νιώθω, τι λέω",
+      "en": "How I feel, how to react"
+     },
+     "ready": true
+    },
+    {
+     "id": "w08d6",
+     "kind": "review",
+     "title": {
+      "el": "Επανάληψη και Τεστ 2",
+      "en": "Week 8 review and Checkpoint 2"
+     },
+     "ready": true
+    }
+   ]
+  },
+  {
+   "week": 9,
+   "title": "Να σου πω μια ιστορία",
+   "en": "Stories, opinions, work and plans",
+   "greekShare": 50,
+   "translit": false,
+   "days": [
+    {
+     "id": "w09d1",
+     "kind": "lesson",
+     "title": {
+      "el": "Γεννήθηκα, μεγάλωσα, γνωριστήκαμε",
+      "en": "I was born, I grew up, we met"
+     },
+     "ready": true
+    },
+    {
+     "id": "w09d2",
+     "kind": "lesson",
+     "title": {
+      "el": "Ξαφνικά, τελικά, γι' αυτό",
+      "en": "Suddenly, in the end, that's why"
+     },
+     "ready": true
+    },
+    {
+     "id": "w09d3",
+     "kind": "lesson",
+     "title": {
+      "el": "Νομίζω ότι…",
+      "en": "I think that…"
+     },
+     "ready": true
+    },
+    {
+     "id": "w09d4",
+     "kind": "lesson",
+     "title": {
+      "el": "Η δουλειά μου, πιο αναλυτικά",
+      "en": "My work, in more detail"
+     },
+     "ready": true
+    },
+    {
+     "id": "w09d5",
+     "kind": "lesson",
+     "title": {
+      "el": "Σχέδια για το ταξίδι",
+      "en": "Hopes and plans for the trip"
+     },
+     "ready": true
+    },
+    {
+     "id": "w09d6",
+     "kind": "review",
+     "title": {
+      "el": "Επανάληψη και μικρό τεστ",
+      "en": "Week 9 review and mini-test"
+     },
+     "ready": true
+    }
+   ]
+  },
+  {
+   "week": 10,
+   "title": "Στο τηλέφωνο",
+   "en": "Phone calls, surprises and polite Greek",
+   "greekShare": 55,
+   "translit": false,
+   "days": [
+    {
+     "id": "w10d1",
+     "kind": "lesson",
+     "title": {
+      "el": "Στο τηλέφωνο",
+      "en": "On the phone"
+     },
+     "ready": true
+    },
+    {
+     "id": "w10d2",
+     "kind": "lesson",
+     "title": {
+      "el": "Μισό λεπτό, τι εννοείς;",
+      "en": "Wait, what do you mean?"
+     },
+     "ready": true
+    },
+    {
+     "id": "w10d3",
+     "kind": "lesson",
+     "title": {
+      "el": "Αν…",
+      "en": "If…"
+     },
+     "ready": true
+    },
+    {
+     "id": "w10d4",
+     "kind": "lesson",
+     "title": {
+      "el": "Δώσ' μου το! Κερνάω εγώ",
+      "en": "Give it to me; my treat"
+     },
+     "ready": true
+    },
+    {
+     "id": "w10d5",
+     "kind": "lesson",
+     "title": {
+      "el": "Ευγενικά και επίσημα",
+      "en": "Polite and formal Greek"
+     },
+     "ready": true
+    },
+    {
+     "id": "w10d6",
+     "kind": "review",
+     "title": {
+      "el": "Επανάληψη της 10ης εβδομάδας και μικρό τεστ",
+      "en": "Week 10 review and mini-test"
+     },
+     "ready": true
+    }
+   ]
+  },
+  {
+   "week": 11,
+   "title": "Χρόνια πολλά!",
+   "en": "Celebrations, the wedding, going out, and exam skills",
+   "greekShare": 60,
+   "translit": false,
+   "days": [
+    {
+     "id": "w11d1",
+     "kind": "lesson",
+     "title": {
+      "el": "Η σωστή ευχή",
+      "en": "The right wish"
+     },
+     "ready": true
+    },
+    {
+     "id": "w11d2",
+     "kind": "lesson",
+     "title": {
+      "el": "Στο τραπέζι του γάμου",
+      "en": "At the wedding table"
+     },
+     "ready": true
+    },
+    {
+     "id": "w11d3",
+     "kind": "lesson",
+     "title": {
+      "el": "Αθλητικά και έξοδος",
+      "en": "Sport and going out"
+     },
+     "ready": true
+    },
+    {
+     "id": "w11d4",
+     "kind": "lesson",
+     "title": {
+      "el": "Αγγελίες, πινακίδες, ανακοινώσεις",
+      "en": "Notices, adverts and announcements"
+     },
+     "ready": true
+    },
+    {
+     "id": "w11d5",
+     "kind": "lesson",
+     "title": {
+      "el": "Γράμμα, φωτογραφία, παιχνίδι ρόλων",
+      "en": "A friendly letter, a picture, a role play"
+     },
+     "ready": true
+    },
+    {
+     "id": "w11d6",
+     "kind": "review",
+     "title": {
+      "el": "Επανάληψη της 11ης εβδομάδας και μικρό τεστ",
+      "en": "Week 11 review and mini-test"
+     },
+     "ready": true
+    }
+   ]
+  },
+  {
+   "week": 12,
+   "title": "Έτοιμος!",
+   "en": "Rehearsal, the mock exam and the final call",
+   "greekShare": 70,
+   "translit": false,
+   "days": [
+    {
+     "id": "w12d1",
+     "kind": "lesson",
+     "title": "How I've been",
+     "ready": true
+    },
+    {
+     "id": "w12d2",
+     "kind": "lesson",
+     "title": "The journey",
+     "ready": true
+    },
+    {
+     "id": "w12d3",
+     "kind": "lesson",
+     "title": "The dinner, with surprises",
+     "ready": true
+    },
+    {
+     "id": "w12d4",
+     "kind": "lesson",
+     "title": "The whole call, and the message after",
+     "ready": true
+    },
+    {
+     "id": "w12d5",
+     "kind": "review",
+     "title": "Mock A2 exam: reading, listening, writing",
+     "ready": true
+    },
+    {
+     "id": "w12d6",
+     "kind": "review",
+     "title": "The speaking paper and the final call",
+     "ready": true
+    }
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "id": "checkpoint-1",
+   "title": {
+    "el": "Πρώτο τεστ",
+    "en": "Checkpoint 1"
+   },
+   "kind": "checkpoint",
+   "minutes": 30
+  },
+  {
+   "id": "checkpoint-2",
+   "title": {
+    "el": "Δεύτερο τεστ",
+    "en": "Checkpoint 2"
+   },
+   "kind": "checkpoint",
+   "minutes": 30
+  },
+  {
+   "id": "diagnostic",
+   "title": "Where you start",
+   "kind": "diagnostic",
+   "minutes": 20
+  },
+  {
+   "id": "mock-a2",
+   "title": {
+    "el": "Δοκιμαστική εξέταση Α2",
+    "en": "Mock A2 exam"
+   },
+   "kind": "mock",
+   "minutes": 112
+  }
+ ],
+ "athens": [
+  {
+   "id": "a01",
+   "title": {
+    "el": "Στο αεροδρόμιο",
+    "en": "At the airport"
+   },
+   "group": "Arriving"
+  },
+  {
+   "id": "a02",
+   "title": {
+    "el": "Ταξί από το αεροδρόμιο",
+    "en": "A taxi from the airport"
+   },
+   "group": "Arriving"
+  },
+  {
+   "id": "a03",
+   "title": {
+    "el": "Στο μετρό",
+    "en": "On the metro"
+   },
+   "group": "Arriving"
+  },
+  {
+   "id": "a04",
+   "title": {
+    "el": "Στο σπίτι της θείας",
+    "en": "Arriving at the family home"
+   },
+   "group": "Arriving"
+  },
+  {
+   "id": "a05",
+   "title": {
+    "el": "Στο καφέ",
+    "en": "At the café"
+   },
+   "group": "Eating and drinking"
+  },
+  {
+   "id": "a06",
+   "title": {
+    "el": "Στην ταβέρνα με την οικογένεια",
+    "en": "At the taverna with the family"
+   },
+   "group": "Eating and drinking"
+  },
+  {
+   "id": "a07",
+   "title": {
+    "el": "Στον φούρνο και στο περίπτερο",
+    "en": "At the bakery and the kiosk"
+   },
+   "group": "Eating and drinking"
+  },
+  {
+   "id": "a08",
+   "title": {
+    "el": "Ο λογαριασμός και το πουρμπουάρ",
+    "en": "Paying and tipping"
+   },
+   "group": "Eating and drinking"
+  },
+  {
+   "id": "a09",
+   "title": {
+    "el": "Ρωτάω τον δρόμο",
+    "en": "Asking the way"
+   },
+   "group": "Around the city"
+  },
+  {
+   "id": "a10",
+   "title": {
+    "el": "Ρούχα και νούμερα",
+    "en": "Clothes shops and sizes"
+   },
+   "group": "Around the city"
+  },
+  {
+   "id": "a11",
+   "title": {
+    "el": "Στο φαρμακείο",
+    "en": "At the pharmacy"
+   },
+   "group": "Around the city"
+  },
+  {
+   "id": "a12",
+   "title": {
+    "el": "Ένα μικρό πρόβλημα",
+    "en": "A small problem"
+   },
+   "group": "Around the city"
+  },
+  {
+   "id": "a13",
+   "title": {
+    "el": "Εισιτήρια για το καράβι",
+    "en": "Ferry tickets"
+   },
+   "group": "Corfu"
+  },
+  {
+   "id": "a14",
+   "title": {
+    "el": "Στο καράβι και στην άφιξη",
+    "en": "On the ferry and arriving"
+   },
+   "group": "Corfu"
+  },
+  {
+   "id": "a15",
+   "title": {
+    "el": "Στο ξενοδοχείο",
+    "en": "Hotel check-in"
+   },
+   "group": "Corfu"
+  },
+  {
+   "id": "a16",
+   "title": {
+    "el": "Στην παραλία",
+    "en": "At the beach"
+   },
+   "group": "Corfu"
+  },
+  {
+   "id": "a17",
+   "title": {
+    "el": "Γνωριμία με τους συγγενείς",
+    "en": "Meeting relatives for the first time"
+   },
+   "group": "Family and the wedding"
+  },
+  {
+   "id": "a18",
+   "title": {
+    "el": "Η μέρα πριν από τον γάμο",
+    "en": "The day before the wedding"
+   },
+   "group": "Family and the wedding"
+  },
+  {
+   "id": "a19",
+   "title": {
+    "el": "Ευχές μετά την εκκλησία",
+    "en": "Wedding wishes and the receiving line"
+   },
+   "group": "Family and the wedding"
+  },
+  {
+   "id": "a20",
+   "title": {
+    "el": "Στο γλέντι: τραπέζι, χορός και καληνύχτα",
+    "en": "Table talk, dancing and goodbyes"
+   },
+   "group": "Family and the wedding"
+  }
+ ]
+}

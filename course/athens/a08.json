@@ -1,0 +1,85 @@
+{
+  "id": "a08",
+  "group": "Eating and drinking",
+  "title": { "el": "Ο λογαριασμός και το πουρμπουάρ", "en": "Paying and tipping" },
+  "canDo": { "el": "Ζητάω τον λογαριασμό, πληρώνω μαζί ή χωριστά και αφήνω πουρμπουάρ.", "en": "I can ask for the bill, pay together or separately, and leave a tip." },
+  "items": [
+    { "id": "a08-01", "type": "chunk", "el": "μαζί ή χωριστά;", "en": "together or separately?", "note": "The waiter's question when the bill is for more than one person." },
+    { "id": "a08-02", "type": "chunk", "el": "πληρώνουμε χωριστά", "en": "we're paying separately" },
+    { "id": "a08-03", "type": "chunk", "el": "κρατήστε τα ρέστα", "en": "keep the change (polite)", "note": "To a friend: κράτα τα ρέστα." },
+    { "id": "a08-04", "type": "word", "el": "το πουρμπουάρ", "en": "tip (money for good service)", "note": "From French pourboire. It never changes its ending." },
+    { "id": "a08-05", "type": "chunk", "el": "αφήνω πουρμπουάρ", "en": "I leave a tip", "note": "αφήνω → να αφήσω: Να αφήσουμε πουρμπουάρ; = Shall we leave a tip?" },
+    { "id": "a08-06", "type": "chunk", "el": "δεν περνάει η κάρτα", "en": "the card isn't going through" },
+    { "id": "a08-07", "type": "chunk", "el": "κέρασμα από το μαγαζί", "en": "on the house", "note": "το κέρασμα = a treat; you know κερνάω. It may be a small dessert or a drink after the meal." },
+    { "id": "a08-08", "type": "chunk", "el": "τι σας χρωστάω;", "en": "what do I owe you?", "note": "At a counter or to someone who did a job for you. You know σου χρωστάω." },
+    { "id": "a08-09", "type": "chunk", "el": "τα σπάμε;", "en": "shall we split it? (casual)", "reg": "casual", "passive": true, "note": "Friends and cousins say it about the bill. Literally 'shall we break them?'." },
+    { "id": "a08-10", "type": "chunk", "el": "ούτε να το σκέφτεσαι!", "en": "don't even think about it!", "note": "What an uncle says when you reach for the bill. Insist once, then thank him: Ευχαριστώ, θείε! Την επόμενη φορά κερνάω εγώ." }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Τον λογαριασμό, παρακαλώ", "en": "The bill, please" },
+    "setting": { "el": "Μια ταβέρνα στο Κουκάκι, το βράδυ. Ο Κρις και η Δάφνη τελείωσαν το φαγητό. Ο Κρις θέλει να κεράσει.", "en": "A taverna in Koukaki, in the evening. Chris and Dafni have finished eating. Chris wants to treat her." },
+    "speakers": { "A": { "name": "Σοφία", "voice": "high" }, "B": { "name": "Κρις", "voice": "mid" } },
+    "lines": [
+      { "s": "B", "el": "Συγγνώμη! Τον λογαριασμό, παρακαλώ.", "en": "Excuse me! The bill, please." },
+      { "s": "A", "el": "Αμέσως. … Ορίστε. Μαζί ή χωριστά;", "en": "Right away. … Here you are. Together or separately?" },
+      { "s": "B", "el": "Μαζί. Κερνάω εγώ απόψε.", "en": "Together. It's on me tonight." },
+      { "s": "A", "el": "Ωραία! Τριάντα έξι ευρώ. Με κάρτα ή μετρητά;", "en": "Lovely! Thirty-six euros. Card or cash?" },
+      { "s": "B", "el": "Με κάρτα.", "en": "By card." },
+      { "s": "A", "el": "Ωχ… Δεν περνάει η κάρτα. Να ξαναδοκιμάσουμε;", "en": "Oh… The card isn't going through. Shall we try again?" },
+      { "s": "B", "el": "Ναι, ξανά, παρακαλώ.", "en": "Yes, again, please." },
+      { "s": "A", "el": "Τίποτα. Μάλλον φταίει το μηχάνημα. Έχετε μετρητά;", "en": "Nothing. It's probably the machine. Do you have cash?" },
+      { "s": "B", "el": "Ναι, έχω. Ορίστε σαράντα.", "en": "Yes, I do. Here's forty." },
+      { "s": "A", "el": "Ευχαριστώ. Θα σας φέρω τα ρέστα.", "en": "Thank you. I'll bring you the change." },
+      { "s": "B", "el": "Δεν χρειάζεται. Κρατήστε τα ρέστα.", "en": "No need. Keep the change." },
+      { "s": "A", "el": "Α, σας ευχαριστώ πολύ! Και αυτό είναι κέρασμα από το μαγαζί: γλυκό του κουταλιού.", "en": "Oh, thank you very much! And this is on the house: a spoon sweet." },
+      { "s": "B", "el": "Τι ωραίο! Ευχαριστούμε πολύ!", "en": "How lovely! Thank you very much!" },
+      { "s": "A", "el": "Να είστε καλά! Καλό βράδυ!", "en": "Thank you, all the best! Have a good evening!" }
+    ],
+    "gloss": [
+      { "el": "να ξαναδοκιμάσουμε;", "en": "shall we try again?" },
+      { "el": "φταίει", "en": "is to blame, is the problem" },
+      { "el": "δεν χρειάζεται", "en": "there's no need" },
+      { "el": "το γλυκό του κουταλιού", "en": "spoon sweet: fruit preserved in syrup" }
+    ],
+    "questions": [
+      { "type": "tf", "q": { "el": "Ο Κρις και η Δάφνη πληρώνουν χωριστά.", "en": "Chris and Dafni pay separately." }, "answer": false, "why": "«Μαζί. Κερνάω εγώ απόψε.»", "items": ["w10d4-09"] },
+      { "type": "mc", "q": { "el": "Πόσο κάνει ο λογαριασμός;", "en": "How much is the bill?" }, "options": ["Τριάντα έξι ευρώ", "Σαράντα ευρώ", "Τριάντα ευρώ"], "answer": 0, "items": ["w03d2-08"] },
+      { "type": "mc", "q": { "el": "Γιατί δεν πληρώνει με κάρτα;", "en": "Why doesn't he pay by card?" }, "options": ["Δεν έχει κάρτα", "Δεν περνάει η κάρτα", "Το μαγαζί θέλει μόνο μετρητά"], "answer": 1, "items": ["w03d2-11", "w03d2-12"] },
+      { "type": "mc", "q": { "el": "Πόσο πουρμπουάρ αφήνει ο Κρις;", "en": "How much does Chris leave as a tip?" }, "options": ["Δύο ευρώ", "Δέκα ευρώ", "Τέσσερα ευρώ"], "answer": 2, "items": ["w06d5-04"] },
+      { "type": "mc", "audio": "Κέρασμα από το μαγαζί!", "q": { "el": "Τι σημαίνει;", "en": "What does it mean?" }, "options": ["On the house!", "The shop is closing!", "Pay at the till!"], "answer": 0 },
+      { "type": "mc", "audio": "Τα σπάμε;", "q": { "el": "Μια φίλη το λέει για τον λογαριασμό. Τι σημαίνει;", "en": "A friend says this about the bill. What does it mean?" }, "options": ["Did we break something?", "Shall we go?", "Shall we split it?"], "answer": 2 }
+    ],
+    "shadow": [0, 2, 8, 10, 12]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Excuse me! The bill, please.", "el": "Συγγνώμη! Τον λογαριασμό, παρακαλώ.", "items": ["w03d2-08", "w01d4-06"] },
+      { "en": "We're paying separately.", "el": "Πληρώνουμε χωριστά.", "items": ["a08-02"] },
+      { "en": "Together. It's on me.", "el": "Μαζί. Κερνάω εγώ.", "items": ["a08-01", "w10d4-09"] },
+      { "en": "The card isn't going through? I'll pay cash.", "el": "Δεν περνάει η κάρτα; Θα πληρώσω μετρητά.", "items": ["a08-06", "w03d2-12"] },
+      { "en": "Keep the change.", "el": "Κρατήστε τα ρέστα.", "items": ["a08-03", "w06d5-04"] },
+      { "en": "Shall we leave a tip?", "el": "Να αφήσουμε πουρμπουάρ;", "items": ["a08-05", "a08-04"] },
+      { "en": "What do I owe you?", "el": "Τι σας χρωστάω;", "items": ["a08-08", "w10d4-11"] },
+      { "en": "Could I have the receipt, please?", "el": "Μου δίνετε την απόδειξη, παρακαλώ;", "items": ["w06d5-03"] },
+      { "en": "On the house? Thank you very much!", "el": "Κέρασμα; Σας ευχαριστώ πολύ!", "items": ["a08-07", "w07d1-12"] },
+      { "en": "No, no, I'm paying! Give me the bill.", "el": "Όχι, όχι, πληρώνω εγώ! Δώστε μου τον λογαριασμό.", "items": ["w07d2-02", "w03d2-08"] },
+      { "en": "Thank you, uncle! Next time it's on me.", "el": "Ευχαριστώ, θείε! Την επόμενη φορά κερνάω εγώ.", "items": ["w10d4-13", "w10d4-09"] },
+      { "en": "Don't even think about it, Dafni! It's on me.", "el": "Ούτε να το σκέφτεσαι, Δάφνη! Κερνάω εγώ.", "items": ["a08-10", "w10d4-09"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": { "name": "θείος Νίκος", "who": "your uncle, 62, retired from a bank; generous and teasing, and would never let a guest pay." },
+    "setting": "The end of a long family dinner at a taverna in Pagrati. The bill is on its way and Chris wants to pay.",
+    "goals": [
+      { "el": "Πες ότι θέλεις να πληρώσεις εσύ, δύο φορές.", "en": "Say twice that you want to pay." },
+      { "el": "Ευχαρίστησε και πες ότι την επόμενη φορά κερνάς εσύ.", "en": "Thank him and say that next time it's on you." },
+      { "el": "Μίλα για το πουρμπουάρ: πόσο αφήνετε;", "en": "Talk about the tip: how much do you leave?" },
+      "Make a small joke and keep it warm, with εσύ."
+    ],
+    "opener": "Ωραία φάγαμε, ε; Λοιπόν, πού είναι ο σερβιτόρος;",
+    "twist": "Nikos refuses to let Chris pay («Ούτε να το σκέφτεσαι!»), then reaches for his wallet and realises he left it at home. Laughing and a little embarrassed, he has to accept. Chris must pay gracefully, make a friendly joke, and agree with him how much to leave as a tip."
+  }
+}

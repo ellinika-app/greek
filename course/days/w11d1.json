@@ -1,0 +1,194 @@
+{
+  "id": "w11d1",
+  "week": 11,
+  "day": 1,
+  "kind": "lesson",
+  "art": "wedding",
+  "title": {"el": "Η σωστή ευχή", "en": "The right wish"},
+  "canDo": {"el": "Μπορώ να πω τη σωστή ευχή για γάμο, αρραβώνα, γενέθλια, γιορτή, ταξίδι και εξετάσεις.", "en": "I can give the standard Greek wish for a wedding, an engagement, a birthday, a name day, a trip and an exam."},
+  "grammarId": "g-w11d1",
+  "items": [
+    {"id": "w11d1-01", "type": "chunk", "el": "χρόνια πολλά", "en": "many happy returns (birthdays, name days, holidays)", "note": "For birthdays, name days, Christmas and Easter. Reply: Ευχαριστώ! or Επίσης! at holidays."},
+    {"id": "w11d1-02", "type": "chunk", "el": "να ζήσετε", "en": "to the newlyweds: may you live long", "note": "Said to the bride and groom together. They answer Ευχαριστούμε!"},
+    {"id": "w11d1-03", "type": "chunk", "el": "να σας ζήσουν", "en": "to the couple's parents: may they live long for you", "note": "To the parents of the bride or of the groom. Reply: Ευχαριστούμε, να είστε καλά!"},
+    {"id": "w11d1-04", "type": "chunk", "el": "η ώρα η καλή", "en": "to an engaged couple: may the good hour come", "note": "For a wedding still ahead: an engagement, or the days before. Reply: Ευχαριστούμε!"},
+    {"id": "w11d1-05", "type": "chunk", "el": "και στα δικά σου", "en": "to an unmarried guest: yours next", "note": "Older guests say it to anyone at the wedding who is not married. The answer is a smile and Ευχαριστώ!"},
+    {"id": "w11d1-06", "type": "chunk", "el": "να είσαι καλά", "en": "thanks, I appreciate it (lit. be well)", "note": "In speech often να 'σαι καλά. To several or polite: να είστε καλά."},
+    {"id": "w11d1-07", "type": "chunk", "el": "να τα εκατοστήσεις", "en": "birthday wish: may you reach a hundred", "note": "After Χρόνια πολλά! on a birthday. εκατό = a hundred."},
+    {"id": "w11d1-08", "type": "chunk", "el": "καλή επιτυχία", "en": "good luck", "note": "Before an exam, an interview, a new job."},
+    {"id": "w11d1-09", "type": "chunk", "el": "καλό ταξίδι", "en": "have a good trip", "note": "Reply: Ευχαριστώ! Older people add Καλή αντάμωση! (till we meet again)."},
+    {"id": "w11d1-10", "type": "chunk", "el": "με το καλό", "en": "may it come safely (about something ahead)", "note": "For a baby on the way, a move, a trip coming up: Με το καλό!"},
+    {"id": "w11d1-11", "type": "word", "el": "η νύφη", "en": "bride", "note": "Also 'daughter-in-law' and 'sister-in-law' in family talk."},
+    {"id": "w11d1-12", "type": "word", "el": "ο γαμπρός", "en": "groom", "note": "Also 'son-in-law' and 'brother-in-law' in family talk."},
+    {"id": "w11d1-13", "type": "word", "el": "ο κουμπάρος, η κουμπάρα", "en": "best man, maid of honour (wedding sponsor)", "note": "The sponsor who exchanges the crowns in the church; a lifelong family bond. Wish to them: Πάντα άξιος! / Πάντα άξια!"},
+    {"id": "w11d1-14", "type": "word", "el": "η εκκλησία", "en": "church", "link": "Same root as English ecclesiastical, French église."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Μαθήματα ευχών", "en": "A lesson in wishes"},
+      "setting": "In aunt Eleni's kitchen, before the wedding.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Λοιπόν, Κρις, στον γάμο θα ακούσεις πολλές ευχές. Τι λες στη νύφη και στον γαμπρό;", "en": "So, Chris, at the wedding you'll hear lots of wishes. What do you say to the bride and groom?"},
+        {"s": "B", "el": "«Να ζήσετε!» Σωστά;", "en": "«Να ζήσετε!» Right?"},
+        {"s": "A", "el": "Μπράβο! Και στους γονείς τους;", "en": "Well done! And to their parents?"},
+        {"s": "B", "el": "Μισό λεπτό… «Να σας ζήσουν!»", "en": "Hang on… «Να σας ζήσουν!»"},
+        {"s": "A", "el": "Τέλεια. Και αν ακούσεις «Και στα δικά σου!», τι απαντάς;", "en": "Perfect. And if you hear «Και στα δικά σου!», what do you answer?"},
+        {"s": "B", "el": "Τι εννοείς; Τα δικά μου τι;", "en": "What do you mean? My what?"},
+        {"s": "A", "el": "Το λένε σε όσους δεν είναι παντρεμένοι: ότι θα παντρευτούν κι αυτοί! Λες απλώς «Ευχαριστώ!» και χαμογελάς.", "en": "People say it to guests who aren't married: that they'll get married too! You just say «Ευχαριστώ!» and smile."},
+        {"s": "B", "el": "Α, κατάλαβα! Και στην κουμπάρα;", "en": "Ah, I see! And to the maid of honour?"},
+        {"s": "A", "el": "«Πάντα άξια!» Αυτό είναι πιο δύσκολο, το μαθαίνεις μετά.", "en": "«Πάντα άξια!» That one's harder, you'll learn it later."},
+        {"s": "B", "el": "Και στην εκκλησία; Μιλάμε;", "en": "And in the church? Do we talk?"},
+        {"s": "A", "el": "Όχι πολύ, αγόρι μου! Στην εκκλησία ακούμε. Μετά, στο τραπέζι, μιλάμε!", "en": "Not much, my boy! In the church we listen. Afterwards, at the table, we talk!"},
+        {"s": "B", "el": "Και αύριο η Δάφνη έχει γενέθλια, σωστά;", "en": "And tomorrow is Dafni's birthday, right?"},
+        {"s": "A", "el": "Ναι! Τι της λες;", "en": "Yes! What do you say to her?"},
+        {"s": "B", "el": "«Χρόνια πολλά! Να τα εκατοστήσεις!»", "en": "«Χρόνια πολλά! Να τα εκατοστήσεις!»"},
+        {"s": "A", "el": "Μπράβο σου! Είσαι έτοιμος για τον γάμο!", "en": "Well done! You're ready for the wedding!"}
+      ],
+      "gloss": [
+        {"el": "οι γονείς", "en": "parents"},
+        {"el": "τα δικά σου", "en": "your own (wedding)"},
+        {"el": "όσους δεν είναι παντρεμένοι", "en": "people who aren't married"},
+        {"el": "θα παντρευτούν", "en": "they'll get married"},
+        {"el": "χαμογελάς", "en": "you smile"},
+        {"el": "πάντα άξια", "en": "always worthy (to the maid of honour)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι λέμε στη νύφη και στον γαμπρό;", "en": "What do we say to the bride and groom?"}, "options": ["Να σας ζήσουν!", "Να ζήσετε!", "Χρόνια πολλά!"], "answer": 1, "items": ["w11d1-02", "w11d1-11", "w11d1-12"]},
+        {"type": "mc", "q": {"el": "Σε ποιους λέμε «Να σας ζήσουν!»;", "en": "Who do we say «Να σας ζήσουν!» to?"}, "options": ["Στον κουμπάρο", "Στους φίλους του ζευγαριού", "Στους γονείς της νύφης και του γαμπρού"], "answer": 2, "items": ["w11d1-03"]},
+        {"type": "tf", "q": {"el": "Στο «Και στα δικά σου!» απαντάμε «Επίσης!».", "en": "To «Και στα δικά σου!» we answer «Επίσης!»."}, "answer": false, "why": "Just «Ευχαριστώ!» and a smile.", "items": ["w11d1-05"]},
+        {"type": "mc", "q": {"el": "Τι θα πει ο Κρις στη Δάφνη αύριο;", "en": "What will Chris say to Dafni tomorrow?"}, "options": ["Καλό ταξίδι!", "Καλή επιτυχία!", "Χρόνια πολλά! Να τα εκατοστήσεις!"], "answer": 2, "items": ["w11d1-01", "w11d1-07"]},
+        {"type": "tf", "q": {"el": "Στην εκκλησία μιλάμε πολύ.", "en": "In church we talk a lot."}, "answer": false, "why": "«Στην εκκλησία ακούμε.»", "items": ["w11d1-14"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Ευχές με «να»", "en": "Wishes with να"},
+      "explain": "A Greek wish is often a να-phrase on its own, with no 'may' or 'I hope': Να ζήσετε! (may you live long), Να είσαι καλά! (be well). Others are fixed phrases: Χρόνια πολλά! Καλό ταξίδι! Καλή επιτυχία! They cannot be translated word for word, so learn each with its moment and its reply. Most replies are simply Ευχαριστώ! or Να 'σαι καλά!",
+      "examples": [
+        {"el": "Να ζήσετε!", "en": "May you live long! (to the bride and groom)"},
+        {"el": "Να σας ζήσουν!", "en": "May they live long for you! (to the couple's parents)"},
+        {"el": "Χρόνια πολλά! Να τα εκατοστήσεις!", "en": "Happy birthday! May you live to a hundred!"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Happy birthday! May you live to a hundred!", "el": "Χρόνια πολλά! Να τα εκατοστήσεις!", "items": ["w11d1-01", "w11d1-07"]},
+        {"en": "To the bride and groom:", "el": "Να ζήσετε!", "items": ["w11d1-02"]},
+        {"en": "To the bride's parents:", "el": "Να σας ζήσουν!", "items": ["w11d1-03"]},
+        {"en": "To a couple who just got engaged:", "el": "Η ώρα η καλή!", "items": ["w11d1-04"]},
+        {"en": "To your unmarried friend at the wedding: yours next!", "el": "Και στα δικά σου!", "items": ["w11d1-05"]},
+        {"en": "Thanks, I appreciate it, auntie!", "el": "Να είσαι καλά, θεία!", "items": ["w11d1-06"]},
+        {"en": "Good luck tomorrow!", "el": "Καλή επιτυχία αύριο!", "items": ["w11d1-08", "w02d3-13"]},
+        {"en": "Have a good trip! Send me a message when you arrive.", "el": "Καλό ταξίδι! Στείλε μου μήνυμα όταν φτάσεις.", "items": ["w11d1-09", "w10d1-10"]},
+        {"en": "Your cousin's baby is coming soon. You say:", "el": "Με το καλό!", "items": ["w11d1-10"]},
+        {"en": "The bride is very beautiful!", "el": "Η νύφη είναι πολύ όμορφη!", "items": ["w11d1-11", "w03d4-11"]},
+        {"en": "Where's the groom?", "el": "Πού είναι ο γαμπρός;", "items": ["w11d1-12"]},
+        {"en": "Who is the best man?", "el": "Ποιος είναι ο κουμπάρος;", "items": ["w11d1-13"]},
+        {"en": "What time is the wedding at the church?", "el": "Τι ώρα είναι ο γάμος στην εκκλησία;", "items": ["w11d1-14", "w06d2-07"]},
+        {"en": "Who told you? — The bride told me.", "el": "Ποιος σου το είπε; Μου το είπε η νύφη.", "items": ["w10d4-01", "w11d1-11"]},
+        {"en": "I'll send it to you tonight, I promise.", "el": "Θα σου το στείλω απόψε, σου το υπόσχομαι.", "items": ["w10d4-02", "w10d4-05"]},
+        {"en": "Next time it's on me!", "el": "Την επόμενη φορά κερνάω εγώ!", "items": ["w10d4-13", "w10d4-09"]},
+        {"en": "I didn't catch that. What do you mean, «yours next»?", "el": "Δεν το έπιασα. Τι εννοείς «και στα δικά σου»;", "items": ["w10d2-02", "w10d2-01", "w11d1-05"]},
+        {"en": "I'm not sure what to say to the bride's mother.", "el": "Δεν είμαι σίγουρος τι να πω στη μαμά της νύφης.", "items": ["w10d2-07", "w11d1-11"]},
+        {"en": "I forgot what we say to the best man!", "el": "Ξέχασα τι λέμε στον κουμπάρο!", "items": ["w10d2-09", "w11d1-13"]},
+        {"en": "They got married in a small church.", "el": "Παντρεύτηκαν σε μια μικρή εκκλησία.", "items": ["w09d1-03", "w11d1-14"]},
+        {"en": "Very nice to meet you!", "el": "Χάρηκα πολύ!", "items": ["w09d1-05"]},
+        {"en": "I got ready at six.", "el": "Ετοιμάστηκα στις έξι.", "items": ["w09d1-14"]},
+        {"en": "We lost touch, but we met up again at the wedding.", "el": "Χαθήκαμε, αλλά βρεθήκαμε πάλι στον γάμο.", "items": ["w09d1-12", "w09d1-11"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "match", "q": {"el": "Ποια ευχή για ποια στιγμή;", "en": "Which wish for which moment?"}, "pairs": [["γενέθλια (birthday)", "Χρόνια πολλά!"], ["στη νύφη και στον γαμπρό", "Να ζήσετε!"], ["στους γονείς τους", "Να σας ζήσουν!"], ["αρραβώνας (engagement)", "Η ώρα η καλή!"], ["ταξίδι", "Καλό ταξίδι!"], ["εξετάσεις (exams)", "Καλή επιτυχία!"]], "items": ["w11d1-01", "w11d1-02", "w11d1-03", "w11d1-04", "w11d1-09", "w11d1-08"]},
+        {"type": "mc", "q": {"el": "Ο θείος φεύγει για την Κέρκυρα. Του λες:", "en": "Uncle is leaving for Corfu. You say:"}, "options": ["Να ζήσετε!", "Καλό ταξίδι!", "Περαστικά!"], "answer": 1, "items": ["w11d1-09"]},
+        {"type": "mc", "q": {"el": "Στον γάμο, μια κυρία λέει στον φίλο σου «Και στα δικά σου!». Τι απαντάει;", "en": "At the wedding, a lady says «Και στα δικά σου!» to your unmarried friend. What does he answer?"}, "options": ["Επίσης!", "Να σας ζήσουν!", "Ευχαριστώ!"], "answer": 2, "items": ["w11d1-05"]},
+        {"type": "gap", "el": "Χρόνια πολλά! Να τα ___!", "options": ["εκατοστήσεις", "ζήσετε", "πούμε"], "answer": 0, "items": ["w11d1-07", "w11d1-01"]},
+        {"type": "mc", "q": {"el": "Ποιοι παντρεύονται;", "en": "Who is getting married?"}, "options": ["Ο κουμπάρος και η κουμπάρα", "Η νύφη και ο γαμπρός", "Ο παππούς και η γιαγιά"], "answer": 1, "items": ["w11d1-11", "w11d1-12", "w11d1-13"]},
+        {"type": "tf", "q": {"el": "«Η ώρα η καλή!» το λέμε όταν δύο άνθρωποι θα παντρευτούν.", "en": "We say «Η ώρα η καλή!» when two people are going to get married."}, "answer": true, "items": ["w11d1-04"]},
+        {"type": "transform", "q": {"el": "Η ίδια ευχή, για δύο ανθρώπους.", "en": "The same wish, to two people."}, "from": "Να είσαι καλά!", "el": "Να είστε καλά!", "items": ["w11d1-06"]},
+        {"type": "order", "en": "Happy birthday! May you live to a hundred!", "tokens": ["Χρόνια", "πολλά!", "Να", "τα", "εκατοστήσεις!"], "items": ["w11d1-01", "w11d1-07"]},
+        {"type": "mc", "q": {"el": "Η Δάφνη γράφει: «Πέρασα τις εξετάσεις!» Της λες:", "en": "Dafni texts: 'I passed my exams!' You say:"}, "options": ["Καλή επιτυχία!", "Με το καλό!", "Συγχαρητήρια! Μπράβο σου!"], "answer": 2, "why": "Καλή επιτυχία is before the exam; after it, Συγχαρητήρια.", "items": ["w11d1-08", "w08d5-11"]},
+        {"type": "mc", "q": {"el": "Η ξαδέρφη σου περιμένει μωρό. Λες:", "en": "Your cousin is expecting a baby. You say:"}, "options": ["Με το καλό!", "Χρόνια πολλά!", "Καλό ταξίδι!"], "answer": 0, "items": ["w11d1-10"]},
+        {"type": "gap", "el": "Τη φωτογραφία της νύφης; Θα σου ___ στείλω απόψε.", "en": "The photo of the bride? I'll send it to you tonight.", "options": ["τον", "το", "τη"], "answer": 2, "items": ["w10d4-02", "w11d1-11"]},
+        {"type": "gap", "el": "Μου ___ είπε η θεία: ο γάμος είναι στις εφτά.", "options": ["το", "τους", "τον"], "answer": 0, "items": ["w10d4-01"]},
+        {"type": "mc", "q": {"el": "Η θεία λέει «Την επόμενη φορά κερνάω εγώ!». Τι σημαίνει;", "en": "Auntie says «Την επόμενη φορά κερνάω εγώ!». What does it mean?"}, "options": ["I paid last time.", "Next time it's on me!", "I owe you."], "answer": 1, "items": ["w10d4-13", "w10d4-09"]},
+        {"type": "mc", "q": {"el": "«Τι εννοείς;» σημαίνει:", "en": "«Τι εννοείς;» means:"}, "options": ["What did you say?", "What do you want?", "What do you mean?"], "answer": 2, "items": ["w10d2-01"]},
+        {"type": "order", "en": "We lost touch, but we met up again at the wedding.", "tokens": ["Χαθήκαμε,", "αλλά", "βρεθήκαμε", "πάλι", "στον", "γάμο."], "items": ["w09d1-12", "w09d1-11"]},
+        {"type": "gap", "el": "Πού ___ η Δάφνη; — Στην Αθήνα.", "en": "Where was Dafni born? — In Athens.", "options": ["παντρεύτηκε", "γεννήθηκε", "χάρηκε"], "answer": 1, "items": ["w09d1-01"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, a little bossy about manners; calls you αγόρι μου."},
+      "setting": "Coffee in her kitchen before the wedding. She gives you a quiz: she names a moment and you give the wish.",
+      "goals": [
+        {"el": "Δώσε τη σωστή ευχή για κάθε στιγμή.", "en": "Give the right wish for each moment."},
+        {"el": "Όταν δεν καταλαβαίνεις, ρώτα: «Τι εννοείς;».", "en": "When you don't understand, ask: «Τι εννοείς;»."},
+        {"el": "Απάντησε σωστά στο «Και στα δικά σου!».", "en": "Answer «Και στα δικά σου!» correctly."},
+        {"el": "Στο τέλος, ευχαρίστησέ τη: «Να είσαι καλά, θεία!».", "en": "At the end, thank her: «Να είσαι καλά, θεία!»."}
+      ],
+      "opener": "Λοιπόν, αγόρι μου, κουίζ! Η νύφη και ο γαμπρός βγαίνουν από την εκκλησία. Τι τους λες;",
+      "twist": "Halfway through she slips in moments that are not weddings (her own name day, a neighbour leaving for Corfu, the bride's mother) and one trick: she plays an older guest and says «Και στα δικά σου!», as she would to an unmarried guest, to see whether he just smiles and says «Ευχαριστώ!»."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Ρώτα έναν συγγενή ποιες ευχές θα ακούσεις στον γάμο. Μετά πες τις ευχές μία μία, για εξάσκηση.", "en": "Ask a relative which wishes you will hear at the wedding. Say each one to them, for practice."},
+      "phrases": [
+        {"el": "Τι λέμε στη νύφη και στον γαμπρό;", "en": "What do we say to the bride and groom?"},
+        {"el": "Να ζήσετε!", "en": "May you live long! (to the couple)"},
+        {"el": "Να σας ζήσουν!", "en": "May they live long for you! (to the parents)"},
+        {"el": "Και στα δικά σου! — Ευχαριστώ!", "en": "Yours next! — Thank you!"},
+        {"el": "Τι λέμε στην κουμπάρα;", "en": "What do we say to the maid of honour?"}
+      ],
+      "relativeNote": {"el": "Πες μου ποιες ευχές λέμε στον γάμο. Μετά άκου με να τις λέω και διόρθωσέ με.", "en": "Tell me which wishes we say at a wedding. Then listen to me say them and correct me."},
+      "selfCheck": [
+        {"el": "Είπα τρεις ευχές του γάμου χωρίς λάθος.", "en": "I said three wedding wishes without a mistake."},
+        {"el": "Έμαθα μία ευχή που δεν ήξερα.", "en": "I learned one wish I didn't know."},
+        {"el": "Ξέρω τι απαντάω στο «Και στα δικά σου!».", "en": "I know what to answer to «Και στα δικά σου!»."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Write a birthday message to a relative.",
+      "model": {"el": "Χρόνια πολλά, θεία! Να τα εκατοστήσεις! Να είσαι καλά και να περάσεις τέλεια σήμερα. Θα σε πάρω τηλέφωνο το βράδυ. Φιλιά!", "en": "Happy birthday, auntie! May you live to a hundred! Be well and have a wonderful day. I'll call you this evening. Kisses!"},
+      "checklist": [
+        "First: Χρόνια πολλά!",
+        "One wish with να, for example Να είσαι καλά.",
+        "A plan to call or visit, and Φιλιά! at the end."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Μια πρόσκληση γάμου", "en": "A wedding invitation"},
+      "text": [
+        {"el": "Με μεγάλη χαρά σας προσκαλούμε στον γάμο μας.", "en": "With great joy we invite you to our wedding."},
+        {"el": "Μαρίνα και Αλέξης", "en": "Marina and Alexis"},
+        {"el": "Ο γάμος θα γίνει στην εκκλησία, στις εφτά το απόγευμα.", "en": "The wedding will take place at the church, at seven in the evening."},
+        {"el": "Μετά, σας περιμένουμε στο γλέντι, σε μια ταβέρνα δίπλα στη θάλασσα.", "en": "Afterwards, we look forward to seeing you at the party, at a taverna by the sea."},
+        {"el": "Κουμπάρα: η Ιωάννα", "en": "Maid of honour: Ioanna"},
+        {"el": "Παρακαλούμε, απαντήστε μας μέχρι το τέλος του μήνα.", "en": "Please reply by the end of the month."}
+      ],
+      "gloss": [
+        {"el": "σας προσκαλούμε", "en": "we invite you"},
+        {"el": "το γλέντι", "en": "the party"},
+        {"el": "θα γίνει", "en": "will take place"},
+        {"el": "απαντήστε", "en": "please reply"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι ώρα είναι ο γάμος;", "en": "What time is the wedding?"}, "options": ["Στις έξι", "Στις εφτά", "Στις οχτώ"], "answer": 1, "items": ["w11d1-14"]},
+        {"type": "tf", "q": {"el": "Το γλέντι είναι στην εκκλησία.", "en": "The party is at the church."}, "answer": false, "why": "At a taverna by the sea.", "items": ["w11d1-14"]},
+        {"type": "mc", "q": {"el": "Μέχρι πότε πρέπει να απαντήσεις;", "en": "By when must you reply?"}, "options": ["Μέχρι το Σάββατο", "Μέχρι το τέλος του μήνα", "Μέχρι τις εφτά"], "answer": 1},
+        {"type": "mc", "q": {"el": "Ποια είναι η Ιωάννα;", "en": "Who is Ioanna?"}, "options": ["Η νύφη", "Η κουμπάρα", "Η μαμά του γαμπρού"], "answer": 1, "items": ["w11d1-13"]}
+      ],
+      "retell": "Say what the invitation says: who is getting married, when, where. Then say which wish you will give them. 60 seconds, then 45, then 30."
+    }
+  }
+}

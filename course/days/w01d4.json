@@ -1,0 +1,195 @@
+{
+  "id": "w01d4",
+  "week": 1,
+  "day": 4,
+  "kind": "lesson",
+  "art": "phone",
+  "title": "Slower, please",
+  "canDo": "I can say I don't understand, ask someone to slow down or repeat, and ask what a word means.",
+  "grammarId": "g-w01d4",
+  "items": [
+    {"id": "w01d4-01", "type": "word", "el": "καταλαβαίνω", "en": "I understand"},
+    {"id": "w01d4-02", "type": "chunk", "el": "δεν καταλαβαίνω", "en": "I don't understand"},
+    {"id": "w01d4-03", "type": "word", "el": "καταλαβαίνεις;", "en": "do you understand?"},
+    {"id": "w01d4-04", "type": "chunk", "el": "πιο σιγά, παρακαλώ", "en": "slower, please", "note": "πιο σιγά is also 'more quietly'."},
+    {"id": "w01d4-05", "type": "word", "el": "ξανά", "en": "again"},
+    {"id": "w01d4-06", "type": "word", "el": "συγγνώμη", "en": "sorry / excuse me", "note": "Say it si-GHNO-mi: in this word γγ sounds like a single γ, not ng."},
+    {"id": "w01d4-07", "type": "chunk", "el": "τι σημαίνει;", "en": "what does it mean?"},
+    {"id": "w01d4-08", "type": "chunk", "el": "πώς το λένε αυτό;", "en": "what is this called?", "note": "Word for word: how do they call this?"},
+    {"id": "w01d4-09", "type": "chunk", "el": "μιλάω λίγο ελληνικά", "en": "I speak a little Greek"},
+    {"id": "w01d4-10", "type": "word", "el": "εντάξει", "en": "OK, all right"},
+    {"id": "w01d4-11", "type": "chunk", "el": "ένα, δύο, τρία", "en": "one, two, three", "link": "δύο as in 'duo', τρία as in 'trio'."},
+    {"id": "w01d4-12", "type": "chunk", "el": "τέσσερα, πέντε", "en": "four, five", "link": "πέντε as in 'pentagon'."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "Grandpa on the phone",
+      "setting": "Your grandfather Giorgos calls. He speaks fast. You keep the call in Greek.",
+      "speakers": {"A": {"name": "παππούς Γιώργος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Ο παππούς είμαι. Τι κάνεις, παλικάρι μου;", "en": "Hello, Chris! It's grandpa. How are you, my lad?"},
+        {"s": "B", "el": "Γεια σου, παππού! Συγγνώμη, δεν καταλαβαίνω. Πιο σιγά, παρακαλώ.", "en": "Hi, grandpa! Sorry, I don't understand. Slower, please."},
+        {"s": "A", "el": "Α, εντάξει. Τι κάνεις;", "en": "Ah, OK. How are you?"},
+        {"s": "B", "el": "Καλά, ευχαριστώ! Εσύ;", "en": "Fine, thanks! And you?"},
+        {"s": "A", "el": "Μια χαρά. Είσαι στο σπίτι;", "en": "Just fine. Are you at home?"},
+        {"s": "B", "el": "Συγγνώμη, ξανά; Τι σημαίνει «σπίτι»;", "en": "Sorry, again? What does 'σπίτι' mean?"},
+        {"s": "A", "el": "Σπίτι, σπίτι! Είσαι στη θεία σου;", "en": "Home, home! Are you at your aunt's?"},
+        {"s": "B", "el": "Α, ναι! Καταλαβαίνω. Είμαι εδώ.", "en": "Ah, yes! I understand. I'm here."},
+        {"s": "A", "el": "Μπράβο! Μιλάς ελληνικά!", "en": "Well done! You speak Greek!"},
+        {"s": "B", "el": "Μιλάω λίγο ελληνικά. Λίγο!", "en": "I speak a little Greek. A little!"},
+        {"s": "A", "el": "Λίγο λίγο. Ένα, δύο, τρία, και μιλάς!", "en": "Little by little. One, two, three, and you're speaking!"},
+        {"s": "B", "el": "Εντάξει, παππού. Ευχαριστώ!", "en": "OK, grandpa. Thank you!"}
+      ],
+      "gloss": [
+        {"el": "παλικάρι μου", "en": "my lad (warm, from older men)"},
+        {"el": "μια χαρά", "en": "just fine"},
+        {"el": "στο σπίτι", "en": "at home"},
+        {"el": "στη θεία σου", "en": "at your aunt's"},
+        {"el": "μιλάς", "en": "you speak"},
+        {"el": "λίγο λίγο", "en": "little by little"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Why does Chris say «Συγγνώμη» at the start?", "options": ["He is late", "He doesn't understand", "He is tired"], "answer": 1, "items": ["w01d4-02", "w01d4-06"]},
+        {"type": "mc", "q": "Which word does he ask about?", "options": ["χαρά", "ελληνικά", "σπίτι"], "answer": 2, "why": "«Τι σημαίνει σπίτι;»", "items": ["w01d4-07"]},
+        {"type": "tf", "q": "Grandpa thinks Chris speaks Greek.", "answer": true, "why": "«Μπράβο! Μιλάς ελληνικά!»"},
+        {"type": "mc", "q": "What does Chris answer to that?", "options": ["Μιλάω λίγο ελληνικά.", "Δεν καταλαβαίνω.", "Καληνύχτα."], "answer": 0, "items": ["w01d4-09"]}
+      ],
+      "shadow": [1, 5, 7, 9]
+    },
+    "letters": {
+      "minutes": 5,
+      "intro": "Some sounds are written with two letters. Read ου, αι, ει, οι as one sound each; this is why Greek has so many ways to write 'i'. αυ and ευ are read av and ev, or af and ef.",
+      "cards": [
+        {"g": "ου", "sound": "u, as in soup", "word": {"el": "μου", "en": "my"}},
+        {"g": "αι", "sound": "e, the same sound as ε", "hint": "Not 'eye'.", "word": {"el": "και", "en": "and"}},
+        {"g": "ει", "sound": "i, the same sound as ι", "word": {"el": "είναι", "en": "is"}},
+        {"g": "οι", "sound": "i again", "word": {"el": "οικογένεια", "en": "family"}},
+        {"g": "αυ", "sound": "av; af before κ π τ χ φ θ σ ξ ψ", "word": {"el": "αυτός", "en": "he, this one"}},
+        {"g": "ευ", "sound": "ev; ef before the same letters", "word": {"el": "ευχαριστώ", "en": "thank you"}}
+      ],
+      "readAloud": [
+        {"el": "και", "en": "and"},
+        {"el": "ναι", "en": "yes"},
+        {"el": "μου", "en": "my"},
+        {"el": "παιδί", "en": "child"},
+        {"el": "είναι", "en": "is"},
+        {"el": "θεία", "en": "aunt"},
+        {"el": "παππούς", "en": "grandpa"},
+        {"el": "αυτός", "en": "he"},
+        {"el": "αύριο", "en": "tomorrow"},
+        {"el": "ευχαριστώ", "en": "thank you"}
+      ]
+    },
+    "pattern": {
+      "minutes": 4,
+      "title": "-ω is I, -εις is you",
+      "explain": "The end of the verb tells you who. -ω is 'I': θέλω, καταλαβαίνω. -εις is 'you', to one person you know: θέλεις, καταλαβαίνεις. So Greek usually leaves out the words for I and you; εγώ and εσύ are added only to stress or contrast: Εγώ θέλω τσάι. Εσύ; Some verbs end in -άω and -άς instead: μιλάω, μιλάς. Those come in week 3.",
+      "examples": [
+        {"el": "Καταλαβαίνω λίγο.", "en": "I understand a little."},
+        {"el": "Καταλαβαίνεις;", "en": "Do you understand?"},
+        {"el": "Δεν θέλεις καφέ;", "en": "Don't you want coffee?"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 10,
+      "cues": [
+        {"en": "I don't understand.", "el": "Δεν καταλαβαίνω.", "items": ["w01d4-02"]},
+        {"en": "Slower, please.", "el": "Πιο σιγά, παρακαλώ.", "items": ["w01d4-04"]},
+        {"en": "Sorry, again?", "el": "Συγγνώμη, ξανά;", "items": ["w01d4-06", "w01d4-05"]},
+        {"en": "What does «σπίτι» mean?", "el": "Τι σημαίνει «σπίτι»;", "items": ["w01d4-07"]},
+        {"en": "What is this called? (pointing at something)", "el": "Πώς το λένε αυτό;", "items": ["w01d4-08"]},
+        {"en": "I speak a little Greek.", "el": "Μιλάω λίγο ελληνικά.", "items": ["w01d4-09"]},
+        {"en": "Do you understand?", "el": "Καταλαβαίνεις;", "items": ["w01d4-03"]},
+        {"en": "Yes, I understand.", "el": "Ναι, καταλαβαίνω.", "items": ["w01d4-01", "w01d1-10"]},
+        {"en": "OK, thank you.", "el": "Εντάξει, ευχαριστώ.", "items": ["w01d4-10", "w01d1-12"]},
+        {"en": "One, two, three.", "el": "Ένα, δύο, τρία.", "items": ["w01d4-11"]},
+        {"en": "Four, five.", "el": "Τέσσερα, πέντε.", "items": ["w01d4-12"]},
+        {"en": "Grandma, I don't understand. Slower, please.", "el": "Γιαγιά, δεν καταλαβαίνω. Πιο σιγά, παρακαλώ.", "items": ["w01d2-03", "w01d4-02", "w01d4-04"]},
+        {"en": "Who is it? I don't understand.", "el": "Ποιος είναι; Δεν καταλαβαίνω.", "items": ["w01d2-12", "w01d4-02"]},
+        {"en": "Is my uncle here?", "el": "Ο θείος μου είναι εδώ;", "items": ["w01d2-06", "w01d2-13", "w01d2-14"]},
+        {"en": "Sorry, auntie!", "el": "Συγγνώμη, θεία!", "items": ["w01d4-06", "w01d2-05"]},
+        {"en": "Count from one to five.", "el": "Ένα, δύο, τρία, τέσσερα, πέντε.", "items": ["w01d4-11", "w01d4-12"]}
+      ]
+    },
+    "build": {
+      "minutes": 8,
+      "drills": [
+        {"type": "order", "en": "I don't understand. Slower, please.", "tokens": ["Δεν", "καταλαβαίνω.", "Πιο", "σιγά,", "παρακαλώ."], "items": ["w01d4-02", "w01d4-04"]},
+        {"type": "gap", "el": "Συγγνώμη, δεν ___.", "en": "Sorry, I don't understand.", "options": ["καταλαβαίνεις", "καταλαβαίνω", "είναι"], "answer": 1, "items": ["w01d4-01"]},
+        {"type": "gap", "el": "___; Ναι, καταλαβαίνω.", "options": ["Καταλαβαίνεις", "Καταλαβαίνω", "Θέλω"], "answer": 0, "why": "-εις asks 'you'.", "items": ["w01d4-03"]},
+        {"type": "mc", "q": "You hear a word you don't know: «περίπτερο». You ask:", "options": ["Πώς το λένε αυτό;", "Θέλεις περίπτερο;", "Τι σημαίνει «περίπτερο»;"], "answer": 2, "items": ["w01d4-07"]},
+        {"type": "mc", "q": "You point at a thing on the table and want its name:", "options": ["Πώς το λένε αυτό;", "Τι σημαίνει;", "Ποιος είναι;"], "answer": 0, "items": ["w01d4-08"]},
+        {"type": "mc", "q": "Someone speaks too fast. You say:", "options": ["Εντάξει, ευχαριστώ.", "Πιο σιγά, παρακαλώ.", "Καληνύχτα."], "answer": 1, "items": ["w01d4-04"]},
+        {"type": "order", "en": "I speak a little Greek.", "tokens": ["Μιλάω", "λίγο", "ελληνικά."], "items": ["w01d4-09"]},
+        {"type": "transform", "q": "Now ask your aunt the same thing.", "from": "Καταλαβαίνω.", "el": "Καταλαβαίνεις;", "items": ["w01d4-03"]},
+        {"type": "match", "q": "Match the numbers.", "pairs": [["ένα", "1"], ["δύο", "2"], ["τρία", "3"], ["τέσσερα", "4"], ["πέντε", "5"]], "items": ["w01d4-11", "w01d4-12"]},
+        {"type": "gap", "el": "Αυτή είναι ___ γιαγιά μου.", "options": ["ο", "η", "το"], "answer": 1, "items": ["w01d2-03"]},
+        {"type": "gap", "el": "Αυτό είναι ___ παιδί.", "options": ["το", "η", "ο"], "answer": 0, "items": ["w01d2-07"]},
+        {"type": "mc", "q": "You want it said one more time:", "options": ["Όχι, ευχαριστώ.", "Εντάξει.", "Ξανά, παρακαλώ."], "answer": 2, "items": ["w01d4-05"]},
+        {"type": "mc", "q": "Your aunt explains and you finally get it. You say:", "options": ["Α, εντάξει! Καταλαβαίνω.", "Δεν καταλαβαίνω.", "Συγγνώμη."], "answer": 0, "items": ["w01d4-10", "w01d4-01"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "παππούς Γιώργος", "who": "your grandfather, 82, from Kypseli in Athens. Speaks fast, teases gently, proud that you are learning."},
+      "setting": "A phone call. He speaks a little too fast and uses one word you don't know in each turn, until you stop him.",
+      "goals": [
+        "Stop him with «Συγγνώμη, δεν καταλαβαίνω» at least twice.",
+        "Ask «Τι σημαίνει …;» about one word.",
+        "Ask him to slow down and to say it again.",
+        "Tell him «Μιλάω λίγο ελληνικά»."
+      ],
+      "opener": "Έλα, Κρις! Ο παππούς είμαι. Τι κάνεις, παλικάρι μου;"
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative to say three things to you fast, on purpose. Each time, stop them in Greek: ask them to slow down, to repeat, or what a word means. No English until you have understood.",
+      "phrases": [
+        {"el": "Συγγνώμη, δεν καταλαβαίνω.", "en": "Sorry, I don't understand."},
+        {"el": "Πιο σιγά, παρακαλώ.", "en": "Slower, please."},
+        {"el": "Ξανά, παρακαλώ.", "en": "Again, please."},
+        {"el": "Τι σημαίνει αυτό;", "en": "What does this mean?"},
+        {"el": "Πώς το λένε αυτό;", "en": "What is this called?"}
+      ],
+      "relativeNote": {"el": "Πες μου τρία πράγματα γρήγορα. Θα σε σταματάω στα ελληνικά. Μην μου μιλάς αγγλικά!", "en": "Tell me three things fast. I'll stop you in Greek. Don't speak English to me!"},
+      "selfCheck": [
+        "I stopped them in Greek three times.",
+        "I asked what one word means.",
+        "I did not switch to English first."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text your aunt: tell her you are learning Greek, that you understand a little and speak a little.",
+      "model": {"el": "Γεια σου, θεία! Μαθαίνω ελληνικά. Καταλαβαίνω λίγο και μιλάω λίγο.", "en": "Hi, auntie! I'm learning Greek. I understand a little and speak a little."},
+      "checklist": [
+        "Stress marks on μαθαίνω, ελληνικά, καταλαβαίνω, μιλάω, λίγο.",
+        "No εγώ needed: the -ω ending already says 'I'.",
+        "γεια has no stress mark; it is one syllable."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": "A phone call, written out",
+      "text": [
+        {"el": "Έλα, γιαγιά! Τι κάνεις;", "en": "Hello, grandma! How are you?"},
+        {"el": "Καλά, αγόρι μου. Εσύ; Καταλαβαίνεις ελληνικά;", "en": "Fine, my boy. And you? Do you understand Greek?"},
+        {"el": "Καταλαβαίνω λίγο. Πιο σιγά, παρακαλώ!", "en": "I understand a little. Slower, please!"},
+        {"el": "Εντάξει. Ένα, δύο, τρία. Καταλαβαίνεις;", "en": "OK. One, two, three. Do you understand?"},
+        {"el": "Ναι, γιαγιά! Τέσσερα, πέντε!", "en": "Yes, grandma! Four, five!"}
+      ],
+      "gloss": [
+        {"el": "έλα", "en": "hello (answering or starting a call); come"}
+      ],
+      "questions": [
+        {"type": "tf", "q": "Chris says he understands everything.", "answer": false, "why": "«Καταλαβαίνω λίγο.»"},
+        {"type": "mc", "q": "How does grandma test him?", "options": ["She counts", "She sings", "She spells her name"], "answer": 0}
+      ],
+      "retell": "Say the whole call aloud from memory, both voices, in 30 seconds. Then once more in 20."
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": "w08d2",
+  "week": 8,
+  "day": 2,
+  "kind": "lesson",
+  "art": "pharmacy",
+  "title": {"el": "Στο φαρμακείο", "en": "At the pharmacy"},
+  "canDo": {"el": "Λέω τι με πονάει και ζητάω κάτι στο φαρμακείο.", "en": "I can say what hurts, describe simple symptoms and ask for something for it."},
+  "grammarId": "g-w08d2",
+  "items": [
+    {"id": "w08d2-01", "type": "chunk", "el": "πονάει το κεφάλι μου", "en": "my head hurts", "note": "Word for word: 'hurts the head my'. The body part is what hurts."},
+    {"id": "w08d2-02", "type": "word", "el": "το κεφάλι", "en": "head"},
+    {"id": "w08d2-03", "type": "word", "el": "το στομάχι", "en": "stomach", "link": "The same word as English 'stomach'."},
+    {"id": "w08d2-04", "type": "word", "el": "ο λαιμός", "en": "throat; neck", "note": "Πονάει ο λαιμός μου = I have a sore throat."},
+    {"id": "w08d2-05", "type": "word", "el": "η πλάτη", "en": "back"},
+    {"id": "w08d2-06", "type": "word", "el": "το πόδι", "en": "leg; foot", "note": "One word for both. Plural: τα πόδια (με τα πόδια = on foot)."},
+    {"id": "w08d2-07", "type": "word", "el": "το χέρι", "en": "hand; arm", "note": "One word for both. Plural: τα χέρια."},
+    {"id": "w08d2-08", "type": "chunk", "el": "είμαι άρρωστος", "en": "I'm ill", "note": "A woman says άρρωστη."},
+    {"id": "w08d2-09", "type": "chunk", "el": "είμαι κρυωμένος", "en": "I have a cold", "note": "Not 'I'm cold': that is κρυώνω. A woman says κρυωμένη."},
+    {"id": "w08d2-10", "type": "chunk", "el": "έχω πυρετό", "en": "I have a fever", "note": "No article: έχω πυρετό, έχω βήχα (a cough)."},
+    {"id": "w08d2-11", "type": "pattern", "el": "έχετε κάτι για…;", "say": "έχετε κάτι για τον λαιμό;", "en": "do you have something for…? (έχετε κάτι για τον λαιμό;)", "reg": "polite"},
+    {"id": "w08d2-12", "type": "word", "el": "το φάρμακο", "en": "medicine", "link": "As in 'pharmacy' and 'pharmaceutical'."},
+    {"id": "w08d2-13", "type": "word", "el": "ο γιατρός", "en": "doctor", "note": "Also for a woman: η γιατρός."},
+    {"id": "w08d2-14", "type": "word", "el": "περαστικά", "en": "get well soon", "note": "Said to anyone who is ill, and to their family. The answer: ευχαριστώ."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Στην κυρία Άννα", "en": "At Mrs Anna's"},
+      "setting": "A pharmacy in Pagrati, in the morning. Chris has a headache and a sore throat. Mrs Anna, the pharmacist, asks questions.",
+      "speakers": {"A": {"name": "κυρία Άννα", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Καλημέρα σας! Παρακαλώ;", "en": "Good morning! Can I help you?"},
+        {"s": "B", "el": "Καλημέρα. Δεν είμαι καλά. Πονάει το κεφάλι μου. Και ο λαιμός μου.", "en": "Good morning. I'm not well. My head hurts. And my throat."},
+        {"s": "A", "el": "Από πότε;", "en": "Since when?"},
+        {"s": "B", "el": "Από χθες το βράδυ.", "en": "Since last night."},
+        {"s": "A", "el": "Έχετε πυρετό;", "en": "Do you have a fever?"},
+        {"s": "B", "el": "Δεν ξέρω. Είμαι λίγο κουρασμένος.", "en": "I don't know. I'm a bit tired."},
+        {"s": "A", "el": "Βήχα έχετε;", "en": "Do you have a cough?"},
+        {"s": "B", "el": "Όχι, βήχα δεν έχω. Είμαι λίγο κρυωμένος.", "en": "No, no cough. I have a bit of a cold."},
+        {"s": "A", "el": "Για τον λαιμό, πάρτε αυτές τις καραμέλες. Και για το κεφάλι, ένα παυσίπονο.", "en": "For the throat, take these lozenges. And for the head, a painkiller."},
+        {"s": "B", "el": "Ευχαριστώ. Και κάτι άλλο: πονάει η πλάτη της θείας μου. Έχετε κάτι για την πλάτη;", "en": "Thank you. And something else: my aunt's back hurts. Do you have something for the back?"},
+        {"s": "A", "el": "Μια κρέμα. Αλλά αν πονάει πολύ, πρέπει να πάει στον γιατρό.", "en": "A cream. But if it hurts a lot, she has to go to the doctor."},
+        {"s": "B", "el": "Εντάξει. Πόσο κάνουν όλα;", "en": "OK. How much is everything?"},
+        {"s": "A", "el": "Δεκαοχτώ και πενήντα. Και να πίνετε πολύ νερό!", "en": "Eighteen fifty. And drink lots of water!"},
+        {"s": "B", "el": "Ευχαριστώ πολύ. Καλή συνέχεια!", "en": "Thank you very much. Have a good day!"},
+        {"s": "A", "el": "Κι εσείς. Περαστικά!", "en": "You too. Get well soon!"}
+      ],
+      "gloss": [
+        {"el": "από πότε;", "en": "since when?"},
+        {"el": "ο βήχας", "en": "cough"},
+        {"el": "οι καραμέλες", "en": "lozenges; sweets"},
+        {"el": "το παυσίπονο", "en": "painkiller"},
+        {"el": "η κρέμα", "en": "cream"},
+        {"el": "αν", "en": "if"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι έχει ο Κρις;", "en": "What's wrong with Chris?"}, "options": ["Πονάει το στομάχι του.", "Πονάει το κεφάλι και ο λαιμός του.", "Έχει πυρετό και βήχα."], "answer": 1, "items": ["w08d2-01", "w08d2-02", "w08d2-04"]},
+        {"type": "tf", "q": {"el": "Ο Κρις έχει βήχα.", "en": "Chris has a cough."}, "answer": false, "why": "«Όχι, βήχα δεν έχω.»"},
+        {"type": "mc", "q": "What does she give him for the throat?", "options": ["A cream", "A painkiller", "Lozenges"], "answer": 2, "items": ["w08d2-04"]},
+        {"type": "mc", "q": {"el": "Για ποιον είναι η κρέμα;", "en": "Who is the cream for?"}, "options": ["Για τη θεία του", "Για τον Κρις", "Για τον γιατρό"], "answer": 0, "items": ["w07d3-03", "w08d2-05"]},
+        {"type": "mc", "q": "What does she wish him at the end?", "options": ["Καλή όρεξη!", "Περαστικά!", "Στην υγειά μας!"], "answer": 1, "items": ["w08d2-14"]}
+      ],
+      "shadow": [1, 3, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Πονάει το κεφάλι μου", "en": "My head hurts"},
+      "explain": "In Greek the body part is what hurts: πονάει το κεφάλι μου, 'my head hurts'. For several parts, πονάνε: πονάνε τα πόδια μου. You also hear it with με in front: με πονάει ο λαιμός μου, 'my throat is hurting me'. Symptoms you 'have', without an article: έχω πυρετό, έχω βήχα. Ill and with a cold are describing words: είμαι άρρωστος, κρυωμένος (a woman: άρρωστη, κρυωμένη).",
+      "examples": [
+        {"el": "Πονάει το στομάχι μου.", "en": "My stomach hurts."},
+        {"el": "Με πονάει η πλάτη μου.", "en": "My back is hurting me."},
+        {"el": "Πονάνε τα πόδια μου.", "en": "My feet hurt."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "My head hurts.", "el": "Πονάει το κεφάλι μου.", "items": ["w08d2-01", "w08d2-02"]},
+        {"en": "My throat hurts.", "el": "Πονάει ο λαιμός μου.", "items": ["w08d2-04"]},
+        {"en": "My back is hurting me. (start with με)", "el": "Με πονάει η πλάτη μου.", "items": ["w08d2-05"]},
+        {"en": "My stomach hurts a little.", "el": "Πονάει λίγο το στομάχι μου.", "items": ["w08d2-03", "w01d3-14"]},
+        {"en": "My feet hurt. I came on foot!", "el": "Πονάνε τα πόδια μου. Ήρθα με τα πόδια!", "items": ["w08d2-06", "w05d2-09", "w07d5-10"]},
+        {"en": "My hand hurts.", "el": "Πονάει το χέρι μου.", "items": ["w08d2-07"]},
+        {"en": "I'm ill today.", "el": "Είμαι άρρωστος σήμερα.", "items": ["w08d2-08", "w02d3-12"]},
+        {"en": "I have a cold and I'm tired.", "el": "Είμαι κρυωμένος και κουρασμένος.", "items": ["w08d2-09", "w02d2-13"]},
+        {"en": "I have a fever. I'm staying in.", "el": "Έχω πυρετό. Κάθομαι σπίτι.", "items": ["w08d2-10", "w08d1-01"]},
+        {"en": "Do you have something for the throat?", "el": "Έχετε κάτι για τον λαιμό;", "items": ["w08d2-11", "w08d2-04"]},
+        {"en": "Do you have something for the stomach?", "el": "Έχετε κάτι για το στομάχι;", "items": ["w08d2-11", "w08d2-03"]},
+        {"en": "I need some medicine for my head.", "el": "Χρειάζομαι ένα φάρμακο για το κεφάλι.", "items": ["w08d1-07", "w08d2-12", "w08d2-02"]},
+        {"en": "Whose is this medicine? Grandpa's?", "el": "Τίνος είναι αυτό το φάρμακο; Του παππού;", "items": ["w07d3-06", "w08d2-12", "w07d3-01"]},
+        {"en": "Grandma's medicines are in the bag.", "el": "Τα φάρμακα της γιαγιάς είναι στη σακούλα.", "items": ["w08d2-12", "w07d3-02", "w06d5-11"]},
+        {"en": "Do I need a doctor?", "el": "Χρειάζομαι γιατρό;", "items": ["w08d2-13", "w08d1-07"]},
+        {"en": "My cousin's son is a doctor.", "el": "Ο γιος της ξαδέρφης μου είναι γιατρός.", "items": ["w07d3-07", "w05d5-07", "w08d2-13"]},
+        {"en": "Get well soon, auntie!", "el": "Περαστικά, θεία!", "items": ["w08d2-14"]},
+        {"en": "Are you ill, uncle? Get well soon!", "el": "Είσαι άρρωστος, θείε; Περαστικά!", "items": ["w08d2-08", "w08d2-14"]},
+        {"en": "How do I get to the pharmacy? By metro or on foot?", "el": "Πώς πάω στο φαρμακείο; Με το μετρό ή με τα πόδια;", "items": ["w07d4-01", "w07d4-07", "w07d5-01", "w07d5-10"]},
+        {"en": "(to a taxi driver) Here is fine, thank you.", "el": "Εδώ είναι καλά, ευχαριστώ.", "items": ["w07d5-14"]},
+        {"en": "This shirt doesn't fit me. My arms hurt!", "el": "Αυτό το πουκάμισο δεν μου κάνει. Πονάνε τα χέρια μου!", "items": ["w06d2-03", "w06d2-11", "w08d2-07"]},
+        {"en": "Do you have a bigger one?", "el": "Έχετε πιο μεγάλο;", "items": ["w06d2-12"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "match", "q": "Match the body parts.", "pairs": [["το κεφάλι", "head"], ["το στομάχι", "stomach"], ["ο λαιμός", "throat"], ["η πλάτη", "back"], ["το χέρι", "hand, arm"], ["το πόδι", "leg, foot"]], "items": ["w08d2-02", "w08d2-03", "w08d2-04", "w08d2-05", "w08d2-07", "w08d2-06"]},
+        {"type": "gap", "el": "___ το κεφάλι μου.", "en": "My head hurts.", "options": ["Πονάω", "Πονάει", "Πονάνε"], "answer": 1, "why": "The head does the hurting: it, so -ει.", "items": ["w08d2-01"]},
+        {"type": "gap", "el": "Πονάνε τα ___ μου.", "en": "My legs hurt.", "options": ["πόδι", "χέρι", "πόδια"], "answer": 2, "why": "πονάνε = they hurt, so a plural.", "items": ["w08d2-06"]},
+        {"type": "gap", "el": "Έχω ___. Κάθομαι σπίτι.", "en": "I have a fever. I'm staying in.", "options": ["πυρετό", "άρρωστος", "κρυωμένος"], "answer": 0, "items": ["w08d2-10", "w08d1-01"]},
+        {"type": "transform", "q": {"el": "Πες το με «με».", "en": "Say it with «με» in front."}, "from": "Πονάει η πλάτη μου.", "el": "Με πονάει η πλάτη μου.", "items": ["w08d2-05"]},
+        {"type": "transform", "q": {"el": "Πες το για τη θεία.", "en": "Say it about your aunt (a woman)."}, "from": "Είμαι άρρωστος.", "el": "Είναι άρρωστη.", "items": ["w08d2-08"]},
+        {"type": "mc", "q": "You walk into a pharmacy and want something for your throat:", "options": ["Έχεις κάτι για τον λαιμό;", "Θέλω τον λαιμό, παρακαλώ.", "Έχετε κάτι για τον λαιμό;"], "answer": 2, "why": "εσείς in a shop: έχετε.", "items": ["w08d2-11"]},
+        {"type": "mc", "q": {"el": "Ο θείος είναι άρρωστος. Τι του λες;", "en": "Your uncle is ill. What do you say to him?"}, "options": ["Με γεια!", "Περαστικά!", "Καλή όρεξη!"], "answer": 1, "items": ["w08d2-14"]},
+        {"type": "order", "en": "Do you have something for the stomach?", "tokens": ["Έχετε", "κάτι", "για", "το", "στομάχι;"], "items": ["w08d2-11", "w08d2-03"]},
+        {"type": "order", "en": "Grandma's medicine is in the bag.", "tokens": ["Το", "φάρμακο", "της", "γιαγιάς", "είναι", "στη", "σακούλα."], "items": ["w08d2-12", "w07d3-02", "w06d5-11"]},
+        {"type": "tf", "q": {"el": "«Είμαι κρυωμένος» σημαίνει «κρυώνω».", "en": "«Είμαι κρυωμένος» means the same as «κρυώνω» (I'm cold)."}, "answer": false, "why": "κρυωμένος = I have a cold. κρυώνω = I feel cold.", "items": ["w08d2-09", "w03d4-15"]},
+        {"type": "gap", "el": "Το φαρμακείο είναι δίπλα στη ___ του λεωφορείου.", "en": "The pharmacy is next to the bus stop.", "options": ["σταθμό", "στάση", "δρόμο"], "answer": 1, "why": "στη: a feminine word, η στάση.", "items": ["w07d5-04", "w07d5-02", "w07d4-07"]},
+        {"type": "mc", "audio": "Πόση ώρα κάνει με το ταξί;", "options": ["How much is the taxi?", "Where is the taxi rank?", "How long does it take by taxi?"], "answer": 2, "items": ["w07d5-12", "w07d5-03"]},
+        {"type": "gap", "el": "Τίνος είναι το μπουφάν; Του ___.", "en": "Whose is the jacket? Nikos's.", "options": ["Νίκος", "Νίκου", "Νίκο"], "answer": 1, "items": ["w07d3-04", "w07d3-06", "w06d2-06"]},
+        {"type": "mc", "q": "In the shop the trousers are too small. You ask:", "options": ["Έχετε πιο μεγάλο;", "Έχει έκπτωση;", "Μου κάνει."], "answer": 0, "items": ["w06d2-12", "w06d2-04", "w06d2-15"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "κυρία Άννα", "who": "the pharmacist in Pagrati, about 50, calm and kind, asks short practical questions.", "address": "εσείς"},
+      "setting": "Her pharmacy in Pagrati. You have had a headache and a sore throat since last night.",
+      "goals": [
+        {"el": "Πες τι σε πονάει.", "en": "Say what hurts."},
+        {"el": "Απάντησε: πυρετός, βήχας, από πότε.", "en": "Answer her questions: fever, cough, since when."},
+        "Ask for something for each problem with «Έχετε κάτι για…;».",
+        "Ask how much it all is and pay by card."
+      ],
+      "opener": "Καλημέρα σας! Παρακαλώ;",
+      "twist": "The first thing she suggests is out of stock; she offers something else and asks whether you take any other medicine."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask an older relative how their health is these days, and learn the Greek word for one thing that bothers them (the back, the knees, sleep…). Wish them well.",
+      "phrases": [
+        {"el": "Πώς πάει η υγεία σου;", "en": "How's your health?"},
+        {"el": "Σε πονάει κάτι;", "en": "Does anything hurt?"},
+        {"el": "Πώς το λένε αυτό στα ελληνικά;", "en": "What's this called in Greek?"},
+        {"el": "Πας στον γιατρό;", "en": "Do you go to the doctor?"},
+        {"el": "Περαστικά! Να προσέχεις.", "en": "Get well soon! Take care."}
+      ],
+      "relativeNote": {"el": "Πες μου πώς είσαι με την υγεία σου και τι σε πονάει. Δείξε μου πού και πες μου τη λέξη.", "en": "Tell me how your health is and what hurts. Show me where and tell me the word."},
+      "selfCheck": [
+        {"el": "Ρώτησα «Σε πονάει κάτι;».", "en": "I asked «Σε πονάει κάτι;»."},
+        {"el": "Έμαθα μία καινούργια λέξη.", "en": "I learned one new word."},
+        "I wished them well with «Περαστικά»."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Στείλε μήνυμα στη θεία: δεν είσαι καλά σήμερα, τι έχεις, μένεις σπίτι.", "en": "Text your aunt: you're not well today, what you have, and that you'll stay home."},
+      "model": {"el": "Καλημέρα, θεία. Δεν είμαι καλά σήμερα. Είμαι κρυωμένος, πονάει ο λαιμός μου και έχω λίγο πυρετό. Σήμερα κάθομαι σπίτι. Τα λέμε αύριο!", "en": "Good morning, auntie. I'm not well today. I have a cold, my throat hurts and I have a slight fever. I'm staying in today. See you tomorrow!"},
+      "checklist": [
+        {"el": "«Πονάει ο λαιμός μου»: το «πονάει» πάει με τον λαιμό.", "en": "«Πονάει ο λαιμός μου»: πονάει goes with the throat, not with you."},
+        "έχω πυρετό, with no article.",
+        "κρυωμένος: the ending for a man."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Οδηγίες από το φαρμακείο", "en": "Instructions from the pharmacy"},
+      "text": [
+        {"el": "ΦΑΡΜΑΚΕΙΟ", "en": "PHARMACY"},
+        {"el": "Για τον πυρετό και το κεφάλι.", "en": "For the fever and the head."},
+        {"el": "Ένα χάπι κάθε οχτώ ώρες, μετά το φαγητό.", "en": "One pill every eight hours, after food."},
+        {"el": "Όχι πάνω από τρία χάπια τη μέρα.", "en": "No more than three pills a day."},
+        {"el": "Πίνετε πολύ νερό.", "en": "Drink lots of water."},
+        {"el": "Αν ο πυρετός δεν πέσει σε τρεις μέρες, πηγαίνετε στον γιατρό.", "en": "If the fever doesn't go down in three days, go to the doctor."},
+        {"el": "Περαστικά!", "en": "Get well soon!"}
+      ],
+      "gloss": [
+        {"el": "το χάπι", "en": "pill"},
+        {"el": "κάθε οχτώ ώρες", "en": "every eight hours"},
+        {"el": "όχι πάνω από", "en": "not more than"},
+        {"el": "αν … δεν πέσει", "en": "if it doesn't go down"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Κάθε πότε παίρνεις ένα χάπι;", "en": "How often do you take a pill?"}, "options": ["Κάθε τρεις ώρες", "Μία φορά τη μέρα", "Κάθε οχτώ ώρες"], "answer": 2, "items": ["w06d4-05"]},
+        {"type": "tf", "q": {"el": "Παίρνεις το χάπι πριν από το φαγητό.", "en": "You take the pill before food."}, "answer": false, "why": "«μετά το φαγητό»"},
+        {"type": "mc", "q": "When should you go to the doctor?", "options": ["If the fever is still there after three days", "After one pill", "If your head hurts"], "answer": 0, "items": ["w08d2-13"]}
+      ],
+      "retell": "Explain the instructions aloud to your aunt in Greek, as if she asked you: 60 seconds, then 45, then 30."
+    }
+  }
+}

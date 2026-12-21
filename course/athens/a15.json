@@ -1,0 +1,127 @@
+{
+  "id": "a15",
+  "group": "Corfu",
+  "title": { "el": "Στο ξενοδοχείο", "en": "Hotel check-in" },
+  "canDo": {
+    "el": "Μπορώ να πω στη ρεσεψιόν ότι έχω κάνει κράτηση, να ρωτήσω για το πρωινό και τον κωδικό, και να πω ευγενικά ότι κάτι στο δωμάτιο δεν δουλεύει.",
+    "en": "I can check in, ask about breakfast and the wifi password, and politely report that something in the room is not working."
+  },
+  "items": [
+    { "id": "a15-01", "type": "chunk", "el": "στο όνομα…", "en": "under the name…", "say": "στο όνομα", "ex": { "el": "Έχω κάνει κράτηση στο όνομα Κρις.", "en": "I have a booking under the name Chris." } },
+    { "id": "a15-02", "type": "chunk", "el": "για τρία βράδια", "en": "for three nights", "note": "Hotel nights are βράδια: για ένα βράδυ, για δύο βράδια." },
+    { "id": "a15-03", "type": "word", "el": "η ρεσεψιόν", "en": "reception (desk)" },
+    { "id": "a15-04", "type": "chunk", "el": "με θέα στη θάλασσα", "en": "with a sea view" },
+    { "id": "a15-05", "type": "chunk", "el": "μπορώ να αφήσω τη βαλίτσα μου εδώ;", "en": "can I leave my suitcase here?", "note": "For when the room is not ready yet." },
+    { "id": "a15-06", "type": "chunk", "el": "τι ώρα πρέπει να αφήσω το δωμάτιο;", "en": "what time do I have to leave the room? (check-out time)", "note": "The answer is usually Μέχρι τις…: by…" },
+    { "id": "a15-07", "type": "word", "el": "το κλιματιστικό", "en": "air conditioning (the unit)" },
+    { "id": "a15-08", "type": "chunk", "el": "δεν δουλεύει", "en": "it isn't working (machines)", "note": "δουλεύω also means 'it works' for things: Το ασανσέρ δεν δουλεύει." },
+    { "id": "a15-09", "type": "word", "el": "το ασανσέρ", "en": "lift, elevator", "link": "French: ascenseur" }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Στη ρεσεψιόν", "en": "At reception" },
+    "setting": {
+      "el": "Ένα μικρό ξενοδοχείο στην Κέρκυρα, νωρίς το απόγευμα. Ο Κρις φτάνει με τη βαλίτσα του.",
+      "en": "A small hotel in Corfu, early in the afternoon. Chris arrives with his suitcase."
+    },
+    "speakers": {
+      "A": { "name": "υπάλληλος", "voice": "high" },
+      "B": { "name": "Κρις", "voice": "low" }
+    },
+    "lines": [
+      { "s": "A", "el": "Καλησπέρα σας, καλώς ήρθατε!", "en": "Good afternoon, welcome!" },
+      { "s": "B", "el": "Καλησπέρα. Έχω κάνει κράτηση, στο όνομα Κρις.", "en": "Good afternoon. I have a booking, under the name Chris." },
+      { "s": "A", "el": "Μάλιστα… Ναι, σας βρήκα. Ένα δωμάτιο για τρία βράδια, με θέα στη θάλασσα.", "en": "Right… Yes, I've found you. One room for three nights, with a sea view." },
+      { "s": "B", "el": "Ναι. Το διαβατήριό μου, ορίστε.", "en": "Yes. My passport, here you are." },
+      { "s": "A", "el": "Ευχαριστώ. Υπογράψτε εδώ, παρακαλώ. Το δωμάτιο όμως δεν είναι ακόμα έτοιμο. Θα είναι έτοιμο στις δύο.", "en": "Thank you. Sign here, please. But the room isn't ready yet. It'll be ready at two." },
+      { "s": "B", "el": "Δεν πειράζει. Μπορώ να αφήσω τη βαλίτσα μου εδώ;", "en": "Never mind. Can I leave my suitcase here?" },
+      { "s": "A", "el": "Βέβαια, την κρατάμε εμείς. Θέλετε τον κωδικό για το ίντερνετ;", "en": "Of course, we'll keep it. Would you like the wifi password?" },
+      { "s": "B", "el": "Ναι, ευχαριστώ. Και τι ώρα είναι το πρωινό;", "en": "Yes, thanks. And what time is breakfast?" },
+      { "s": "A", "el": "Από τις εφτά μέχρι τις δέκα, στον πρώτο όροφο. Το ασανσέρ είναι εκεί, δεξιά.", "en": "From seven to ten, on the first floor. The lift is there, on the right." },
+      { "s": "B", "el": "Και τι ώρα πρέπει να αφήσω το δωμάτιο την τελευταία μέρα;", "en": "And what time do I have to leave the room on the last day?" },
+      { "s": "A", "el": "Μέχρι τις δώδεκα. Αν χρειαστείτε κάτι, είμαστε εδώ.", "en": "By twelve. If you need anything, we're here." },
+      { "s": "B", "el": "Τέλεια. Και η παραλία; Είναι κοντά;", "en": "Perfect. And the beach? Is it close?" },
+      { "s": "A", "el": "Πέντε λεπτά με τα πόδια. Καλή διαμονή!", "en": "Five minutes on foot. Enjoy your stay!" },
+      { "s": "B", "el": "Ευχαριστώ πολύ!", "en": "Thank you very much!" }
+    ],
+    "gloss": [
+      { "el": "μάλιστα", "en": "certainly, right (polite yes)" },
+      { "el": "υπογράψτε", "en": "sign (polite)" },
+      { "el": "την κρατάμε εμείς", "en": "we'll keep it for you" },
+      { "el": "αν χρειαστείτε κάτι", "en": "if you need anything" },
+      { "el": "καλή διαμονή", "en": "enjoy your stay" }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": { "el": "Για πόσα βράδια είναι η κράτηση;", "en": "How many nights is the booking for?" },
+        "options": ["Για δύο", "Για τρία", "Για μία εβδομάδα"],
+        "answer": 1,
+        "items": ["a15-02", "w10d5-08"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Ο Κρις μπαίνει στο δωμάτιο αμέσως.", "en": "Chris goes into the room straight away." },
+        "answer": false,
+        "why": "«Το δωμάτιο δεν είναι ακόμα έτοιμο.»",
+        "items": ["w10d5-07", "w08d5-03"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Τι κάνει με τη βαλίτσα;", "en": "What does he do with the suitcase?" },
+        "options": ["Την παίρνει στην παραλία.", "Την αφήνει στο αυτοκίνητο.", "Την αφήνει στη ρεσεψιόν."],
+        "answer": 2,
+        "items": ["a15-05", "a15-03", "w12d2-06"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Πού είναι το πρωινό;", "en": "Where is breakfast?" },
+        "options": ["Στον πρώτο όροφο", "Στη ρεσεψιόν", "Στον δεύτερο όροφο"],
+        "answer": 0,
+        "items": ["w05d4-12", "w11d4-05"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Η παραλία είναι κοντά.", "en": "The beach is close." },
+        "answer": true,
+        "why": "«Πέντε λεπτά με τα πόδια.»",
+        "items": ["w08d4-12", "w07d5-10"]
+      }
+    ],
+    "shadow": [1, 3, 5, 7, 9, 11, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Good evening. I have a booking under the name Chris.", "el": "Καλησπέρα. Έχω κάνει κράτηση στο όνομα Κρις.", "items": ["w01d1-04", "w10d5-09", "a15-01"] },
+      { "en": "One room, for three nights.", "el": "Ένα δωμάτιο, για τρία βράδια.", "items": ["w10d5-07", "a15-02"] },
+      { "en": "With a sea view, if possible.", "el": "Με θέα στη θάλασσα, αν γίνεται.", "items": ["a15-04", "w12d3-04"] },
+      { "en": "Here's my passport. Where do I sign?", "el": "Ορίστε το διαβατήριό μου. Πού υπογράφω;", "items": ["w03d2-09", "w10d5-10", "w10d5-11"] },
+      { "en": "Can I leave my suitcase here? I'll come back at two.", "el": "Μπορώ να αφήσω τη βαλίτσα μου εδώ; Θα γυρίσω στις δύο.", "items": ["a15-05", "w12d2-06"] },
+      { "en": "And the wifi password, please?", "el": "Και τον κωδικό για το ίντερνετ, παρακαλώ;", "items": ["a04-08"] },
+      { "en": "Excuse me, the air conditioning isn't working.", "el": "Συγγνώμη, το κλιματιστικό δεν δουλεύει.", "items": ["w01d4-06", "a15-07", "a15-08"] },
+      { "en": "It's very hot in the room.", "el": "Κάνει πολλή ζέστη στο δωμάτιο.", "items": ["w03d4-13", "w10d5-07"] },
+      { "en": "Could you have a look at it?", "el": "Θα μπορούσατε να το δείτε;", "items": ["w10d3-08", "w04d2-10"] },
+      { "en": "Where is the lift? Which floor is breakfast on?", "el": "Πού είναι το ασανσέρ; Σε ποιον όροφο είναι το πρωινό;", "items": ["a15-09", "w11d4-05", "w05d4-12"] },
+      { "en": "What time do I have to leave the room?", "el": "Τι ώρα πρέπει να αφήσω το δωμάτιο;", "items": ["a15-06", "w04d4-04", "w04d2-05"] },
+      { "en": "Thank you for your help.", "el": "Σας ευχαριστώ για τη βοήθεια.", "items": ["w07d1-12", "w10d5-05"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": {
+      "name": "Ελπίδα",
+      "who": "the receptionist at a small hotel in Κέρκυρα, about 35. Polite and efficient; uses εσείς and the usual hotel phrases (μάλιστα, βεβαίως, καλή διαμονή).",
+      "address": "εσείς"
+    },
+    "setting": "Chris arrives at a small hotel in Κέρκυρα in the early afternoon with his suitcase. He has a booking. Later he comes back down to the desk with a problem in the room. Times and floors are hers, invented.",
+    "goals": [
+      { "el": "Πες ότι έχεις κάνει κράτηση, σε ποιο όνομα και για πόσα βράδια.", "en": "Say you have a booking, under what name and for how many nights." },
+      { "el": "Ρώτα για το πρωινό, τον κωδικό και τι ώρα πρέπει να αφήσεις το δωμάτιο.", "en": "Ask about breakfast, the wifi password and what time you must leave the room." },
+      { "el": "Πες ένα πρόβλημα στο δωμάτιο και ζήτα βοήθεια ευγενικά.", "en": "Report a problem in the room and politely ask for help." },
+      { "el": "Πες ξανά τι θα γίνει και πότε, για να είσαι σίγουρος.", "en": "Say back what will happen and when, to be sure." }
+    ],
+    "opener": "Καλησπέρα σας, καλώς ήρθατε! Πώς μπορώ να σας βοηθήσω;",
+    "twist": "At first she cannot find a booking under «Κρις»; then she finds it under his uncle's name, but the room has no sea view. Later the air conditioning in the room does not work: she offers a technician in an hour, or another room on a higher floor, and Chris must choose."
+  }
+}

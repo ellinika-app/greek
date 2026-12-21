@@ -1,0 +1,205 @@
+{
+  "id": "w09d6",
+  "week": 9,
+  "day": 6,
+  "kind": "review",
+  "art": "star",
+  "title": {"el": "Επανάληψη και μικρό τεστ", "en": "Week 9 review and mini-test"},
+  "canDo": {"el": "Μιλάω δύο λεπτά για τη ζωή μου, τη δουλειά μου και τα σχέδιά μου, και λέω τη γνώμη μου.", "en": "I can talk for two minutes about my life, work and plans, and give an opinion."},
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 15},
+    "listen": {
+      "minutes": 8,
+      "title": {"el": "Το κυριακάτικο τραπέζι", "en": "Sunday lunch"},
+      "setting": "Sunday lunch at Aunt Eleni's. You are the guest of honour. Aunt Voula, Uncle Nikos's sister from Piraeus, meets you for the first time and wants to know everything.",
+      "speakers": {"A": {"name": "θεία Βούλα", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Λοιπόν, Κρις! Επιτέλους σε γνωρίζω! Χάρηκα πολύ.", "en": "So, Chris! At last I meet you! Very nice to meet you."},
+        {"s": "B", "el": "Κι εγώ, θεία Βούλα! Ο θείος Νίκος μου είπε πολλά για σένα.", "en": "Me too, Aunt Voula! Uncle Nikos told me a lot about you."},
+        {"s": "A", "el": "Καλά ή κακά; Χα! Πες μου, με τι ασχολείσαι;", "en": "Good things or bad? Ha! Tell me, what do you do?"},
+        {"s": "B", "el": "Ασχολούμαι με την τεχνητή νοημοσύνη. Έχω δική μου εταιρεία και δουλεύω και σε μια εταιρεία.", "en": "I work in artificial intelligence. I have my own company and I also work for a company."},
+        {"s": "A", "el": "Δύο δουλειές! Και δεν είσαι κουρασμένος;", "en": "Two jobs! And aren't you tired?"},
+        {"s": "B", "el": "Μερικές φορές, ναι. Αλλά μου αρέσει. Οι πελάτες που έχω είναι πολύ καλοί.", "en": "Sometimes, yes. But I like it. The clients I have are very good."},
+        {"s": "A", "el": "Μπράβο σου. Και πες μου, τι λες: η Αθήνα ή το χωριό;", "en": "Good for you. And tell me, what do you say: Athens or the village?"},
+        {"s": "B", "el": "Εξαρτάται! Νομίζω ότι η Αθήνα είναι πιο ενδιαφέρουσα, αλλά το χωριό είναι πιο ήσυχο.", "en": "It depends! I think Athens is more interesting, but the village is quieter."},
+        {"s": "A", "el": "Συμφωνώ! Ο Νίκος όμως διαφωνεί, βέβαια.", "en": "I agree! Nikos disagrees, of course."},
+        {"s": "B", "el": "Ο θείος διαφωνεί με όλους! Χθες, ενώ τρώγαμε, ξαφνικά άρχισε να μιλάει για ποδόσφαιρο…", "en": "Uncle disagrees with everyone! Yesterday, while we were eating, he suddenly started talking about football…"},
+        {"s": "A", "el": "Χα χα! Πάντα έτσι ήταν, από μικρός. Και πότε έρχεσαι ξανά;", "en": "Ha ha! He's always been like that, since he was little. And when are you coming again?"},
+        {"s": "B", "el": "Όταν μπορέσω! Και όταν έρθω, θέλω να δω τον Πειραιά.", "en": "When I can! And when I come, I want to see Piraeus."},
+        {"s": "A", "el": "Στον Πειραιά μένω εγώ! Θα σε περιμένω. Ανυπομονώ!", "en": "I live in Piraeus! I'll be waiting for you. I can't wait!"},
+        {"s": "B", "el": "Κι εγώ, θεία! Θα σε πάρω τηλέφωνο.", "en": "Me too, auntie! I'll call you."}
+      ],
+      "gloss": [
+        {"el": "επιτέλους", "en": "at last"},
+        {"el": "ήσυχο", "en": "quiet"},
+        {"el": "από μικρός", "en": "since he was little"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Με τι ασχολείται ο Κρις;", "en": "What does Chris do?"}, "options": ["Με την τεχνητή νοημοσύνη", "Με το ποδόσφαιρο", "Με τα ξενοδοχεία"], "answer": 0, "items": ["w09d4-13"]},
+        {"type": "mc", "q": {"el": "Τι νομίζει ο Κρις για την Αθήνα;", "en": "What does Chris think about Athens?"}, "options": ["Είναι πιο ήσυχη από το χωριό.", "Είναι πιο ενδιαφέρουσα από το χωριό.", "Είναι χειρότερη από το χωριό."], "answer": 1, "items": ["w09d3-01", "w09d3-11"]},
+        {"type": "tf", "q": {"el": "Ο θείος Νίκος συμφωνεί με τη Βούλα.", "en": "Uncle Nikos agrees with Voula."}, "answer": false, "why": "«Ο Νίκος όμως διαφωνεί, βέβαια.»", "items": ["w09d3-03", "w09d3-04"]},
+        {"type": "mc", "q": {"el": "Τι έγινε χθες ενώ έτρωγαν;", "en": "What happened yesterday while they were eating?"}, "options": ["Ήρθε η θεία Βούλα.", "Άρχισε να βρέχει.", "Ο θείος άρχισε να μιλάει για ποδόσφαιρο."], "answer": 2, "items": ["w09d2-02", "w09d2-03"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "test": {
+      "minutes": 22,
+      "title": {"el": "Μικρό τεστ, εβδομάδα 9", "en": "Week 9 mini-test"},
+      "passPercent": 70,
+      "sections": [
+        {
+          "skill": "listening",
+          "title": {"el": "Άκου την ιστορία", "en": "Listen to the story"},
+          "intro": {"el": "Άκου δύο φορές. Μετά απάντησε.", "en": "Listen twice, then answer."},
+          "speakers": {"A": {"name": "παππούς Γιώργος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+          "audio": [
+            {"s": "A", "el": "Να σου πω μια ιστορία, παλικάρι μου. Πριν από πολλά χρόνια, πήγαμε με τη γιαγιά στην Κέρκυρα, για διακοπές.", "en": "Let me tell you a story, my lad. Many years ago, grandma and I went to Corfu on holiday."},
+            {"s": "B", "el": "Πώς πήγατε;", "en": "How did you go?"},
+            {"s": "A", "el": "Με το λεωφορείο, και μετά με το πλοίο. Το ταξίδι ήταν δέκα ώρες!", "en": "By bus, and then by boat. The journey was ten hours!"},
+            {"s": "B", "el": "Δέκα ώρες! Και μετά;", "en": "Ten hours! And then?"},
+            {"s": "A", "el": "Λοιπόν, όταν φτάσαμε, έβρεχε πολύ. Ενώ πηγαίναμε στο ξενοδοχείο, ξαφνικά η γιαγιά είπε: «Πού είναι η τσάντα μου;»", "en": "So, when we arrived, it was pouring. While we were going to the hotel, suddenly grandma said: 'Where's my bag?'"},
+            {"s": "B", "el": "Ωχ! Την έχασε;", "en": "Oh no! Had she lost it?"},
+            {"s": "A", "el": "Την άφησε στο πλοίο! Γι' αυτό γυρίσαμε πίσω, με τη βροχή.", "en": "She'd left it on the boat! So we went back, in the rain."},
+            {"s": "B", "el": "Και τελικά τη βρήκατε;", "en": "And in the end did you find it?"},
+            {"s": "A", "el": "Ναι! Ένας κύριος την είχε και μας περίμενε. Η γιαγιά ήταν πολύ χαρούμενη.", "en": "Yes! A man had it and was waiting for us. Grandma was very happy."},
+            {"s": "A", "el": "Ήταν οι καλύτερες διακοπές μας. Από τότε, η γιαγιά κοιτάζει την τσάντα της κάθε πέντε λεπτά!", "en": "It was our best holiday. Since then, grandma checks her bag every five minutes!"}
+          ],
+          "questions": [
+            {"type": "mc", "q": {"el": "Πού πήγαν ο παππούς και η γιαγιά;", "en": "Where did grandpa and grandma go?"}, "options": ["Στο χωριό", "Στην Κέρκυρα", "Στον Πειραιά"], "answer": 1, "items": ["w09d5-14"]},
+            {"type": "mc", "q": {"el": "Πόσες ώρες ήταν το ταξίδι;", "en": "How many hours was the journey?"}, "options": ["Τρεις", "Πέντε", "Δέκα"], "answer": 2, "items": ["w09d5-06"]},
+            {"type": "tf", "q": {"el": "Όταν έφτασαν, είχε ήλιο.", "en": "When they arrived, it was sunny."}, "answer": false, "why": "«όταν φτάσαμε, έβρεχε πολύ»", "items": ["w08d4-10", "w08d4-09"]},
+            {"type": "mc", "q": {"el": "Τι έγινε ενώ πήγαιναν στο ξενοδοχείο;", "en": "What happened while they were going to the hotel?"}, "options": ["Ο παππούς χάθηκε.", "Η γιαγιά κατάλαβε ότι δεν είχε την τσάντα της.", "Η γιαγιά έχασε το εισιτήριο."], "answer": 1, "items": ["w09d2-02", "w09d2-03"]},
+            {"type": "mc", "q": {"el": "Πού ήταν η τσάντα;", "en": "Where was the bag?"}, "options": ["Στο πλοίο", "Στο λεωφορείο", "Στο ξενοδοχείο"], "answer": 0},
+            {"type": "tf", "q": {"el": "Τελικά βρήκαν την τσάντα.", "en": "In the end they found the bag."}, "answer": true, "items": ["w09d2-04"]}
+          ]
+        },
+        {
+          "skill": "speaking",
+          "title": {"el": "Μίλα", "en": "Speaking"},
+          "intro": {"el": "Πρώτα έξι φράσεις. Μετά δύο λεπτά για σένα.", "en": "First six cues, then two minutes about yourself. Say each one aloud, then listen and mark yourself; understandable counts as right."},
+          "questions": [
+            {"type": "say", "en": "Where were you born, grandma?", "el": "Πού γεννήθηκες, γιαγιά;", "items": ["w09d1-01"]},
+            {"type": "say", "en": "While I was waiting, it started to rain.", "el": "Ενώ περίμενα, άρχισε να βρέχει.", "items": ["w09d2-02", "w08d4-09"]},
+            {"type": "say", "en": "I think you're wrong, uncle.", "el": "Νομίζω ότι κάνεις λάθος, θείε.", "items": ["w09d3-01", "w09d3-05"]},
+            {"type": "say", "en": "The client I saw yesterday is very nice.", "el": "Ο πελάτης που είδα χθες είναι πολύ καλός.", "items": ["w09d4-01"]},
+            {"type": "say", "en": "When I come to Athens, I'll call you.", "el": "Όταν έρθω στην Αθήνα, θα σε πάρω τηλέφωνο.", "items": ["w09d5-04"]},
+            {"type": "say", "en": "Long time no see! I'm so glad.", "el": "Χαθήκαμε! Χαίρομαι πολύ.", "items": ["w09d1-12", "w08d1-10"]},
+            {"type": "speak", "task": {"el": "Μίλα δύο λεπτά χωρίς να σταματήσεις: η ζωή σου, η δουλειά σου, η γνώμη σου για την Αθήνα, τα σχέδιά σου.", "en": "Talk for two minutes without stopping: your life, your work, your opinion of Athens, your plans. Use your real details; the model's places are only examples."}, "seconds": 120, "points": 10,
+              "model": {"el": "Γεννήθηκα σε μια μεγάλη πόλη και μεγάλωσα κοντά στη θάλασσα. Όταν ήμουν μικρός, έπαιζα όλη μέρα έξω. Τώρα έχω δική μου εταιρεία και δουλεύω και σε μια εταιρεία. Ασχολούμαι με την τεχνητή νοημοσύνη. Οι πελάτες μας είναι εταιρείες που θέλουν να δουλεύουν πιο εύκολα. Νομίζω ότι η Αθήνα είναι μια πολύ ενδιαφέρουσα πόλη, όμως έχει πολλή κίνηση. Θα έρθω στην Αθήνα για τον γάμο. Όταν έρθω, θα ήθελα να δω όλη την οικογένεια. Αν μπορέσω, θα πάω και σε ένα νησί. Ανυπομονώ!", "en": "I was born in a big city and grew up near the sea. When I was little, I played outside all day. Now I have my own company and I also work for a company. I work in artificial intelligence. Our clients are companies that want to work more easily. I think Athens is a very interesting city, but it has a lot of traffic. I'm coming to Athens for the wedding. When I arrive, I'd like to see the whole family. If I can, I'll also go to an island. I can't wait!"},
+              "rubric": [
+                {"el": "Μίλησα δύο λεπτά χωρίς μεγάλες παύσεις.", "en": "I kept going for two minutes without long silences."},
+                "I used both pasts: the 'used to' form and the one-event form.",
+                "I linked sentences with όταν, ενώ, γι' αυτό or όμως.",
+                "I gave one opinion with νομίζω ότι.",
+                "I gave a plan with όταν έρθω or αν μπορέσω."
+              ]}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": {"el": "Διάβασε", "en": "Reading"},
+          "intro": {"el": "Δύο γνώμες για τα κινητά στο τραπέζι. Διάβασε και απάντησε.", "en": "Two opinions about phones at the table. Read and answer."},
+          "text": [
+            {"el": "Η κυρία Σούλα, 75:", "en": "Mrs Soula, 75:"},
+            {"el": "«Κατά τη γνώμη μου, τα κινητά στο τραπέζι είναι μεγάλο λάθος. Όταν ήμουν μικρή, τρώγαμε όλοι μαζί και μιλούσαμε. Τώρα ο εγγονός μου κοιτάζει το κινητό του όλη την ώρα. Δεν μου αρέσει!»", "en": "'In my opinion, phones at the table are a big mistake. When I was little, we all ate together and talked. Now my grandson looks at his phone all the time. I don't like it!'"},
+            {"el": "Η Δάφνη, 30:", "en": "Dafni, 30:"},
+            {"el": "«Εγώ νομίζω ότι εξαρτάται. Στο τραπέζι με τη γιαγιά, όχι κινητό, βέβαια. Αλλά όταν τρώω μόνη μου, μου αρέσει να βλέπω κάτι στο κινητό. Δεν είναι κακό!»", "en": "'I think it depends. At the table with grandma, no phone, of course. But when I eat on my own, I like to watch something on my phone. It isn't bad!'"}
+          ],
+          "questions": [
+            {"type": "mc", "q": {"el": "Τι πιστεύει η κυρία Σούλα;", "en": "What does Mrs Soula believe?"}, "options": ["Τα κινητά στο τραπέζι είναι λάθος.", "Τα κινητά είναι σημαντικά.", "Εξαρτάται."], "answer": 0, "items": ["w09d3-07", "w09d3-06"]},
+            {"type": "tf", "q": {"el": "Όταν η κυρία Σούλα ήταν μικρή, έτρωγαν όλοι μαζί.", "en": "When Mrs Soula was little, they all ate together."}, "answer": true, "items": ["w08d3-01", "w08d3-05"]},
+            {"type": "mc", "q": {"el": "Τι λέει η Δάφνη;", "en": "What does Dafni say?"}, "options": ["Συμφωνεί με την κυρία Σούλα σε όλα.", "Δεν έχει κινητό.", "Εξαρτάται: με τη γιαγιά όχι κινητό, μόνη της ναι."], "answer": 2, "items": ["w09d3-08"]},
+            {"type": "tf", "q": {"el": "Η Δάφνη κοιτάζει το κινητό όταν τρώει με τη γιαγιά.", "en": "Dafni looks at her phone when she eats with grandma."}, "answer": false, "why": "«Στο τραπέζι με τη γιαγιά, όχι κινητό»"}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": {"el": "Γράψε", "en": "Writing"},
+          "questions": [
+            {"type": "write", "task": {"el": "Γράψε 60 λέξεις στη Δάφνη: τα σχέδιά σου για το ταξίδι.", "en": "Write 60 words to Dafni: your plans for the trip."}, "words": "60", "points": 10,
+              "model": {"el": "Γεια σου, Δάφνη! Τι κάνεις; Εγώ ανυπομονώ για το ταξίδι! Σκοπεύω να έρθω στην Αθήνα για τον γάμο και να μείνω τρεις εβδομάδες. Όταν έρθω, θα ήθελα να πάμε για καφέ στο Κουκάκι. Αν μπορέσω, θα πάω και σε ένα νησί, γιατί μου αρέσει πολύ η θάλασσα. Ελπίζω να κάνει καλό καιρό! Τα λέμε! Φιλιά, ο Κρις", "en": "Hi, Dafni! How are you? I can't wait for the trip! I intend to come to Athens for the wedding and stay three weeks. When I arrive, I'd like us to go for a coffee in Koukaki. If I can, I'll also go to an island, because I really like the sea. I hope the weather is good! See you! Kisses, Chris"},
+              "checklist": [
+                {"el": "Περίπου 60 λέξεις.", "en": "About 60 words."},
+                "One of σκοπεύω να, ελπίζω να, θα ήθελα να.",
+                "όταν έρθω or αν μπορέσω, with θα only in the other half.",
+                "A greeting and a goodbye for a cousin."
+              ]}
+          ]
+        }
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Βούλα", "who": "Uncle Nikos's sister, 60, lives in Piraeus. Curious about everything; she speaks for the whole table and passes on questions from grandma, grandpa and Dafni."},
+      "setting": "Sunday lunch, and you are the guest of honour. The whole table wants your life story, what your company does, city or village, and your plans for the trip.",
+      "goals": [
+        {"el": "Πες την ιστορία σου σε ένα λεπτό.", "en": "Tell your life story in one minute."},
+        {"el": "Εξήγησε τη δουλειά σου.", "en": "Explain your work."},
+        {"el": "Πες τη γνώμη σου: πόλη ή χωριό;", "en": "Give your opinion: city or village?"},
+        "Give your plans with όταν έρθω and αν μπορέσω.",
+        "Answer questions from at least two different people at the table."
+      ],
+      "opener": "Λοιπόν, Κρις! Επιτέλους σε γνωρίζω! Πες μας τα όλα!",
+      "twist": "Grandpa interrupts your story with one of his own; react to it, then take your story back with «Λοιπόν, όπως έλεγα…» (So, as I was saying…)."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Μίλα δύο λεπτά σε έναν συγγενή για τη ζωή σου και τα σχέδιά σου, χωρίς να σταματήσεις. Ο συγγενής σου σημειώνει πού δεν κατάλαβε.", "en": "Speak for two minutes to a relative about your life and plans without stopping; they note where the story lost its thread."},
+      "phrases": [
+        {"el": "Λοιπόν, γεννήθηκα…", "en": "So, I was born…"},
+        {"el": "Όταν ήμουν μικρός…", "en": "When I was little…"},
+        {"el": "Τώρα ασχολούμαι με…", "en": "Now I work in…"},
+        {"el": "Νομίζω ότι…", "en": "I think that…"},
+        {"el": "Όταν έρθω, …", "en": "When I come, …"}
+      ],
+      "relativeNote": {"el": "Θα μιλήσω δύο λεπτά χωρίς να σταματήσω. Μην με διακόψεις. Στο τέλος πες μου πού δεν κατάλαβες.", "en": "I'll talk for two minutes without stopping. Don't interrupt me. At the end, tell me where you lost the story."},
+      "selfCheck": [
+        {"el": "Μίλησα δύο λεπτά.", "en": "I talked for two minutes."},
+        {"el": "Είπα για τότε, για τώρα και για τα σχέδιά μου.", "en": "I covered the past, the present and my plans."},
+        "I told the part where they lost the thread again, more clearly."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Γράψε 60 λέξεις σε μια θεία που δεν έχεις γνωρίσει ακόμα. Πες ποιος είσαι.", "en": "Write 60 words to an aunt you haven't met yet, introducing yourself."},
+      "model": {"el": "Γεια σου, θεία Βούλα! Είμαι ο Κρις. Ο θείος Νίκος μου είπε πολλά για σένα. Έχω δική μου εταιρεία και ασχολούμαι με την τεχνητή νοημοσύνη. Μαθαίνω ελληνικά, γιατί θέλω να μιλάω με την οικογένεια. Θα έρθω στην Αθήνα για τον γάμο. Όταν έρθω, θα ήθελα πολύ να σε γνωρίσω. Ανυπομονώ! Φιλιά, ο Κρις", "en": "Hi, Aunt Voula! I'm Chris. Uncle Nikos has told me a lot about you. I have my own company and I work in artificial intelligence. I'm learning Greek because I want to talk with the family. I'm coming to Athens for the wedding. When I come, I'd really like to meet you. I can't wait! Kisses, Chris"},
+      "checklist": [
+        {"el": "Περίπου 60 λέξεις.", "en": "About 60 words."},
+        "εσύ with family, even someone you haven't met.",
+        "Who you are, your work, why you're learning Greek, one plan.",
+        "One sentence with όταν έρθω."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ένας Έλληνας στο εξωτερικό", "en": "Interview: a Greek living abroad"},
+      "text": [
+        {"el": "— Κύριε Πέτρο, πού γεννηθήκατε;", "en": "— Mr Petros, where were you born?"},
+        {"el": "— Γεννήθηκα στη Θεσσαλονίκη, αλλά μεγάλωσα στην Αθήνα.", "en": "— I was born in Thessaloniki, but I grew up in Athens."},
+        {"el": "— Και πότε φύγατε από την Ελλάδα;", "en": "— And when did you leave Greece?"},
+        {"el": "— Πριν από δέκα χρόνια. Βρήκα δουλειά σε μια εταιρεία στο εξωτερικό.", "en": "— Ten years ago. I found a job with a company abroad."},
+        {"el": "— Τι σας λείπει πιο πολύ;", "en": "— What do you miss most?"},
+        {"el": "— Η οικογένεια, βέβαια. Και ο ήλιος! Εκεί βρέχει σχεδόν κάθε μέρα.", "en": "— My family, of course. And the sun! There it rains almost every day."},
+        {"el": "— Μιλάτε ελληνικά με τα παιδιά σας;", "en": "— Do you speak Greek with your children?"},
+        {"el": "— Προσπαθώ! Όμως νομίζω ότι τα ελληνικά είναι δύσκολα γι' αυτά. Κάθε καλοκαίρι πάμε στο χωριό, και εκεί μαθαίνουν πολλά.", "en": "— I try! But I think Greek is hard for them. Every summer we go to the village, and there they learn a lot."},
+        {"el": "— Θα γυρίσετε στην Ελλάδα;", "en": "— Will you come back to Greece?"},
+        {"el": "— Ελπίζω. Αν μπορέσω, όταν μεγαλώσουν τα παιδιά, θα γυρίσουμε.", "en": "— I hope so. If I can, when the children grow up, we'll come back."}
+      ],
+      "gloss": [
+        {"el": "στο εξωτερικό", "en": "abroad"},
+        {"el": "τι σας λείπει;", "en": "what do you miss? (polite)"},
+        {"el": "όταν μεγαλώσουν", "en": "when they grow up"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού μεγάλωσε ο κύριος Πέτρος;", "en": "Where did Mr Petros grow up?"}, "options": ["Στη Θεσσαλονίκη", "Στην Αθήνα", "Στο εξωτερικό"], "answer": 1, "items": ["w09d1-02"]},
+        {"type": "mc", "q": {"el": "Τι του λείπει πιο πολύ;", "en": "What does he miss most?"}, "options": ["Η δουλειά και τα λεφτά", "Το χωριό και το φαγητό", "Η οικογένεια και ο ήλιος"], "answer": 2},
+        {"type": "tf", "q": {"el": "Νομίζει ότι τα ελληνικά είναι εύκολα για τα παιδιά του.", "en": "He thinks Greek is easy for his children."}, "answer": false, "why": "«τα ελληνικά είναι δύσκολα γι' αυτά»", "items": ["w09d3-01", "w09d3-13", "w09d3-14"]},
+        {"type": "mc", "q": {"el": "Θα γυρίσει στην Ελλάδα;", "en": "Will he come back to Greece?"}, "options": ["Ποτέ.", "Αν μπορέσει, όταν μεγαλώσουν τα παιδιά.", "Ναι, του χρόνου."], "answer": 1, "items": ["w09d5-05"]}
+      ],
+      "retell": "Retell the interview about him («Ο κύριος Πέτρος γεννήθηκε…»): 60 seconds, then 45, then 30."
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "checkpoint-2",
+  "kind": "checkpoint",
+  "title": {"el": "Δεύτερο τεστ", "en": "Checkpoint 2"},
+  "intro": {
+    "el": "Περίπου τριάντα λεπτά, σε τέσσερα μέρη: ακούς, μιλάς, διαβάζεις, γράφεις. Όλα είναι από την πρώτη μέχρι την όγδοη εβδομάδα. Στο τέλος βλέπεις τι πάει καλά και τι θέλει περισσότερη δουλειά. Περνάς με 60%.",
+    "en": "About thirty minutes, in four parts: listening, speaking, reading, writing. Everything comes from weeks 1 to 8, mostly weeks 5 to 8. At the end you see each skill's score, so you know what needs more work. The pass mark is 60% overall. One sitting, no notes."
+  },
+  "minutes": 30,
+  "passPercent": 60,
+  "sections": [
+    {
+      "skill": "listening",
+      "title": {"el": "Τι λέει;", "en": "Listening 1: Short recordings"},
+      "intro": "Four short recordings. Play each one, at most twice, then choose. Some questions and answers are in Greek.",
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού είναι το φαρμακείο;", "en": "Where is the pharmacy?"}, "audio": "Πάτε ευθεία και στρίψτε δεξιά. Το φαρμακείο είναι στη γωνία, δίπλα στον φούρνο.", "options": ["Απέναντι από τον φούρνο.", "Αριστερά, πίσω από την πλατεία.", "Στη γωνία, δίπλα στον φούρνο."], "answer": 2, "items": ["w07d4-02", "w07d4-05", "w07d4-03", "w07d4-07", "w07d4-06", "w07d4-10"]},
+        {"type": "mc", "q": "What is the plan?", "audio": "Τι λες να φάμε όλοι μαζί το Σάββατο το βράδυ; Στις οχτώ και μισή, στο σπίτι μου.", "options": ["Everyone eats together at the speaker's home, Saturday at half past eight.", "Lunch at a taverna on Sunday at eight.", "Coffee at the speaker's home, Saturday at half past nine."], "answer": 0, "items": ["w04d4-01", "w04d4-08", "w04d4-14", "w02d5-03", "w02d5-04", "w04d4-06"]},
+        {"type": "mc", "q": {"el": "Τι έκανε όταν ήταν μικρός;", "en": "What did he do when he was little?"}, "audio": "Όταν ήμουν μικρός, κάθε καλοκαίρι πήγαινα στο χωριό του παππού μου.", "options": ["Έμενε στην Αθήνα με τον παππού του.", "Κάθε καλοκαίρι πήγαινε στο χωριό.", "Πήγαινε στη θάλασσα κάθε χειμώνα."], "answer": 1, "items": ["w08d3-01", "w08d3-03", "w08d3-10", "w08d3-12", "w07d3-01"]},
+        {"type": "mc", "q": "Where are the tomatoes cheaper and fresher?", "audio": "Στη λαϊκή οι ντομάτες είναι πιο φτηνές και πιο φρέσκες από το σούπερ μάρκετ.", "options": ["At the supermarket", "At the kiosk", "At the street market"], "answer": 2, "items": ["w08d4-01", "w03d5-01", "w03d5-10", "w03d5-12", "w03d4-08", "w03d4-06"]}
+      ]
+    },
+    {
+      "skill": "listening",
+      "title": {"el": "Η Δάφνη στο τηλέφωνο", "en": "Listening 2: Dafni on the phone"},
+      "intro": {"el": "Η Δάφνη παίρνει τηλέφωνο τον Κρις. Άκου μέχρι δύο φορές και μετά απάντησε.", "en": "Dafni calls Chris. Play the call, at most twice, then answer."},
+      "speakers": {"A": {"name": "Δάφνη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "audio": [
+        {"s": "A", "el": "Έλα, Κρις! Τι νέα; Τι έκανες το Σαββατοκύριακο;", "en": "Hi, Chris! What's new? What did you do at the weekend?"},
+        {"s": "B", "el": "Το Σάββατο πήγα στη λαϊκή με τη γιαγιά. Αγόρασα φρούτα και ελιές.", "en": "On Saturday I went to the street market with grandma. I bought fruit and olives."},
+        {"s": "A", "el": "Μπράβο! Και την Κυριακή;", "en": "Good for you! And on Sunday?"},
+        {"s": "B", "el": "Την Κυριακή πήγαμε με το μετρό στον Πειραιά, στη θεία Βούλα. Ήταν πολύ ωραία. Εσύ;", "en": "On Sunday we went to Piraeus by metro, to aunt Voula's. It was really nice. And you?"},
+        {"s": "A", "el": "Εγώ ήμουν άρρωστη. Είχα πυρετό και έμεινα σπίτι.", "en": "I was ill. I had a fever and stayed home."},
+        {"s": "B", "el": "Αλήθεια; Περαστικά! Τώρα πώς είσαι;", "en": "Really? Get well soon! How are you now?"},
+        {"s": "A", "el": "Καλύτερα, ευχαριστώ. Να σου πω, την Πέμπτη είναι η γιορτή του παππού. Η γιαγιά κάνει τραπέζι στις εννιά. Θα έρθεις;", "en": "Better, thanks. Listen, on Thursday it's grandpa's name day. Grandma is having everyone over at nine. Will you come?"},
+        {"s": "B", "el": "Βέβαια! Θέλω να του πάρω ένα δώρο. Τι λες;", "en": "Of course! I want to get him a present. What do you think?"},
+        {"s": "A", "el": "Πάρε του ένα πουκάμισο! Το μαγαζί απέναντι από τον σταθμό έχει εκπτώσεις.", "en": "Get him a shirt! The shop opposite the station has a sale on."},
+        {"s": "B", "el": "Ωραία ιδέα! Θα πάω αύριο το πρωί.", "en": "Nice idea! I'll go tomorrow morning."},
+        {"s": "A", "el": "Τέλεια. Και έλα νωρίς την Πέμπτη, γιατί ο παππούς έχει πολλά να σου πει για το χωριό!", "en": "Perfect. And come early on Thursday, because grandpa has lots to tell you about the village!"},
+        {"s": "B", "el": "Σίγουρα! Τα λέμε την Πέμπτη.", "en": "Definitely! See you on Thursday."},
+        {"s": "A", "el": "Τα λέμε. Φιλιά!", "en": "See you. Kisses!"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πού πήγε ο Κρις το Σάββατο;", "en": "Where did Chris go on Saturday?"}, "options": ["Στον Πειραιά, στη θεία Βούλα.", "Στη λαϊκή, με τη γιαγιά.", "Σε ένα μαγαζί με ρούχα."], "answer": 1, "items": ["w05d2-03", "w03d5-10", "w05d3-04"]},
+        {"type": "tf", "q": "On Sunday they went to Piraeus by taxi.", "answer": false, "items": ["w05d2-05", "w07d5-01", "w07d5-03"]},
+        {"type": "mc", "q": "What was wrong with Dafni?", "options": ["She had a fever and stayed home.", "Her back hurt.", "She was stressed about work."], "answer": 0, "items": ["w05d1-02", "w08d2-08", "w08d2-10", "w05d3-12"]},
+        {"type": "mc", "q": {"el": "Τι γίνεται την Πέμπτη;", "en": "What's happening on Thursday?"}, "options": ["Τα γενέθλια της γιαγιάς.", "Ο γάμος της Δάφνης.", "Η γιορτή του παππού."], "answer": 2, "items": ["w05d5-11", "w07d3-01", "w05d5-10"]},
+        {"type": "mc", "q": "What will Chris buy for grandpa, and where?", "options": ["A jacket, from a shop on Ermou", "A shirt, from the shop opposite the station", "Shoes, from the shop next to the metro"], "answer": 1, "items": ["w06d2-03", "w07d4-11", "w07d5-05", "w06d2-15", "w06d5-12"]},
+        {"type": "mc", "q": {"el": "Τι ώρα είναι το τραπέζι την Πέμπτη;", "en": "What time is the dinner on Thursday?"}, "options": ["Στις οχτώ.", "Στις εννιά.", "Στις δέκα."], "answer": 1, "items": ["w04d1-04", "w02d5-03", "w01d5-14", "w04d3-03"]}
+      ]
+    },
+    {
+      "skill": "speaking",
+      "title": {"el": "Πες το στα ελληνικά", "en": "Speaking 1: Say it in Greek"},
+      "intro": "Read the English, say the Greek aloud, then hear the model and mark yourself honestly. Understandable counts as right.",
+      "questions": [
+        {"type": "say", "en": "What did you do yesterday, grandma? Did you go to the street market?", "el": "Τι έκανες χθες, γιαγιά; Πήγες στη λαϊκή;", "items": ["w05d2-01", "w05d2-04", "w03d5-10"]},
+        {"type": "say", "en": "(In a taverna) A table for four, please. Could you bring us the menu?", "el": "Ένα τραπέζι για τέσσερις, παρακαλώ. Μας φέρνετε τον κατάλογο;", "items": ["w03d3-09", "w03d3-10", "w07d1-07", "w07d1-08"]},
+        {"type": "say", "en": "I saw Dafni and gave her the keys.", "el": "Είδα τη Δάφνη και της έδωσα τα κλειδιά.", "items": ["w05d2-08", "w05d4-05", "w07d1-03", "w06d1-13"]},
+        {"type": "say", "en": "I usually drink my coffee without sugar, but today I want to have a tea.", "el": "Συνήθως πίνω τον καφέ μου σκέτο, αλλά σήμερα θέλω να πιω ένα τσάι.", "items": ["w06d3-13", "w06d3-11", "w03d2-03", "w02d3-12"]},
+        {"type": "say", "en": "(In a shop) This shirt doesn't fit me. Do you have a bigger one?", "el": "Αυτό το πουκάμισο δεν μου κάνει. Έχετε πιο μεγάλο;", "items": ["w06d2-03", "w06d2-11", "w06d2-12"]},
+        {"type": "say", "en": "(To a passer-by) Excuse me, how do I get to the square? Is it far?", "el": "Συγγνώμη, πώς πάω στην πλατεία; Είναι μακριά;", "items": ["w07d4-01", "w07d4-09", "w02d1-11"]},
+        {"type": "say", "en": "(At the pharmacy) My throat hurts. Do you have something for the throat?", "el": "Πονάει ο λαιμός μου. Έχετε κάτι για τον λαιμό;", "items": ["w08d2-01", "w08d2-04", "w08d2-11"]},
+        {"type": "say", "en": "When I was little, I used to go to the village every summer.", "el": "Όταν ήμουν μικρός, πήγαινα στο χωριό κάθε καλοκαίρι.", "items": ["w08d3-01", "w08d3-03", "w08d3-12", "w08d3-10"]},
+        {"type": "say", "en": "The weather today is better than yesterday.", "el": "Ο καιρός σήμερα είναι καλύτερος από χθες.", "items": ["w08d4-02", "w08d4-01", "w03d4-12", "w05d1-01"]},
+        {"type": "say", "en": "Sorry, I'm in a hurry! I'll call you in a little while.", "el": "Συγγνώμη, βιάζομαι! Θα σε πάρω τηλέφωνο σε λίγο.", "items": ["w08d1-14", "w04d3-08", "w04d3-11"]}
+      ]
+    },
+    {
+      "skill": "speaking",
+      "title": {"el": "Μίλα στη γιαγιά", "en": "Speaking 2: Talk to grandma"},
+      "intro": "Speak for 90 seconds while the timer runs. Use your own details; the model afterwards is only one example.",
+      "questions": [
+        {
+          "type": "speak",
+          "task": {
+            "el": "Μιλάς με τη γιαγιά στο τηλέφωνο. Μίλα ενάμισι λεπτό: πώς είσαι, τι έκανες το Σαββατοκύριακο, τι θυμάσαι από όταν ήσουν μικρός, τι θέλεις να κάνεις την άλλη εβδομάδα.",
+            "en": "You're on the phone with grandma. Talk for a minute and a half: how you are, what you did at the weekend, something you remember from when you were little, what you want to do next week."
+          },
+          "seconds": 90,
+          "model": {
+            "el": "Γεια σου, γιαγιά! Καλά είμαι, αλλά λίγο κουρασμένος, γιατί έχω πολλή δουλειά. Το Σάββατο ξύπνησα νωρίς και πήγα στη λαϊκή. Αγόρασα φρούτα και ντομάτες. Μετά μαγείρεψα και το βράδυ βγήκα με έναν φίλο. Την Κυριακή έμεινα σπίτι και διάβασα ελληνικά. Θυμάμαι, όταν ήμουν μικρός, κάθε καλοκαίρι πήγαινα στη θάλασσα και έπαιζα όλη μέρα. Την άλλη εβδομάδα θέλω να έρθω να σε δω. Θα φέρω γλυκό και θα φάμε μαζί. Θα σε πάρω τηλέφωνο να κανονίσουμε. Τα λέμε, γιαγιά!",
+            "en": "Hi, grandma! I'm fine, but a bit tired, because I have a lot of work. On Saturday I woke up early and went to the street market. I bought fruit and tomatoes. Then I cooked, and in the evening I went out with a friend. On Sunday I stayed home and studied Greek. I remember, when I was little, every summer I used to go to the sea and play all day. Next week I want to come and see you. I'll bring a dessert and we'll eat together. I'll call you to arrange it. Talk soon, grandma!"
+          },
+          "rubric": [
+            {"el": "Είπα τι έκανα: πήγα, αγόρασα, έμεινα.", "en": "I said what I did, in the past: πήγα, αγόρασα, έμεινα."},
+            {"el": "Είπα τι έκανα όταν ήμουν μικρός: πήγαινα, έπαιζα.", "en": "I said what I used to do as a child: πήγαινα, έπαιζα."},
+            "I said what I want to do next week, with θέλω να or θα.",
+            "I kept going for 90 seconds without long silences.",
+            "I linked sentences with και, αλλά, γιατί, μετά.",
+            "My pronunciation was understandable, with the stress in the right place."
+          ]
+        }
+      ]
+    },
+    {
+      "skill": "reading",
+      "title": {"el": "Ένα μαγαζί στην Ερμού", "en": "Reading 1: A shop on Ermou"},
+      "intro": "A notice in a shop window. Read it, then answer.",
+      "text": [
+        {"el": "ΡΟΥΧΑ ΚΑΙ ΠΑΠΟΥΤΣΙΑ", "en": "CLOTHES AND SHOES"},
+        {"el": "Μεγάλες εκπτώσεις! −30% σε όλα τα παντελόνια και τα μπουφάν.", "en": "Big sale! 30% off all trousers and jackets."},
+        {"el": "Όλα τα πουκάμισα 25 €.", "en": "All shirts 25 €."},
+        {"el": "Ανοιχτό: Δευτέρα – Παρασκευή 9:00 – 21:00, Σάββατο 9:00 – 18:00.", "en": "Open: Monday to Friday 9:00 to 21:00, Saturday 9:00 to 18:00."},
+        {"el": "Κυριακή: κλειστό.", "en": "Sunday: closed."},
+        {"el": "Πληρωμή με κάρτα ή μετρητά.", "en": "Payment by card or cash."},
+        {"el": "Είμαστε στην Ερμού, δίπλα στο φαρμακείο, πέντε λεπτά με τα πόδια από το Σύνταγμα.", "en": "We're on Ermou, next to the pharmacy, five minutes on foot from Syntagma."}
+      ],
+      "questions": [
+        {"type": "tf", "q": "The trousers are on sale.", "answer": true, "items": ["w06d2-04", "w06d2-15"]},
+        {"type": "mc", "q": {"el": "Πόσο κάνει ένα πουκάμισο;", "en": "How much is one shirt?"}, "options": ["Είκοσι ευρώ.", "Είκοσι πέντε ευρώ.", "Τριάντα ευρώ."], "answer": 1, "items": ["w06d2-03", "w03d2-07", "w02d4-03"]},
+        {"type": "mc", "q": "Can you shop there on Sunday?", "options": ["Yes, until six.", "Yes, all day.", "No, it's closed on Sundays."], "answer": 2, "items": ["w06d5-07", "w04d1-07"]},
+        {"type": "mc", "q": {"el": "Πού είναι το μαγαζί;", "en": "Where is the shop?"}, "options": ["Δίπλα στο φαρμακείο.", "Απέναντι από το φαρμακείο.", "Πίσω από την πλατεία."], "answer": 0, "items": ["w06d2-01", "w07d4-10", "w07d4-07"]}
+      ]
+    },
+    {
+      "skill": "reading",
+      "title": {"el": "Ένα μήνυμα από τη θεία Ελένη", "en": "Reading 2: A message from aunt Eleni"},
+      "intro": "Aunt Eleni writes to Chris. Read it, then answer.",
+      "text": [
+        {"el": "Καλημέρα, αγόρι μου! Τι κάνεις; Εμείς είμαστε καλά.", "en": "Good morning, my boy! How are you? We're well."},
+        {"el": "Την Τρίτη ο θείος σου ήταν άρρωστος. Πονούσε το στομάχι του και δεν έτρωγε τίποτα.", "en": "On Tuesday your uncle was ill. His stomach hurt and he wasn't eating anything."},
+        {"el": "Πήγαμε στον γιατρό και μετά στο φαρμακείο. Τώρα είναι καλύτερα, δόξα τω Θεώ.", "en": "We went to the doctor and then to the pharmacy. Now he's better, thank God."},
+        {"el": "Χθες ήρθε η γιαγιά και μαγειρέψαμε μαζί. Θυμάσαι; Όταν ήσουν μικρός, έτρωγες πάρα πολύ!", "en": "Yesterday grandma came and we cooked together. Do you remember? When you were little, you used to eat so much!"},
+        {"el": "Εδώ ο καιρός είναι πολύ ωραίος. Κάνει ζέστη και έχει ήλιο.", "en": "The weather here is lovely. It's warm and sunny."},
+        {"el": "Το Σάββατο θα πάμε με τη Δάφνη στην παραλία.", "en": "On Saturday we're going to the beach with Dafni."},
+        {"el": "Εσύ; Πώς πάει η δουλειά; Μην δουλεύεις πολύ!", "en": "And you? How's work going? Don't work too much!"},
+        {"el": "Στείλε μου ένα μήνυμα. Φιλιά, η θεία σου", "en": "Send me a message. Kisses, your aunt"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι είχε ο θείος Νίκος;", "en": "What was wrong with uncle Nikos?"}, "options": ["Είχε πυρετό.", "Πονούσε το κεφάλι του.", "Πονούσε το στομάχι του."], "answer": 2, "items": ["w08d2-03", "w08d2-02", "w08d2-10", "w05d1-07"]},
+        {"type": "tf", "q": {"el": "Ο θείος Νίκος δεν πήγε στον γιατρό.", "en": "Uncle Nikos didn't go to the doctor."}, "answer": false, "items": ["w08d2-13", "w05d2-04"]},
+        {"type": "mc", "q": "What does Eleni remember about Chris as a child?", "options": ["He used to eat a lot.", "He didn't like food.", "He used to cook with grandma."], "answer": 0, "items": ["w08d3-05", "w08d1-04", "w05d1-03"]},
+        {"type": "mc", "q": {"el": "Πού θα πάνε το Σάββατο;", "en": "Where are they going on Saturday?"}, "options": ["Στον γιατρό.", "Στην παραλία, με τη Δάφνη.", "Στη γιαγιά, για φαγητό."], "answer": 1, "items": ["w08d4-12", "w04d1-06"]}
+      ]
+    },
+    {
+      "skill": "writing",
+      "title": {"el": "Γράψε στη θεία", "en": "Writing: Reply to your aunt"},
+      "intro": "About eight minutes. Write in Greek, then compare with the model and tick what you did.",
+      "questions": [
+        {
+          "type": "write",
+          "task": {
+            "el": "Γράψε στη θεία Ελένη: «περαστικά» για τον θείο, τι έκανες το Σαββατοκύριακο, πώς είσαι, και πότε θα την πάρεις τηλέφωνο.",
+            "en": "Reply to aunt Eleni's message: wish uncle Nikos well, say what you did at the weekend, how you feel, and when you'll call her."
+          },
+          "words": "50-60 λέξεις",
+          "model": {
+            "el": "Καλημέρα, θεία! Περαστικά στον θείο Νίκο! Εγώ είμαι καλά, αλλά λίγο αγχωμένος, γιατί έχω πολλή δουλειά. Το Σάββατο δούλεψα όλη μέρα. Την Κυριακή ξύπνησα αργά, πήγα για καφέ με έναν φίλο και μετά διάβασα ελληνικά. Τα ελληνικά μου είναι καλύτερα τώρα! Θα σε πάρω τηλέφωνο αύριο το απόγευμα. Τα λέμε!\nΚρις",
+            "en": "Good morning, auntie! Get well soon to uncle Nikos! I'm fine, but a bit stressed, because I have a lot of work. On Saturday I worked all day. On Sunday I woke up late, went for a coffee with a friend and then studied Greek. My Greek is better now! I'll call you tomorrow afternoon. Talk soon!\nChris"
+          },
+          "checklist": [
+            {"el": "Και τα τέσσερα: περαστικά, τι έκανα, πώς είμαι, πότε θα πάρω τηλέφωνο.", "en": "All four points: get well, what I did, how I feel, when I'll call."},
+            "50 to 60 words.",
+            {"el": "Για το Σαββατοκύριακο: δούλεψα, πήγα, ξύπνησα. Για μετά: θα.", "en": "Past for the weekend (δούλεψα, πήγα, ξύπνησα); θα for what comes next."},
+            "Feelings in the masculine, for me: κουρασμένος, αγχωμένος, χαρούμενος.",
+            "A stress mark on every word of two or more syllables; ; for questions; the right article after σε (στον θείο, στη θεία)."
+          ]
+        }
+      ]
+    }
+  ]
+}

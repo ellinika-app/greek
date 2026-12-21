@@ -1,0 +1,7239 @@
+{
+ "weeks": [
+  {
+   "week": 1,
+   "title": "Γεια σου!",
+   "en": "First words with the family",
+   "focus": "Greet, say how you are, name the family, accept or refuse a coffee, and say you don't understand. Read the Greek letters.",
+   "grammarWhy": "Start with the verb 'to be', the three genders and 'not', because every later sentence needs them, and with -ω/-εις because 'I' and 'you' carry a family conversation.",
+   "greekShare": 10,
+   "translit": true,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "Hello and how are you",
+     "scenario": "Κρις arrives at θεία Ελένη's flat in Παγκράτι. She opens the door.",
+     "canDo": "I can greet a relative, ask how they are and answer.",
+     "grammar": {
+      "id": "g-w01d1",
+      "title": "σου / σας: one person you know vs. several people or a stranger",
+      "note": "γεια σου, γεια σας. είμαι = I am; no separate word for 'I'."
+     },
+     "letters": "α ε ι ο κ μ τ, then the look-alikes ν π ρ σ/ς",
+     "items": [
+      {
+       "id": "w01d1-01",
+       "el": "γεια σου",
+       "en": "hi / bye (to one person you know)",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d1-02",
+       "el": "γεια σας",
+       "en": "hello / goodbye (polite, or to several people)",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d1-03",
+       "el": "καλημέρα",
+       "en": "good morning",
+       "type": "word"
+      },
+      {
+       "id": "w01d1-04",
+       "el": "καλησπέρα",
+       "en": "good evening",
+       "type": "word"
+      },
+      {
+       "id": "w01d1-05",
+       "el": "καληνύχτα",
+       "en": "good night",
+       "type": "word"
+      },
+      {
+       "id": "w01d1-06",
+       "el": "τι κάνεις;",
+       "en": "how are you?",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d1-07",
+       "el": "καλά",
+       "en": "well, fine",
+       "type": "word"
+      },
+      {
+       "id": "w01d1-08",
+       "el": "πολύ καλά",
+       "en": "very well",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d1-09",
+       "el": "εσύ;",
+       "en": "and you?",
+       "type": "word"
+      },
+      {
+       "id": "w01d1-10",
+       "el": "ναι",
+       "en": "yes",
+       "type": "word"
+      },
+      {
+       "id": "w01d1-11",
+       "el": "όχι",
+       "en": "no",
+       "type": "word"
+      },
+      {
+       "id": "w01d1-12",
+       "el": "ευχαριστώ",
+       "en": "thank you",
+       "type": "word"
+      },
+      {
+       "id": "w01d1-13",
+       "el": "παρακαλώ",
+       "en": "please / you're welcome",
+       "type": "word"
+      },
+      {
+       "id": "w01d1-14",
+       "el": "είμαι ο Κρις",
+       "en": "I'm Chris",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Greet one relative in Greek, ask how they are, answer, and tell them you are learning.",
+     "talk": "Voice test in three AI apps, then a first greeting round with θεία Ελένη at her door.",
+     "write": "A two-line good-morning text to an aunt.",
+     "read": "A short chat between Κρις and γιαγιά.",
+     "id": "w01d1",
+     "recycle": {
+      "days": [],
+      "grammar": []
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "Who is who",
+     "scenario": "θεία Ελένη shows Κρις the family photos on the wall.",
+     "canDo": "I can name my close relatives and say who someone is.",
+     "grammar": {
+      "id": "g-w01d2",
+      "title": "ο / η / το: three genders, and names take the article too",
+      "note": "ο παππούς, η γιαγιά, το παιδί; ο Κρις, η Ελένη. είμαι, είσαι, είναι."
+     },
+     "letters": "η υ ω (more ways to write i and o), λ, and δ γ θ (soft sounds: th as in 'this', a soft gh, th as in 'think')",
+     "items": [
+      {
+       "id": "w01d2-01",
+       "el": "η μαμά",
+       "en": "mum",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-02",
+       "el": "ο μπαμπάς",
+       "en": "dad",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-03",
+       "el": "η γιαγιά",
+       "en": "grandma",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-04",
+       "el": "ο παππούς",
+       "en": "grandpa",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-05",
+       "el": "η θεία",
+       "en": "aunt",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-06",
+       "el": "ο θείος",
+       "en": "uncle",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-07",
+       "el": "το παιδί",
+       "en": "child, kid",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-08",
+       "el": "η οικογένεια",
+       "en": "family",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-09",
+       "el": "είσαι",
+       "en": "you are",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-10",
+       "el": "είναι",
+       "en": "he / she / it is; they are",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-11",
+       "el": "αυτός, αυτή, αυτό",
+       "en": "he / she / it; this one",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-12",
+       "el": "ποιος είναι;",
+       "en": "who is it? who is he?",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d2-13",
+       "el": "μου",
+       "en": "my (after the noun): η μαμά μου",
+       "type": "word"
+      },
+      {
+       "id": "w01d2-14",
+       "el": "εδώ",
+       "en": "here",
+       "type": "word"
+      }
+     ],
+     "mission": "With a relative, name five family members in Greek from photos or memory.",
+     "talk": "θεία Ελένη shows photos and asks who each person is.",
+     "write": "Label three family photos in Greek.",
+     "read": "Κρις introduces his family in five short lines.",
+     "id": "w01d2",
+     "recycle": {
+      "days": [],
+      "grammar": []
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "Do you want a coffee?",
+     "scenario": "In the kitchen. θεία Ελένη offers coffee, water, something sweet.",
+     "canDo": "I can say what I want and don't want, and ask someone what they want.",
+     "grammar": {
+      "id": "g-w01d3",
+      "title": "δεν + verb = not; a question is the same words with the voice rising, written with ;",
+      "note": "θέλω, δεν θέλω, θέλεις;"
+     },
+     "letters": "β φ χ ζ ξ ψ (χ is a soft h from the back of the mouth; β is v, not b)",
+     "items": [
+      {
+       "id": "w01d3-01",
+       "el": "θέλω",
+       "en": "I want",
+       "type": "word"
+      },
+      {
+       "id": "w01d3-02",
+       "el": "θέλεις;",
+       "en": "do you want?",
+       "type": "word"
+      },
+      {
+       "id": "w01d3-03",
+       "el": "δεν",
+       "en": "not (before the verb)",
+       "type": "word"
+      },
+      {
+       "id": "w01d3-04",
+       "el": "ο καφές",
+       "en": "coffee",
+       "type": "word"
+      },
+      {
+       "id": "w01d3-05",
+       "el": "το νερό",
+       "en": "water",
+       "type": "word"
+      },
+      {
+       "id": "w01d3-06",
+       "el": "το τσάι",
+       "en": "tea",
+       "type": "word"
+      },
+      {
+       "id": "w01d3-07",
+       "el": "το γάλα",
+       "en": "milk",
+       "type": "word"
+      },
+      {
+       "id": "w01d3-08",
+       "el": "η ζάχαρη",
+       "en": "sugar",
+       "type": "word"
+      },
+      {
+       "id": "w01d3-09",
+       "el": "έναν καφέ, παρακαλώ",
+       "en": "a coffee, please",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d3-10",
+       "el": "ένα νερό",
+       "en": "a water",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d3-11",
+       "el": "με",
+       "en": "with",
+       "type": "word"
+      },
+      {
+       "id": "w01d3-12",
+       "el": "χωρίς",
+       "en": "without",
+       "type": "word"
+      },
+      {
+       "id": "w01d3-13",
+       "el": "και",
+       "en": "and",
+       "type": "word"
+      },
+      {
+       "id": "w01d3-14",
+       "el": "λίγο",
+       "en": "a little",
+       "type": "word"
+      }
+     ],
+     "mission": "Offer a relative a drink in Greek and take their order; then order yours.",
+     "talk": "θεία Ελένη offers drinks and keeps offering more; accept some, refuse some.",
+     "write": "A text asking a relative if they want coffee.",
+     "read": "A note on the fridge about what is in the kitchen.",
+     "id": "w01d3",
+     "recycle": {
+      "days": [
+       "w01d1"
+      ],
+      "grammar": [
+       "g-w01d1"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "Slower, please",
+     "scenario": "παππούς Γιώργος speaks fast on the phone. Κρις keeps the call in Greek.",
+     "canDo": "I can say I don't understand, ask someone to slow down or repeat, and ask what a word means.",
+     "grammar": {
+      "id": "g-w01d4",
+      "title": "-ω = I, -εις = you: θέλω / θέλεις, καταλαβαίνω / καταλαβαίνεις",
+      "note": "The ending carries the person, so εγώ and εσύ are only for contrast."
+     },
+     "letters": "Two letters, one sound: ου, αι, ει, οι; and αυ / ευ",
+     "items": [
+      {
+       "id": "w01d4-01",
+       "el": "καταλαβαίνω",
+       "en": "I understand",
+       "type": "word"
+      },
+      {
+       "id": "w01d4-02",
+       "el": "δεν καταλαβαίνω",
+       "en": "I don't understand",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d4-03",
+       "el": "καταλαβαίνεις;",
+       "en": "do you understand?",
+       "type": "word"
+      },
+      {
+       "id": "w01d4-04",
+       "el": "πιο σιγά, παρακαλώ",
+       "en": "slower, please",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d4-05",
+       "el": "ξανά",
+       "en": "again",
+       "type": "word"
+      },
+      {
+       "id": "w01d4-06",
+       "el": "συγγνώμη",
+       "en": "sorry / excuse me",
+       "type": "word"
+      },
+      {
+       "id": "w01d4-07",
+       "el": "τι σημαίνει;",
+       "en": "what does it mean?",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d4-08",
+       "el": "πώς το λένε αυτό;",
+       "en": "what is this called?",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d4-09",
+       "el": "μιλάω λίγο ελληνικά",
+       "en": "I speak a little Greek",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d4-10",
+       "el": "εντάξει",
+       "en": "OK, all right",
+       "type": "word"
+      },
+      {
+       "id": "w01d4-11",
+       "el": "ένα, δύο, τρία",
+       "en": "one, two, three",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d4-12",
+       "el": "τέσσερα, πέντε",
+       "en": "four, five",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Ask a relative to say three things fast; each time ask them in Greek to slow down or repeat.",
+     "talk": "παππούς Γιώργος on the phone uses one unknown word per turn; stop him and ask.",
+     "write": "A text to an aunt: I am learning Greek, I understand a little.",
+     "read": "A short phone call written out.",
+     "id": "w01d4",
+     "recycle": {
+      "days": [
+       "w01d2"
+      ],
+      "grammar": [
+       "g-w01d2"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "lesson",
+     "title": "At the table",
+     "scenario": "Sunday lunch at γιαγιά Μαρία's. She keeps filling the plate.",
+     "canDo": "I can react at a family meal: come and sit, it's delicious, a little more, I'm full, cheers.",
+     "grammar": {
+      "id": "g-w01d5",
+      "title": "είναι + describing word: το φαγητό είναι νόστιμο",
+      "note": "Describing words for το-nouns end in -ο here. Full agreement comes in week 3."
+     },
+     "letters": "Two letters for b, d, g: μπ, ντ, γκ / γγ; and τσ, τζ",
+     "items": [
+      {
+       "id": "w01d5-01",
+       "el": "έλα",
+       "en": "come / come on (also: hello on the phone)",
+       "type": "word"
+      },
+      {
+       "id": "w01d5-02",
+       "el": "κάτσε",
+       "en": "sit down",
+       "type": "word"
+      },
+      {
+       "id": "w01d5-03",
+       "el": "το φαγητό",
+       "en": "food, the meal",
+       "type": "word"
+      },
+      {
+       "id": "w01d5-04",
+       "el": "το ψωμί",
+       "en": "bread",
+       "type": "word"
+      },
+      {
+       "id": "w01d5-05",
+       "el": "νόστιμο",
+       "en": "tasty, delicious",
+       "type": "word"
+      },
+      {
+       "id": "w01d5-06",
+       "el": "ωραίο",
+       "en": "nice, lovely",
+       "type": "word"
+      },
+      {
+       "id": "w01d5-07",
+       "el": "πεινάς;",
+       "en": "are you hungry?",
+       "type": "word"
+      },
+      {
+       "id": "w01d5-08",
+       "el": "πεινάω",
+       "en": "I'm hungry",
+       "type": "word"
+      },
+      {
+       "id": "w01d5-09",
+       "el": "λίγο ακόμα",
+       "en": "a little more",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d5-10",
+       "el": "χόρτασα",
+       "en": "I'm full",
+       "type": "word"
+      },
+      {
+       "id": "w01d5-11",
+       "el": "καλή όρεξη",
+       "en": "enjoy your meal",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d5-12",
+       "el": "στην υγειά μας",
+       "en": "cheers (to our health)",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d5-13",
+       "el": "έξι, εφτά, οχτώ",
+       "en": "six, seven, eight",
+       "type": "chunk"
+      },
+      {
+       "id": "w01d5-14",
+       "el": "εννιά, δέκα",
+       "en": "nine, ten",
+       "type": "chunk"
+      }
+     ],
+     "mission": "At a real meal or on a call, compliment the food and refuse or accept more, all in Greek.",
+     "talk": "γιαγιά Μαρία at Sunday lunch insists you eat more; react, compliment, and finally say you are full.",
+     "write": "A thank-you text to γιαγιά after lunch.",
+     "read": "γιαγιά's short lunch menu on a note.",
+     "id": "w01d5",
+     "recycle": {
+      "days": [
+       "w01d3",
+       "w01d1"
+      ],
+      "grammar": [
+       "g-w01d3",
+       "g-w01d1"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "Week 1 review and mini-test",
+     "scenario": "Κρις visits θεία Ελένη again: door, photos, coffee, a phone call from παππούς, lunch.",
+     "canDo": "I can get through a first family visit in Greek without switching to English.",
+     "test": "Listening: 6 items. Speaking: 8 cues. Reading aloud: 6 words. Writing: one 2-line text.",
+     "mission": "A 3-minute visit or call entirely in Greek using this week's phrases; the relative notes two things to fix.",
+     "talk": "The whole visit with θεία Ελένη in one go: greeting, family, coffee, a fast phone call, lunch.",
+     "write": "A short text to an aunt that greets, asks how she is and thanks her.",
+     "read": "A five-line chat that reuses the week.",
+     "id": "w01d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w01d1",
+       "w01d2",
+       "w01d3",
+       "w01d4",
+       "w01d5"
+      ],
+      "grammar": [
+       "g-w01d1",
+       "g-w01d2",
+       "g-w01d3",
+       "g-w01d4",
+       "g-w01d5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "title": "Εγώ κι εσύ",
+   "en": "About me, about you",
+   "focus": "Say where you are from and where you live, what you do for work, ask questions, use numbers to 100 and tell the time. Read whole words with the right stress.",
+   "grammarWhy": "Present tense of -ω verbs and στο/στη/στον come now because 'I live in, I work at, I go to' are the first things relatives ask. Question words follow, so he can keep a conversation going by asking.",
+   "greekShare": 15,
+   "translit": true,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "Where I'm from, where I live",
+     "scenario": "γιαγιά Μαρία's neighbour, κυρία Σούλα, meets Κρις in the lift and asks who he is.",
+     "canDo": "I can say where I am from and where I live, and ask the same.",
+     "grammar": {
+      "id": "g-w02d1",
+      "title": "σε + the = στο / στη(ν) / στον: in, at, to",
+      "note": "στο σπίτι, στην Αθήνα, στον σταθμό. One word covers in, at and to. από = from."
+     },
+     "letters": "The stress mark: where the voice goes. πότε / ποτέ, and reading three-syllable words.",
+     "items": [
+      {
+       "id": "w02d1-01",
+       "el": "από πού είσαι;",
+       "en": "where are you from?",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d1-02",
+       "el": "είμαι από…",
+       "en": "I'm from… (είμαι από την Αγγλία, από τον Καναδά, από την Αμερική)",
+       "type": "pattern"
+      },
+      {
+       "id": "w02d1-03",
+       "el": "μένω",
+       "en": "I live, I stay",
+       "type": "word"
+      },
+      {
+       "id": "w02d1-04",
+       "el": "πού μένεις;",
+       "en": "where do you live?",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d1-05",
+       "el": "στην Αθήνα",
+       "en": "in Athens / to Athens",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d1-06",
+       "el": "το σπίτι",
+       "en": "house, home",
+       "type": "word"
+      },
+      {
+       "id": "w02d1-07",
+       "el": "στο σπίτι",
+       "en": "at home / to the house",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d1-08",
+       "el": "η Ελλάδα",
+       "en": "Greece",
+       "type": "word"
+      },
+      {
+       "id": "w02d1-09",
+       "el": "από",
+       "en": "from",
+       "type": "word"
+      },
+      {
+       "id": "w02d1-10",
+       "el": "κοντά",
+       "en": "near",
+       "type": "word"
+      },
+      {
+       "id": "w02d1-11",
+       "el": "μακριά",
+       "en": "far",
+       "type": "word"
+      },
+      {
+       "id": "w02d1-12",
+       "el": "εκεί",
+       "en": "there",
+       "type": "word"
+      },
+      {
+       "id": "w02d1-13",
+       "el": "τώρα",
+       "en": "now",
+       "type": "word"
+      },
+      {
+       "id": "w02d1-14",
+       "el": "Έλληνας, Ελληνίδα",
+       "en": "Greek (man, woman)",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask two relatives where they are from and where they live now; tell them where you live.",
+     "talk": "κυρία Σούλα, the curious neighbour (use εσείς with her), asks where you are from and where you live.",
+     "write": "Three lines about yourself: name, from, live.",
+     "read": "A short profile of θεία Ελένη.",
+     "id": "w02d1",
+     "recycle": {
+      "days": [
+       "w01d4",
+       "w01d2"
+      ],
+      "grammar": [
+       "g-w01d4",
+       "g-w01d2"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "What I do",
+     "scenario": "θείος Νίκος asks about work over a coffee on the balcony.",
+     "canDo": "I can say what my work is and ask someone about theirs.",
+     "grammar": {
+      "id": "g-w02d2",
+      "title": "-ω verbs, one person: δουλεύω, δουλεύεις, δουλεύει",
+      "note": "-ω I, -εις you, -ει he / she / it. Same endings on έχω, κάνω, μένω, θέλω, ξέρω."
+     },
+     "letters": "γ and χ go soft before ε and ι sounds: γεια, όχι, χέρι.",
+     "items": [
+      {
+       "id": "w02d2-01",
+       "el": "η δουλειά",
+       "en": "work, job",
+       "type": "word"
+      },
+      {
+       "id": "w02d2-02",
+       "el": "δουλεύω",
+       "en": "I work",
+       "type": "word"
+      },
+      {
+       "id": "w02d2-03",
+       "el": "τι δουλειά κάνεις;",
+       "en": "what do you do for work?",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d2-04",
+       "el": "κάνω",
+       "en": "I do, I make",
+       "type": "word"
+      },
+      {
+       "id": "w02d2-05",
+       "el": "έχω",
+       "en": "I have",
+       "type": "word"
+      },
+      {
+       "id": "w02d2-06",
+       "el": "η εταιρεία",
+       "en": "company",
+       "type": "word"
+      },
+      {
+       "id": "w02d2-07",
+       "el": "έχω δική μου εταιρεία",
+       "en": "I have my own company",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d2-08",
+       "el": "η τεχνητή νοημοσύνη",
+       "en": "artificial intelligence",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d2-09",
+       "el": "δουλεύω και σε μια εταιρεία",
+       "en": "I also work for a company",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d2-10",
+       "el": "πώς πάει η δουλειά;",
+       "en": "how is work going?",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d2-11",
+       "el": "καλά πάει",
+       "en": "it's going well",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d2-12",
+       "el": "πολλή δουλειά",
+       "en": "a lot of work",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d2-13",
+       "el": "κουρασμένος",
+       "en": "tired (said by a man)",
+       "type": "word"
+      },
+      {
+       "id": "w02d2-14",
+       "el": "λίγο κουρασμένος",
+       "en": "a bit tired",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Ask a relative what work they do or did; explain your own work in two Greek sentences.",
+     "talk": "θείος Νίκος asks what you do, whether work is going well and whether you are tired.",
+     "write": "A text to an uncle about how work is going.",
+     "read": "θείος Νίκος describes his job in four lines.",
+     "id": "w02d2",
+     "recycle": {
+      "days": [
+       "w01d5",
+       "w01d3"
+      ],
+      "grammar": [
+       "g-w01d5",
+       "g-w01d3"
+      ]
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "Asking questions",
+     "scenario": "παππούς Γιώργος tells a story about the neighbourhood; Κρις keeps him talking with questions.",
+     "canDo": "I can ask who, what, where, when, how, why and how much.",
+     "grammar": {
+      "id": "g-w02d3",
+      "title": "Question words, and γιατί = both why and because",
+      "note": "τι, πού, πότε, πώς, ποιος, πόσο, γιατί. The question word comes first; the verb follows it."
+     },
+     "letters": "Reading longer words in syllables; the final -ν; ; as the question mark.",
+     "items": [
+      {
+       "id": "w02d3-01",
+       "el": "τι;",
+       "en": "what?",
+       "type": "word"
+      },
+      {
+       "id": "w02d3-02",
+       "el": "πού;",
+       "en": "where?",
+       "type": "word"
+      },
+      {
+       "id": "w02d3-03",
+       "el": "πότε;",
+       "en": "when?",
+       "type": "word"
+      },
+      {
+       "id": "w02d3-04",
+       "el": "πώς;",
+       "en": "how?",
+       "type": "word"
+      },
+      {
+       "id": "w02d3-05",
+       "el": "γιατί",
+       "en": "why? / because",
+       "type": "word"
+      },
+      {
+       "id": "w02d3-06",
+       "el": "πόσο;",
+       "en": "how much?",
+       "type": "word"
+      },
+      {
+       "id": "w02d3-07",
+       "el": "ποιος; ποια;",
+       "en": "who? (a man, a woman)",
+       "type": "word"
+      },
+      {
+       "id": "w02d3-08",
+       "el": "τι είναι αυτό;",
+       "en": "what is this?",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d3-09",
+       "el": "ξέρω",
+       "en": "I know",
+       "type": "word"
+      },
+      {
+       "id": "w02d3-10",
+       "el": "δεν ξέρω",
+       "en": "I don't know",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d3-11",
+       "el": "ξέρεις;",
+       "en": "do you know?",
+       "type": "word"
+      },
+      {
+       "id": "w02d3-12",
+       "el": "σήμερα",
+       "en": "today",
+       "type": "word"
+      },
+      {
+       "id": "w02d3-13",
+       "el": "αύριο",
+       "en": "tomorrow",
+       "type": "word"
+      },
+      {
+       "id": "w02d3-14",
+       "el": "μετά",
+       "en": "after, later",
+       "type": "word"
+      }
+     ],
+     "mission": "Interview a relative with five questions, each starting with a different question word.",
+     "talk": "παππούς Γιώργος gives half the information each time; ask a question to get the rest.",
+     "write": "Three questions by text to a grandparent.",
+     "read": "A note from θεία Ελένη with the plan for tomorrow.",
+     "id": "w02d3",
+     "recycle": {
+      "days": [
+       "w02d1",
+       "w01d4"
+      ],
+      "grammar": [
+       "g-w02d1",
+       "g-w01d4"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "Numbers, age, and the polite 'you'",
+     "scenario": "At the περίπτερο (kiosk). ο κύριος Στέλιος chats and asks questions. Κρις uses εσείς.",
+     "canDo": "I can use numbers to 100, say my age, and speak politely to a stranger.",
+     "grammar": {
+      "id": "g-w02d4",
+      "title": "More than one person: -ουμε we, -ετε you, -ουν they; εσείς is also the polite 'you'",
+      "note": "τι κάνεις; to family, τι κάνετε; to a stranger or to several people. είμαστε, είστε, είναι."
+     },
+     "letters": "Reading numbers and prices aloud.",
+     "items": [
+      {
+       "id": "w02d4-01",
+       "el": "έντεκα, δώδεκα",
+       "en": "eleven, twelve",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d4-02",
+       "el": "δεκατρία, δεκατέσσερα… δεκαεννιά",
+       "en": "thirteen, fourteen… nineteen (δέκα + number)",
+       "type": "pattern"
+      },
+      {
+       "id": "w02d4-03",
+       "el": "είκοσι",
+       "en": "twenty",
+       "type": "word"
+      },
+      {
+       "id": "w02d4-04",
+       "el": "τριάντα, σαράντα, πενήντα",
+       "en": "thirty, forty, fifty",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d4-05",
+       "el": "εξήντα, εβδομήντα",
+       "en": "sixty, seventy",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d4-06",
+       "el": "ογδόντα, ενενήντα, εκατό",
+       "en": "eighty, ninety, a hundred",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d4-07",
+       "el": "πόσων χρονών είσαι;",
+       "en": "how old are you?",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d4-08",
+       "el": "είμαι … χρονών",
+       "en": "I am … years old",
+       "type": "pattern"
+      },
+      {
+       "id": "w02d4-09",
+       "el": "το τηλέφωνο",
+       "en": "phone; phone number",
+       "type": "word"
+      },
+      {
+       "id": "w02d4-10",
+       "el": "τι κάνετε;",
+       "en": "how are you? (polite, or to several)",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d4-11",
+       "el": "είμαστε",
+       "en": "we are",
+       "type": "word"
+      },
+      {
+       "id": "w02d4-12",
+       "el": "είστε",
+       "en": "you are (polite, or several)",
+       "type": "word"
+      },
+      {
+       "id": "w02d4-13",
+       "el": "έχουμε",
+       "en": "we have",
+       "type": "word"
+      },
+      {
+       "id": "w02d4-14",
+       "el": "θέλετε;",
+       "en": "do you want? (polite, or several)",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask an older relative their age and phone number in Greek, and say yours digit by digit.",
+     "talk": "ο κύριος Στέλιος at the kiosk (εσείς): small talk, how old you are, how many days you are staying.",
+     "write": "Your phone number and age written out in Greek words.",
+     "read": "A price list at the kiosk.",
+     "id": "w02d4",
+     "recycle": {
+      "days": [
+       "w02d2",
+       "w01d5"
+      ],
+      "grammar": [
+       "g-w02d2",
+       "g-w01d5"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "lesson",
+     "title": "What time, and my day",
+     "scenario": "θεία Ελένη plans the day with Κρις: when he wakes up, when they eat, when he works.",
+     "canDo": "I can ask and tell the time and say when I do things.",
+     "grammar": {
+      "id": "g-w02d5",
+      "title": "στις + hour: στις οχτώ; parts of the day take το",
+      "note": "στη μία, στις δύο, στις οχτώ και μισή. το πρωί, το μεσημέρι, το απόγευμα, το βράδυ."
+     },
+     "letters": "Reading a whole short text aloud, line by line.",
+     "items": [
+      {
+       "id": "w02d5-01",
+       "el": "τι ώρα είναι;",
+       "en": "what time is it?",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d5-02",
+       "el": "η ώρα",
+       "en": "hour, time",
+       "type": "word"
+      },
+      {
+       "id": "w02d5-03",
+       "el": "στις οχτώ",
+       "en": "at eight",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d5-04",
+       "el": "και μισή",
+       "en": "half past",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d5-05",
+       "el": "το πρωί",
+       "en": "morning, in the morning",
+       "type": "word"
+      },
+      {
+       "id": "w02d5-06",
+       "el": "το μεσημέρι",
+       "en": "midday, at lunchtime",
+       "type": "word"
+      },
+      {
+       "id": "w02d5-07",
+       "el": "το απόγευμα",
+       "en": "afternoon",
+       "type": "word"
+      },
+      {
+       "id": "w02d5-08",
+       "el": "το βράδυ",
+       "en": "evening, at night",
+       "type": "word"
+      },
+      {
+       "id": "w02d5-09",
+       "el": "η μέρα",
+       "en": "day",
+       "type": "word"
+      },
+      {
+       "id": "w02d5-10",
+       "el": "κάθε μέρα",
+       "en": "every day",
+       "type": "chunk"
+      },
+      {
+       "id": "w02d5-11",
+       "el": "ξυπνάω",
+       "en": "I wake up",
+       "type": "word"
+      },
+      {
+       "id": "w02d5-12",
+       "el": "πάω",
+       "en": "I go",
+       "type": "word"
+      },
+      {
+       "id": "w02d5-13",
+       "el": "νωρίς",
+       "en": "early",
+       "type": "word"
+      },
+      {
+       "id": "w02d5-14",
+       "el": "αργά",
+       "en": "late; slowly",
+       "type": "word"
+      }
+     ],
+     "mission": "Tell a relative your day in four sentences with times; ask what time they wake up and eat.",
+     "talk": "θεία Ελένη asks about your daily routine hour by hour and compares it with hers.",
+     "write": "Your day in four short lines with times.",
+     "read": "θεία Ελένη's day.",
+     "id": "w02d5",
+     "recycle": {
+      "days": [
+       "w02d3",
+       "w02d1"
+      ],
+      "grammar": [
+       "g-w02d3",
+       "g-w02d1"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "Week 2 review and mini-test",
+     "scenario": "A new relative, θείος Νίκος's sister, meets Κρις for the first time and asks everything.",
+     "canDo": "I can introduce myself fully: origin, home, work, age, daily routine, and ask the same back.",
+     "test": "Listening: 6 items. Speaking: 8 cues. Reading aloud: a 4-line text. Writing: a 3-line self-introduction.",
+     "mission": "Introduce yourself to a relative in Greek for one minute without stopping, then ask them three questions.",
+     "talk": "A first meeting with θεία Βούλα, who asks where you are from, where you live, what you do, your age and your day.",
+     "write": "A short self-introduction message for the family group chat.",
+     "read": "A profile of Κρις written by θεία Ελένη.",
+     "id": "w02d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w02d1",
+       "w02d2",
+       "w02d3",
+       "w02d4",
+       "w02d5"
+      ],
+      "grammar": [
+       "g-w02d1",
+       "g-w02d2",
+       "g-w02d3",
+       "g-w02d4",
+       "g-w02d5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "title": "Στο τραπέζι",
+   "en": "Food, coffee and shopping",
+   "focus": "Say what you like, order in a café and a taverna using the polite forms, describe things, and buy food by weight. From this week there is no pronunciation in English letters.",
+   "grammarWhy": "The accusative (τον, την, έναν) is needed the moment you order or buy something. The -άω verbs and adjective agreement come with food because that is where they are heard most. Plurals arrive with the market.",
+   "greekShare": 20,
+   "translit": false,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "What I like",
+     "scenario": "γιαγιά Μαρία wants to know what to cook for Κρις this week.",
+     "canDo": "I can say what I like and don't like, and ask others.",
+     "grammar": {
+      "id": "g-w03d1",
+      "title": "μου αρέσει + one thing, μου αρέσουν + several",
+      "note": "Word for word 'it pleases me'. σου αρέσει; δεν μου αρέσει. The thing liked keeps its article: μου αρέσει το ψάρι."
+     },
+     "items": [
+      {
+       "id": "w03d1-01",
+       "el": "μου αρέσει",
+       "en": "I like (one thing)",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d1-02",
+       "el": "μου αρέσουν",
+       "en": "I like (several things)",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d1-03",
+       "el": "σου αρέσει;",
+       "en": "do you like it?",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d1-04",
+       "el": "δεν μου αρέσει",
+       "en": "I don't like it",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d1-05",
+       "el": "αγαπάω",
+       "en": "I love",
+       "type": "word"
+      },
+      {
+       "id": "w03d1-06",
+       "el": "το κρέας",
+       "en": "meat",
+       "type": "word"
+      },
+      {
+       "id": "w03d1-07",
+       "el": "το ψάρι",
+       "en": "fish",
+       "type": "word"
+      },
+      {
+       "id": "w03d1-08",
+       "el": "η σαλάτα",
+       "en": "salad",
+       "type": "word"
+      },
+      {
+       "id": "w03d1-09",
+       "el": "τα λαχανικά",
+       "en": "vegetables",
+       "type": "word"
+      },
+      {
+       "id": "w03d1-10",
+       "el": "τα φρούτα",
+       "en": "fruit",
+       "type": "word"
+      },
+      {
+       "id": "w03d1-11",
+       "el": "το τυρί",
+       "en": "cheese",
+       "type": "word"
+      },
+      {
+       "id": "w03d1-12",
+       "el": "το κρασί",
+       "en": "wine",
+       "type": "word"
+      },
+      {
+       "id": "w03d1-13",
+       "el": "το γλυκό",
+       "en": "dessert, something sweet",
+       "type": "word"
+      },
+      {
+       "id": "w03d1-14",
+       "el": "πάρα πολύ",
+       "en": "very much, a lot",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Find out three foods a relative loves and one they can't stand; tell them yours.",
+     "talk": "γιαγιά Μαρία plans the week's cooking and asks what you like and don't like.",
+     "write": "A text to γιαγιά: two foods you like, one you don't.",
+     "read": "γιαγιά's shopping note.",
+     "id": "w03d1",
+     "recycle": {
+      "days": [
+       "w02d4",
+       "w02d2",
+       "w01d1"
+      ],
+      "grammar": [
+       "g-w02d4",
+       "g-w02d2",
+       "g-w01d1"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "A coffee to order",
+     "scenario": "A café in Κουκάκι. Κρις orders from Κατερίνα, the barista, using εσείς.",
+     "canDo": "I can order a coffee the Athenian way, ask the price and pay.",
+     "grammar": {
+      "id": "g-w03d2",
+      "title": "The thing you want changes: ο → τον, ένας → έναν",
+      "note": "ο καφές, but θέλω έναν καφέ; ο λογαριασμός, but τον λογαριασμό, παρακαλώ. η → την, μία → μία; το and ένα do not change."
+     },
+     "items": [
+      {
+       "id": "w03d2-01",
+       "el": "θα ήθελα",
+       "en": "I would like",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d2-02",
+       "el": "έναν φρέντο εσπρέσο",
+       "en": "a freddo espresso (iced espresso)",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d2-03",
+       "el": "σκέτο, μέτριο, γλυκό",
+       "en": "no sugar, medium, sweet (how you take your coffee)",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d2-04",
+       "el": "τι θα πάρετε;",
+       "en": "what will you have?",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d2-05",
+       "el": "κάτι άλλο;",
+       "en": "anything else?",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d2-06",
+       "el": "τίποτα άλλο",
+       "en": "nothing else",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d2-07",
+       "el": "πόσο κάνει;",
+       "en": "how much is it?",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d2-08",
+       "el": "τον λογαριασμό, παρακαλώ",
+       "en": "the bill, please",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d2-09",
+       "el": "ορίστε",
+       "en": "here you are",
+       "type": "word"
+      },
+      {
+       "id": "w03d2-10",
+       "el": "ευρώ",
+       "en": "euro, euros",
+       "type": "word"
+      },
+      {
+       "id": "w03d2-11",
+       "el": "με κάρτα",
+       "en": "by card",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d2-12",
+       "el": "μετρητά",
+       "en": "cash",
+       "type": "word"
+      },
+      {
+       "id": "w03d2-13",
+       "el": "ένα λεπτό",
+       "en": "one moment",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d2-14",
+       "el": "για εδώ ή πακέτο;",
+       "en": "to have here or to take away?",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Play café with a relative: they are the waiter, you order two things, ask the price and pay.",
+     "talk": "Κατερίνα, a barista in Κουκάκι (εσείς): take your order, ask how sweet, here or takeaway, card or cash.",
+     "write": "A text to a cousin: I'm at the café, do you want a coffee?",
+     "read": "A café price board.",
+     "id": "w03d2",
+     "recycle": {
+      "days": [
+       "w02d5",
+       "w02d3",
+       "w01d2"
+      ],
+      "grammar": [
+       "g-w02d5",
+       "g-w02d3",
+       "g-w01d2"
+      ]
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "At the taverna",
+     "scenario": "The family goes to a taverna in Παγκράτι. θείος Νίκος orders for everyone and asks Κρις what he wants.",
+     "canDo": "I can ask for a table, say what I eat and drink, and order for myself.",
+     "grammar": {
+      "id": "g-w03d3",
+      "title": "-άω verbs: μιλάω, μιλάς, μιλάει, μιλάμε, μιλάτε, μιλάνε",
+      "note": "Same pattern: πεινάω, διψάω, αγαπάω, ρωτάω, ξυπνάω. τρώω looks irregular: τρώω, τρως, τρώει, τρώμε, τρώτε, τρώνε. πίνω is a plain -ω verb: πίνω, πίνεις, πίνει."
+     },
+     "items": [
+      {
+       "id": "w03d3-01",
+       "el": "μιλάς ελληνικά;",
+       "en": "do you speak Greek?",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d3-02",
+       "el": "μιλάμε",
+       "en": "we speak, we talk",
+       "type": "word"
+      },
+      {
+       "id": "w03d3-03",
+       "el": "ρωτάω",
+       "en": "I ask",
+       "type": "word"
+      },
+      {
+       "id": "w03d3-04",
+       "el": "διψάω",
+       "en": "I'm thirsty",
+       "type": "word"
+      },
+      {
+       "id": "w03d3-05",
+       "el": "τρώω",
+       "en": "I eat",
+       "type": "word"
+      },
+      {
+       "id": "w03d3-06",
+       "el": "πίνω",
+       "en": "I drink",
+       "type": "word"
+      },
+      {
+       "id": "w03d3-07",
+       "el": "η ταβέρνα",
+       "en": "taverna",
+       "type": "word"
+      },
+      {
+       "id": "w03d3-08",
+       "el": "το τραπέζι",
+       "en": "table",
+       "type": "word"
+      },
+      {
+       "id": "w03d3-09",
+       "el": "ένα τραπέζι για τέσσερις",
+       "en": "a table for four",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d3-10",
+       "el": "ο κατάλογος",
+       "en": "menu",
+       "type": "word"
+      },
+      {
+       "id": "w03d3-11",
+       "el": "τι θα φάμε;",
+       "en": "what shall we eat?",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d3-12",
+       "el": "για μένα",
+       "en": "for me",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d3-13",
+       "el": "η μπίρα",
+       "en": "beer",
+       "type": "word"
+      },
+      {
+       "id": "w03d3-14",
+       "el": "για όλους",
+       "en": "for everyone",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Ask a relative what the family always orders at a taverna and learn the names of two dishes.",
+     "talk": "θείος Νίκος at the taverna asks what you eat, what you drink, and orders far too much.",
+     "write": "A text inviting an uncle to a taverna.",
+     "read": "A short taverna menu.",
+     "id": "w03d3",
+     "recycle": {
+      "days": [
+       "w03d1",
+       "w02d4",
+       "w01d3"
+      ],
+      "grammar": [
+       "g-w03d1",
+       "g-w02d4",
+       "g-w01d3"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "Hot, cold, big, small",
+     "scenario": "On the balcony, θεία Ελένη and Κρις talk about the weather, the flat, the coffee.",
+     "canDo": "I can describe things and people with common adjectives that agree.",
+     "grammar": {
+      "id": "g-w03d4",
+      "title": "Describing words follow the noun's gender: καλός, καλή, καλό",
+      "note": "ο καφές είναι ζεστός, η σαλάτα είναι φρέσκια, το νερό είναι κρύο. Most go -ος, -η, -ο; a few go -ος, -α/-ια, -ο."
+     },
+     "items": [
+      {
+       "id": "w03d4-01",
+       "el": "καλός, καλή, καλό",
+       "en": "good",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-02",
+       "el": "μεγάλος",
+       "en": "big; older",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-03",
+       "el": "μικρός",
+       "en": "small; younger",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-04",
+       "el": "ζεστός",
+       "en": "hot, warm",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-05",
+       "el": "κρύος",
+       "en": "cold",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-06",
+       "el": "φρέσκος",
+       "en": "fresh",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-07",
+       "el": "ακριβός",
+       "en": "expensive",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-08",
+       "el": "φτηνός",
+       "en": "cheap",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-09",
+       "el": "καινούργιος",
+       "en": "new",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-10",
+       "el": "παλιός",
+       "en": "old (things)",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-11",
+       "el": "όμορφος",
+       "en": "beautiful",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-12",
+       "el": "ο καιρός",
+       "en": "weather",
+       "type": "word"
+      },
+      {
+       "id": "w03d4-13",
+       "el": "κάνει ζέστη",
+       "en": "it's hot (weather)",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d4-14",
+       "el": "κάνει κρύο",
+       "en": "it's cold (weather)",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d4-15",
+       "el": "κρυώνω",
+       "en": "I'm cold (a person)",
+       "type": "word"
+      }
+     ],
+     "mission": "Describe three things in the room to a relative; ask them to describe the weather where they are.",
+     "talk": "θεία Ελένη on the balcony: the weather, her flat, the neighbourhood; she asks about your home.",
+     "write": "A text about today's weather and your coffee.",
+     "read": "A short description of θεία Ελένη's flat.",
+     "id": "w03d4",
+     "recycle": {
+      "days": [
+       "w03d2",
+       "w02d5",
+       "w01d4"
+      ],
+      "grammar": [
+       "g-w03d2",
+       "g-w02d5",
+       "g-w01d4"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "lesson",
+     "title": "At the street market",
+     "scenario": "Saturday at the λαϊκή (street market) with γιαγιά Μαρία. Κρις does the buying.",
+     "canDo": "I can buy food by weight and number, and ask prices of several things.",
+     "grammar": {
+      "id": "g-w03d5",
+      "title": "More than one: ο → οι, η → οι, το → τα",
+      "note": "οι ντομάτες, οι ελιές, τα αυγά, τα πορτοκάλια. After a verb: τους, τις, τα. πόσο κάνει; for one thing, πόσο κάνουν; for several."
+     },
+     "items": [
+      {
+       "id": "w03d5-01",
+       "el": "οι ντομάτες",
+       "en": "tomatoes",
+       "type": "word"
+      },
+      {
+       "id": "w03d5-02",
+       "el": "τα πορτοκάλια",
+       "en": "oranges",
+       "type": "word"
+      },
+      {
+       "id": "w03d5-03",
+       "el": "τα αυγά",
+       "en": "eggs",
+       "type": "word"
+      },
+      {
+       "id": "w03d5-04",
+       "el": "οι ελιές",
+       "en": "olives",
+       "type": "word"
+      },
+      {
+       "id": "w03d5-05",
+       "el": "το λάδι",
+       "en": "oil (olive oil)",
+       "type": "word"
+      },
+      {
+       "id": "w03d5-06",
+       "el": "ένα κιλό",
+       "en": "a kilo",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d5-07",
+       "el": "μισό κιλό",
+       "en": "half a kilo",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d5-08",
+       "el": "πόσο κάνουν;",
+       "en": "how much are they?",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d5-09",
+       "el": "ο φούρνος",
+       "en": "bakery; oven",
+       "type": "word"
+      },
+      {
+       "id": "w03d5-10",
+       "el": "η λαϊκή",
+       "en": "street market",
+       "type": "word"
+      },
+      {
+       "id": "w03d5-11",
+       "el": "το περίπτερο",
+       "en": "kiosk",
+       "type": "word"
+      },
+      {
+       "id": "w03d5-12",
+       "el": "το σούπερ μάρκετ",
+       "en": "supermarket",
+       "type": "chunk"
+      },
+      {
+       "id": "w03d5-13",
+       "el": "αυτά",
+       "en": "these; that's all",
+       "type": "word"
+      },
+      {
+       "id": "w03d5-14",
+       "el": "όλα",
+       "en": "everything, all",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask a relative to dictate a five-item shopping list in Greek; read it back with quantities.",
+     "talk": "A stallholder at the λαϊκή (εσείς): buy three things by the kilo, ask prices, say that's all.",
+     "write": "A shopping list of six things with quantities.",
+     "read": "γιαγιά's list for the market.",
+     "id": "w03d5",
+     "recycle": {
+      "days": [
+       "w03d3",
+       "w03d1",
+       "w01d5"
+      ],
+      "grammar": [
+       "g-w03d3",
+       "g-w03d1",
+       "g-w01d5"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "Week 3 review and mini-test",
+     "scenario": "A full Saturday: market in the morning, coffee at noon, taverna at night.",
+     "canDo": "I can get through a café, a market stall and a taverna in Greek, politely.",
+     "test": "Listening: 6 items. Speaking: 8 cues. Reading: a menu with 4 questions. Writing: a short invitation to eat out.",
+     "mission": "Order a real coffee or meal in Greek, or role-play the whole order with a relative as the waiter.",
+     "talk": "One long outing with θεία Ελένη: choose a café, order, then decide where to eat tonight.",
+     "write": "A message to the family: where to eat on Saturday and what you like there.",
+     "read": "A short review of a neighbourhood taverna.",
+     "id": "w03d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w03d1",
+       "w03d2",
+       "w03d3",
+       "w03d4",
+       "w03d5"
+      ],
+      "grammar": [
+       "g-w03d1",
+       "g-w03d2",
+       "g-w03d3",
+       "g-w03d4",
+       "g-w03d5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "title": "Πάμε;",
+   "en": "Plans and arranging to meet",
+   "focus": "Say what you want to, can and must do, talk about the future, and arrange a family meal: day, time, place, who brings what. Ends with the first checkpoint.",
+   "grammarWhy": "να and θα are among the most frequent words in spoken Greek, and arranging a family dinner is one of the final-call tasks. The verb forms after να and θα are learned first as whole phrases (να πάω, θα έρθω); the system behind them is explained in week 6.",
+   "greekShare": 25,
+   "translit": false,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "The days of the week",
+     "scenario": "θεία Ελένη goes through her week on the wall calendar to find a free day.",
+     "canDo": "I can name the days and say on which day something happens.",
+     "grammar": {
+      "id": "g-w04d1",
+      "title": "'On Monday' is just την / το + day: τη Δευτέρα, το Σάββατο",
+      "note": "No word for 'on'. κάθε Κυριακή = every Sunday. Days are feminine except το Σάββατο."
+     },
+     "items": [
+      {
+       "id": "w04d1-01",
+       "el": "η Δευτέρα",
+       "en": "Monday",
+       "type": "word"
+      },
+      {
+       "id": "w04d1-02",
+       "el": "η Τρίτη",
+       "en": "Tuesday",
+       "type": "word"
+      },
+      {
+       "id": "w04d1-03",
+       "el": "η Τετάρτη",
+       "en": "Wednesday",
+       "type": "word"
+      },
+      {
+       "id": "w04d1-04",
+       "el": "η Πέμπτη",
+       "en": "Thursday",
+       "type": "word"
+      },
+      {
+       "id": "w04d1-05",
+       "el": "η Παρασκευή",
+       "en": "Friday",
+       "type": "word"
+      },
+      {
+       "id": "w04d1-06",
+       "el": "το Σάββατο",
+       "en": "Saturday",
+       "type": "word"
+      },
+      {
+       "id": "w04d1-07",
+       "el": "η Κυριακή",
+       "en": "Sunday",
+       "type": "word"
+      },
+      {
+       "id": "w04d1-08",
+       "el": "το Σαββατοκύριακο",
+       "en": "weekend",
+       "type": "word"
+      },
+      {
+       "id": "w04d1-09",
+       "el": "η εβδομάδα",
+       "en": "week",
+       "type": "word"
+      },
+      {
+       "id": "w04d1-10",
+       "el": "τι μέρα είναι σήμερα;",
+       "en": "what day is it today?",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d1-11",
+       "el": "μεθαύριο",
+       "en": "the day after tomorrow",
+       "type": "word"
+      },
+      {
+       "id": "w04d1-12",
+       "el": "απόψε",
+       "en": "tonight",
+       "type": "word"
+      },
+      {
+       "id": "w04d1-13",
+       "el": "ελεύθερος",
+       "en": "free (not busy)",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask a relative what they do on three different days of the week.",
+     "talk": "θεία Ελένη asks what you do each day this week and tells you her fixed habits.",
+     "write": "Your week in four lines: day + what you do.",
+     "read": "θεία Ελένη's weekly routine.",
+     "id": "w04d1",
+     "recycle": {
+      "days": [
+       "w03d4",
+       "w03d2",
+       "w02d1"
+      ],
+      "grammar": [
+       "g-w03d4",
+       "g-w03d2",
+       "g-w02d1"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "I want to, I can, I must",
+     "scenario": "ξαδέρφη Δάφνη calls: does Κρις want to go for a coffee? He can, but he must work first.",
+     "canDo": "I can say what I want to do, can do and have to do.",
+     "grammar": {
+      "id": "g-w04d2",
+      "title": "να + verb where English uses 'to': θέλω να πάω",
+      "note": "Greek has no infinitive. Both verbs take the person: θέλω να πάω, θέλεις να πας. πρέπει never changes: πρέπει να φύγω."
+     },
+     "items": [
+      {
+       "id": "w04d2-01",
+       "el": "θέλω να πάω",
+       "en": "I want to go",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d2-02",
+       "el": "μπορώ",
+       "en": "I can",
+       "type": "word"
+      },
+      {
+       "id": "w04d2-03",
+       "el": "μπορείς;",
+       "en": "can you?",
+       "type": "word"
+      },
+      {
+       "id": "w04d2-04",
+       "el": "δεν μπορώ",
+       "en": "I can't",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d2-05",
+       "el": "πρέπει να",
+       "en": "must, have to",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d2-06",
+       "el": "να έρθω",
+       "en": "(to) come",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d2-07",
+       "el": "να φύγω",
+       "en": "(to) leave",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d2-08",
+       "el": "να φάω",
+       "en": "(to) eat",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d2-09",
+       "el": "να πιω",
+       "en": "(to) drink",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d2-10",
+       "el": "να δω",
+       "en": "(to) see",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d2-11",
+       "el": "θέλω να σε δω",
+       "en": "I want to see you",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d2-12",
+       "el": "θέλεις να πάμε για καφέ;",
+       "en": "do you want to go for a coffee?",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d2-13",
+       "el": "μαζί",
+       "en": "together",
+       "type": "word"
+      },
+      {
+       "id": "w04d2-14",
+       "el": "πρώτα",
+       "en": "first",
+       "type": "word"
+      }
+     ],
+     "mission": "Tell a relative one thing you want to do, one you can't and one you must do today.",
+     "talk": "ξαδέρφη Δάφνη, your cousin, 30, from Κουκάκι: she suggests things to do; say what you want, can and must do.",
+     "write": "A text to a cousin: I want to come but I have to work first.",
+     "read": "A text exchange between Δάφνη and Κρις.",
+     "id": "w04d2",
+     "recycle": {
+      "days": [
+       "w03d5",
+       "w03d3",
+       "w02d2"
+      ],
+      "grammar": [
+       "g-w03d5",
+       "g-w03d3",
+       "g-w02d2"
+      ]
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "Tomorrow and later",
+     "scenario": "On the phone with παππούς Γιώργος about tomorrow's visit.",
+     "canDo": "I can say what I will do and promise to call or come.",
+     "grammar": {
+      "id": "g-w04d3",
+      "title": "θα + verb = will: θα πάω, θα έρθω, θα δούμε",
+      "note": "The verb after θα looks the same as after να. Negative: δεν goes before θα: δεν θα πάω = I won't go."
+     },
+     "items": [
+      {
+       "id": "w04d3-01",
+       "el": "θα πάω",
+       "en": "I will go",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-02",
+       "el": "θα έρθω",
+       "en": "I will come",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-03",
+       "el": "θα έρθεις;",
+       "en": "will you come?",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-04",
+       "el": "θα είμαι",
+       "en": "I will be",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-05",
+       "el": "θα κάνω",
+       "en": "I will do",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-06",
+       "el": "θα φάμε",
+       "en": "we will eat",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-07",
+       "el": "θα δούμε",
+       "en": "we'll see",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-08",
+       "el": "θα σε πάρω τηλέφωνο",
+       "en": "I'll call you",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-09",
+       "el": "τα λέμε",
+       "en": "see you, talk soon",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-10",
+       "el": "τα λέμε αύριο",
+       "en": "see you tomorrow",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-11",
+       "el": "σε λίγο",
+       "en": "in a little while",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-12",
+       "el": "την άλλη εβδομάδα",
+       "en": "next week",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d3-13",
+       "el": "ίσως",
+       "en": "maybe",
+       "type": "word"
+      },
+      {
+       "id": "w04d3-14",
+       "el": "σίγουρα",
+       "en": "definitely, for sure",
+       "type": "word"
+      }
+     ],
+     "mission": "Tell a relative three things you will do this week and promise to call on a specific day.",
+     "talk": "παππούς Γιώργος on the phone asks what you will do tomorrow and when you will come to see him.",
+     "write": "A text: I'll come tomorrow afternoon, I'll call you first.",
+     "read": "A voicemail from παππούς written out.",
+     "id": "w04d3",
+     "recycle": {
+      "days": [
+       "w04d1",
+       "w03d4",
+       "w02d3"
+      ],
+      "grammar": [
+       "g-w04d1",
+       "g-w03d4",
+       "g-w02d3"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "Let's all eat together",
+     "scenario": "Κρις and θεία Ελένη plan a family dinner: which day, what time, whose house, who brings what.",
+     "canDo": "I can suggest a family meal and agree on the day, the time and the place.",
+     "grammar": {
+      "id": "g-w04d4",
+      "title": "Suggesting: πάμε; / τι λες να…; / να + we-form;",
+      "note": "πάμε για φαγητό; τι λες να φάμε μαζί; να έρθω στις οχτώ; A να-question asks 'shall I / shall we'."
+     },
+     "items": [
+      {
+       "id": "w04d4-01",
+       "el": "τι λες;",
+       "en": "what do you say?",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d4-02",
+       "el": "τι λες να φάμε όλοι μαζί;",
+       "en": "how about we all eat together?",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d4-03",
+       "el": "πάμε;",
+       "en": "shall we go?",
+       "type": "word"
+      },
+      {
+       "id": "w04d4-04",
+       "el": "τι ώρα;",
+       "en": "what time?",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d4-05",
+       "el": "πού θα βρεθούμε;",
+       "en": "where shall we meet?",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d4-06",
+       "el": "στο σπίτι μου",
+       "en": "at my place",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d4-07",
+       "el": "έλα σπίτι",
+       "en": "come over",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d4-08",
+       "el": "όλοι μαζί",
+       "en": "all together",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d4-09",
+       "el": "να κανονίσουμε",
+       "en": "let's arrange it",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d4-10",
+       "el": "ωραία ιδέα",
+       "en": "nice idea",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d4-11",
+       "el": "σύμφωνοι",
+       "en": "agreed",
+       "type": "word"
+      },
+      {
+       "id": "w04d4-12",
+       "el": "θα φέρω",
+       "en": "I'll bring",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d4-13",
+       "el": "τι να φέρω;",
+       "en": "what should I bring?",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d4-14",
+       "el": "το Σάββατο το βράδυ",
+       "en": "on Saturday evening",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Arrange something real with a relative in Greek: a call, a meal or a coffee, with day and time.",
+     "talk": "θεία Ελένη: plan a family dinner together; she changes the day once and asks what you will bring.",
+     "write": "A message to the family proposing a dinner: day, time, place.",
+     "read": "The family group chat arranging Sunday lunch.",
+     "id": "w04d4",
+     "recycle": {
+      "days": [
+       "w04d2",
+       "w03d5",
+       "w02d4"
+      ],
+      "grammar": [
+       "g-w04d2",
+       "g-w03d5",
+       "g-w02d4"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "lesson",
+     "title": "Yes, no, another time",
+     "scenario": "Three invitations in one afternoon: Κρις accepts one, refuses one kindly, and moves one.",
+     "canDo": "I can accept or turn down an invitation politely, give a reason, and say I'm running late.",
+     "grammar": {
+      "id": "g-w04d5",
+      "title": "Giving a reason: γιατί / επειδή; and turning it: αλλά",
+      "note": "Δεν μπορώ, γιατί έχω δουλειά. Θέλω να έρθω, αλλά δεν μπορώ. επειδή can also start the sentence."
+     },
+     "items": [
+      {
+       "id": "w04d5-01",
+       "el": "έρχομαι",
+       "en": "I'm coming",
+       "type": "word"
+      },
+      {
+       "id": "w04d5-02",
+       "el": "έρχεσαι;",
+       "en": "are you coming?",
+       "type": "word"
+      },
+      {
+       "id": "w04d5-03",
+       "el": "βέβαια",
+       "en": "of course",
+       "type": "word"
+      },
+      {
+       "id": "w04d5-04",
+       "el": "μια χαρά",
+       "en": "great, just fine",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d5-05",
+       "el": "τέλεια",
+       "en": "perfect",
+       "type": "word"
+      },
+      {
+       "id": "w04d5-06",
+       "el": "δυστυχώς",
+       "en": "unfortunately",
+       "type": "word"
+      },
+      {
+       "id": "w04d5-07",
+       "el": "έχω δουλειά",
+       "en": "I'm busy, I have work",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d5-08",
+       "el": "άλλη φορά",
+       "en": "another time",
+       "type": "chunk"
+      },
+      {
+       "id": "w04d5-09",
+       "el": "κρίμα",
+       "en": "what a pity",
+       "type": "word"
+      },
+      {
+       "id": "w04d5-10",
+       "el": "αλλά",
+       "en": "but",
+       "type": "word"
+      },
+      {
+       "id": "w04d5-11",
+       "el": "επειδή",
+       "en": "because",
+       "type": "word"
+      },
+      {
+       "id": "w04d5-12",
+       "el": "άργησα",
+       "en": "I'm late",
+       "type": "word"
+      },
+      {
+       "id": "w04d5-13",
+       "el": "περίμενε",
+       "en": "wait",
+       "type": "word"
+      },
+      {
+       "id": "w04d5-14",
+       "el": "φτάνω σε πέντε λεπτά",
+       "en": "I'll be there in five minutes",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Have a relative invite you to three things; accept one, refuse one with a reason, move one to another day.",
+     "talk": "ξαδέρφη Δάφνη invites you out tonight, tomorrow and on Sunday; you can only do one. She is also late.",
+     "write": "A kind refusal by text with a reason and another day.",
+     "read": "Three short invitations and their replies.",
+     "id": "w04d5",
+     "recycle": {
+      "days": [
+       "w04d3",
+       "w04d1",
+       "w02d5"
+      ],
+      "grammar": [
+       "g-w04d3",
+       "g-w04d1",
+       "g-w02d5"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "Week 4 review and Checkpoint 1",
+     "scenario": "A month in: Κρις arranges Sunday lunch with the whole family by phone.",
+     "canDo": "I can hold a five-minute conversation about myself, food and plans, and arrange a meeting.",
+     "test": "Checkpoint 1 (file checkpoint-1): listening, speaking, reading and writing on weeks 1 to 4, scored per skill.",
+     "mission": "A five-minute call in Greek with a relative that ends with a real arrangement; they name two things to fix.",
+     "talk": "θεία Ελένη: a full catch-up, then arrange Sunday lunch with day, time, place and what each brings.",
+     "write": "A message confirming the lunch arrangement.",
+     "read": "An invitation message from θείος Νίκος.",
+     "id": "w04d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w04d1",
+       "w04d2",
+       "w04d3",
+       "w04d4",
+       "w04d5"
+      ],
+      "grammar": [
+       "g-w04d1",
+       "g-w04d2",
+       "g-w04d3",
+       "g-w04d4",
+       "g-w04d5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "title": "Τι έκανες χθες;",
+   "en": "Yesterday and the past",
+   "focus": "Say where you were, what you did, ate, saw and bought, in order, and ask others about their day and their news.",
+   "grammarWhy": "'What did you do yesterday' is a final-call task and the daily question from relatives. The handful of irregular pasts (πήγα, έφαγα, είδα, ήρθα, είπα) are the most frequent, so they come before the regular -σα pattern.",
+   "greekShare": 30,
+   "translit": false,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "I was, I had",
+     "scenario": "γιαγιά Μαρία asks where Κρις was yesterday, because she called and he didn't answer.",
+     "canDo": "I can say where I was and how something was.",
+     "grammar": {
+      "id": "g-w05d1",
+      "title": "Past of είμαι and έχω: ήμουν, ήσουν, ήταν; είχα, είχες, είχε",
+      "note": "ήμουν I was, ήσουν you were, ήταν he / she / it was and they were, ήμασταν we were. είχα I had."
+     },
+     "items": [
+      {
+       "id": "w05d1-01",
+       "el": "χθες",
+       "en": "yesterday",
+       "type": "word"
+      },
+      {
+       "id": "w05d1-02",
+       "el": "ήμουν",
+       "en": "I was",
+       "type": "word"
+      },
+      {
+       "id": "w05d1-03",
+       "el": "ήσουν;",
+       "en": "were you?",
+       "type": "word"
+      },
+      {
+       "id": "w05d1-04",
+       "el": "ήταν",
+       "en": "he / she / it was; they were",
+       "type": "word"
+      },
+      {
+       "id": "w05d1-05",
+       "el": "ήμασταν",
+       "en": "we were",
+       "type": "word"
+      },
+      {
+       "id": "w05d1-06",
+       "el": "είχα",
+       "en": "I had",
+       "type": "word"
+      },
+      {
+       "id": "w05d1-07",
+       "el": "είχε",
+       "en": "he / she had; there was",
+       "type": "word"
+      },
+      {
+       "id": "w05d1-08",
+       "el": "πού ήσουν;",
+       "en": "where were you?",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d1-09",
+       "el": "πώς ήταν;",
+       "en": "how was it?",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d1-10",
+       "el": "ήταν ωραία",
+       "en": "it was nice",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d1-11",
+       "el": "προχθές",
+       "en": "the day before yesterday",
+       "type": "word"
+      },
+      {
+       "id": "w05d1-12",
+       "el": "πέρσι",
+       "en": "last year",
+       "type": "word"
+      },
+      {
+       "id": "w05d1-13",
+       "el": "πριν από δύο μέρες",
+       "en": "two days ago",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Ask a relative where they were yesterday and how it was; tell them the same about you.",
+     "talk": "γιαγιά Μαρία asks where you were yesterday, with whom, and how it was.",
+     "write": "A text: sorry, yesterday I was at work, I had a lot to do.",
+     "read": "A missed-call message from γιαγιά.",
+     "id": "w05d1",
+     "recycle": {
+      "days": [
+       "w04d4",
+       "w04d2",
+       "w03d1"
+      ],
+      "grammar": [
+       "g-w04d4",
+       "g-w04d2",
+       "g-w03d1"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "I went, I ate, I saw",
+     "scenario": "Monday coffee with θεία Ελένη: what did everyone do at the weekend?",
+     "canDo": "I can say where I went, what I ate and drank, who I saw, and ask 'what did you do?'",
+     "grammar": {
+      "id": "g-w05d2",
+      "title": "The most used pasts are irregular: πήγα, έφαγα, ήπια, είδα, ήρθα, είπα",
+      "note": "One set of endings for almost every past (ήμουν is the exception): -α, -ες, -ε, -αμε, -ατε, -αν. πήγα, πήγες, πήγε, πήγαμε."
+     },
+     "items": [
+      {
+       "id": "w05d2-01",
+       "el": "τι έκανες χθες;",
+       "en": "what did you do yesterday?",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d2-02",
+       "el": "έκανα",
+       "en": "I did, I made",
+       "type": "word"
+      },
+      {
+       "id": "w05d2-03",
+       "el": "πήγα",
+       "en": "I went",
+       "type": "word"
+      },
+      {
+       "id": "w05d2-04",
+       "el": "πήγες;",
+       "en": "did you go?",
+       "type": "word"
+      },
+      {
+       "id": "w05d2-05",
+       "el": "πήγαμε",
+       "en": "we went",
+       "type": "word"
+      },
+      {
+       "id": "w05d2-06",
+       "el": "έφαγα",
+       "en": "I ate",
+       "type": "word"
+      },
+      {
+       "id": "w05d2-07",
+       "el": "ήπια",
+       "en": "I drank",
+       "type": "word"
+      },
+      {
+       "id": "w05d2-08",
+       "el": "είδα",
+       "en": "I saw",
+       "type": "word"
+      },
+      {
+       "id": "w05d2-09",
+       "el": "ήρθα",
+       "en": "I came",
+       "type": "word"
+      },
+      {
+       "id": "w05d2-10",
+       "el": "είπα",
+       "en": "I said",
+       "type": "word"
+      },
+      {
+       "id": "w05d2-11",
+       "el": "τίποτα",
+       "en": "nothing; anything",
+       "type": "word"
+      },
+      {
+       "id": "w05d2-12",
+       "el": "δεν έκανα τίποτα",
+       "en": "I didn't do anything",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d2-13",
+       "el": "πού πήγες;",
+       "en": "where did you go?",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d2-14",
+       "el": "με ποιον;",
+       "en": "with whom?",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Ask a relative five past questions (where did you go, what did you eat, who did you see…) and answer theirs.",
+     "talk": "θεία Ελένη wants every detail of your weekend: where, with whom, what you ate.",
+     "write": "A text about what you did on Saturday in three sentences.",
+     "read": "ξαδέρφη Δάφνη's weekend in a few lines.",
+     "id": "w05d2",
+     "recycle": {
+      "days": [
+       "w04d5",
+       "w04d3",
+       "w03d2"
+      ],
+      "grammar": [
+       "g-w04d5",
+       "g-w04d3",
+       "g-w03d2"
+      ]
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "I worked, I bought, I paid",
+     "scenario": "θείος Νίκος asks about Κρις's working day and what he bought in town.",
+     "canDo": "I can talk about a normal day in the past with regular verbs.",
+     "grammar": {
+      "id": "g-w05d3",
+      "title": "The regular past: a σ sound before the ending, and the stress jumps back",
+      "note": "αγοράζω → αγόρασα, μιλάω → μίλησα, πληρώνω → πλήρωσα; with π, β, φ, ευ the σ shows as ψ: δουλεύω → δούλεψα. The stress sits on the third syllable from the end."
+     },
+     "items": [
+      {
+       "id": "w05d3-01",
+       "el": "δούλεψα",
+       "en": "I worked",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-02",
+       "el": "μίλησα",
+       "en": "I spoke, I talked",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-03",
+       "el": "αγοράζω",
+       "en": "I buy",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-04",
+       "el": "αγόρασα",
+       "en": "I bought",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-05",
+       "el": "πληρώνω",
+       "en": "I pay",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-06",
+       "el": "πλήρωσα",
+       "en": "I paid",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-07",
+       "el": "τελείωσα",
+       "en": "I finished",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-08",
+       "el": "άρχισα",
+       "en": "I started",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-09",
+       "el": "ρώτησα",
+       "en": "I asked",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-10",
+       "el": "ξύπνησα",
+       "en": "I woke up",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-11",
+       "el": "κοιμήθηκα",
+       "en": "I slept",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-12",
+       "el": "έμεινα",
+       "en": "I stayed",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-13",
+       "el": "περίμενα",
+       "en": "I waited",
+       "type": "word"
+      },
+      {
+       "id": "w05d3-14",
+       "el": "όλη μέρα",
+       "en": "all day",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Tell a relative about your working day yesterday in five past-tense sentences; ask about theirs.",
+     "talk": "θείος Νίκος asks when you woke up, how long you worked, what you bought and how much you paid.",
+     "write": "Yesterday's working day in four lines.",
+     "read": "θείος Νίκος's Monday.",
+     "id": "w05d3",
+     "recycle": {
+      "days": [
+       "w05d1",
+       "w04d4",
+       "w03d3"
+      ],
+      "grammar": [
+       "g-w05d1",
+       "g-w04d4",
+       "g-w03d3"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "First, then, in the end",
+     "scenario": "παππούς Γιώργος wants yesterday told properly, from the morning to the night.",
+     "canDo": "I can tell my day in order, linking the steps.",
+     "grammar": {
+      "id": "g-w05d4",
+      "title": "Putting a story in order: πρώτα, μετά, ύστερα, στο τέλος",
+      "note": "Past questions and negatives work like the present: Πήγες; Δεν πήγα. The order words usually start the sentence."
+     },
+     "items": [
+      {
+       "id": "w05d4-01",
+       "el": "ύστερα",
+       "en": "then, afterwards",
+       "type": "word"
+      },
+      {
+       "id": "w05d4-02",
+       "el": "στο τέλος",
+       "en": "in the end",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d4-03",
+       "el": "πήρα",
+       "en": "I took, I got",
+       "type": "word"
+      },
+      {
+       "id": "w05d4-04",
+       "el": "πήρα τηλέφωνο τη μαμά μου",
+       "en": "I called my mum",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d4-05",
+       "el": "έδωσα",
+       "en": "I gave",
+       "type": "word"
+      },
+      {
+       "id": "w05d4-06",
+       "el": "έβαλα",
+       "en": "I put",
+       "type": "word"
+      },
+      {
+       "id": "w05d4-07",
+       "el": "βγήκα",
+       "en": "I went out",
+       "type": "word"
+      },
+      {
+       "id": "w05d4-08",
+       "el": "γύρισα σπίτι",
+       "en": "I came back home",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d4-09",
+       "el": "μαγείρεψα",
+       "en": "I cooked",
+       "type": "word"
+      },
+      {
+       "id": "w05d4-10",
+       "el": "διάβασα",
+       "en": "I read; I studied",
+       "type": "word"
+      },
+      {
+       "id": "w05d4-11",
+       "el": "έπαιξα",
+       "en": "I played",
+       "type": "word"
+      },
+      {
+       "id": "w05d4-12",
+       "el": "το πρωινό",
+       "en": "breakfast",
+       "type": "word"
+      },
+      {
+       "id": "w05d4-13",
+       "el": "το μεσημεριανό",
+       "en": "lunch",
+       "type": "word"
+      },
+      {
+       "id": "w05d4-14",
+       "el": "το βραδινό",
+       "en": "dinner",
+       "type": "word"
+      }
+     ],
+     "mission": "Tell a relative your whole yesterday in order, one minute, without English.",
+     "talk": "παππούς Γιώργος asks for your day step by step and keeps saying «και μετά;»",
+     "write": "Yesterday from morning to night in five linked sentences.",
+     "read": "γιαγιά Μαρία's Sunday, in order.",
+     "id": "w05d4",
+     "recycle": {
+      "days": [
+       "w05d2",
+       "w04d5",
+       "w03d4"
+      ],
+      "grammar": [
+       "g-w05d2",
+       "g-w04d5",
+       "g-w03d4"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "lesson",
+     "title": "What's new?",
+     "scenario": "A long call with θεία Ελένη, who has news about half the family.",
+     "canDo": "I can ask for and give news, and react to it.",
+     "grammar": {
+      "id": "g-w05d5",
+      "title": "People you see, call or meet take τον / την: είδα τον θείο, πήρα τη θεία",
+      "note": "ο θείος → τον θείο, ο ξάδερφος → τον ξάδερφο, η φίλη → τη φίλη. Names too: είδα τον Νίκο, την Ελένη."
+     },
+     "items": [
+      {
+       "id": "w05d5-01",
+       "el": "τι νέα;",
+       "en": "what's new?",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d5-02",
+       "el": "τα ίδια",
+       "en": "same as ever",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d5-03",
+       "el": "όλα καλά",
+       "en": "all good",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d5-04",
+       "el": "έμαθες τα νέα;",
+       "en": "did you hear the news?",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d5-05",
+       "el": "έμαθα",
+       "en": "I learned, I heard",
+       "type": "word"
+      },
+      {
+       "id": "w05d5-06",
+       "el": "ο φίλος, η φίλη",
+       "en": "friend",
+       "type": "word"
+      },
+      {
+       "id": "w05d5-07",
+       "el": "ο ξάδερφος, η ξαδέρφη",
+       "en": "cousin",
+       "type": "word"
+      },
+      {
+       "id": "w05d5-08",
+       "el": "ο αδερφός, η αδερφή",
+       "en": "brother, sister",
+       "type": "word"
+      },
+      {
+       "id": "w05d5-09",
+       "el": "γνώρισα",
+       "en": "I met (for the first time)",
+       "type": "word"
+      },
+      {
+       "id": "w05d5-10",
+       "el": "τα γενέθλια",
+       "en": "birthday",
+       "type": "word"
+      },
+      {
+       "id": "w05d5-11",
+       "el": "η γιορτή",
+       "en": "name day; celebration",
+       "type": "word"
+      },
+      {
+       "id": "w05d5-12",
+       "el": "πώς πέρασες;",
+       "en": "how was it? did you have a good time?",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d5-13",
+       "el": "πέρασα ωραία",
+       "en": "I had a nice time",
+       "type": "chunk"
+      },
+      {
+       "id": "w05d5-14",
+       "el": "αλήθεια;",
+       "en": "really?",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask a relative for the family news in Greek and react to each piece with a Greek word.",
+     "talk": "θεία Ελένη shares family news (a birthday, a new job, a visit) and asks for yours.",
+     "write": "A message with one piece of news about you and a question about theirs.",
+     "read": "θεία Ελένη's news message to the family.",
+     "id": "w05d5",
+     "recycle": {
+      "days": [
+       "w05d3",
+       "w05d1",
+       "w03d5"
+      ],
+      "grammar": [
+       "g-w05d3",
+       "g-w05d1",
+       "g-w03d5"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "Week 5 review and mini-test",
+     "scenario": "Sunday call with γιαγιά Μαρία: the whole week told in the past.",
+     "canDo": "I can tell what I did yesterday and last weekend, and ask others about theirs.",
+     "test": "Listening: 6 items on a past-tense story. Speaking: 8 cues. Reading: a short diary with 4 questions. Writing: yesterday in 40 words.",
+     "mission": "Tell a relative about your week in the past for two minutes; they stop you each time a past form is wrong.",
+     "talk": "γιαγιά Μαρία asks about each day of your week; then ask about hers.",
+     "write": "A 40-word message about your weekend.",
+     "read": "Κρις's diary page for Saturday.",
+     "id": "w05d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w05d1",
+       "w05d2",
+       "w05d3",
+       "w05d4",
+       "w05d5"
+      ],
+      "grammar": [
+       "g-w05d1",
+       "g-w05d2",
+       "g-w05d3",
+       "g-w05d4",
+       "g-w05d5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "title": "Το θέλω, θα το πάρω",
+   "en": "It, him, her; and the two verb stems",
+   "focus": "Use the small words for it, him, her, me and you, shop for clothes and gifts, and understand why Greek verbs have two forms (θα διαβάζω, θα διαβάσω).",
+   "grammarWhy": "Object pronouns are in the top fifty words of spoken Greek and sit before the verb, which English speakers get wrong for a long time, so they need many weeks of use. Aspect is explained only now, after he has already met both stems as phrases in weeks 4 and 5.",
+   "greekShare": 35,
+   "translit": false,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "It, him, her, me, you",
+     "scenario": "θεία Ελένη can't find her glasses, her phone or her keys. Κρις helps.",
+     "canDo": "I can refer to things and people with it, him, her, them, me and you.",
+     "grammar": {
+      "id": "g-w06d1",
+      "title": "με, σε, τον, την, το, τους, τις, τα go before the verb",
+      "note": "Το θέλω. Δεν το θέλω. Την είδα. Θα το πάρω. Θέλω να το δω. Only δεν, θα and να can stand in front of it."
+     },
+     "items": [
+      {
+       "id": "w06d1-01",
+       "el": "το θέλω",
+       "en": "I want it",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d1-02",
+       "el": "δεν το ξέρω",
+       "en": "I don't know it",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d1-03",
+       "el": "τον ξέρεις;",
+       "en": "do you know him?",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d1-04",
+       "el": "την είδα",
+       "en": "I saw her",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d1-05",
+       "el": "ακούω",
+       "en": "I hear, I listen",
+       "type": "word"
+      },
+      {
+       "id": "w06d1-06",
+       "el": "με ακούς;",
+       "en": "can you hear me?",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d1-07",
+       "el": "σε αγαπάω",
+       "en": "I love you",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d1-08",
+       "el": "πώς σε λένε;",
+       "en": "what's your name?",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d1-09",
+       "el": "με λένε Κρις",
+       "en": "my name is Chris",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d1-10",
+       "el": "βρίσκω",
+       "en": "I find",
+       "type": "word"
+      },
+      {
+       "id": "w06d1-11",
+       "el": "το βρήκα",
+       "en": "I found it",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d1-12",
+       "el": "το έχασα",
+       "en": "I lost it",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d1-13",
+       "el": "τα κλειδιά",
+       "en": "keys",
+       "type": "word"
+      },
+      {
+       "id": "w06d1-14",
+       "el": "τα γυαλιά",
+       "en": "glasses",
+       "type": "word"
+      }
+     ],
+     "mission": "Hide or point at five objects with a relative and talk about them using only το, τον, την, τα.",
+     "talk": "θεία Ελένη has lost three things; ask about each, say whether you saw it, found it or have it.",
+     "write": "A text: I found your keys, I have them, I'll bring them tomorrow.",
+     "read": "A note left on the kitchen table.",
+     "id": "w06d1",
+     "recycle": {
+      "days": [
+       "w05d4",
+       "w05d2",
+       "w04d1"
+      ],
+      "grammar": [
+       "g-w05d4",
+       "g-w05d2",
+       "g-w04d1"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "Clothes",
+     "scenario": "A clothes shop on Ερμού street. Κρις needs a shirt for the wedding; the assistant uses εσείς.",
+     "canDo": "I can ask for a size and a colour, try something on and say whether it fits.",
+     "grammar": {
+      "id": "g-w06d2",
+      "title": "'This shirt' = αυτό το πουκάμισο: αυτός keeps the article",
+      "note": "αυτός ο καφές, αυτή η τσάντα, αυτά τα παπούτσια. Colours agree like other describing words: άσπρο πουκάμισο, μαύρα παπούτσια."
+     },
+     "items": [
+      {
+       "id": "w06d2-01",
+       "el": "το μαγαζί",
+       "en": "shop",
+       "type": "word"
+      },
+      {
+       "id": "w06d2-02",
+       "el": "τα ρούχα",
+       "en": "clothes",
+       "type": "word"
+      },
+      {
+       "id": "w06d2-03",
+       "el": "το πουκάμισο",
+       "en": "shirt",
+       "type": "word"
+      },
+      {
+       "id": "w06d2-04",
+       "el": "το παντελόνι",
+       "en": "trousers",
+       "type": "word"
+      },
+      {
+       "id": "w06d2-05",
+       "el": "τα παπούτσια",
+       "en": "shoes",
+       "type": "word"
+      },
+      {
+       "id": "w06d2-06",
+       "el": "το μπουφάν",
+       "en": "jacket",
+       "type": "word"
+      },
+      {
+       "id": "w06d2-07",
+       "el": "ο γάμος",
+       "en": "wedding",
+       "type": "word"
+      },
+      {
+       "id": "w06d2-08",
+       "el": "το νούμερο",
+       "en": "size; number",
+       "type": "word"
+      },
+      {
+       "id": "w06d2-09",
+       "el": "μπορώ να το δοκιμάσω;",
+       "en": "can I try it on?",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d2-10",
+       "el": "μου κάνει",
+       "en": "it fits me",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d2-11",
+       "el": "δεν μου κάνει",
+       "en": "it doesn't fit me",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d2-12",
+       "el": "πιο μεγάλο",
+       "en": "bigger, a bigger one",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d2-13",
+       "el": "πιο μικρό",
+       "en": "smaller, a smaller one",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d2-14",
+       "el": "άσπρο, μαύρο",
+       "en": "white, black",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d2-15",
+       "el": "έχει έκπτωση;",
+       "en": "is there a discount?",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Describe what you are wearing to a relative and ask where they buy clothes.",
+     "talk": "A shop assistant on Ερμού (εσείς): you want a white shirt; the first is too small.",
+     "write": "A text to a cousin: I bought a shirt for the wedding; colour, price.",
+     "read": "A shop window notice with sale prices.",
+     "id": "w06d2",
+     "recycle": {
+      "days": [
+       "w05d5",
+       "w05d3",
+       "w04d2"
+      ],
+      "grammar": [
+       "g-w05d5",
+       "g-w05d3",
+       "g-w04d2"
+      ]
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "Two forms for every verb",
+     "scenario": "ξαδέρφη Δάφνη explains her new habits and tonight's plan; the same verbs appear in two shapes.",
+     "canDo": "I can choose between 'do it regularly' and 'do it once' after να and θα.",
+     "grammar": {
+      "id": "g-w06d3",
+      "title": "Ongoing or repeated = first form; one whole event = second form",
+      "note": "Θέλω να τρώω καλά (in general). Θέλω να φάω τώρα (once). Θα διαβάζω κάθε μέρα. Θα διαβάσω απόψε. The second form is the one you already know from the past: αγόρασα → να αγοράσω."
+     },
+     "items": [
+      {
+       "id": "w06d3-01",
+       "el": "αγοράζω → να αγοράσω",
+       "en": "buy: in general → once",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-02",
+       "el": "πληρώνω → να πληρώσω",
+       "en": "pay",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-03",
+       "el": "δουλεύω → να δουλέψω",
+       "en": "work",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-04",
+       "el": "μιλάω → να μιλήσω",
+       "en": "speak",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-05",
+       "el": "ρωτάω → να ρωτήσω",
+       "en": "ask",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-06",
+       "el": "παίρνω → να πάρω",
+       "en": "take",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-07",
+       "el": "δίνω → να δώσω",
+       "en": "give",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-08",
+       "el": "βλέπω → να δω",
+       "en": "see",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-09",
+       "el": "λέω → να πω",
+       "en": "say",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-10",
+       "el": "τρώω → να φάω",
+       "en": "eat",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-11",
+       "el": "πίνω → να πιω",
+       "en": "drink",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-12",
+       "el": "διαβάζω → να διαβάσω",
+       "en": "read, study",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d3-13",
+       "el": "συνήθως",
+       "en": "usually",
+       "type": "word"
+      },
+      {
+       "id": "w06d3-14",
+       "el": "μια φορά",
+       "en": "once, one time",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Tell a relative two things you want to do every day and two you want to do once this week.",
+     "talk": "ξαδέρφη Δάφνη talks about habits (every day) and plans for tonight (once); answer about both.",
+     "write": "Two lines: what you will do every day in Athens, and what you will do on the first evening.",
+     "read": "Δάφνη's new-year resolutions.",
+     "id": "w06d3",
+     "recycle": {
+      "days": [
+       "w06d1",
+       "w05d4",
+       "w04d3"
+      ],
+      "grammar": [
+       "g-w06d1",
+       "g-w05d4",
+       "g-w04d3"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "Always, never, sometimes",
+     "scenario": "θείος Νίκος and Κρις compare habits: coffee, sport, sleep, learning Greek.",
+     "canDo": "I can say how often I do things and what I will try or start to do.",
+     "grammar": {
+      "id": "g-w06d4",
+      "title": "Time words choose the form: κάθε μέρα, πάντα, συχνά → first; αύριο, απόψε, μια φορά → second",
+      "note": "ποτέ needs δεν: δεν πίνω ποτέ καφέ το βράδυ. να σου πω opens a remark: 'let me tell you'."
+     },
+     "items": [
+      {
+       "id": "w06d4-01",
+       "el": "πάντα",
+       "en": "always",
+       "type": "word"
+      },
+      {
+       "id": "w06d4-02",
+       "el": "ποτέ",
+       "en": "never; ever",
+       "type": "word"
+      },
+      {
+       "id": "w06d4-03",
+       "el": "συχνά",
+       "en": "often",
+       "type": "word"
+      },
+      {
+       "id": "w06d4-04",
+       "el": "μερικές φορές",
+       "en": "sometimes",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d4-05",
+       "el": "κάθε πότε;",
+       "en": "how often?",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d4-06",
+       "el": "να σου πω",
+       "en": "let me tell you; listen",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d4-07",
+       "el": "θα σου πω",
+       "en": "I'll tell you",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d4-08",
+       "el": "θα το δω",
+       "en": "I'll look at it",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d4-09",
+       "el": "θα το σκεφτώ",
+       "en": "I'll think about it",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d4-10",
+       "el": "ξεκινάω → να ξεκινήσω",
+       "en": "start, set off",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d4-11",
+       "el": "σταματάω → να σταματήσω",
+       "en": "stop",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d4-12",
+       "el": "προσπαθώ → να προσπαθήσω",
+       "en": "try",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d4-13",
+       "el": "μαθαίνω → να μάθω",
+       "en": "learn",
+       "type": "pattern"
+      },
+      {
+       "id": "w06d4-14",
+       "el": "θέλω να μάθω ελληνικά",
+       "en": "I want to learn Greek",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Ask a relative how often they do four things; say how often you do them.",
+     "talk": "θείος Νίκος compares habits with you and pushes you to promise one new habit.",
+     "write": "A text about your Greek study habit: how often, what you will try.",
+     "read": "A short magazine-style quiz about habits.",
+     "id": "w06d4",
+     "recycle": {
+      "days": [
+       "w06d2",
+       "w05d5",
+       "w04d4"
+      ],
+      "grammar": [
+       "g-w06d2",
+       "g-w05d5",
+       "g-w04d4"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "lesson",
+     "title": "Paying and small problems",
+     "scenario": "Buying a wedding gift in a shop in Κολωνάκι: price, card, gift wrap, receipt.",
+     "canDo": "I can ask what something costs, pay, ask for a bag or gift wrap, and ask opening hours.",
+     "grammar": {
+      "id": "g-w06d5",
+      "title": "πολύς, πολλή, πολύ / πολλοί, πολλές, πολλά: much and many agree too",
+      "note": "πολύς κόσμος, πολλή δουλειά, πολύ κρύο; πολλά λεφτά. As 'very' it never changes: πολύ ακριβό."
+     },
+     "items": [
+      {
+       "id": "w06d5-01",
+       "el": "πόσο κοστίζει;",
+       "en": "how much does it cost?",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d5-02",
+       "el": "η τιμή",
+       "en": "price",
+       "type": "word"
+      },
+      {
+       "id": "w06d5-03",
+       "el": "η απόδειξη",
+       "en": "receipt",
+       "type": "word"
+      },
+      {
+       "id": "w06d5-04",
+       "el": "τα ρέστα",
+       "en": "change (money back)",
+       "type": "word"
+      },
+      {
+       "id": "w06d5-05",
+       "el": "μπορώ να πληρώσω με κάρτα;",
+       "en": "can I pay by card?",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d5-06",
+       "el": "ανοιχτό",
+       "en": "open",
+       "type": "word"
+      },
+      {
+       "id": "w06d5-07",
+       "el": "κλειστό",
+       "en": "closed",
+       "type": "word"
+      },
+      {
+       "id": "w06d5-08",
+       "el": "τι ώρα κλείνετε;",
+       "en": "what time do you close?",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d5-09",
+       "el": "ανοίγω",
+       "en": "I open",
+       "type": "word"
+      },
+      {
+       "id": "w06d5-10",
+       "el": "κλείνω",
+       "en": "I close; I book; I hang up",
+       "type": "word"
+      },
+      {
+       "id": "w06d5-11",
+       "el": "η σακούλα",
+       "en": "bag (carrier)",
+       "type": "word"
+      },
+      {
+       "id": "w06d5-12",
+       "el": "το δώρο",
+       "en": "gift",
+       "type": "word"
+      },
+      {
+       "id": "w06d5-13",
+       "el": "είναι για δώρο",
+       "en": "it's a gift",
+       "type": "chunk"
+      },
+      {
+       "id": "w06d5-14",
+       "el": "πολλά",
+       "en": "many, a lot",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask a relative what a good wedding gift is in Greece and roughly what people spend.",
+     "talk": "A shop owner in Κολωνάκι (εσείς): you buy a wedding gift, the first choice is too expensive, you ask for gift wrap and a receipt.",
+     "write": "A text asking a relative what to buy as a gift.",
+     "read": "A shop's opening-hours sign.",
+     "id": "w06d5",
+     "recycle": {
+      "days": [
+       "w06d3",
+       "w06d1",
+       "w04d5"
+      ],
+      "grammar": [
+       "g-w06d3",
+       "g-w06d1",
+       "g-w04d5"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "Week 6 review and mini-test",
+     "scenario": "A shopping afternoon in the centre with ξαδέρφη Δάφνη, then coffee.",
+     "canDo": "I can shop for clothes and a gift politely, and talk about habits and one-off plans.",
+     "test": "Listening: 6 items. Speaking: 8 cues with το / τον / την. Reading: a shop notice with 4 questions. Writing: a 40-word message about a shopping trip.",
+     "mission": "Tell a relative what you bought recently, for whom and for how much; they check every το / τον / την.",
+     "talk": "ξαδέρφη Δάφνη shops with you: opinions on clothes, a gift to choose, then plans for the evening.",
+     "write": "A 40-word message about what you bought and why.",
+     "read": "Δάφνη's message about the sales.",
+     "id": "w06d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w06d1",
+       "w06d2",
+       "w06d3",
+       "w06d4",
+       "w06d5"
+      ],
+      "grammar": [
+       "g-w06d1",
+       "g-w06d2",
+       "g-w06d3",
+       "g-w06d4",
+       "g-w06d5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "title": "Πες μου, δώσε μου",
+   "en": "To me, to you; asking people to do things; finding the way",
+   "focus": "Say who you give, tell and send things to, ask people to do things the way families do (πες μου, έλα, περίμενε), say whose something is, and get around Athens on foot and by metro, bus and taxi.",
+   "grammarWhy": "μου, σου, του are needed for telling, giving and sending, which is most of family talk. The imperative is what he hears all day from relatives. The genitive comes with family relations, where it is unavoidable: το σπίτι της γιαγιάς.",
+   "greekShare": 40,
+   "translit": false,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "To me, to you, to him, to her",
+     "scenario": "γιαγιά Μαρία wants to know who said what to whom about Sunday.",
+     "canDo": "I can say who I told, gave or sent something to.",
+     "grammar": {
+      "id": "g-w07d1",
+      "title": "μου, σου, του, της, μας, σας, τους before the verb = to me, to you…",
+      "note": "Μου λες; Σου είπα. Του έδωσα το δώρο. Της έστειλα μήνυμα. Same place as το / τον / την: just before the verb."
+     },
+     "items": [
+      {
+       "id": "w07d1-01",
+       "el": "μου λες;",
+       "en": "will you tell me?",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d1-02",
+       "el": "σου είπα",
+       "en": "I told you",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d1-03",
+       "el": "του έδωσα",
+       "en": "I gave him",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d1-04",
+       "el": "της έστειλα μήνυμα",
+       "en": "I sent her a message",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d1-05",
+       "el": "στέλνω",
+       "en": "I send",
+       "type": "word"
+      },
+      {
+       "id": "w07d1-06",
+       "el": "το μήνυμα",
+       "en": "message",
+       "type": "word"
+      },
+      {
+       "id": "w07d1-07",
+       "el": "φέρνω",
+       "en": "I bring",
+       "type": "word"
+      },
+      {
+       "id": "w07d1-08",
+       "el": "μου φέρνεις ένα νερό;",
+       "en": "will you bring me a water?",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d1-09",
+       "el": "δείχνω",
+       "en": "I show",
+       "type": "word"
+      },
+      {
+       "id": "w07d1-10",
+       "el": "μου δείχνεις;",
+       "en": "will you show me?",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d1-11",
+       "el": "μας είπαν",
+       "en": "they told us",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d1-12",
+       "el": "σας ευχαριστώ",
+       "en": "thank you (polite, or to several)",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d1-13",
+       "el": "τι σου είπε;",
+       "en": "what did he / she tell you?",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Pass on a real message between two relatives in Greek: 'X told me…', 'I told him / her…'.",
+     "talk": "γιαγιά Μαρία asks who told you what about Sunday, what you told them and whether you sent the message.",
+     "write": "A text passing on a message from one relative to another.",
+     "read": "A chain of three family messages.",
+     "id": "w07d1",
+     "recycle": {
+      "days": [
+       "w06d4",
+       "w06d2",
+       "w05d1"
+      ],
+      "grammar": [
+       "g-w06d4",
+       "g-w06d2",
+       "g-w05d1"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "Come, tell me, wait",
+     "scenario": "Cooking with θεία Ελένη, who gives instructions non-stop.",
+     "canDo": "I can ask one person or several to do something, and tell someone not to.",
+     "grammar": {
+      "id": "g-w07d2",
+      "title": "Telling someone to do it: πες, δώσε, πάρε; several or polite: πείτε, δώστε, πάρτε",
+      "note": "The small word moves after the verb: Πες μου. Δώσ' μου το. Don't = μην + the να-form, and the small word returns in front: Μην το πάρεις."
+     },
+     "items": [
+      {
+       "id": "w07d2-01",
+       "el": "πες μου",
+       "en": "tell me",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d2-02",
+       "el": "δώσε μου",
+       "en": "give me",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d2-03",
+       "el": "πάρε",
+       "en": "take",
+       "type": "word"
+      },
+      {
+       "id": "w07d2-04",
+       "el": "φάε",
+       "en": "eat",
+       "type": "word"
+      },
+      {
+       "id": "w07d2-05",
+       "el": "κοίτα",
+       "en": "look",
+       "type": "word"
+      },
+      {
+       "id": "w07d2-06",
+       "el": "άκου",
+       "en": "listen",
+       "type": "word"
+      },
+      {
+       "id": "w07d2-07",
+       "el": "βάλε",
+       "en": "put",
+       "type": "word"
+      },
+      {
+       "id": "w07d2-08",
+       "el": "φέρε",
+       "en": "bring",
+       "type": "word"
+      },
+      {
+       "id": "w07d2-09",
+       "el": "άσ' το",
+       "en": "leave it",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d2-10",
+       "el": "ελάτε",
+       "en": "come (several, or polite)",
+       "type": "word"
+      },
+      {
+       "id": "w07d2-11",
+       "el": "πείτε μου",
+       "en": "tell me (polite, or several)",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d2-12",
+       "el": "περιμένετε",
+       "en": "wait (polite, or several)",
+       "type": "word"
+      },
+      {
+       "id": "w07d2-13",
+       "el": "μην ανησυχείς",
+       "en": "don't worry",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d2-14",
+       "el": "μην φύγεις",
+       "en": "don't leave",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Cook or set a table with a relative who gives you orders in Greek; give three back.",
+     "talk": "θεία Ελένη cooks with you and gives instructions; ask her to slow down, pass things and wait.",
+     "write": "Four short instructions for someone looking after your flat.",
+     "read": "A recipe card for a Greek salad.",
+     "id": "w07d2",
+     "recycle": {
+      "days": [
+       "w06d5",
+       "w06d3",
+       "w05d2"
+      ],
+      "grammar": [
+       "g-w06d5",
+       "g-w06d3",
+       "g-w05d2"
+      ]
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "Whose is it? The family tree",
+     "scenario": "παππούς Γιώργος draws the family tree on a napkin.",
+     "canDo": "I can say whose something is and explain how relatives are related.",
+     "grammar": {
+      "id": "g-w07d3",
+      "title": "'Of' and 's: ο → του, η → της, το → του",
+      "note": "το σπίτι του παππού, η κόρη της θείας μου, το όνομα του παιδιού. Endings: -ος → -ου, -ας / -ης lose the ς, -α / -η add ς."
+     },
+     "items": [
+      {
+       "id": "w07d3-01",
+       "el": "του παππού",
+       "en": "grandpa's, of grandpa",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d3-02",
+       "el": "της γιαγιάς",
+       "en": "grandma's",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d3-03",
+       "el": "της θείας μου",
+       "en": "my aunt's",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d3-04",
+       "el": "του Νίκου",
+       "en": "Nikos's",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d3-05",
+       "el": "της Ελένης",
+       "en": "Eleni's",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d3-06",
+       "el": "τίνος είναι;",
+       "en": "whose is it?",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d3-07",
+       "el": "ο γιος",
+       "en": "son",
+       "type": "word"
+      },
+      {
+       "id": "w07d3-08",
+       "el": "η κόρη",
+       "en": "daughter",
+       "type": "word"
+      },
+      {
+       "id": "w07d3-09",
+       "el": "ο άντρας",
+       "en": "man; husband",
+       "type": "word"
+      },
+      {
+       "id": "w07d3-10",
+       "el": "η γυναίκα",
+       "en": "woman; wife",
+       "type": "word"
+      },
+      {
+       "id": "w07d3-11",
+       "el": "ο εγγονός, η εγγονή",
+       "en": "grandson, granddaughter",
+       "type": "word"
+      },
+      {
+       "id": "w07d3-12",
+       "el": "ο ανιψιός, η ανιψιά",
+       "en": "nephew, niece",
+       "type": "word"
+      },
+      {
+       "id": "w07d3-13",
+       "el": "το όνομα",
+       "en": "name",
+       "type": "word"
+      },
+      {
+       "id": "w07d3-14",
+       "el": "το όνομα της μαμάς μου",
+       "en": "my mum's name",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Draw the family tree with a relative and explain six relationships in Greek using του / της.",
+     "talk": "παππούς Γιώργος quizzes you on the family: whose son, whose wife, whose house.",
+     "write": "Five lines describing your family tree.",
+     "read": "A description of the family at a Sunday table.",
+     "id": "w07d3",
+     "recycle": {
+      "days": [
+       "w07d1",
+       "w06d4",
+       "w05d3"
+      ],
+      "grammar": [
+       "g-w07d1",
+       "g-w06d4",
+       "g-w05d3"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "Where is it? Straight, left, right",
+     "scenario": "Κρις is lost near Σύνταγμα and asks a passer-by for the pharmacy and the metro.",
+     "canDo": "I can ask for and follow directions on foot.",
+     "grammar": {
+      "id": "g-w07d4",
+      "title": "Place words: δίπλα σε, απέναντι από, πίσω από, μπροστά σε, μέχρι",
+      "note": "δίπλα στο φαρμακείο, απέναντι από την τράπεζα, μέχρι το φανάρι. σε-words give στο / στη; από-words keep από."
+     },
+     "items": [
+      {
+       "id": "w07d4-01",
+       "el": "πώς πάω στο…;",
+       "en": "how do I get to…?",
+       "type": "pattern"
+      },
+      {
+       "id": "w07d4-02",
+       "el": "ευθεία",
+       "en": "straight on",
+       "type": "word"
+      },
+      {
+       "id": "w07d4-03",
+       "el": "δεξιά",
+       "en": "right",
+       "type": "word"
+      },
+      {
+       "id": "w07d4-04",
+       "el": "αριστερά",
+       "en": "left",
+       "type": "word"
+      },
+      {
+       "id": "w07d4-05",
+       "el": "στρίψτε",
+       "en": "turn (polite)",
+       "type": "word"
+      },
+      {
+       "id": "w07d4-06",
+       "el": "στη γωνία",
+       "en": "at the corner",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d4-07",
+       "el": "το φαρμακείο",
+       "en": "pharmacy",
+       "type": "word"
+      },
+      {
+       "id": "w07d4-08",
+       "el": "ο δρόμος",
+       "en": "street, road; way",
+       "type": "word"
+      },
+      {
+       "id": "w07d4-09",
+       "el": "η πλατεία",
+       "en": "square",
+       "type": "word"
+      },
+      {
+       "id": "w07d4-10",
+       "el": "δίπλα στο",
+       "en": "next to the",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d4-11",
+       "el": "απέναντι από",
+       "en": "opposite",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d4-12",
+       "el": "πίσω από",
+       "en": "behind",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d4-13",
+       "el": "μπροστά",
+       "en": "in front, ahead",
+       "type": "word"
+      },
+      {
+       "id": "w07d4-14",
+       "el": "μέχρι",
+       "en": "until, as far as",
+       "type": "word"
+      },
+      {
+       "id": "w07d4-15",
+       "el": "χάθηκα",
+       "en": "I'm lost",
+       "type": "word"
+      }
+     ],
+     "mission": "Have a relative direct you around a room or a map in Greek; then direct them.",
+     "talk": "A passer-by at Σύνταγμα (εσείς): ask the way to a pharmacy and to the metro, repeat the directions back.",
+     "write": "Directions from a metro station to a house, in four steps.",
+     "read": "θεία Ελένη's directions to her flat.",
+     "id": "w07d4",
+     "recycle": {
+      "days": [
+       "w07d2",
+       "w06d5",
+       "w05d4"
+      ],
+      "grammar": [
+       "g-w07d2",
+       "g-w06d5",
+       "g-w05d4"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "lesson",
+     "title": "Metro, bus, taxi",
+     "scenario": "Getting from Παγκράτι to Πειραιάς: ticket machine, metro, then a taxi with κύριος Μάκης.",
+     "canDo": "I can buy a ticket, ask where to get off, and tell a taxi driver where to go.",
+     "grammar": {
+      "id": "g-w07d5",
+      "title": "How you travel: με + το / τα: με το μετρό, με τα πόδια",
+      "note": "πάω με το λεωφορείο, με ταξί, με τα πόδια. πάω and πηγαίνω both mean 'I go' in the present; after θα and να, πηγαίνω is the 'regularly' one: θα πηγαίνω κάθε μέρα."
+     },
+     "items": [
+      {
+       "id": "w07d5-01",
+       "el": "το μετρό",
+       "en": "metro",
+       "type": "word"
+      },
+      {
+       "id": "w07d5-02",
+       "el": "το λεωφορείο",
+       "en": "bus",
+       "type": "word"
+      },
+      {
+       "id": "w07d5-03",
+       "el": "το ταξί",
+       "en": "taxi",
+       "type": "word"
+      },
+      {
+       "id": "w07d5-04",
+       "el": "η στάση",
+       "en": "stop",
+       "type": "word"
+      },
+      {
+       "id": "w07d5-05",
+       "el": "ο σταθμός",
+       "en": "station",
+       "type": "word"
+      },
+      {
+       "id": "w07d5-06",
+       "el": "το εισιτήριο",
+       "en": "ticket",
+       "type": "word"
+      },
+      {
+       "id": "w07d5-07",
+       "el": "ένα εισιτήριο για…",
+       "en": "a ticket to…",
+       "type": "pattern"
+      },
+      {
+       "id": "w07d5-08",
+       "el": "πού κατεβαίνω;",
+       "en": "where do I get off?",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d5-09",
+       "el": "η επόμενη στάση",
+       "en": "the next stop",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d5-10",
+       "el": "με τα πόδια",
+       "en": "on foot",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d5-11",
+       "el": "το αυτοκίνητο",
+       "en": "car",
+       "type": "word"
+      },
+      {
+       "id": "w07d5-12",
+       "el": "πόση ώρα κάνει;",
+       "en": "how long does it take?",
+       "type": "chunk"
+      },
+      {
+       "id": "w07d5-13",
+       "el": "θέλω να πάω στο…",
+       "en": "I want to go to…",
+       "type": "pattern"
+      },
+      {
+       "id": "w07d5-14",
+       "el": "εδώ είναι καλά",
+       "en": "here is fine (to a driver)",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Ask a relative how they get to work, the shops and the centre, and how long each takes.",
+     "talk": "κύριος Μάκης, a chatty Athens taxi driver (εσείς): give the address, answer his questions, pay.",
+     "write": "A text: I'm on the metro, I get off at the next stop, I'll arrive in ten minutes.",
+     "read": "Dafni's message about taking the metro to Σύνταγμα (no prices or line numbers).",
+     "id": "w07d5",
+     "recycle": {
+      "days": [
+       "w07d3",
+       "w07d1",
+       "w05d5"
+      ],
+      "grammar": [
+       "g-w07d3",
+       "g-w07d1",
+       "g-w05d5"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "Week 7 review and mini-test",
+     "scenario": "Κρις crosses Athens alone to reach παππούς's name-day lunch, asking the way and carrying a gift.",
+     "canDo": "I can find my way across the city and explain the family tree.",
+     "test": "Listening: 6 items on directions. Speaking: 8 cues with μου / σου / του and imperatives. Reading: directions with 4 questions. Writing: a 40-word message giving directions.",
+     "mission": "Give a relative directions to somewhere you both know, in Greek; they correct every imperative.",
+     "talk": "A full journey: a passer-by, a taxi driver, then arriving and explaining who you are to a neighbour.",
+     "write": "A 40-word message telling a cousin how to reach your place.",
+     "read": "An invitation with travel directions.",
+     "id": "w07d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w07d1",
+       "w07d2",
+       "w07d3",
+       "w07d4",
+       "w07d5"
+      ],
+      "grammar": [
+       "g-w07d1",
+       "g-w07d2",
+       "g-w07d3",
+       "g-w07d4",
+       "g-w07d5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "week": 8,
+   "title": "Όταν ήμουν μικρός",
+   "en": "How I feel, how things were",
+   "focus": "Use the everyday -μαι verbs (I remember, I need, I sleep), talk about health at the pharmacy, say how things used to be, compare, and talk about feelings and the weather. Ends with the second checkpoint.",
+   "grammarWhy": "The -μαι verbs are too common to delay further (έρχομαι, θυμάμαι, χρειάζομαι). The 'used to' past lets him talk with grandparents about the old days, which is what they most enjoy; it is contrasted with the one-event past he has used since week 5.",
+   "greekShare": 45,
+   "translit": false,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "I remember, I need, I sleep",
+     "scenario": "A slow morning at θεία Ελένη's: who slept well, who needs what, who remembers what.",
+     "canDo": "I can use the common -μαι verbs about myself and ask others.",
+     "grammar": {
+      "id": "g-w08d1",
+      "title": "Verbs in -μαι: -ομαι, -εσαι, -εται, -όμαστε; and -άμαι, -άσαι, -άται",
+      "note": "έρχομαι, έρχεσαι, έρχεται. θυμάμαι, θυμάσαι, θυμάται. They look passive but mostly mean plain actions."
+     },
+     "items": [
+      {
+       "id": "w08d1-01",
+       "el": "κάθομαι",
+       "en": "I sit; I stay in",
+       "type": "word"
+      },
+      {
+       "id": "w08d1-02",
+       "el": "κοιμάμαι",
+       "en": "I sleep",
+       "type": "word"
+      },
+      {
+       "id": "w08d1-03",
+       "el": "θυμάμαι",
+       "en": "I remember",
+       "type": "word"
+      },
+      {
+       "id": "w08d1-04",
+       "el": "θυμάσαι;",
+       "en": "do you remember?",
+       "type": "word"
+      },
+      {
+       "id": "w08d1-05",
+       "el": "δεν θυμάμαι",
+       "en": "I don't remember",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d1-06",
+       "el": "φοβάμαι",
+       "en": "I'm afraid",
+       "type": "word"
+      },
+      {
+       "id": "w08d1-07",
+       "el": "χρειάζομαι",
+       "en": "I need",
+       "type": "word"
+      },
+      {
+       "id": "w08d1-08",
+       "el": "τι χρειάζεσαι;",
+       "en": "what do you need?",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d1-09",
+       "el": "σκέφτομαι",
+       "en": "I think (about)",
+       "type": "word"
+      },
+      {
+       "id": "w08d1-10",
+       "el": "χαίρομαι",
+       "en": "I'm glad",
+       "type": "word"
+      },
+      {
+       "id": "w08d1-11",
+       "el": "χαίρω πολύ",
+       "en": "pleased to meet you",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d1-12",
+       "el": "λυπάμαι",
+       "en": "I'm sorry (to hear it)",
+       "type": "word"
+      },
+      {
+       "id": "w08d1-13",
+       "el": "ετοιμάζομαι",
+       "en": "I'm getting ready",
+       "type": "word"
+      },
+      {
+       "id": "w08d1-14",
+       "el": "βιάζομαι",
+       "en": "I'm in a hurry",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask a relative what they remember about a place or person from their youth; say two things you remember.",
+     "talk": "θεία Ελένη in the morning: did you sleep well, what do you need, do you remember last night's plan.",
+     "write": "A text: I'm getting ready, I need ten minutes, I'm glad you're coming.",
+     "read": "A morning message from θεία Ελένη.",
+     "id": "w08d1",
+     "recycle": {
+      "days": [
+       "w07d4",
+       "w07d2",
+       "w06d1"
+      ],
+      "grammar": [
+       "g-w07d4",
+       "g-w07d2",
+       "g-w06d1"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "At the pharmacy",
+     "scenario": "Κρις has a headache and a sore throat. κυρία Άννα, the pharmacist, asks questions.",
+     "canDo": "I can say what hurts, describe simple symptoms and ask for something for it.",
+     "grammar": {
+      "id": "g-w08d2",
+      "title": "It hurts: πονάει + το … μου; με πονάει…",
+      "note": "Πονάει το κεφάλι μου. Με πονάει ο λαιμός μου. For a symptom you 'have' it: έχω πυρετό, έχω βήχα."
+     },
+     "items": [
+      {
+       "id": "w08d2-01",
+       "el": "πονάει το κεφάλι μου",
+       "en": "my head hurts",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d2-02",
+       "el": "το κεφάλι",
+       "en": "head",
+       "type": "word"
+      },
+      {
+       "id": "w08d2-03",
+       "el": "το στομάχι",
+       "en": "stomach",
+       "type": "word"
+      },
+      {
+       "id": "w08d2-04",
+       "el": "ο λαιμός",
+       "en": "throat; neck",
+       "type": "word"
+      },
+      {
+       "id": "w08d2-05",
+       "el": "η πλάτη",
+       "en": "back",
+       "type": "word"
+      },
+      {
+       "id": "w08d2-06",
+       "el": "το πόδι",
+       "en": "leg; foot",
+       "type": "word"
+      },
+      {
+       "id": "w08d2-07",
+       "el": "το χέρι",
+       "en": "hand; arm",
+       "type": "word"
+      },
+      {
+       "id": "w08d2-08",
+       "el": "είμαι άρρωστος",
+       "en": "I'm ill",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d2-09",
+       "el": "είμαι κρυωμένος",
+       "en": "I have a cold",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d2-10",
+       "el": "έχω πυρετό",
+       "en": "I have a fever",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d2-11",
+       "el": "έχετε κάτι για…;",
+       "en": "do you have something for…? (έχετε κάτι για τον λαιμό;)",
+       "type": "pattern"
+      },
+      {
+       "id": "w08d2-12",
+       "el": "το φάρμακο",
+       "en": "medicine",
+       "type": "word"
+      },
+      {
+       "id": "w08d2-13",
+       "el": "ο γιατρός",
+       "en": "doctor",
+       "type": "word"
+      },
+      {
+       "id": "w08d2-14",
+       "el": "περαστικά",
+       "en": "get well soon",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask an older relative how their health is, and learn the Greek for one thing that bothers them.",
+     "talk": "κυρία Άννα, a pharmacist in Παγκράτι (εσείς): explain a headache and sore throat, answer her questions, buy something.",
+     "write": "A text: I'm not well today, what I have, I'll stay home.",
+     "read": "The instructions on a pharmacy bag.",
+     "id": "w08d2",
+     "recycle": {
+      "days": [
+       "w07d5",
+       "w07d3",
+       "w06d2"
+      ],
+      "grammar": [
+       "g-w07d5",
+       "g-w07d3",
+       "g-w06d2"
+      ]
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "When I was little",
+     "scenario": "γιαγιά Μαρία talks about summers in the village; Κρις talks about his childhood.",
+     "canDo": "I can say how things used to be and what I used to do.",
+     "grammar": {
+      "id": "g-w08d3",
+      "title": "'Used to' and 'was doing': the first form with past endings: έμενα, πήγαινα, έπαιζα",
+      "note": "Κάθε καλοκαίρι πηγαίναμε στο χωριό (again and again). Compare one event: Πέρσι πήγα στο χωριό. ήθελα and μπορούσα are this form too."
+     },
+     "items": [
+      {
+       "id": "w08d3-01",
+       "el": "όταν ήμουν μικρός",
+       "en": "when I was little (said by a man)",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d3-02",
+       "el": "έμενα",
+       "en": "I used to live",
+       "type": "word"
+      },
+      {
+       "id": "w08d3-03",
+       "el": "πήγαινα",
+       "en": "I used to go; I was going",
+       "type": "word"
+      },
+      {
+       "id": "w08d3-04",
+       "el": "έπαιζα",
+       "en": "I used to play",
+       "type": "word"
+      },
+      {
+       "id": "w08d3-05",
+       "el": "έτρωγα",
+       "en": "I used to eat; I was eating",
+       "type": "word"
+      },
+      {
+       "id": "w08d3-06",
+       "el": "έλεγα",
+       "en": "I used to say; I was saying",
+       "type": "word"
+      },
+      {
+       "id": "w08d3-07",
+       "el": "ήθελα",
+       "en": "I wanted",
+       "type": "word"
+      },
+      {
+       "id": "w08d3-08",
+       "el": "μπορούσα",
+       "en": "I could",
+       "type": "word"
+      },
+      {
+       "id": "w08d3-09",
+       "el": "το καλοκαίρι",
+       "en": "summer",
+       "type": "word"
+      },
+      {
+       "id": "w08d3-10",
+       "el": "κάθε καλοκαίρι",
+       "en": "every summer",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d3-11",
+       "el": "το σχολείο",
+       "en": "school",
+       "type": "word"
+      },
+      {
+       "id": "w08d3-12",
+       "el": "το χωριό",
+       "en": "village",
+       "type": "word"
+      },
+      {
+       "id": "w08d3-13",
+       "el": "παλιά",
+       "en": "in the old days",
+       "type": "word"
+      },
+      {
+       "id": "w08d3-14",
+       "el": "τότε",
+       "en": "then, back then",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask a grandparent or older relative how life was when they were young; tell them three things about your childhood.",
+     "talk": "γιαγιά Μαρία remembers village summers and asks what you did, ate and played as a child.",
+     "write": "Four lines about your childhood summers.",
+     "read": "γιαγιά's memory of her village.",
+     "id": "w08d3",
+     "recycle": {
+      "days": [
+       "w08d1",
+       "w07d4",
+       "w06d3"
+      ],
+      "grammar": [
+       "g-w08d1",
+       "g-w07d4",
+       "g-w06d3"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "Better, worse, more; the weather and the seasons",
+     "scenario": "θείος Νίκος compares Athens with the islands, summer with winter, then with now.",
+     "canDo": "I can compare two things and talk about the weather and the seasons.",
+     "grammar": {
+      "id": "g-w08d4",
+      "title": "More … than: πιο + describing word + από; the most: ο πιο…",
+      "note": "Η Αθήνα είναι πιο μεγάλη από τη Θεσσαλονίκη. Το πιο ωραίο νησί. Irregular everyday ones: καλύτερος, χειρότερος, περισσότερο, λιγότερο."
+     },
+     "items": [
+      {
+       "id": "w08d4-01",
+       "el": "πιο … από",
+       "en": "more … than",
+       "type": "pattern"
+      },
+      {
+       "id": "w08d4-02",
+       "el": "καλύτερος",
+       "en": "better",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-03",
+       "el": "χειρότερος",
+       "en": "worse",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-04",
+       "el": "περισσότερο",
+       "en": "more",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-05",
+       "el": "λιγότερο",
+       "en": "less",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-06",
+       "el": "ο χειμώνας",
+       "en": "winter",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-07",
+       "el": "η άνοιξη",
+       "en": "spring",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-08",
+       "el": "το φθινόπωρο",
+       "en": "autumn",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-09",
+       "el": "βρέχει",
+       "en": "it's raining",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-10",
+       "el": "έχει ήλιο",
+       "en": "it's sunny",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d4-11",
+       "el": "η θάλασσα",
+       "en": "sea",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-12",
+       "el": "η παραλία",
+       "en": "beach",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-13",
+       "el": "το νησί",
+       "en": "island",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-14",
+       "el": "η πόλη",
+       "en": "city, town",
+       "type": "word"
+      },
+      {
+       "id": "w08d4-15",
+       "el": "ζεσταίνομαι",
+       "en": "I'm hot (a person)",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask a relative to compare two places they know; give your own comparison of two cities.",
+     "talk": "θείος Νίκος argues that the islands are better than Athens; compare places, seasons and weather with him.",
+     "write": "Three comparisons between where you live and Athens.",
+     "read": "A short weather forecast for Athens and the islands.",
+     "id": "w08d4",
+     "recycle": {
+      "days": [
+       "w08d2",
+       "w07d5",
+       "w06d4"
+      ],
+      "grammar": [
+       "g-w08d2",
+       "g-w07d5",
+       "g-w06d4"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "lesson",
+     "title": "How I feel, how to react",
+     "scenario": "ξαδέρφη Δάφνη is stressed about her new job; Κρις listens and reacts.",
+     "canDo": "I can say how I feel, ask what happened, and comfort or congratulate someone.",
+     "grammar": {
+      "id": "g-w08d5",
+      "title": "Feelings agree with the speaker: χαρούμενος (a man), χαρούμενη (a woman)",
+      "note": "Είμαι κουρασμένος. Η Δάφνη είναι αγχωμένη. Many feeling words end in -μένος, -μένη, -μένο."
+     },
+     "items": [
+      {
+       "id": "w08d5-01",
+       "el": "χαρούμενος",
+       "en": "happy",
+       "type": "word"
+      },
+      {
+       "id": "w08d5-02",
+       "el": "αγχωμένος",
+       "en": "stressed",
+       "type": "word"
+      },
+      {
+       "id": "w08d5-03",
+       "el": "έτοιμος",
+       "en": "ready",
+       "type": "word"
+      },
+      {
+       "id": "w08d5-04",
+       "el": "σίγουρος",
+       "en": "sure",
+       "type": "word"
+      },
+      {
+       "id": "w08d5-05",
+       "el": "έχεις δίκιο",
+       "en": "you're right",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d5-06",
+       "el": "δεν πειράζει",
+       "en": "it doesn't matter, never mind",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d5-07",
+       "el": "τι έγινε;",
+       "en": "what happened?",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d5-08",
+       "el": "τι έχεις;",
+       "en": "what's wrong? what's the matter?",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d5-09",
+       "el": "μην στενοχωριέσαι",
+       "en": "don't be upset",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d5-10",
+       "el": "ηρέμησε",
+       "en": "calm down",
+       "type": "word"
+      },
+      {
+       "id": "w08d5-11",
+       "el": "συγχαρητήρια",
+       "en": "congratulations",
+       "type": "word"
+      },
+      {
+       "id": "w08d5-12",
+       "el": "μπράβο σου",
+       "en": "well done, good for you",
+       "type": "chunk"
+      },
+      {
+       "id": "w08d5-13",
+       "el": "όλα θα πάνε καλά",
+       "en": "everything will be fine",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Ask a relative how they really feel today and why; react in Greek to what they say.",
+     "talk": "ξαδέρφη Δάφνη is stressed about work; ask what happened, comfort her, then she has good news too.",
+     "write": "A supportive text to a cousin who is stressed.",
+     "read": "A message from Δάφνη about her week.",
+     "id": "w08d5",
+     "recycle": {
+      "days": [
+       "w08d3",
+       "w08d1",
+       "w06d5"
+      ],
+      "grammar": [
+       "g-w08d3",
+       "g-w08d1",
+       "g-w06d5"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "Week 8 review and Checkpoint 2",
+     "scenario": "Two months in: a long Sunday call with γιαγιά and παππούς about health, the old days and the summer.",
+     "canDo": "I can hold a ten-minute conversation about the present, the past and plans, with feelings and comparisons.",
+     "test": "Checkpoint 2 (file checkpoint-2): listening, speaking, reading and writing on weeks 1 to 8, scored per skill.",
+     "mission": "A ten-minute call in Greek with a relative covering health, an old story and a plan; they name three things to fix.",
+     "talk": "γιαγιά Μαρία: health, a memory from her youth, your childhood, and plans for the summer.",
+     "write": "A 50-word message to a grandparent about how you are and a childhood memory.",
+     "read": "A letter-style message from γιαγιά.",
+     "id": "w08d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w08d1",
+       "w08d2",
+       "w08d3",
+       "w08d4",
+       "w08d5"
+      ],
+      "grammar": [
+       "g-w08d1",
+       "g-w08d2",
+       "g-w08d3",
+       "g-w08d4",
+       "g-w08d5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "week": 9,
+   "title": "Να σου πω μια ιστορία",
+   "en": "Stories, opinions, work and plans",
+   "focus": "Tell a story with a beginning and an end, give and ask for opinions, talk about work in more detail, and talk about hopes and plans for the trip.",
+   "grammarWhy": "With both pasts in place he can now combine them (background and event), which is what makes speech sound like a story. Linking words and ότι-clauses turn single sentences into the connected speech that A2 speaking is marked on.",
+   "greekShare": 50,
+   "translit": false,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "I was born, I grew up, we met",
+     "scenario": "παππούς Γιώργος tells how he met γιαγιά; then asks for Κρις's life story.",
+     "canDo": "I can give my life story in a few sentences and understand someone else's.",
+     "grammar": {
+      "id": "g-w09d1",
+      "title": "The past of -μαι verbs: -θηκα / -τηκα",
+      "note": "κοιμάμαι → κοιμήθηκα, θυμάμαι → θυμήθηκα, σκέφτομαι → σκέφτηκα, παντρεύομαι → παντρεύτηκα. Endings: -ηκα, -ηκες, -ηκε, -ήκαμε."
+     },
+     "items": [
+      {
+       "id": "w09d1-01",
+       "el": "γεννήθηκα",
+       "en": "I was born",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-02",
+       "el": "μεγάλωσα",
+       "en": "I grew up",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-03",
+       "el": "παντρεύτηκε",
+       "en": "he / she got married",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-04",
+       "el": "χάρηκα",
+       "en": "I was glad; nice to meet you",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-05",
+       "el": "χάρηκα πολύ",
+       "en": "very nice to meet you",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d1-06",
+       "el": "θυμήθηκα",
+       "en": "I remembered",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-07",
+       "el": "σκέφτηκα",
+       "en": "I thought",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-08",
+       "el": "κάθισα",
+       "en": "I sat; I stayed",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-09",
+       "el": "σηκώθηκα",
+       "en": "I got up",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-10",
+       "el": "φοβήθηκα",
+       "en": "I got scared",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-11",
+       "el": "βρεθήκαμε",
+       "en": "we met up",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-12",
+       "el": "χαθήκαμε",
+       "en": "we lost touch; long time no see",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-13",
+       "el": "ξεκουράστηκα",
+       "en": "I rested",
+       "type": "word"
+      },
+      {
+       "id": "w09d1-14",
+       "el": "ετοιμάστηκα",
+       "en": "I got ready",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask a relative where they were born, where they grew up and how they met their partner; tell your own story.",
+     "talk": "παππούς Γιώργος tells how he met γιαγιά and asks where you were born, grew up and studied.",
+     "write": "Your life story in five sentences.",
+     "read": "The story of how παππούς and γιαγιά met.",
+     "id": "w09d1",
+     "recycle": {
+      "days": [
+       "w08d4",
+       "w08d2",
+       "w07d1"
+      ],
+      "grammar": [
+       "g-w08d4",
+       "g-w08d2",
+       "g-w07d1"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "Suddenly, in the end, that's why",
+     "scenario": "ξαδέρφη Δάφνη tells a small disaster story from her commute.",
+     "canDo": "I can tell a short story that hangs together, with background and events.",
+     "grammar": {
+      "id": "g-w09d2",
+      "title": "Background + event: 'used to / was doing' form with the one-event form",
+      "note": "Όταν έτρωγα, ήρθε ο Νίκος. Ενώ περίμενα το λεωφορείο, άρχισε να βρέχει. The linking words carry the story."
+     },
+     "items": [
+      {
+       "id": "w09d2-01",
+       "el": "όταν",
+       "en": "when",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-02",
+       "el": "ενώ",
+       "en": "while",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-03",
+       "el": "ξαφνικά",
+       "en": "suddenly",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-04",
+       "el": "τελικά",
+       "en": "in the end, after all",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-05",
+       "el": "λοιπόν",
+       "en": "so, well",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-06",
+       "el": "γι' αυτό",
+       "en": "that's why",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d2-07",
+       "el": "όμως",
+       "en": "but, however",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-08",
+       "el": "μόλις",
+       "en": "just; as soon as",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-09",
+       "el": "ακόμα",
+       "en": "still; yet",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-10",
+       "el": "ήδη",
+       "en": "already",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-11",
+       "el": "πια",
+       "en": "any more; by now",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-12",
+       "el": "σχεδόν",
+       "en": "almost",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-13",
+       "el": "περίπου",
+       "en": "about, roughly",
+       "type": "word"
+      },
+      {
+       "id": "w09d2-14",
+       "el": "δηλαδή",
+       "en": "I mean; that is",
+       "type": "word"
+      }
+     ],
+     "mission": "Tell a relative a true two-minute story about something that went wrong; ask for one of theirs.",
+     "talk": "ξαδέρφη Δάφνη tells a commute disaster and then wants a story from you, with «και μετά;» prompts.",
+     "write": "A 50-word story about something that happened to you this month.",
+     "read": "Δάφνη's story, written as a message.",
+     "id": "w09d2",
+     "recycle": {
+      "days": [
+       "w08d5",
+       "w08d3",
+       "w07d2"
+      ],
+      "grammar": [
+       "g-w08d5",
+       "g-w08d3",
+       "g-w07d2"
+      ]
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "I think that…",
+     "scenario": "A friendly argument at the table: Athens or the village, phones at dinner, football.",
+     "canDo": "I can give my opinion, agree, disagree and say it depends.",
+     "grammar": {
+      "id": "g-w09d3",
+      "title": "ότι joins two sentences: νομίζω ότι…, λέει ότι…, ξέρω ότι…",
+      "note": "Νομίζω ότι έχεις δίκιο. Η γιαγιά λέει ότι θα βρέξει. In speech πως is used the same way."
+     },
+     "items": [
+      {
+       "id": "w09d3-01",
+       "el": "νομίζω ότι",
+       "en": "I think that",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d3-02",
+       "el": "πιστεύω",
+       "en": "I believe",
+       "type": "word"
+      },
+      {
+       "id": "w09d3-03",
+       "el": "συμφωνώ",
+       "en": "I agree",
+       "type": "word"
+      },
+      {
+       "id": "w09d3-04",
+       "el": "διαφωνώ",
+       "en": "I disagree",
+       "type": "word"
+      },
+      {
+       "id": "w09d3-05",
+       "el": "κάνεις λάθος",
+       "en": "you're wrong",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d3-06",
+       "el": "το λάθος",
+       "en": "mistake",
+       "type": "word"
+      },
+      {
+       "id": "w09d3-07",
+       "el": "κατά τη γνώμη μου",
+       "en": "in my opinion",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d3-08",
+       "el": "εξαρτάται",
+       "en": "it depends",
+       "type": "word"
+      },
+      {
+       "id": "w09d3-09",
+       "el": "μάλλον",
+       "en": "probably",
+       "type": "word"
+      },
+      {
+       "id": "w09d3-10",
+       "el": "φαίνεται ότι",
+       "en": "it seems that",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d3-11",
+       "el": "ενδιαφέρον",
+       "en": "interesting",
+       "type": "word"
+      },
+      {
+       "id": "w09d3-12",
+       "el": "σημαντικό",
+       "en": "important",
+       "type": "word"
+      },
+      {
+       "id": "w09d3-13",
+       "el": "δύσκολο",
+       "en": "difficult",
+       "type": "word"
+      },
+      {
+       "id": "w09d3-14",
+       "el": "εύκολο",
+       "en": "easy",
+       "type": "word"
+      }
+     ],
+     "mission": "Pick a harmless topic with a relative and disagree politely in Greek for three minutes.",
+     "talk": "θείος Νίκος has strong opinions about Athens, phones and football; agree with one, disagree with one.",
+     "write": "Your opinion in three sentences: city or village?",
+     "read": "Two short opinions about life in Athens.",
+     "id": "w09d3",
+     "recycle": {
+      "days": [
+       "w09d1",
+       "w08d4",
+       "w07d3"
+      ],
+      "grammar": [
+       "g-w09d1",
+       "g-w08d4",
+       "g-w07d3"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "My work, in more detail",
+     "scenario": "θείος Νίκος wants to really understand what Κρις's company does.",
+     "canDo": "I can explain my work, my clients and my week at work in simple terms.",
+     "grammar": {
+      "id": "g-w09d4",
+      "title": "που = who, which, that: η εταιρεία που έχω",
+      "note": "Ο πελάτης που είδα χθες. Η δουλειά που κάνω. που never changes and is never left out."
+     },
+     "items": [
+      {
+       "id": "w09d4-01",
+       "el": "ο πελάτης",
+       "en": "client, customer",
+       "type": "word"
+      },
+      {
+       "id": "w09d4-02",
+       "el": "η συνάντηση",
+       "en": "meeting",
+       "type": "word"
+      },
+      {
+       "id": "w09d4-03",
+       "el": "το γραφείο",
+       "en": "office; desk",
+       "type": "word"
+      },
+      {
+       "id": "w09d4-04",
+       "el": "ο συνάδελφος",
+       "en": "colleague",
+       "type": "word"
+      },
+      {
+       "id": "w09d4-05",
+       "el": "το αφεντικό",
+       "en": "boss (everyday word)",
+       "type": "word"
+      },
+      {
+       "id": "w09d4-06",
+       "el": "τα λεφτά",
+       "en": "money (everyday word)",
+       "type": "word"
+      },
+      {
+       "id": "w09d4-07",
+       "el": "κερδίζω",
+       "en": "I earn; I win",
+       "type": "word"
+      },
+      {
+       "id": "w09d4-08",
+       "el": "ξοδεύω",
+       "en": "I spend",
+       "type": "word"
+      },
+      {
+       "id": "w09d4-09",
+       "el": "το σχέδιο",
+       "en": "plan",
+       "type": "word"
+      },
+      {
+       "id": "w09d4-10",
+       "el": "ο υπολογιστής",
+       "en": "computer",
+       "type": "word"
+      },
+      {
+       "id": "w09d4-11",
+       "el": "το πρόγραμμα",
+       "en": "schedule; programme",
+       "type": "word"
+      },
+      {
+       "id": "w09d4-12",
+       "el": "ασχολούμαι με",
+       "en": "I work in, I deal with",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d4-13",
+       "el": "ασχολούμαι με την τεχνητή νοημοσύνη",
+       "en": "I work in artificial intelligence",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d4-14",
+       "el": "η εταιρεία μου λέγεται…",
+       "en": "my company is called…",
+       "type": "pattern"
+      }
+     ],
+     "mission": "Explain to a relative in Greek what your company does and who your clients are; answer their questions.",
+     "talk": "θείος Νίκος asks what your company does exactly, who your clients are and what a normal week looks like.",
+     "write": "A 50-word description of your work for a relative who knows nothing about it.",
+     "read": "A short profile of a small Athens company.",
+     "id": "w09d4",
+     "recycle": {
+      "days": [
+       "w09d2",
+       "w08d5",
+       "w07d4"
+      ],
+      "grammar": [
+       "g-w09d2",
+       "g-w08d5",
+       "g-w07d4"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "lesson",
+     "title": "Hopes and plans for the trip",
+     "scenario": "θεία Ελένη asks about the trip: when, how long, what Κρις wants to do.",
+     "canDo": "I can talk about what I intend, hope and would like to do, and what will happen when I arrive.",
+     "grammar": {
+      "id": "g-w09d5",
+      "title": "When and if, about the future: όταν / αν + the second form, no θα",
+      "note": "Όταν έρθω, θα σε πάρω τηλέφωνο. Αν μπορέσω, θα έρθω. θα goes only in the other half."
+     },
+     "items": [
+      {
+       "id": "w09d5-01",
+       "el": "σκοπεύω να",
+       "en": "I intend to",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d5-02",
+       "el": "ελπίζω να",
+       "en": "I hope to",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d5-03",
+       "el": "θα ήθελα να",
+       "en": "I would like to",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d5-04",
+       "el": "όταν έρθω στην Αθήνα",
+       "en": "when I come to Athens",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d5-05",
+       "el": "αν μπορέσω",
+       "en": "if I can",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d5-06",
+       "el": "το ταξίδι",
+       "en": "trip, journey",
+       "type": "word"
+      },
+      {
+       "id": "w09d5-07",
+       "el": "ταξιδεύω",
+       "en": "I travel",
+       "type": "word"
+      },
+      {
+       "id": "w09d5-08",
+       "el": "ο μήνας",
+       "en": "month",
+       "type": "word"
+      },
+      {
+       "id": "w09d5-09",
+       "el": "Ιανουάριος, Φεβρουάριος … Δεκέμβριος",
+       "en": "January, February … December (all ο-words)",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d5-10",
+       "el": "τον + month: τον Μάρτιο, τον Αύγουστο",
+       "en": "in + month: in March, in August",
+       "type": "pattern"
+      },
+      {
+       "id": "w09d5-11",
+       "el": "φέτος",
+       "en": "this year",
+       "type": "word"
+      },
+      {
+       "id": "w09d5-12",
+       "el": "του χρόνου",
+       "en": "next year",
+       "type": "chunk"
+      },
+      {
+       "id": "w09d5-13",
+       "el": "ανυπομονώ",
+       "en": "I can't wait",
+       "type": "word"
+      },
+      {
+       "id": "w09d5-14",
+       "el": "οι διακοπές",
+       "en": "holidays, vacation",
+       "type": "word"
+      }
+     ],
+     "mission": "Tell a relative your real plans for the trip in Greek and ask what they want to do with you.",
+     "talk": "θεία Ελένη asks about the trip: when you arrive, how long you stay, what you hope to do, the wedding.",
+     "write": "A 50-word message about your plans for the trip.",
+     "read": "θεία Ελένη's plan for your first week in Athens.",
+     "id": "w09d5",
+     "recycle": {
+      "days": [
+       "w09d3",
+       "w09d1",
+       "w07d5"
+      ],
+      "grammar": [
+       "g-w09d3",
+       "g-w09d1",
+       "g-w07d5"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "Week 9 review and mini-test",
+     "scenario": "Κρις is the guest of honour at Sunday lunch and has to talk: his story, his work, his opinions, his plans.",
+     "canDo": "I can talk for two minutes about my life, work and plans, and give an opinion.",
+     "test": "Listening: a story with 6 questions. Speaking: a 2-minute monologue and 6 cues. Reading: two opinions with 4 questions. Writing: 60 words on plans.",
+     "mission": "Speak for two minutes to a relative about your life and plans without stopping; they note where the story lost its thread.",
+     "talk": "The whole table asks questions: your life story, what your company does, city or village, plans for the trip.",
+     "write": "A 60-word message introducing yourself to a relative you have never met.",
+     "read": "A short interview with a Greek who lives abroad.",
+     "id": "w09d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w09d1",
+       "w09d2",
+       "w09d3",
+       "w09d4",
+       "w09d5"
+      ],
+      "grammar": [
+       "g-w09d1",
+       "g-w09d2",
+       "g-w09d3",
+       "g-w09d4",
+       "g-w09d5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "week": 10,
+   "title": "Στο τηλέφωνο",
+   "en": "Phone calls, surprises and polite Greek",
+   "focus": "Run a phone call from hello to goodbye, recover when you don't follow, react to surprises, make conditions and offers, and handle formal situations and a formal email.",
+   "grammarWhy": "The final call is unscripted, so repair and reaction phrases matter more than new grammar now. Double pronouns (μου το) finish the pronoun system started in weeks 6 and 7. Formal εσείς writing is needed for the second writing task of the exam.",
+   "greekShare": 55,
+   "translit": false,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "On the phone",
+     "scenario": "A bad line with θεία Ελένη: it cuts out, Κρις calls back, she is busy, they try later.",
+     "canDo": "I can open, manage and close a phone call, and deal with a bad line.",
+     "grammar": {
+      "id": "g-w10d1",
+      "title": "Asking nicely: μπορείς να…; and more polite: θα μπορούσες να…;",
+      "note": "Μπορείς να μιλήσεις τώρα; Θα μπορούσατε να μιλάτε πιο σιγά; The θα + 'used to' form softens a request."
+     },
+     "items": [
+      {
+       "id": "w10d1-01",
+       "el": "μπορείς να μιλήσεις;",
+       "en": "can you talk?",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d1-02",
+       "el": "σε ενοχλώ;",
+       "en": "am I disturbing you?",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d1-03",
+       "el": "δεν σε ακούω καλά",
+       "en": "I can't hear you well",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d1-04",
+       "el": "κόβεσαι",
+       "en": "you're breaking up (on the phone)",
+       "type": "word"
+      },
+      {
+       "id": "w10d1-05",
+       "el": "σε παίρνω αργότερα",
+       "en": "I'll call you later",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d1-06",
+       "el": "αργότερα",
+       "en": "later",
+       "type": "word"
+      },
+      {
+       "id": "w10d1-07",
+       "el": "απαντάω",
+       "en": "I answer",
+       "type": "word"
+      },
+      {
+       "id": "w10d1-08",
+       "el": "δεν απάντησες",
+       "en": "you didn't answer",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d1-09",
+       "el": "το κινητό",
+       "en": "mobile phone",
+       "type": "word"
+      },
+      {
+       "id": "w10d1-10",
+       "el": "στείλε μου μήνυμα",
+       "en": "send me a message",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d1-11",
+       "el": "θα τα πούμε",
+       "en": "we'll talk",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d1-12",
+       "el": "φιλιά",
+       "en": "kisses (ending a call or message)",
+       "type": "word"
+      },
+      {
+       "id": "w10d1-13",
+       "el": "χαιρετίσματα",
+       "en": "regards, say hello from me",
+       "type": "word"
+      }
+     ],
+     "mission": "Make a real phone call to a relative and run the opening and the closing entirely in Greek.",
+     "talk": "θεία Ελένη on a bad line: she can't hear you, she is busy, you arrange to call later, then close warmly.",
+     "write": "A text: I called but you didn't answer, call me when you can.",
+     "read": "Three voicemail messages written out.",
+     "id": "w10d1",
+     "recycle": {
+      "days": [
+       "w09d4",
+       "w09d2",
+       "w08d1"
+      ],
+      "grammar": [
+       "g-w09d4",
+       "g-w09d2",
+       "g-w08d1"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "Wait, what do you mean?",
+     "scenario": "παππούς Γιώργος announces something surprising, fast and with words Κρις doesn't know.",
+     "canDo": "I can stop a speaker, check what they mean, ask for other words, and react to surprising news.",
+     "grammar": {
+      "id": "g-w10d2",
+      "title": "Questions inside a sentence: δεν ξέρω αν / πού / τι / πότε…",
+      "note": "Δεν ξέρω αν θα έρθει. Δεν κατάλαβα τι είπες. Πες μου πότε φτάνεις. The inside question keeps normal word order."
+     },
+     "items": [
+      {
+       "id": "w10d2-01",
+       "el": "τι εννοείς;",
+       "en": "what do you mean?",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d2-02",
+       "el": "δεν το έπιασα",
+       "en": "I didn't catch that",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d2-03",
+       "el": "μπορείς να το πεις αλλιώς;",
+       "en": "can you say it another way?",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d2-04",
+       "el": "πώς λέγεται … στα ελληνικά;",
+       "en": "how do you say … in Greek?",
+       "type": "pattern"
+      },
+      {
+       "id": "w10d2-05",
+       "el": "μισό λεπτό",
+       "en": "hang on a second",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d2-06",
+       "el": "δεν ξέρω αν",
+       "en": "I don't know if",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d2-07",
+       "el": "δεν είμαι σίγουρος",
+       "en": "I'm not sure",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d2-08",
+       "el": "κατάλαβα",
+       "en": "I see, got it",
+       "type": "word"
+      },
+      {
+       "id": "w10d2-09",
+       "el": "ξέχασα",
+       "en": "I forgot",
+       "type": "word"
+      },
+      {
+       "id": "w10d2-10",
+       "el": "σοβαρά;",
+       "en": "seriously?",
+       "type": "word"
+      },
+      {
+       "id": "w10d2-11",
+       "el": "έλα ρε!",
+       "en": "no way! (between friends)",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d2-12",
+       "el": "τι λες τώρα!",
+       "en": "you don't say!",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d2-13",
+       "el": "πλάκα κάνεις;",
+       "en": "are you kidding?",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d2-14",
+       "el": "ρε",
+       "en": "casual 'hey / man' between friends; never to elders or strangers",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask a relative to tell you surprising news fast; interrupt at least three times in Greek to check meaning.",
+     "talk": "παππούς Γιώργος gives surprising news quickly with hard words; stop him, check, react. He does not simplify unless asked.",
+     "write": "A reply to a surprising message: react, and ask two things you did not understand.",
+     "read": "A confusing family message and its clarification.",
+     "id": "w10d2",
+     "recycle": {
+      "days": [
+       "w09d5",
+       "w09d3",
+       "w08d2"
+      ],
+      "grammar": [
+       "g-w09d5",
+       "g-w09d3",
+       "g-w08d2"
+      ]
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "If…",
+     "scenario": "Planning a Saturday at the beach with ξαδέρφη Δάφνη: if it rains, if the car is free, if θείος comes.",
+     "canDo": "I can make plans that depend on something and say what I would prefer.",
+     "grammar": {
+      "id": "g-w10d3",
+      "title": "αν + now or later → θα; and 'would': θα + 'used to' form",
+      "note": "Αν βρέξει, θα μείνουμε σπίτι. Αν έχεις χρόνο, έλα. Θα ήταν ωραία. Θα προτιμούσα το Σάββατο."
+     },
+     "items": [
+      {
+       "id": "w10d3-01",
+       "el": "αν θέλεις",
+       "en": "if you want",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d3-02",
+       "el": "αν έχεις χρόνο",
+       "en": "if you have time",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d3-03",
+       "el": "ο χρόνος",
+       "en": "time; year",
+       "type": "word"
+      },
+      {
+       "id": "w10d3-04",
+       "el": "αν βρέξει",
+       "en": "if it rains",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d3-05",
+       "el": "αν δεν μπορείς",
+       "en": "if you can't",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d3-06",
+       "el": "θα ήταν ωραία",
+       "en": "it would be nice",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d3-07",
+       "el": "θα μπορούσα",
+       "en": "I could",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d3-08",
+       "el": "θα μπορούσες να…;",
+       "en": "could you…?",
+       "type": "pattern"
+      },
+      {
+       "id": "w10d3-09",
+       "el": "προτιμάω",
+       "en": "I prefer",
+       "type": "word"
+      },
+      {
+       "id": "w10d3-10",
+       "el": "θα προτιμούσα",
+       "en": "I would prefer",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d3-11",
+       "el": "αλλιώς",
+       "en": "otherwise; differently",
+       "type": "word"
+      },
+      {
+       "id": "w10d3-12",
+       "el": "για κάθε περίπτωση",
+       "en": "just in case",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d3-13",
+       "el": "ό,τι θέλεις",
+       "en": "whatever you want",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d3-14",
+       "el": "όπως θέλεις",
+       "en": "as you like",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Make a real plan with a relative that has two conditions (if it rains…, if you can't…).",
+     "talk": "ξαδέρφη Δάφνη plans a beach Saturday; every plan has a problem, so offer an alternative each time.",
+     "write": "A text with a plan A and a plan B for Saturday.",
+     "read": "A message with a plan that depends on the weather.",
+     "id": "w10d3",
+     "recycle": {
+      "days": [
+       "w10d1",
+       "w09d4",
+       "w08d3"
+      ],
+      "grammar": [
+       "g-w10d1",
+       "g-w09d4",
+       "g-w08d3"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "Give it to me; my treat",
+     "scenario": "The bill arrives at the café and everyone fights to pay it.",
+     "canDo": "I can use 'it to me / to you' together, promise things, and insist on paying.",
+     "grammar": {
+      "id": "g-w10d4",
+      "title": "Two small words together: person first, thing second: μου το, σου το, του το",
+      "note": "Μου το είπε. Θα σου το στείλω. After a command both follow: Δώσ' μου το. Πες μου το."
+     },
+     "items": [
+      {
+       "id": "w10d4-01",
+       "el": "μου το είπε",
+       "en": "he / she told me (it)",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-02",
+       "el": "θα σου το στείλω",
+       "en": "I'll send it to you",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-03",
+       "el": "δώσ' μου το",
+       "en": "give it to me",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-04",
+       "el": "πες μου το",
+       "en": "tell me (it)",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-05",
+       "el": "σου το υπόσχομαι",
+       "en": "I promise you",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-06",
+       "el": "σ' το είπα",
+       "en": "I told you so",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-07",
+       "el": "κράτα το",
+       "en": "keep it",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-08",
+       "el": "ξέχνα το",
+       "en": "forget it",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-09",
+       "el": "κερνάω εγώ",
+       "en": "it's on me, my treat",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-10",
+       "el": "θα σε κεράσω",
+       "en": "I'll treat you",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-11",
+       "el": "σου χρωστάω",
+       "en": "I owe you",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-12",
+       "el": "δεν γίνεται",
+       "en": "no way, that can't be",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d4-13",
+       "el": "την επόμενη φορά",
+       "en": "next time",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Offer to treat a relative to something in Greek and hold your ground when they refuse.",
+     "talk": "θείος Νίκος grabs the bill; insist on paying, lose gracefully, promise the next one is yours.",
+     "write": "A text: thank you for the meal, next time it's on me, I'll send you the photos.",
+     "read": "A short dialogue about who pays, written as a comic scene.",
+     "id": "w10d4",
+     "recycle": {
+      "days": [
+       "w10d2",
+       "w09d5",
+       "w08d4"
+      ],
+      "grammar": [
+       "g-w10d2",
+       "g-w09d5",
+       "g-w08d4"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "lesson",
+     "title": "Polite and formal Greek",
+     "scenario": "Hotel reception in Κέρκυρα: check-in, a problem with the room, then a formal email to confirm.",
+     "canDo": "I can handle a formal exchange with εσείς and write a short formal email.",
+     "grammar": {
+      "id": "g-w10d5",
+      "title": "Formal frame for a letter or email: Αγαπητέ κύριε / Αγαπητή κυρία … Με εκτίμηση",
+      "note": "Use εσείς throughout: θα ήθελα να ρωτήσω, μπορείτε να με βοηθήσετε;, σας ευχαριστώ. έχω κάνει κράτηση = I have made a booking."
+     },
+     "items": [
+      {
+       "id": "w10d5-01",
+       "el": "κύριε, κυρία",
+       "en": "sir, madam (addressing someone)",
+       "type": "word"
+      },
+      {
+       "id": "w10d5-02",
+       "el": "Αγαπητέ κύριε, Αγαπητή κυρία",
+       "en": "Dear Sir, Dear Madam",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d5-03",
+       "el": "θα ήθελα να ρωτήσω",
+       "en": "I would like to ask",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d5-04",
+       "el": "μπορείτε να με βοηθήσετε;",
+       "en": "can you help me?",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d5-05",
+       "el": "η βοήθεια",
+       "en": "help",
+       "type": "word"
+      },
+      {
+       "id": "w10d5-06",
+       "el": "το ξενοδοχείο",
+       "en": "hotel",
+       "type": "word"
+      },
+      {
+       "id": "w10d5-07",
+       "el": "το δωμάτιο",
+       "en": "room",
+       "type": "word"
+      },
+      {
+       "id": "w10d5-08",
+       "el": "η κράτηση",
+       "en": "booking, reservation",
+       "type": "word"
+      },
+      {
+       "id": "w10d5-09",
+       "el": "έχω κάνει κράτηση",
+       "en": "I have a booking",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d5-10",
+       "el": "το διαβατήριο",
+       "en": "passport",
+       "type": "word"
+      },
+      {
+       "id": "w10d5-11",
+       "el": "πού υπογράφω;",
+       "en": "where do I sign?",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d5-12",
+       "el": "σας ευχαριστώ εκ των προτέρων",
+       "en": "thank you in advance",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d5-13",
+       "el": "περιμένω την απάντησή σας",
+       "en": "I look forward to your reply",
+       "type": "chunk"
+      },
+      {
+       "id": "w10d5-14",
+       "el": "Με εκτίμηση",
+       "en": "Yours sincerely",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Ask an older relative how they would phrase a polite request to an office; write it down and read it back.",
+     "talk": "A hotel receptionist in Κέρκυρα (εσείς): check in, the booking is under a misspelled name, ask for a quieter room.",
+     "write": "A formal email of 60 to 80 words to a hotel asking about a booking.",
+     "read": "A booking confirmation email.",
+     "id": "w10d5",
+     "recycle": {
+      "days": [
+       "w10d3",
+       "w10d1",
+       "w08d5"
+      ],
+      "grammar": [
+       "g-w10d3",
+       "g-w10d1",
+       "g-w08d5"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "Week 10 review and mini-test",
+     "scenario": "A call that goes wrong in every way and still ends with a plan.",
+     "canDo": "I can keep a phone call alive through bad lines, surprises and changes of plan.",
+     "test": "Listening: a phone call with 6 questions. Speaking: 8 repair and reaction cues plus a role play. Reading: a formal email with 4 questions. Writing: a formal email of 60 to 80 words.",
+     "mission": "An eight-minute call with a relative who has been told to surprise you twice; no English.",
+     "talk": "θεία Ελένη calls with a change of plan, bad reception and surprising news; keep the call going and close it.",
+     "write": "A formal email of 60 to 80 words asking a public office for information.",
+     "read": "An email from a hotel with a change to the booking.",
+     "id": "w10d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w10d1",
+       "w10d2",
+       "w10d3",
+       "w10d4",
+       "w10d5"
+      ],
+      "grammar": [
+       "g-w10d1",
+       "g-w10d2",
+       "g-w10d3",
+       "g-w10d4",
+       "g-w10d5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "week": 11,
+   "title": "Χρόνια πολλά!",
+   "en": "Celebrations, the wedding, going out, and exam skills",
+   "focus": "Give the right wish at the right moment, make small talk at a wedding as close family, talk about sport and going out, and learn the task types of the A2 exam.",
+   "grammarWhy": "Little new grammar: wishes reuse να, and the 'have done' form (έχω πάει) is taught for understanding and for the one question everyone asks ('have you been to…?'). The time goes to fixed social phrases, which cannot be improvised, and to exam technique.",
+   "greekShare": 60,
+   "translit": false,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "The right wish",
+     "scenario": "θεία Ελένη coaches Κρις on what to say to whom at the wedding and on name days.",
+     "canDo": "I can give the standard Greek wish for a wedding, an engagement, a birthday, a name day, a trip and an exam.",
+     "grammar": {
+      "id": "g-w11d1",
+      "title": "να + verb as a wish: Να ζήσετε! Να είσαι καλά!",
+      "note": "A wish is a να-phrase on its own. Many are fixed and cannot be translated word for word; learn each with its moment."
+     },
+     "items": [
+      {
+       "id": "w11d1-01",
+       "el": "χρόνια πολλά",
+       "en": "many happy returns (birthdays, name days, holidays)",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d1-02",
+       "el": "να ζήσετε",
+       "en": "to the newlyweds: may you live long",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d1-03",
+       "el": "να σας ζήσουν",
+       "en": "to the couple's parents: may they live long for you",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d1-04",
+       "el": "η ώρα η καλή",
+       "en": "to an engaged couple: may the good hour come",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d1-05",
+       "el": "και στα δικά σου",
+       "en": "to an unmarried guest: yours next",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d1-06",
+       "el": "να είσαι καλά",
+       "en": "thanks, I appreciate it (lit. be well)",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d1-07",
+       "el": "να τα εκατοστήσεις",
+       "en": "birthday wish: may you reach a hundred",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d1-08",
+       "el": "καλή επιτυχία",
+       "en": "good luck",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d1-09",
+       "el": "καλό ταξίδι",
+       "en": "have a good trip",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d1-10",
+       "el": "με το καλό",
+       "en": "may it come safely (about something ahead)",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d1-11",
+       "el": "η νύφη",
+       "en": "bride",
+       "type": "word"
+      },
+      {
+       "id": "w11d1-12",
+       "el": "ο γαμπρός",
+       "en": "groom",
+       "type": "word"
+      },
+      {
+       "id": "w11d1-13",
+       "el": "ο κουμπάρος, η κουμπάρα",
+       "en": "best man, maid of honour (wedding sponsor)",
+       "type": "word"
+      },
+      {
+       "id": "w11d1-14",
+       "el": "η εκκλησία",
+       "en": "church",
+       "type": "word"
+      }
+     ],
+     "mission": "Ask a relative which wishes they will expect to hear at the wedding and practise saying each to them.",
+     "talk": "θεία Ελένη tests you: she names a moment (birthday, engagement, trip, the bride's mother) and you give the wish.",
+     "write": "A name-day or birthday message to a relative.",
+     "read": "A wedding invitation.",
+     "id": "w11d1",
+     "recycle": {
+      "days": [
+       "w10d4",
+       "w10d2",
+       "w09d1"
+      ],
+      "grammar": [
+       "g-w10d4",
+       "g-w10d2",
+       "g-w09d1"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "At the wedding table",
+     "scenario": "The wedding party. Κρις sits with relatives he has never met and they ask who he is.",
+     "canDo": "I can introduce myself as family, make small talk with strangers and join the dancing.",
+     "grammar": {
+      "id": "g-w11d2",
+      "title": "'Have done': έχω + a form in -ει: έχω πάει, έχεις έρθει;",
+      "note": "Έχεις πάει ποτέ στην Κέρκυρα; Δεν έχω πάει ποτέ. The second word never changes. Understand it everywhere; use it mainly for 'have you ever'."
+     },
+     "items": [
+      {
+       "id": "w11d2-01",
+       "el": "είμαι συγγενής της νύφης",
+       "en": "I'm a relative of the bride",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d2-02",
+       "el": "ο συγγενής",
+       "en": "relative",
+       "type": "word"
+      },
+      {
+       "id": "w11d2-03",
+       "el": "οι καλεσμένοι",
+       "en": "guests",
+       "type": "word"
+      },
+      {
+       "id": "w11d2-04",
+       "el": "το γλέντι",
+       "en": "the party, the celebration",
+       "type": "word"
+      },
+      {
+       "id": "w11d2-05",
+       "el": "χορεύω",
+       "en": "I dance",
+       "type": "word"
+      },
+      {
+       "id": "w11d2-06",
+       "el": "πάμε να χορέψουμε;",
+       "en": "shall we dance?",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d2-07",
+       "el": "το τραγούδι",
+       "en": "song",
+       "type": "word"
+      },
+      {
+       "id": "w11d2-08",
+       "el": "η μουσική",
+       "en": "music",
+       "type": "word"
+      },
+      {
+       "id": "w11d2-09",
+       "el": "πανέμορφη",
+       "en": "gorgeous (of a woman)",
+       "type": "word"
+      },
+      {
+       "id": "w11d2-10",
+       "el": "τι ωραίος γάμος!",
+       "en": "what a lovely wedding!",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d2-11",
+       "el": "έχεις πάει ποτέ στην Κέρκυρα;",
+       "en": "have you ever been to Corfu?",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d2-12",
+       "el": "έχω πάει",
+       "en": "I have been",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d2-13",
+       "el": "δεν έχω πάει ποτέ",
+       "en": "I have never been",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d2-14",
+       "el": "πρώτη φορά",
+       "en": "first time",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Have a relative play three different wedding guests who ask who you are; answer each differently.",
+     "talk": "κυρία Ρένα, a talkative guest at your table (εσείς at first; she soon says «μίλα μου στον ενικό»): who you are, where you are from, the wedding, dancing.",
+     "write": "A message to the couple the day after the wedding.",
+     "read": "A thank-you message from the newlyweds.",
+     "id": "w11d2",
+     "recycle": {
+      "days": [
+       "w10d5",
+       "w10d3",
+       "w09d2"
+      ],
+      "grammar": [
+       "g-w10d5",
+       "g-w10d3",
+       "g-w09d2"
+      ]
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "Sport and going out",
+     "scenario": "θείος Νίκος asks the question every Greek asks: which team? Then Δάφνη plans Saturday night.",
+     "canDo": "I can talk about sport, films and music, and make plans to go out.",
+     "grammar": {
+      "id": "g-w11d3",
+      "title": "Liking to do something: μου αρέσει να + verb; and ποιος / ποια / ποιο + noun",
+      "note": "Μου αρέσει να βγαίνω. Ποια ομάδα; Ποιο τραγούδι; ποιος agrees like a describing word."
+     },
+     "items": [
+      {
+       "id": "w11d3-01",
+       "el": "η ομάδα",
+       "en": "team",
+       "type": "word"
+      },
+      {
+       "id": "w11d3-02",
+       "el": "τι ομάδα είσαι;",
+       "en": "which team do you support?",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d3-03",
+       "el": "το ματς",
+       "en": "match, game",
+       "type": "word"
+      },
+      {
+       "id": "w11d3-04",
+       "el": "το ποδόσφαιρο",
+       "en": "football",
+       "type": "word"
+      },
+      {
+       "id": "w11d3-05",
+       "el": "το μπάσκετ",
+       "en": "basketball",
+       "type": "word"
+      },
+      {
+       "id": "w11d3-06",
+       "el": "κέρδισαν",
+       "en": "they won",
+       "type": "word"
+      },
+      {
+       "id": "w11d3-07",
+       "el": "έχασαν",
+       "en": "they lost",
+       "type": "word"
+      },
+      {
+       "id": "w11d3-08",
+       "el": "βγαίνω",
+       "en": "I go out",
+       "type": "word"
+      },
+      {
+       "id": "w11d3-09",
+       "el": "θα βγούμε απόψε;",
+       "en": "are we going out tonight?",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d3-10",
+       "el": "η ταινία",
+       "en": "film",
+       "type": "word"
+      },
+      {
+       "id": "w11d3-11",
+       "el": "το γυμναστήριο",
+       "en": "gym",
+       "type": "word"
+      },
+      {
+       "id": "w11d3-12",
+       "el": "πάμε μια βόλτα;",
+       "en": "shall we go for a walk / a drive?",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d3-13",
+       "el": "το ποτό",
+       "en": "drink",
+       "type": "word"
+      },
+      {
+       "id": "w11d3-14",
+       "el": "περνάμε καλά",
+       "en": "we're having a good time",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Find out which team each relative supports and why; say what you like doing on a Saturday night.",
+     "talk": "θείος Νίκος on football and basketball, then ξαδέρφη Δάφνη's plan for Saturday night; give opinions and choose.",
+     "write": "A text proposing a night out: where, when, what.",
+     "read": "A what's-on listing for the weekend.",
+     "id": "w11d3",
+     "recycle": {
+      "days": [
+       "w11d1",
+       "w10d4",
+       "w09d3"
+      ],
+      "grammar": [
+       "g-w11d1",
+       "g-w10d4",
+       "g-w09d3"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "Notices, adverts and announcements",
+     "scenario": "Exam practice built from real life: a flat-to-let advert, a sign in the metro, a notice on a shop door.",
+     "canDo": "I can find the facts I need in adverts, notices and announcements, as in the exam's reading and listening papers.",
+     "grammar": {
+      "id": "g-w11d4",
+      "title": "Notice language: -εται forms say what is done: ενοικιάζεται, πωλείται, απαγορεύεται",
+      "note": "Ενοικιάζεται διαμέρισμα. Απαγορεύεται το κάπνισμα. Read them as 'for rent', 'for sale', 'not allowed'."
+     },
+     "items": [
+      {
+       "id": "w11d4-01",
+       "el": "η αγγελία",
+       "en": "advert, classified ad",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-02",
+       "el": "ενοικιάζεται",
+       "en": "for rent",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-03",
+       "el": "πωλείται",
+       "en": "for sale",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-04",
+       "el": "το διαμέρισμα",
+       "en": "flat, apartment",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-05",
+       "el": "ο όροφος",
+       "en": "floor, storey",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-06",
+       "el": "η ανακοίνωση",
+       "en": "announcement",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-07",
+       "el": "απαγορεύεται",
+       "en": "it is forbidden",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-08",
+       "el": "η είσοδος",
+       "en": "entrance",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-09",
+       "el": "η έξοδος",
+       "en": "exit",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-10",
+       "el": "δωρεάν",
+       "en": "free of charge",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-11",
+       "el": "το ωράριο",
+       "en": "opening hours",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-12",
+       "el": "καθημερινά",
+       "en": "daily",
+       "type": "word"
+      },
+      {
+       "id": "w11d4-13",
+       "el": "εκτός από",
+       "en": "except",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d4-14",
+       "el": "οι πληροφορίες",
+       "en": "information",
+       "type": "word"
+      }
+     ],
+     "mission": "Send a relative a photo or description of a Greek notice or advert and explain in Greek what it says.",
+     "talk": "A landlord on the phone (εσείς): ask about a flat from an advert: floor, price, when you can see it.",
+     "write": "A short advert of your own: something for sale or for rent.",
+     "read": "Three classified adverts and a notice, with exam-style questions.",
+     "id": "w11d4",
+     "recycle": {
+      "days": [
+       "w11d2",
+       "w10d5",
+       "w09d4"
+      ],
+      "grammar": [
+       "g-w11d2",
+       "g-w10d5",
+       "g-w09d4"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "lesson",
+     "title": "A friendly letter, a picture, a role play",
+     "scenario": "Exam practice: a thank-you letter to a friend, describing a photo, and a role play from a card.",
+     "canDo": "I can write a friendly letter of 80 to 100 words and speak for a minute about a picture.",
+     "grammar": {
+      "id": "g-w11d5",
+      "title": "The frame of a friendly letter, and linking a longer text",
+      "note": "Γεια σου …! / Αγαπητέ μου …, then σου γράφω για να…, then επίσης, γι' αυτό, τέλος, and a close: Φιλιά πολλά. For a picture: Στη φωτογραφία βλέπω… Υπάρχει… Φοράει…"
+     },
+     "items": [
+      {
+       "id": "w11d5-01",
+       "el": "Αγαπητέ μου, Αγαπητή μου",
+       "en": "My dear (opening a friendly letter)",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d5-02",
+       "el": "σου γράφω για να",
+       "en": "I'm writing to",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d5-03",
+       "el": "σε ευχαριστώ για",
+       "en": "thank you for",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d5-04",
+       "el": "ήθελα να σου πω",
+       "en": "I wanted to tell you",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d5-05",
+       "el": "περιμένω νέα σου",
+       "en": "I look forward to hearing from you",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d5-06",
+       "el": "με αγάπη",
+       "en": "with love",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d5-07",
+       "el": "φιλιά πολλά",
+       "en": "lots of kisses",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d5-08",
+       "el": "επίσης",
+       "en": "also; you too",
+       "type": "word"
+      },
+      {
+       "id": "w11d5-09",
+       "el": "τέλος",
+       "en": "finally; the end",
+       "type": "word"
+      },
+      {
+       "id": "w11d5-10",
+       "el": "για παράδειγμα",
+       "en": "for example",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d5-11",
+       "el": "στη φωτογραφία βλέπω",
+       "en": "in the photo I see",
+       "type": "chunk"
+      },
+      {
+       "id": "w11d5-12",
+       "el": "υπάρχει, υπάρχουν",
+       "en": "there is, there are",
+       "type": "word"
+      },
+      {
+       "id": "w11d5-13",
+       "el": "φοράει",
+       "en": "he / she is wearing",
+       "type": "word"
+      },
+      {
+       "id": "w11d5-14",
+       "el": "κρατάει",
+       "en": "he / she is holding",
+       "type": "word"
+      }
+     ],
+     "mission": "Describe a family photo to a relative for one minute in Greek; they describe one back.",
+     "talk": "An examiner-style partner: personal questions, then you describe a photo, then a role play from a card (inviting a friend to a name-day party).",
+     "write": "A friendly thank-you letter of 80 to 100 words.",
+     "read": "A friendly letter with exam-style true / false questions.",
+     "id": "w11d5",
+     "recycle": {
+      "days": [
+       "w11d3",
+       "w11d1",
+       "w09d5"
+      ],
+      "grammar": [
+       "g-w11d3",
+       "g-w11d1",
+       "g-w09d5"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "Week 11 review and mini-test",
+     "scenario": "The wedding weekend from Friday to Sunday: arrival, the church, the party, the day after.",
+     "canDo": "I can get through a family celebration in Greek and handle each A2 exam task type.",
+     "test": "One task of each exam type: true / false reading, matching, 3-option listening, note-taking, an 80-word friendly letter, a 1-minute monologue.",
+     "mission": "Role-play the wedding with a relative: wishes to the couple and both sets of parents, table talk, goodbye.",
+     "talk": "The wedding day with θεία Ελένη and guests: wishes, introductions, small talk, a dance invitation, goodbyes.",
+     "write": "An 80-word letter to a friend describing the wedding.",
+     "read": "A cousin's message describing a wedding she went to.",
+     "id": "w11d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w11d1",
+       "w11d2",
+       "w11d3",
+       "w11d4",
+       "w11d5"
+      ],
+      "grammar": [
+       "g-w11d1",
+       "g-w11d2",
+       "g-w11d3",
+       "g-w11d4",
+       "g-w11d5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "week": 12,
+   "title": "Έτοιμος!",
+   "en": "Rehearsal, the mock exam and the final call",
+   "focus": "Rehearse each part of the 15-minute family call, prepare the journey, sit the mock A2 exam, and make the call.",
+   "grammarWhy": "No new grammar. Each day reuses all of it in one of the final-call tasks, because fluency comes from repeating whole tasks with known language, faster each time.",
+   "greekShare": 70,
+   "translit": false,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "title": "How I've been",
+     "scenario": "The opening of the call: γιαγιά Μαρία wants to know how Κρις really is.",
+     "canDo": "I can talk for two minutes about how I have been lately and ask after everyone.",
+     "grammar": {
+      "id": "g-w12d1",
+      "title": "One answer, three times: now, lately, soon",
+      "note": "Τώρα είμαι καλά. Τον τελευταίο καιρό είχα πολλή δουλειά. Σε λίγο θα ξεκουραστώ. A full answer to 'how are you' moves through all three."
+     },
+     "items": [
+      {
+       "id": "w12d1-01",
+       "el": "τον τελευταίο καιρό",
+       "en": "lately",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d1-02",
+       "el": "πολύ τρέξιμο",
+       "en": "a lot of running around",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d1-03",
+       "el": "ξεκουράζομαι",
+       "en": "I rest",
+       "type": "word"
+      },
+      {
+       "id": "w12d1-04",
+       "el": "η υγεία",
+       "en": "health",
+       "type": "word"
+      },
+      {
+       "id": "w12d1-05",
+       "el": "πώς είναι η υγεία σου;",
+       "en": "how is your health?",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d1-06",
+       "el": "δόξα τω Θεώ",
+       "en": "thank God (said by older people)",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d1-07",
+       "el": "μου έλειψες",
+       "en": "I missed you",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d1-08",
+       "el": "μου λείπετε",
+       "en": "I miss you all",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d1-09",
+       "el": "ανυπομονώ να σας δω",
+       "en": "I can't wait to see you all",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d1-10",
+       "el": "σε σκέφτομαι",
+       "en": "I think of you",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d1-11",
+       "el": "τι κάνουν τα παιδιά;",
+       "en": "how are the kids?",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d1-12",
+       "el": "δώσε φιλιά σε όλους",
+       "en": "give everyone my love",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d1-13",
+       "el": "πότε θα σε δούμε;",
+       "en": "when will we see you?",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Open a real call with three minutes on how you have been and how each of them is.",
+     "talk": "γιαγιά Μαρία: the first five minutes of the final call: how you are, your health, work lately, everyone's news.",
+     "write": "A 50-word message: how you have been this month.",
+     "read": "A warm catch-up message from γιαγιά.",
+     "id": "w12d1",
+     "recycle": {
+      "days": [
+       "w11d4",
+       "w11d2",
+       "w10d1"
+      ],
+      "grammar": [
+       "g-w11d4",
+       "g-w11d2",
+       "g-w10d1"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "title": "The journey",
+     "scenario": "Arrival day: the airport, the taxi or the relative picking Κρις up, then the family's plan for a few days in Κέρκυρα.",
+     "canDo": "I can explain my travel plans with dates and times and ask about departures, arrivals and delays.",
+     "grammar": {
+      "id": "g-w12d2",
+      "title": "Dates and lengths of time: στις δέκα Απριλίου, για τρεις εβδομάδες",
+      "note": "στις + number + month in the του-form: στις δέκα Απριλίου. The first is different: την πρώτη Ιουλίου. για + how long: για τρεις εβδομάδες, για δύο μέρες."
+     },
+     "items": [
+      {
+       "id": "w12d2-01",
+       "el": "το αεροδρόμιο",
+       "en": "airport",
+       "type": "word"
+      },
+      {
+       "id": "w12d2-02",
+       "el": "η πτήση",
+       "en": "flight",
+       "type": "word"
+      },
+      {
+       "id": "w12d2-03",
+       "el": "φτάνω",
+       "en": "I arrive",
+       "type": "word"
+      },
+      {
+       "id": "w12d2-04",
+       "el": "έφτασα",
+       "en": "I've arrived",
+       "type": "word"
+      },
+      {
+       "id": "w12d2-05",
+       "el": "καλώς ήρθες! — καλώς σε βρήκα!",
+       "en": "welcome! — glad to be here! (the fixed reply)",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d2-06",
+       "el": "η βαλίτσα",
+       "en": "suitcase",
+       "type": "word"
+      },
+      {
+       "id": "w12d2-07",
+       "el": "το πλοίο",
+       "en": "ship, ferry",
+       "type": "word"
+      },
+      {
+       "id": "w12d2-08",
+       "el": "το λιμάνι",
+       "en": "port",
+       "type": "word"
+      },
+      {
+       "id": "w12d2-09",
+       "el": "πότε φεύγει;",
+       "en": "when does it leave?",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d2-10",
+       "el": "πότε φτάνει;",
+       "en": "when does it arrive?",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d2-11",
+       "el": "η καθυστέρηση",
+       "en": "delay",
+       "type": "word"
+      },
+      {
+       "id": "w12d2-12",
+       "el": "θα έρθεις να με πάρεις;",
+       "en": "will you come and pick me up?",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d2-13",
+       "el": "θα πάρω ταξί",
+       "en": "I'll take a taxi",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d2-14",
+       "el": "στις δέκα Απριλίου",
+       "en": "on the tenth of April",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d2-15",
+       "el": "για τρεις εβδομάδες",
+       "en": "for three weeks",
+       "type": "chunk"
+      }
+     ],
+     "mission": "Tell a relative your real travel dates and arrange in Greek how you will get from the airport.",
+     "talk": "θείος Νίκος plans your arrival: flight time, who picks you up, a delay, then his plan for a family trip to Κέρκυρα: a flight, or by car and the ferry from Ηγουμενίτσα.",
+     "write": "A message with your arrival details: date, time, flight, what you need.",
+     "read": "A ferry timetable notice and a message about a delay.",
+     "id": "w12d2",
+     "recycle": {
+      "days": [
+       "w11d5",
+       "w11d3",
+       "w10d2"
+      ],
+      "grammar": [
+       "g-w11d5",
+       "g-w11d3",
+       "g-w10d2"
+      ]
+     }
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "title": "The dinner, with surprises",
+     "scenario": "Arranging the family dinner on the call. Each time it is settled, something changes.",
+     "canDo": "I can arrange a family dinner and re-arrange it when plans change.",
+     "grammar": {
+      "id": "g-w12d3",
+      "title": "Proposing a change: να το αλλάξουμε; ας + we-form; γίνεται να…;",
+      "note": "Ας πάμε αλλού. Γίνεται να έρθουμε πιο αργά; Να το κάνουμε την Κυριακή; ας is 'let's'."
+     },
+     "items": [
+      {
+       "id": "w12d3-01",
+       "el": "να το αλλάξουμε;",
+       "en": "shall we change it?",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d3-02",
+       "el": "να το αναβάλουμε",
+       "en": "let's postpone it",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d3-03",
+       "el": "ακυρώθηκε",
+       "en": "it was cancelled",
+       "type": "word"
+      },
+      {
+       "id": "w12d3-04",
+       "el": "γίνεται να…;",
+       "en": "is it possible to…?",
+       "type": "pattern"
+      },
+      {
+       "id": "w12d3-05",
+       "el": "κανένα πρόβλημα",
+       "en": "no problem",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d3-06",
+       "el": "το πρόβλημα",
+       "en": "problem",
+       "type": "word"
+      },
+      {
+       "id": "w12d3-07",
+       "el": "τι να κάνουμε;",
+       "en": "what can we do?",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d3-08",
+       "el": "έχω μια ιδέα",
+       "en": "I have an idea",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d3-09",
+       "el": "ας πάμε αλλού",
+       "en": "let's go somewhere else",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d3-10",
+       "el": "αλλού",
+       "en": "somewhere else",
+       "type": "word"
+      },
+      {
+       "id": "w12d3-11",
+       "el": "να κλείσω τραπέζι;",
+       "en": "shall I book a table?",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d3-12",
+       "el": "για πόσα άτομα;",
+       "en": "for how many people?",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d3-13",
+       "el": "το άτομο",
+       "en": "person (when counting)",
+       "type": "word"
+      }
+     ],
+     "mission": "Arrange a meal with a relative who has been told to change the plan twice; settle it in Greek.",
+     "talk": "θεία Ελένη arranges the family dinner with you; the day changes, the taverna is closed, a relative can't come.",
+     "write": "A message to the family with the new dinner plan after a change.",
+     "read": "The family chat changing a plan three times.",
+     "id": "w12d3",
+     "recycle": {
+      "days": [
+       "w12d1",
+       "w11d4",
+       "w10d3"
+      ],
+      "grammar": [
+       "g-w12d1",
+       "g-w11d4",
+       "g-w10d3"
+      ]
+     }
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "title": "The whole call, and the message after",
+     "scenario": "A full dress rehearsal of the 15-minute call, from «Έλα!» to «Φιλιά!», and the written message that follows it.",
+     "canDo": "I can steer a long call: change topic, come back to a point, and close it warmly.",
+     "grammar": {
+      "id": "g-w12d4",
+      "title": "Steering a conversation: opening a topic, returning, closing",
+      "note": "Α, και κάτι άλλο… Πού είχαμε μείνει; Λοιπόν, δεν σε κρατάω άλλο. These small moves are what make a call feel natural."
+     },
+     "items": [
+      {
+       "id": "w12d4-01",
+       "el": "α, και κάτι άλλο",
+       "en": "oh, and another thing",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d4-02",
+       "el": "να μην το ξεχάσω",
+       "en": "before I forget",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d4-03",
+       "el": "πού είχαμε μείνει;",
+       "en": "where were we?",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d4-04",
+       "el": "τι λέγαμε;",
+       "en": "what were we saying?",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d4-05",
+       "el": "δεν σε κρατάω άλλο",
+       "en": "I won't keep you any longer",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d4-06",
+       "el": "πρέπει να κλείσω",
+       "en": "I have to hang up",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d4-07",
+       "el": "χάρηκα που τα είπαμε",
+       "en": "it was good to talk",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d4-08",
+       "el": "τα λέμε σύντομα",
+       "en": "talk soon",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d4-09",
+       "el": "σύντομα",
+       "en": "soon",
+       "type": "word"
+      },
+      {
+       "id": "w12d4-10",
+       "el": "καλή συνέχεια",
+       "en": "enjoy the rest of your day",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d4-11",
+       "el": "θα σου γράψω",
+       "en": "I'll write to you",
+       "type": "chunk"
+      },
+      {
+       "id": "w12d4-12",
+       "el": "ήταν χαρά μου",
+       "en": "it was my pleasure",
+       "type": "chunk"
+      }
+     ],
+     "mission": "A full 15-minute rehearsal call with a relative, with the five parts in order; they note what to fix before the real one.",
+     "talk": "θεία Ελένη: the full call: how you have been, yesterday, work and plans, the dinner, two surprises, the close.",
+     "write": "The follow-up message after the call: thanks, the dinner details, one thing you forgot to say.",
+     "read": "A model follow-up message.",
+     "id": "w12d4",
+     "recycle": {
+      "days": [
+       "w12d2",
+       "w11d5",
+       "w10d4"
+      ],
+      "grammar": [
+       "g-w12d2",
+       "g-w11d5",
+       "g-w10d4"
+      ]
+     }
+    },
+    {
+     "day": 5,
+     "kind": "review",
+     "title": "Mock A2 exam: reading, listening, writing",
+     "scenario": "Exam conditions: a quiet room, a timer, no notes.",
+     "canDo": "I can complete the three written papers of an A2 exam in the official time.",
+     "test": "Mock exam (file mock-a2), papers 1 to 3 in the Ellinomatheia A2 format: reading 30 minutes, listening 25 minutes (audio twice), writing 45 minutes (two texts). 25 marks each; 60% in every paper to pass.",
+     "mission": "Optional, after the exam and outside the app: ask a relative to read your two exam texts and mark what a Greek would not say.",
+     "talk": "No conversation today; the time goes to the exam papers.",
+     "write": "The two exam texts: a friendly one and a formal one, 80 to 100 words each.",
+     "read": "The reading paper.",
+     "id": "w12d5",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w12d1",
+       "w12d2",
+       "w12d3",
+       "w12d4"
+      ],
+      "grammar": [
+       "g-w12d1",
+       "g-w12d2",
+       "g-w12d3",
+       "g-w12d4"
+      ]
+     }
+    },
+    {
+     "day": 6,
+     "kind": "review",
+     "title": "The speaking paper and the final call",
+     "scenario": "The last day: the speaking paper with the AI as the second candidate, then the real 15-minute call with a relative and the message afterwards.",
+     "canDo": "I can hold an unscripted 15-minute call in Greek with a relative and write to them afterwards.",
+     "test": "Mock exam (file mock-a2), paper 4: speaking, 12 minutes: personal questions, a short monologue, a role play. 25 marks. Then the final call, self-rated and rated by the relative.",
+     "mission": "The final call: 15 minutes, unscripted, in Greek: how you have been, what you did yesterday, your work and plans, arranging a family dinner, handling surprises. Afterwards send them a short written message.",
+     "talk": "The speaking paper: the AI plays the examiner, then the other candidate in the role play.",
+     "write": "The message to the relative after the final call.",
+     "read": "What comes next: how Athens mode works until the trip.",
+     "id": "w12d6",
+     "items": [],
+     "recycle": {
+      "days": [
+       "w12d1",
+       "w12d2",
+       "w12d3",
+       "w12d4"
+      ],
+      "grammar": [
+       "g-w12d1",
+       "g-w12d2",
+       "g-w12d3",
+       "g-w12d4"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

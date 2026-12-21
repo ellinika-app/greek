@@ -1,0 +1,125 @@
+{
+  "id": "a19",
+  "group": "Family and the wedding",
+  "title": { "el": "Ευχές μετά την εκκλησία", "en": "Wedding wishes and the receiving line" },
+  "canDo": {
+    "el": "Μπορώ να δώσω τη σωστή ευχή στο ζευγάρι, στους γονείς, στη γιαγιά και στους κουμπάρους, και να απαντήσω όταν μου μιλάνε.",
+    "en": "I can give the right wish to the couple, the parents, the grandmother and the wedding sponsors, and answer when they speak to me."
+  },
+  "items": [
+    { "id": "a19-01", "type": "chunk", "el": "πάμε να ευχηθούμε", "en": "let's go and give our wishes", "note": "ευχή: a wish. Πάμε να ευχηθούμε στο ζευγάρι." },
+    { "id": "a19-02", "type": "chunk", "el": "να είστε ευτυχισμένοι", "en": "be happy (to a couple)", "note": "Often straight after Να ζήσετε!" },
+    { "id": "a19-03", "type": "chunk", "el": "πάντα άξιος, πάντα άξια", "en": "always worthy (to the best man / maid of honour)", "note": "άξιος to the κουμπάρος, άξια to the κουμπάρα. Reply: Ευχαριστώ!" },
+    { "id": "a19-04", "type": "chunk", "el": "να τους χαίρεστε", "en": "may you enjoy them (to the couple's parents or grandparents)", "note": "One more warm wish for the older family, after Να σας ζήσουν!" },
+    { "id": "a19-05", "type": "chunk", "el": "σας ευχαριστούμε που ήρθατε", "en": "thank you for coming", "reg": "polite", "note": "What the couple and the parents say. To one person: ευχαριστούμε που ήρθες. Answer: Να είστε καλά! or Ήταν χαρά μου!" },
+    { "id": "a19-06", "type": "word", "el": "το ρύζι", "en": "rice", "note": "Traditionally guests throw rice at the couple, in the church or as they come out; customs vary." },
+    { "id": "a19-07", "type": "word", "el": "η σειρά", "en": "line, queue; turn", "note": "Σειρά μας! Our turn!" },
+    { "id": "a19-08", "type": "chunk", "el": "βγάζω φωτογραφία", "en": "I take a photo", "ex": { "el": "Μας βγάζεις μια φωτογραφία;", "en": "Will you take a photo of us?" } }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Σειρά μας!", "en": "Our turn!" },
+    "setting": {
+      "el": "Έξω από την εκκλησία, μετά τον γάμο της Μαρίνας και του Αλέξη. Η θεία Ελένη λέει στον Κρις τι να πει.",
+      "en": "Outside the church, after Marina and Alexis's wedding. Aunt Eleni tells Chris what to say."
+    },
+    "speakers": {
+      "A": { "name": "θεία Ελένη", "voice": "high" },
+      "B": { "name": "Κρις", "voice": "low" }
+    },
+    "lines": [
+      { "s": "A", "el": "Κρις, πάρε λίγο ρύζι! Βγαίνουν από την εκκλησία!", "en": "Chris, take some rice! They're coming out of the church!" },
+      { "s": "B", "el": "Το ρίχνουμε τώρα;", "en": "Do we throw it now?" },
+      { "s": "A", "el": "Ναι, τώρα! … Ωραία. Πάμε να ευχηθούμε στο ζευγάρι. Περιμένουμε στη σειρά.", "en": "Yes, now! … Lovely. Let's go and give our wishes to the couple. We wait in line." },
+      { "s": "B", "el": "Στη νύφη και στον γαμπρό λέω «Να ζήσετε!». Σωστά;", "en": "To the bride and groom I say «Να ζήσετε!». Right?" },
+      { "s": "A", "el": "Ναι, και «Να είστε ευτυχισμένοι!». Στους γονείς, «Να σας ζήσουν!».", "en": "Yes, and «Be happy!». To the parents, «Να σας ζήσουν!»." },
+      { "s": "B", "el": "Και στη γιαγιά του Αλέξη;", "en": "And to Alexis's grandmother?" },
+      { "s": "A", "el": "«Να τους χαίρεστε!» Και στον κουμπάρο, «Πάντα άξιος!».", "en": "«Να τους χαίρεστε!» And to the best man, «Πάντα άξιος!»." },
+      { "s": "B", "el": "Κατάλαβα. Θεία, σειρά μας!", "en": "Got it. Auntie, it's our turn!" },
+      { "s": "A", "el": "Μαρίνα μου, Αλέξη, να ζήσετε! Να είστε ευτυχισμένοι!", "en": "Marina dear, Alexis, may you live long! Be happy!" },
+      { "s": "B", "el": "Να ζήσετε! Μαρίνα, είσαι πανέμορφη!", "en": "May you live long! Marina, you look gorgeous!" },
+      { "s": "A", "el": "Μπράβο! Και τώρα, οι γονείς.", "en": "Well done! And now, the parents." },
+      { "s": "B", "el": "Να σας ζήσουν! Τι ωραίος γάμος!", "en": "May they live long for you! What a lovely wedding!" },
+      { "s": "A", "el": "Κρις, μας βγάζεις μια φωτογραφία; Εμένα και τη μαμά του Αλέξη!", "en": "Chris, will you take a photo of us? Me and Alexis's mum!" },
+      { "s": "B", "el": "Βέβαια! Ελάτε πιο κοντά… Ωραία!", "en": "Of course! Come closer… Lovely!" }
+    ],
+    "gloss": [
+      { "el": "πάρε λίγο ρύζι", "en": "take some rice" },
+      { "el": "το ρίχνουμε", "en": "we throw it" },
+      { "el": "το ζευγάρι", "en": "the couple" },
+      { "el": "σειρά μας", "en": "our turn" },
+      { "el": "ελάτε πιο κοντά", "en": "come closer" }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": { "el": "Τι κάνουν με το ρύζι;", "en": "What do they do with the rice?" },
+        "options": ["Το τρώνε στο τραπέζι.", "Το ρίχνουν στο ζευγάρι.", "Το βάζουν στις μπομπονιέρες."],
+        "answer": 1,
+        "items": ["a19-06"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Τι λέμε στους γονείς;", "en": "What do we say to the parents?" },
+        "options": ["Να ζήσετε!", "Πάντα άξιος!", "Να σας ζήσουν!"],
+        "answer": 2,
+        "items": ["w11d1-03"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Στον κουμπάρο λέμε «Να σας ζήσουν!».", "en": "To the best man we say «Να σας ζήσουν!»." },
+        "answer": false,
+        "why": "«Πάντα άξιος!»",
+        "items": ["w11d1-13", "w11d1-03"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Τι λέει ο Κρις στη νύφη;", "en": "What does Chris say to the bride?" },
+        "options": ["Ότι είναι πανέμορφη", "Ότι είναι κουρασμένη", "Ότι πεινάει"],
+        "answer": 0,
+        "items": ["w11d2-09", "w11d1-11"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Στο τέλος ο Κρις βγάζει μια φωτογραφία.", "en": "At the end Chris takes a photo." },
+        "answer": true,
+        "items": ["a19-08"]
+      }
+    ],
+    "shadow": [1, 3, 5, 7, 9, 11, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Let's go and give our wishes to the couple.", "el": "Πάμε να ευχηθούμε στο ζευγάρι.", "items": ["a19-01"] },
+      { "en": "To the couple: may you live long! Be happy!", "el": "Να ζήσετε! Να είστε ευτυχισμένοι!", "items": ["w11d1-02", "a19-02"] },
+      { "en": "To the parents: congratulations! May they live long for you!", "el": "Συγχαρητήρια! Να σας ζήσουν!", "items": ["w08d5-11", "w11d1-03"] },
+      { "en": "To the best man.", "el": "Πάντα άξιος!", "items": ["a19-03", "w11d1-13"] },
+      { "en": "To the maid of honour.", "el": "Πάντα άξια!", "items": ["a19-03"] },
+      { "en": "To the groom's grandmother.", "el": "Να τους χαίρεστε!", "items": ["a19-04"] },
+      { "en": "Tell your aunt: they told us «thank you for coming».", "el": "Μας είπαν «Σας ευχαριστούμε που ήρθατε».", "items": ["w07d1-11", "a19-05"] },
+      { "en": "What a lovely wedding! The bride is gorgeous!", "el": "Τι ωραίος γάμος! Η νύφη είναι πανέμορφη!", "items": ["w11d2-10", "w11d2-09", "w11d1-11"] },
+      { "en": "To an older couple: shall I take a photo of you? Come closer!", "el": "Να σας βγάλω μια φωτογραφία; Ελάτε πιο κοντά!", "items": ["a19-08", "w07d2-10", "w02d1-10"] },
+      { "en": "To a guest you don't know: could you take a photo of us?", "el": "Θα μπορούσατε να μας βγάλετε μια φωτογραφία;", "items": ["w10d3-08", "a19-08"] },
+      { "en": "Auntie, it's our turn!", "el": "Θεία, σειρά μας!", "items": ["a19-07", "w01d2-05"] },
+      { "en": "To your cousin: take some rice! They're coming out!", "el": "Πάρε ρύζι! Βγαίνουν!", "items": ["w07d2-03", "a19-06", "w11d3-08"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": {
+      "name": "κυρία Λίτσα",
+      "who": "the groom's mother, about 60, from Κέρκυρα. Happy, emotional, a little tearful; stands in the line outside the church next to the couple and her husband and answers every wish with the fixed replies (Ευχαριστούμε! Να είστε καλά! Ευχαριστούμε που ήρθατε!).",
+      "address": "εσείς"
+    },
+    "setting": "Outside the church right after the family wedding of Μαρίνα and Αλέξης. Guests pass along the line to give their wishes: the couple, the parents, the grandmother, the κουμπάροι. Chris, a guest and close family of the bride, has never met her before. When he turns to the others in the line, she may answer for them briefly in their voice.",
+    "goals": [
+      { "el": "Δώσε τη σωστή ευχή σε κάθε άνθρωπο στη σειρά.", "en": "Give the right wish to each person in the line." },
+      { "el": "Πες ποιος είσαι: συγγενής της νύφης.", "en": "Say who you are: a relative of the bride." },
+      { "el": "Πες κάτι ωραίο για τον γάμο, τη νύφη ή τον γαμπρό.", "en": "Say something nice about the wedding, the bride or the groom." },
+      { "el": "Απάντησε σωστά στο «Ευχαριστούμε που ήρθατε».", "en": "Answer «Ευχαριστούμε που ήρθατε» correctly." }
+    ],
+    "opener": "Σας ευχαριστούμε πολύ που ήρθατε! Εσείς είστε…;",
+    "twist": "She asks Chris to take a photo of the whole family with her phone, then is not happy with it («Άλλη μία! Έκλεισα τα μάτια μου!») and asks for another. Then she mixes him up with someone from the groom's side, and he must correct her politely."
+  }
+}

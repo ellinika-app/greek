@@ -1,0 +1,158 @@
+{
+  "id": "w01d6",
+  "week": 1,
+  "day": 6,
+  "kind": "review",
+  "art": "star",
+  "title": "Week 1 review and mini-test",
+  "canDo": "I can get through a first family visit in Greek without switching to English.",
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 15},
+    "listen": {
+      "minutes": 8,
+      "title": "The whole visit",
+      "setting": "You visit your aunt Eleni again. Everything from this week happens in one go.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Καλησπέρα, Κρις! Έλα, κάτσε. Τι κάνεις;", "en": "Good evening, Chris! Come, sit down. How are you?"},
+        {"s": "B", "el": "Καλησπέρα, θεία! Πολύ καλά, ευχαριστώ. Εσύ;", "en": "Good evening, auntie! Very well, thanks. And you?"},
+        {"s": "A", "el": "Καλά. Θέλεις καφέ;", "en": "Fine. Do you want coffee?"},
+        {"s": "B", "el": "Ναι, έναν καφέ χωρίς ζάχαρη, παρακαλώ. Και ένα νερό.", "en": "Yes, a coffee without sugar, please. And a water."},
+        {"s": "A", "el": "Εντάξει. Κοίτα, αυτή είναι η γιαγιά μου.", "en": "OK. Look, this is my grandmother."},
+        {"s": "B", "el": "Η γιαγιά σου; Και αυτός; Ποιος είναι;", "en": "Your grandmother? And him? Who is he?"},
+        {"s": "A", "el": "Αυτός είναι ο μπαμπάς μου. Πεινάς; Το φαγητό είναι εδώ.", "en": "This is my dad. Are you hungry? The food is here."},
+        {"s": "B", "el": "Συγγνώμη, θεία, πιο σιγά, παρακαλώ. Δεν καταλαβαίνω.", "en": "Sorry, auntie, slower, please. I don't understand."},
+        {"s": "A", "el": "Πεινάς; Θέλεις φαγητό;", "en": "Are you hungry? Do you want food?"},
+        {"s": "B", "el": "Α, καταλαβαίνω! Ναι, πεινάω λίγο.", "en": "Ah, I understand! Yes, I'm a little hungry."},
+        {"s": "A", "el": "Ορίστε. Καλή όρεξη!", "en": "Here you are. Enjoy!"},
+        {"s": "B", "el": "Ευχαριστώ! Μμμ, είναι πολύ νόστιμο.", "en": "Thank you! Mmm, it's delicious."}
+      ],
+      "gloss": [
+        {"el": "κοίτα", "en": "look"},
+        {"el": "σου", "en": "your"},
+        {"el": "ορίστε", "en": "here you are"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "How does Chris want his coffee?", "options": ["With sugar", "Without sugar", "With milk"], "answer": 1, "items": ["w01d3-12"]},
+        {"type": "mc", "q": "Who is the man in the photo?", "options": ["Eleni's dad", "Eleni's uncle", "Uncle Nikos"], "answer": 0, "items": ["w01d2-02"]},
+        {"type": "tf", "q": "Chris understands «Πεινάς;» the first time.", "answer": false, "why": "He says «Δεν καταλαβαίνω» and asks her to slow down.", "items": ["w01d4-02"]},
+        {"type": "mc", "q": "How hungry is he?", "options": ["Very", "A little", "Not at all"], "answer": 1, "items": ["w01d5-08"]}
+      ],
+      "shadow": [1, 3, 7, 9]
+    },
+    "test": {
+      "minutes": 22,
+      "title": "Week 1 mini-test",
+      "passPercent": 70,
+      "sections": [
+        {
+          "skill": "listening",
+          "title": "By ear",
+          "intro": "You hear each line once or twice. Tap what it means.",
+          "questions": [
+            {"type": "mc", "audio": "Θέλεις καφέ με ζάχαρη;", "options": ["Do you want coffee with sugar?", "Do you want tea with milk?", "Do you want coffee without sugar?"], "answer": 0, "items": ["w01d3-02", "w01d3-11"]},
+            {"type": "mc", "audio": "Αυτός είναι ο θείος μου.", "options": ["This is my grandpa.", "This is my uncle.", "This is my aunt."], "answer": 1, "items": ["w01d2-06"]},
+            {"type": "mc", "audio": "Δεν καταλαβαίνω. Πιο σιγά, παρακαλώ.", "options": ["I understand. Thank you.", "Sorry, again, please.", "I don't understand. Slower, please."], "answer": 2, "items": ["w01d4-02", "w01d4-04"]},
+            {"type": "mc", "audio": "Το φαγητό είναι πολύ νόστιμο.", "options": ["The food is very tasty.", "The bread is very nice.", "I'm very hungry."], "answer": 0, "items": ["w01d5-03", "w01d5-05"]},
+            {"type": "mc", "audio": "Τέσσερα, εφτά, δέκα.", "options": ["3, 6, 9", "4, 7, 10", "4, 8, 10"], "answer": 1, "items": ["w01d4-12", "w01d5-13", "w01d5-14"]},
+            {"type": "mc", "audio": "Η γιαγιά μου δεν είναι εδώ.", "options": ["My grandma is here.", "My mum is not well.", "My grandma is not here."], "answer": 2, "items": ["w01d2-03", "w01d3-03", "w01d2-14"]}
+          ]
+        },
+        {
+          "skill": "speaking",
+          "title": "Out loud",
+          "intro": "Say it in Greek, then listen and mark yourself. Understandable counts as right.",
+          "questions": [
+            {"type": "say", "en": "Good evening, auntie! How are you?", "el": "Καλησπέρα, θεία! Τι κάνεις;", "items": ["w01d1-04", "w01d1-06"]},
+            {"type": "say", "en": "Fine, thank you. And you?", "el": "Καλά, ευχαριστώ. Εσύ;", "items": ["w01d1-07", "w01d1-09"]},
+            {"type": "say", "en": "This is my mum.", "el": "Αυτή είναι η μαμά μου.", "items": ["w01d2-11", "w01d2-01"]},
+            {"type": "say", "en": "A coffee without sugar, please.", "el": "Έναν καφέ χωρίς ζάχαρη, παρακαλώ.", "items": ["w01d3-09", "w01d3-12"]},
+            {"type": "say", "en": "I don't want tea, thank you.", "el": "Δεν θέλω τσάι, ευχαριστώ.", "items": ["w01d3-03", "w01d3-06"]},
+            {"type": "say", "en": "Sorry, I don't understand. Again, please.", "el": "Συγγνώμη, δεν καταλαβαίνω. Ξανά, παρακαλώ.", "items": ["w01d4-06", "w01d4-02", "w01d4-05"]},
+            {"type": "say", "en": "I speak a little Greek.", "el": "Μιλάω λίγο ελληνικά.", "items": ["w01d4-09"]},
+            {"type": "say", "en": "No, thank you, I'm full. It's delicious!", "el": "Όχι, ευχαριστώ, χόρτασα. Είναι πολύ νόστιμο!", "items": ["w01d5-10", "w01d5-05"]}
+          ]
+        },
+        {
+          "skill": "letters",
+          "title": "New words, read aloud",
+          "intro": "You have not seen these words. Read each aloud, then hear it.",
+          "questions": [
+            {"type": "readAloud", "el": "θάλασσα", "en": "sea"},
+            {"type": "readAloud", "el": "ψάρι", "en": "fish"},
+            {"type": "readAloud", "el": "δρόμος", "en": "road"},
+            {"type": "readAloud", "el": "μπουκάλι", "en": "bottle"},
+            {"type": "readAloud", "el": "αυτοκίνητο", "en": "car"},
+            {"type": "readAloud", "el": "Αθήνα", "en": "Athens"}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "A short text",
+          "questions": [
+            {"type": "write", "task": "Text your aunt: greet her, ask how she is, and say thank you very much.", "model": {"el": "Καλημέρα, θεία! Τι κάνεις; Ευχαριστώ πολύ!", "en": "Good morning, auntie! How are you? Thank you very much!"}, "checklist": ["Greek letters throughout.", "Every word of two or more syllables has its stress mark.", "The question ends with ;"]}
+          ]
+        }
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, always offering coffee and food."},
+      "setting": "A whole visit in one conversation: the door, the photos, coffee in the kitchen, then lunch.",
+      "goals": [
+        "Greet her and ask how she is.",
+        "Say who two people in the photos are.",
+        "Order a coffee your way and refuse one thing.",
+        "Stop her once with «Πιο σιγά, παρακαλώ».",
+        "Compliment the food and finish with «Χόρτασα»."
+      ],
+      "opener": "Καλησπέρα, Κρις! Έλα, κάτσε. Τι κάνεις;"
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Three minutes with a relative in Greek only, in person or on a call: greet, ask how they are, talk about a drink or food, and use one 'I don't understand' phrase. At the end they tell you two things to fix; repeat both corrected.",
+      "phrases": [
+        {"el": "Τι κάνεις; Καλά, εσύ;", "en": "How are you? Fine, and you?"},
+        {"el": "Θέλω έναν καφέ, παρακαλώ.", "en": "I want a coffee, please."},
+        {"el": "Συγγνώμη, δεν καταλαβαίνω.", "en": "Sorry, I don't understand."},
+        {"el": "Είναι πολύ νόστιμο!", "en": "It's delicious!"},
+        {"el": "Μιλάω λίγο ελληνικά.", "en": "I speak a little Greek."}
+      ],
+      "relativeNote": {"el": "Τρία λεπτά μόνο ελληνικά! Στο τέλος, πες μου δύο πράγματα που πρέπει να διορθώσω.", "en": "Three minutes of Greek only! At the end, tell me two things I need to fix."},
+      "selfCheck": [
+        "Three minutes with no English.",
+        "I used a phrase to slow them down or ask again.",
+        "I repeated both corrections aloud."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text your grandmother after the visit: greet her, say the food is delicious, thank her and say good night.",
+      "model": {"el": "Καλησπέρα, γιαγιά! Το φαγητό είναι πολύ νόστιμο. Ευχαριστώ! Καληνύχτα!", "en": "Good evening, grandma! The food is delicious. Thank you! Good night!"},
+      "checklist": [
+        "Four short sentences, each ending with its mark.",
+        "Stress marks on every word of two or more syllables.",
+        "το φαγητό, with its article."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": "A chat with θεία Ελένη",
+      "text": [
+        {"el": "Γεια σου, Κρις! Πεινάς; Το φαγητό είναι εδώ.", "en": "Hi, Chris! Are you hungry? The food is here."},
+        {"el": "Γεια σου, θεία! Ναι, πεινάω λίγο. Ευχαριστώ!", "en": "Hi, auntie! Yes, I'm a little hungry. Thanks!"},
+        {"el": "Θέλεις και καφέ;", "en": "Do you want coffee too?"},
+        {"el": "Όχι, ευχαριστώ. Ένα νερό, παρακαλώ.", "en": "No, thank you. A water, please."},
+        {"el": "Εντάξει. Η γιαγιά είναι εδώ. Έλα!", "en": "OK. Grandma is here. Come!"}
+      ],
+      "questions": [
+        {"type": "tf", "q": "Chris wants a coffee.", "answer": false, "why": "«Όχι, ευχαριστώ. Ένα νερό, παρακαλώ.»"},
+        {"type": "mc", "q": "Who else is at the house?", "options": ["Grandma", "Grandpa", "Uncle Nikos"], "answer": 0}
+      ],
+      "retell": "Tell the whole week-1 visit aloud from memory: the door, the photos, the coffee, the phone call, lunch. One minute, then again in 45 seconds."
+    }
+  }
+}

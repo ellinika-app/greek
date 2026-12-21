@@ -1,0 +1,191 @@
+{
+  "id": "w06d2",
+  "week": 6,
+  "day": 2,
+  "kind": "lesson",
+  "art": "clothes",
+  "title": "Clothes",
+  "canDo": "I can ask for a size and a colour, try something on and say whether it fits.",
+  "grammarId": "g-w06d2",
+  "items": [
+    {"id": "w06d2-01", "type": "word", "el": "το μαγαζί", "en": "shop", "note": "On signs you also see το κατάστημα."},
+    {"id": "w06d2-02", "type": "word", "el": "τα ρούχα", "en": "clothes"},
+    {"id": "w06d2-03", "type": "word", "el": "το πουκάμισο", "en": "shirt"},
+    {"id": "w06d2-04", "type": "word", "el": "το παντελόνι", "en": "trousers", "note": "One word, singular: ένα παντελόνι = a pair of trousers."},
+    {"id": "w06d2-05", "type": "word", "el": "τα παπούτσια", "en": "shoes"},
+    {"id": "w06d2-06", "type": "word", "el": "το μπουφάν", "en": "jacket", "note": "Never changes: ένα μπουφάν, δύο μπουφάν."},
+    {"id": "w06d2-07", "type": "word", "el": "ο γάμος", "en": "wedding", "note": "At the wedding: στον γάμο."},
+    {"id": "w06d2-08", "type": "word", "el": "το νούμερο", "en": "size; number", "ex": {"el": "Τι νούμερο φοράτε;", "en": "What size do you take?"}},
+    {"id": "w06d2-09", "type": "chunk", "el": "μπορώ να το δοκιμάσω;", "en": "can I try it on?"},
+    {"id": "w06d2-10", "type": "chunk", "el": "μου κάνει", "en": "it fits me", "note": "For several things: μου κάνουν."},
+    {"id": "w06d2-11", "type": "chunk", "el": "δεν μου κάνει", "en": "it doesn't fit me"},
+    {"id": "w06d2-12", "type": "chunk", "el": "πιο μεγάλο", "en": "bigger, a bigger one", "note": "πιο + describing word = -er: πιο ακριβό, πιο φτηνό."},
+    {"id": "w06d2-13", "type": "chunk", "el": "πιο μικρό", "en": "smaller, a smaller one"},
+    {"id": "w06d2-14", "type": "chunk", "el": "άσπρο, μαύρο", "en": "white, black", "note": "They agree like other describing words: άσπρη, μαύρη; μαύρα παπούτσια."},
+    {"id": "w06d2-15", "type": "chunk", "el": "έχει έκπτωση;", "en": "is there a discount?", "note": "The sales season: οι εκπτώσεις."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "A shirt for the wedding",
+      "setting": "A clothes shop on Ermou, the shopping street. Chris needs a shirt for a family wedding; the assistant uses εσείς.",
+      "speakers": {"A": {"name": "πωλήτρια", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Καλησπέρα σας! Μπορώ να σας βοηθήσω;", "en": "Good evening! Can I help you?"},
+        {"s": "B", "el": "Καλησπέρα. Θέλω ένα πουκάμισο για γάμο.", "en": "Good evening. I want a shirt for a wedding."},
+        {"s": "A", "el": "Ωραία! Τι χρώμα; Άσπρο;", "en": "Lovely! What colour? White?"},
+        {"s": "B", "el": "Ναι, άσπρο. Αυτό το πουκάμισο μου αρέσει. Μπορώ να το δοκιμάσω;", "en": "Yes, white. I like this shirt. Can I try it on?"},
+        {"s": "A", "el": "Βέβαια. Τι νούμερο φοράτε;", "en": "Of course. What size do you take?"},
+        {"s": "B", "el": "Σαράντα, ίσως.", "en": "Forty, maybe."},
+        {"s": "A", "el": "Ορίστε. Το δοκιμαστήριο είναι εκεί.", "en": "Here you are. The fitting room is over there."},
+        {"s": "B", "el": "Δεν μου κάνει. Είναι μικρό. Έχετε πιο μεγάλο;", "en": "It doesn't fit me. It's small. Do you have a bigger one?"},
+        {"s": "A", "el": "Ένα λεπτό… Ορίστε, σαράντα δύο.", "en": "One moment… Here you are, forty-two."},
+        {"s": "B", "el": "Α, αυτό μου κάνει! Πόσο κάνει;", "en": "Ah, this one fits! How much is it?"},
+        {"s": "A", "el": "Πενήντα ευρώ. Έχετε και μαύρα παπούτσια για τον γάμο;", "en": "Fifty euros. Do you also have black shoes for the wedding?"},
+        {"s": "B", "el": "Όχι… Έχει έκπτωση στα παπούτσια;", "en": "No… Is there a discount on the shoes?"},
+        {"s": "A", "el": "Ναι, σήμερα όλα τα παπούτσια έχουν τριάντα τοις εκατό έκπτωση!", "en": "Yes, today all shoes are thirty per cent off!"},
+        {"s": "B", "el": "Τέλεια! Το πουκάμισο θα το πάρω. Θα δω και τα παπούτσια.", "en": "Perfect! I'll take the shirt. And I'll look at the shoes too."}
+      ],
+      "gloss": [
+        {"el": "να σας βοηθήσω", "en": "to help you"},
+        {"el": "το χρώμα", "en": "colour"},
+        {"el": "φοράτε", "en": "you wear, you take (a size)"},
+        {"el": "το δοκιμαστήριο", "en": "fitting room"},
+        {"el": "τοις εκατό", "en": "per cent"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι θέλει ο Κρις;", "en": "What does Chris want?"}, "options": ["Ένα μαύρο παντελόνι", "Ένα άσπρο πουκάμισο", "Ένα μπουφάν"], "answer": 1, "items": ["w06d2-03", "w06d2-14"]},
+        {"type": "tf", "q": "The first shirt fits him.", "answer": false, "why": "«Δεν μου κάνει. Είναι μικρό.»", "items": ["w06d2-11"]},
+        {"type": "mc", "q": "Which size fits him in the end?", "options": ["42", "40", "44"], "answer": 0, "items": ["w06d2-08", "w06d2-12"]},
+        {"type": "mc", "q": {"el": "Πόσο κάνει το πουκάμισο;", "en": "How much is the shirt?"}, "options": ["Δεκαπέντε ευρώ", "Τριάντα ευρώ", "Πενήντα ευρώ"], "answer": 2},
+        {"type": "mc", "q": "What is on sale today?", "options": ["Shirts", "Shoes", "Jackets"], "answer": 1, "items": ["w06d2-15", "w06d2-05"]}
+      ],
+      "shadow": [1, 3, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Αυτό το πουκάμισο", "en": "This shirt: αυτός keeps the article"},
+      "explain": "'This shirt' keeps both words in Greek: αυτό το πουκάμισο, αυτός ο καφές, αυτή η τσάντα, αυτά τα παπούτσια. After a verb both change together: θέλω αυτόν τον καφέ. Colours are describing words, so they agree with the noun: άσπρο πουκάμισο, άσπρη τσάντα, μαύρα παπούτσια. For bigger or smaller, put πιο in front: πιο μεγάλο, πιο μικρό.",
+      "examples": [
+        {"el": "Αυτό το πουκάμισο μου αρέσει.", "en": "I like this shirt."},
+        {"el": "Αυτά τα παπούτσια δεν μου κάνουν.", "en": "These shoes don't fit me."},
+        {"el": "Το έχετε σε πιο μεγάλο νούμερο;", "en": "Do you have it in a bigger size?"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I want a shirt for a wedding.", "el": "Θέλω ένα πουκάμισο για γάμο.", "items": ["w06d2-03", "w06d2-07"]},
+        {"en": "A white shirt, please.", "el": "Ένα άσπρο πουκάμισο, παρακαλώ.", "items": ["w06d2-14", "w06d2-03"]},
+        {"en": "A pair of black trousers.", "el": "Ένα μαύρο παντελόνι.", "items": ["w06d2-04", "w06d2-14"]},
+        {"en": "Can I try it on?", "el": "Μπορώ να το δοκιμάσω;", "items": ["w06d2-09"]},
+        {"en": "This shirt? Can I try it on?", "el": "Αυτό το πουκάμισο; Μπορώ να το δοκιμάσω;", "items": ["w06d2-03", "w06d2-09"]},
+        {"en": "It fits me.", "el": "Μου κάνει.", "items": ["w06d2-10"]},
+        {"en": "It doesn't fit me. It's small.", "el": "Δεν μου κάνει. Είναι μικρό.", "items": ["w06d2-11", "w03d4-03"]},
+        {"en": "Do you have a bigger one? (to the assistant)", "el": "Έχετε πιο μεγάλο;", "items": ["w06d2-12"]},
+        {"en": "Do you have it in a smaller size?", "el": "Το έχετε σε πιο μικρό νούμερο;", "items": ["w06d2-13", "w06d2-08"]},
+        {"en": "What size? Forty-two.", "el": "Τι νούμερο; Σαράντα δύο.", "items": ["w06d2-08", "w02d4-04"]},
+        {"en": "Is there a discount?", "el": "Έχει έκπτωση;", "items": ["w06d2-15"]},
+        {"en": "I like these shoes.", "el": "Μου αρέσουν αυτά τα παπούτσια.", "items": ["w06d2-05", "w03d1-02"]},
+        {"en": "This jacket is very expensive.", "el": "Αυτό το μπουφάν είναι πολύ ακριβό.", "items": ["w06d2-06", "w03d4-07"]},
+        {"en": "This shop is very nice.", "el": "Αυτό το μαγαζί είναι πολύ ωραίο.", "items": ["w06d2-01", "w01d5-06"]},
+        {"en": "I want clothes for the wedding.", "el": "Θέλω ρούχα για τον γάμο.", "items": ["w06d2-02", "w06d2-07"]},
+        {"en": "I bought a shirt yesterday.", "el": "Αγόρασα ένα πουκάμισο χθες.", "items": ["w05d3-04", "w06d2-03"]},
+        {"en": "I paid fifty euros.", "el": "Πλήρωσα πενήντα ευρώ.", "items": ["w05d3-06", "w03d2-10"]},
+        {"en": "I waited an hour in the shop.", "el": "Περίμενα μία ώρα στο μαγαζί.", "items": ["w05d3-13", "w06d2-01"]},
+        {"en": "I want to go to Ermou first.", "el": "Θέλω να πάω πρώτα στην Ερμού.", "items": ["w04d2-01", "w04d2-14"]},
+        {"en": "Do you want to go for a coffee after?", "el": "Θέλεις να πάμε για καφέ μετά;", "items": ["w04d2-12", "w02d3-14"]},
+        {"en": "I can't, I have to leave.", "el": "Δεν μπορώ, πρέπει να φύγω.", "items": ["w04d2-04", "w04d2-05", "w04d2-07"]},
+        {"en": "Did you hear the news? I bought a jacket!", "el": "Έμαθες τα νέα; Αγόρασα μπουφάν!", "items": ["w05d5-04", "w05d3-04", "w06d2-06"]},
+        {"en": "Your friend? I met him at the wedding.", "el": "Τον φίλο σου; Τον γνώρισα στον γάμο.", "items": ["w05d5-06", "w05d5-09", "w06d2-07"]},
+        {"en": "How was the wedding for you? Did you have a good time?", "el": "Πώς πέρασες στον γάμο;", "items": ["w05d5-12", "w06d2-07"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "___ πουκάμισο μου αρέσει.", "en": "I like this shirt.", "options": ["Αυτός ο", "Αυτό το", "Αυτή η"], "answer": 1, "items": ["w06d2-03"]},
+        {"type": "gap", "el": "Θέλω ___ παπούτσια.", "en": "I want these shoes.", "options": ["αυτά τα", "αυτό το", "αυτή την"], "answer": 0, "items": ["w06d2-05"]},
+        {"type": "gap", "el": "Ένα ___ παντελόνι.", "en": "A pair of black trousers.", "options": ["μαύρος", "μαύρη", "μαύρο"], "answer": 2, "items": ["w06d2-04", "w06d2-14"]},
+        {"type": "gap", "el": "Δεν μου κάνει. Έχετε πιο ___;", "en": "It doesn't fit me. Do you have a bigger one?", "options": ["μεγάλο", "ακριβό", "καινούργιο"], "answer": 0, "items": ["w06d2-12", "w06d2-11"]},
+        {"type": "mc", "q": "You want to try on the jacket. You ask:", "options": ["Μου κάνει;", "Μπορώ να το δοκιμάσω;", "Έχει έκπτωση;"], "answer": 1, "items": ["w06d2-09", "w06d2-06"]},
+        {"type": "mc", "q": {"el": "Τι νούμερο φοράτε;", "en": "What size do you take?"}, "options": ["Άσπρο.", "Σαράντα δύο.", "Πενήντα ευρώ."], "answer": 1, "items": ["w06d2-08"]},
+        {"type": "order", "en": "Is there a discount on the shoes?", "tokens": ["Έχει", "έκπτωση", "στα", "παπούτσια;"], "items": ["w06d2-15", "w06d2-05"]},
+        {"type": "order", "en": "This jacket doesn't fit me.", "tokens": ["Αυτό", "το", "μπουφάν", "δεν", "μου", "κάνει."], "items": ["w06d2-06", "w06d2-11"]},
+        {"type": "transform", "q": "Say it about the shoes.", "from": "Αυτό το πουκάμισο μου κάνει.", "el": "Αυτά τα παπούτσια μου κάνουν.", "items": ["w06d2-05", "w06d2-10"]},
+        {"type": "transform", "q": "Put it in the past: you bought it yesterday.", "from": "Αγοράζω ένα μπουφάν.", "el": "Αγόρασα ένα μπουφάν χθες.", "items": ["w05d3-03", "w05d3-04", "w06d2-06"]},
+        {"type": "match", "q": "Match.", "pairs": [["το μαγαζί", "shop"], ["τα ρούχα", "clothes"], ["το παντελόνι", "trousers"], ["το μπουφάν", "jacket"], ["ο γάμος", "wedding"], ["το νούμερο", "size"]], "items": ["w06d2-01", "w06d2-02", "w06d2-04", "w06d2-06", "w06d2-07", "w06d2-08"]},
+        {"type": "mc", "q": "The assistant says «Δυστυχώς δεν έχει έκπτωση». She means:", "options": ["Unfortunately there's no discount.", "There's a discount today.", "It comes in your size."], "answer": 0, "items": ["w06d2-15", "w04d5-06"]},
+        {"type": "gap", "el": "Δεν μου κάνει. Είναι πολύ ___.", "en": "It doesn't fit me. It's too small. (the shirt)", "options": ["μικρή", "μικρός", "μικρό"], "answer": 2, "items": ["w06d2-11", "w03d4-03"]},
+        {"type": "mc", "q": "Your cousin wants to go for coffee, but you have to go. You say:", "options": ["Θέλεις να πάμε για καφέ;", "Δεν μπορώ, πρέπει να φύγω.", "Θέλω να σε δω."], "answer": 1, "items": ["w04d2-04", "w04d2-07"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "πωλήτρια", "who": "a shop assistant in a clothes shop on Ermou street, about 35. Polite and quick, always trying to sell one more thing.", "address": "εσείς"},
+      "setting": "A clothes shop on Ermou. You need a white shirt for a family wedding.",
+      "goals": [
+        {"el": "Ζήτα ένα άσπρο πουκάμισο και πες το νούμερό σου.", "en": "Ask for a white shirt and say your size."},
+        "Ask to try it on, say it doesn't fit, and ask for a bigger or smaller one.",
+        "Ask whether there is a discount, and on what.",
+        {"el": "Στο τέλος πες «Θα το πάρω».", "en": "At the end say «Θα το πάρω»."}
+      ],
+      "opener": "Καλησπέρα σας! Μπορώ να σας βοηθήσω;",
+      "twist": "The bigger size is sold out in white; she offers the same shirt in black and then tries to sell you a jacket as well."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "In person or on a call, tell a relative what you are wearing today, with colours. Then ask where they buy clothes and what you should wear to the wedding.",
+      "phrases": [
+        {"el": "Σήμερα φοράω ένα άσπρο πουκάμισο.", "en": "Today I'm wearing a white shirt."},
+        {"el": "Αυτό το μπουφάν μου αρέσει πολύ.", "en": "I really like this jacket."},
+        {"el": "Πού αγοράζεις ρούχα;", "en": "Where do you buy clothes?"},
+        {"el": "Έχει καλά μαγαζιά στην Ερμού;", "en": "Are there good shops on Ermou?"},
+        {"el": "Τι να φορέσω στον γάμο;", "en": "What should I wear to the wedding?"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω τα ρούχα και τα χρώματα. Ρώτα με τι φοράω και διόρθωσέ με στο «αυτό το» και στο «αυτά τα».", "en": "Today I'm learning clothes and colours. Ask me what I'm wearing and correct my «αυτό το» and «αυτά τα»."},
+      "selfCheck": [
+        {"el": "Είπα τι φοράω, με δύο χρώματα.", "en": "I said what I'm wearing, with two colours."},
+        {"el": "Ρώτησα πού αγοράζει ρούχα.", "en": "I asked where they buy clothes."},
+        "I used αυτό το or αυτά τα at least once."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text your cousin Dafni: you bought a shirt for the wedding. Say the colour and what you paid.",
+      "model": {"el": "Δάφνη, αγόρασα πουκάμισο για τον γάμο! Είναι άσπρο και μου κάνει τέλεια. Πλήρωσα σαράντα ευρώ, γιατί είχε έκπτωση.", "en": "Dafni, I bought a shirt for the wedding! It's white and it fits me perfectly. I paid forty euros, because there was a discount."},
+      "checklist": [
+        {"el": "Το χρώμα και πόσο πλήρωσα.", "en": "The colour and how much I paid."},
+        "άσπρο agrees with το πουκάμισο.",
+        "Past forms: αγόρασα, πλήρωσα, είχε."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Στη βιτρίνα", "en": "In the shop window"},
+      "text": [
+        {"el": "ΕΚΠΤΩΣΕΙΣ", "en": "SALE"},
+        {"el": "Όλα τα παπούτσια: τριάντα τοις εκατό έκπτωση.", "en": "All shoes: thirty per cent off."},
+        {"el": "Πουκάμισα: ήταν 25 €, τώρα 15 €.", "en": "Shirts: were €25, now €15."},
+        {"el": "Παντελόνια: ήταν 40 €, τώρα 28 €.", "en": "Trousers: were €40, now €28."},
+        {"el": "Τα μπουφάν δεν έχουν έκπτωση.", "en": "Jackets are not on sale."},
+        {"el": "Ρούχα για γάμο: στον πρώτο όροφο.", "en": "Wedding clothes: on the first floor."}
+      ],
+      "gloss": [
+        {"el": "οι εκπτώσεις", "en": "the sales"},
+        {"el": "τα πουκάμισα, τα παντελόνια", "en": "shirts, trousers (plural)"},
+        {"el": "ο πρώτος όροφος", "en": "the first floor"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What is thirty per cent off?", "options": ["Jackets", "Shirts", "All shoes"], "answer": 2, "items": ["w06d2-05"]},
+        {"type": "tf", "q": {"el": "Τα μπουφάν έχουν έκπτωση.", "en": "The jackets are on sale."}, "answer": false, "why": "«Τα μπουφάν δεν έχουν έκπτωση.»", "items": ["w06d2-06", "w06d2-15"]},
+        {"type": "mc", "q": "How much are trousers now?", "options": ["28 €", "40 €", "15 €"], "answer": 0, "items": ["w06d2-04"]},
+        {"type": "mc", "q": "Where are the wedding clothes?", "options": ["In the window", "On the first floor", "Downstairs"], "answer": 1, "items": ["w06d2-07"]}
+      ],
+      "retell": "Say what you bought on Ermou: what it was, the colour, the size, and how much you paid. 60 seconds, then 45, then 30."
+    }
+  }
+}

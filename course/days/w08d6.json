@@ -1,0 +1,120 @@
+{
+  "id": "w08d6",
+  "week": 8,
+  "day": 6,
+  "kind": "review",
+  "art": "exam",
+  "title": {"el": "Επανάληψη και Τεστ 2", "en": "Week 8 review and Checkpoint 2"},
+  "canDo": {"el": "Μιλάω δέκα λεπτά για το σήμερα, το παλιά και τα σχέδια, με συναισθήματα και συγκρίσεις.", "en": "I can hold a ten-minute conversation about the present, the past and plans, with feelings and comparisons."},
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 10},
+    "listen": {
+      "minutes": 5,
+      "title": {"el": "Το τηλέφωνο της Κυριακής", "en": "The Sunday call"},
+      "setting": "A Sunday phone call with grandma Maria. Health, the old days and the trip, all in one call.",
+      "speakers": {"A": {"name": "γιαγιά Μαρία", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, παιδί μου! Πώς είσαι; Είσαι καλά;", "en": "Hello, my child! How are you? Are you well?"},
+        {"s": "B", "el": "Γεια σου, γιαγιά! Τώρα καλά. Την Τρίτη ήμουν άρρωστος, αλλά πήγα στο φαρμακείο.", "en": "Hi, grandma! Fine now. On Tuesday I was ill, but I went to the pharmacy."},
+        {"s": "A", "el": "Αχ, πουλάκι μου! Τι είχες;", "en": "Oh, my darling! What did you have?"},
+        {"s": "B", "el": "Πονούσε ο λαιμός μου και είχα λίγο πυρετό.", "en": "My throat hurt and I had a slight fever."},
+        {"s": "A", "el": "Περαστικά! Εμένα, ξέρεις, με πονάει η πλάτη μου. Τα χρόνια, βλέπεις…", "en": "Get well soon! Me, you know, my back hurts. The years, you see…"},
+        {"s": "B", "el": "Μην στενοχωριέσαι, γιαγιά. Θυμάσαι τι μου έλεγες; «Όλα θα πάνε καλά!»", "en": "Don't be upset, grandma. Do you remember what you used to tell me? 'Everything will be fine!'"},
+        {"s": "A", "el": "Ναι, το θυμάμαι! Τότε έτρωγες μόνο μακαρόνια. Τώρα τρως τα πάντα;", "en": "Yes, I remember! Back then you only ate pasta. Do you eat everything now?"},
+        {"s": "B", "el": "Τρώω τα πάντα! Αλλά το φαγητό σου είναι το καλύτερο.", "en": "I eat everything! But your food is the best."},
+        {"s": "A", "el": "Α, μπράβο! Και πότε έρχεσαι;", "en": "Ah, well said! And when are you coming?"},
+        {"s": "B", "el": "Για τον γάμο, γιαγιά! Είμαι πολύ χαρούμενος.", "en": "For the wedding, grandma! I'm very happy."},
+        {"s": "A", "el": "Ωραία! Θα σου φτιάξω το πιο νόστιμο φαγητό. Θα πάμε και στη θάλασσα.", "en": "Lovely! I'll make you the tastiest food. We'll go to the sea too."},
+        {"s": "B", "el": "Τέλεια! Τα λέμε την άλλη Κυριακή, γιαγιά. Φιλιά!", "en": "Perfect! Talk next Sunday, grandma. Kisses!"},
+        {"s": "A", "el": "Φιλιά, παιδί μου. Να προσέχεις!", "en": "Kisses, my child. Take care!"}
+      ],
+      "gloss": [
+        {"el": "πουλάκι μου", "en": "my darling (literally: my little bird)"},
+        {"el": "πονούσε", "en": "it was hurting"},
+        {"el": "τα χρόνια", "en": "the years; old age"},
+        {"el": "τα πάντα", "en": "everything"},
+        {"el": "να προσέχεις", "en": "take care"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι είχε ο Κρις την Τρίτη;", "en": "What was wrong with Chris on Tuesday?"}, "options": ["Πονούσε το στομάχι του.", "Πονούσε ο λαιμός του και είχε πυρετό.", "Πονούσε η πλάτη του."], "answer": 1, "items": ["w08d2-04", "w08d2-10"]},
+        {"type": "tf", "q": {"el": "Η γιαγιά έχει πρόβλημα με την πλάτη της.", "en": "Grandma has trouble with her back."}, "answer": true, "why": "«Εμένα, ξέρεις, με πονάει η πλάτη μου.»", "items": ["w08d2-05"]},
+        {"type": "mc", "q": {"el": "Τι έτρωγε ο Κρις όταν ήταν μικρός;", "en": "What did Chris eat when he was little?"}, "options": ["Πολλά λαχανικά", "Τα πάντα", "Μόνο μακαρόνια"], "answer": 2, "items": ["w08d3-05"]},
+        {"type": "mc", "q": {"el": "Πότε έρχεται ο Κρις;", "en": "When is Chris coming?"}, "options": ["Για τον γάμο", "Για τα γενέθλια της γιαγιάς", "Δεν ξέρει ακόμα"], "answer": 0, "items": ["w06d2-07"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "exam": {"minutes": 30, "test": "checkpoint-2"}
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "γιαγιά Μαρία", "who": "your grandmother, 80, lives in Kypseli. Cooks for ten, worries you are thin, says παιδί μου and πουλάκι μου."},
+      "setting": "A long Sunday video call. She wants to hear everything: your health, a memory from your childhood, how places and seasons compare, and your plans for the trip.",
+      "goals": [
+        {"el": "Πες πώς είσαι με την υγεία σου.", "en": "Tell her how your health is."},
+        {"el": "Πες μια ιστορία από όταν ήσουν μικρός.", "en": "Tell one memory from when you were little."},
+        "Compare two places or two seasons with πιο … από.",
+        {"el": "Πες πώς νιώθεις για τον γάμο.", "en": "Say how you feel about the wedding."},
+        "Keep it going for ten minutes, with questions back to her."
+      ],
+      "opener": "Έλα, παιδί μου! Πώς είσαι; Τρως καλά;",
+      "twist": "Halfway through, grandpa takes the phone and asks the same questions faster, with a joke; answer him too, then ask for grandma back."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "A ten-minute call in Greek with a relative: your health, one old story (theirs or yours) and one plan. At the end they name three things to fix; say each corrected sentence again.",
+      "phrases": [
+        {"el": "Πώς πάει η υγεία σου;", "en": "How is your health?"},
+        {"el": "Θυμάσαι όταν ήμουν μικρός;", "en": "Do you remember when I was little?"},
+        {"el": "Όταν ήμουν μικρός, κάθε καλοκαίρι…", "en": "When I was little, every summer…"},
+        {"el": "Θα έρθω για τον γάμο. Είμαι πολύ χαρούμενος.", "en": "I'll come for the wedding. I'm very happy."},
+        {"el": "Πες μου τρία πράγματα που πρέπει να διορθώσω.", "en": "Tell me three things I need to fix."}
+      ],
+      "relativeNote": {"el": "Δέκα λεπτά μόνο ελληνικά: υγεία, μια παλιά ιστορία, ένα σχέδιο. Στο τέλος, πες μου τρία λάθη μου.", "en": "Ten minutes of Greek only: health, an old story, a plan. At the end, tell me three of my mistakes."},
+      "selfCheck": [
+        {"el": "Μίλησα δέκα λεπτά.", "en": "I talked for ten minutes."},
+        {"el": "Είπα μια ιστορία με «όταν ήμουν μικρός».", "en": "I told a story with «όταν ήμουν μικρός»."},
+        "I repeated all three corrections aloud."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Γράψε 50 λέξεις στη γιαγιά: πώς είσαι, και κάτι που θυμάσαι από όταν ήσουν μικρός.", "en": "Write 50 words to grandma: how you are, and something you remember from when you were little."},
+      "model": {"el": "Γεια σου, γιαγιά μου! Τι κάνεις; Πώς είναι η πλάτη σου; Εγώ είμαι καλά τώρα. Την Τρίτη ήμουν κρυωμένος, αλλά πήγα στο φαρμακείο. Θυμάμαι τα καλοκαίρια όταν ήμουν μικρός: έπαιζα όλη μέρα και ήμουν πολύ χαρούμενος. Θέλω πολύ να σε δω! Φιλιά πολλά, ο Κρις", "en": "Hi, grandma! How are you? How is your back? I'm well now. On Tuesday I had a cold, but I went to the pharmacy. I remember the summers when I was little: I played all day and was very happy. I really want to see you! Lots of kisses, Chris"},
+      "checklist": [
+        {"el": "Περίπου 50 λέξεις.", "en": "About 50 words."},
+        "One 'used to' verb (έπαιζα, πήγαινα) and one one-event past (πήγα).",
+        "A feeling word with the man's ending: χαρούμενος.",
+        "A greeting and a goodbye for a grandmother: Γεια σου, γιαγιά μου… Φιλιά πολλά."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ένα γράμμα από τη γιαγιά", "en": "A letter from grandma"},
+      "text": [
+        {"el": "Αγαπημένε μου Κρις,", "en": "My dear Chris,"},
+        {"el": "Τι κάνεις, παιδί μου; Εγώ είμαι καλά, δόξα τω Θεώ. Μόνο η πλάτη μου πονάει λίγο.", "en": "How are you, my child? I'm well, thank God. Only my back hurts a little."},
+        {"el": "Χθες ήρθε η θεία σου η Ελένη και μαγειρέψαμε μαζί.", "en": "Yesterday your aunt Eleni came and we cooked together."},
+        {"el": "Θυμάμαι, όταν ήσουν μικρός, ήθελες μόνο μακαρόνια!", "en": "I remember, when you were little, you only wanted pasta!"},
+        {"el": "Ο καιρός εδώ είναι πιο ζεστός από πέρσι. Ο παππούς ζεσταίνεται και κάθεται όλη μέρα στο μπαλκόνι.", "en": "The weather here is hotter than last year. Grandpa gets hot and sits on the balcony all day."},
+        {"el": "Ανυπομονώ να σε δω. Θα σου φτιάξω γεμιστά!", "en": "I can't wait to see you. I'll make you stuffed vegetables!"},
+        {"el": "Φιλιά πολλά, η γιαγιά σου", "en": "Lots of kisses, your grandma"}
+      ],
+      "gloss": [
+        {"el": "αγαπημένε μου", "en": "my dear (to a man)"},
+        {"el": "δόξα τω Θεώ", "en": "thank God (fixed old phrase)"},
+        {"el": "το μπαλκόνι", "en": "balcony"},
+        {"el": "ανυπομονώ να σε δω", "en": "I can't wait to see you"},
+        {"el": "τα γεμιστά", "en": "stuffed tomatoes and peppers"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πώς είναι η γιαγιά;", "en": "How is grandma?"}, "options": ["Είναι άρρωστη.", "Είναι κρυωμένη.", "Είναι καλά, αλλά πονάει λίγο η πλάτη της."], "answer": 2, "items": ["w08d2-05"]},
+        {"type": "tf", "q": {"el": "Ο καιρός είναι πιο κρύος από πέρσι.", "en": "The weather is colder than last year."}, "answer": false, "why": "«πιο ζεστός από πέρσι»", "items": ["w08d4-01"]},
+        {"type": "mc", "q": {"el": "Πού κάθεται ο παππούς;", "en": "Where does grandpa sit?"}, "options": ["Στην κουζίνα", "Στο μπαλκόνι", "Στην πλατεία"], "answer": 1, "items": ["w08d1-01"]},
+        {"type": "mc", "q": "What will grandma cook for him?", "options": ["Stuffed vegetables", "Moussaka", "Pasta"], "answer": 0}
+      ],
+      "retell": "Retell grandma's letter aloud, about her («Η γιαγιά είναι καλά…»): 60 seconds, then 45, then 30."
+    }
+  }
+}

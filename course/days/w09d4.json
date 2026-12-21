@@ -1,0 +1,195 @@
+{
+  "id": "w09d4",
+  "week": 9,
+  "day": 4,
+  "kind": "lesson",
+  "art": "work",
+  "title": {"el": "Η δουλειά μου, πιο αναλυτικά", "en": "My work, in more detail"},
+  "canDo": {"el": "Εξηγώ με απλά λόγια τη δουλειά μου, τους πελάτες μου και την εβδομάδα μου.", "en": "I can explain my work, my clients and my week at work in simple terms."},
+  "grammarId": "g-w09d4",
+  "items": [
+    {"id": "w09d4-01", "type": "word", "el": "ο πελάτης", "en": "client, customer", "note": "A woman client: η πελάτισσα. Plural: οι πελάτες."},
+    {"id": "w09d4-02", "type": "word", "el": "η συνάντηση", "en": "meeting", "note": "Έχω συνάντηση = I have a meeting."},
+    {"id": "w09d4-03", "type": "word", "el": "το γραφείο", "en": "office; desk"},
+    {"id": "w09d4-04", "type": "word", "el": "ο συνάδελφος", "en": "colleague", "note": "Also η συνάδελφος for a woman. Plural: οι συνάδελφοι."},
+    {"id": "w09d4-05", "type": "word", "el": "το αφεντικό", "en": "boss (everyday word)", "note": "A το-word for a man or a woman. Casual; at work people say ο προϊστάμενος or ο διευθυντής."},
+    {"id": "w09d4-06", "type": "word", "el": "τα λεφτά", "en": "money (everyday word)", "note": "Always plural. Formal: τα χρήματα."},
+    {"id": "w09d4-07", "type": "word", "el": "κερδίζω", "en": "I earn; I win"},
+    {"id": "w09d4-08", "type": "word", "el": "ξοδεύω", "en": "I spend"},
+    {"id": "w09d4-09", "type": "word", "el": "το σχέδιο", "en": "plan", "note": "Also 'drawing, design'."},
+    {"id": "w09d4-10", "type": "word", "el": "ο υπολογιστής", "en": "computer", "note": "Word for word: 'the calculator'."},
+    {"id": "w09d4-11", "type": "word", "el": "το πρόγραμμα", "en": "schedule; programme", "note": "Also a computer program. Το πρόγραμμά μου = my schedule.", "link": "As in 'programme'."},
+    {"id": "w09d4-12", "type": "chunk", "el": "ασχολούμαι με", "en": "I work in, I deal with", "note": "A -μαι verb: ασχολείσαι, ασχολείται. «Με τι ασχολείσαι;» = What do you do?"},
+    {"id": "w09d4-13", "type": "chunk", "el": "ασχολούμαι με την τεχνητή νοημοσύνη", "en": "I work in artificial intelligence"},
+    {"id": "w09d4-14", "type": "pattern", "el": "η εταιρεία μου λέγεται…", "say": "η εταιρεία μου λέγεται Άλφα", "en": "my company is called…", "note": "Put your company's name at the end. λέγεται = is called (for things); for people, με λένε."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Τι κάνει η εταιρεία σου;", "en": "What does your company do?"},
+      "setting": "Uncle Nikos's balcony. He spent forty years at a bank and wants to really understand your work.",
+      "speakers": {"A": {"name": "θείος Νίκος", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Λοιπόν, Κρις, πες μου: τι ακριβώς κάνει η εταιρεία σου;", "en": "So, Chris, tell me: what exactly does your company do?"},
+        {"s": "B", "el": "Ασχολούμαι με την τεχνητή νοημοσύνη.", "en": "I work in artificial intelligence."},
+        {"s": "A", "el": "Δηλαδή; Ρομπότ;", "en": "Meaning? Robots?"},
+        {"s": "B", "el": "Όχι, θείε! Κάνουμε προγράμματα για υπολογιστές. Προγράμματα που βοηθάνε τις εταιρείες.", "en": "No, uncle! We make computer programs. Programs that help companies."},
+        {"s": "A", "el": "Και ποιοι είναι οι πελάτες σου;", "en": "And who are your clients?"},
+        {"s": "B", "el": "Μικρές και μεγάλες εταιρείες. Ο πελάτης που είδα χθες έχει τρία ξενοδοχεία.", "en": "Small and big companies. The client I saw yesterday has three hotels."},
+        {"s": "A", "el": "Μπράβο! Και κερδίζεις καλά λεφτά;", "en": "Well done! And do you earn good money?"},
+        {"s": "B", "el": "Εξαρτάται. Μερικές φορές κερδίζω πολλά, μερικές φορές ξοδεύω πολλά!", "en": "It depends. Sometimes I earn a lot, sometimes I spend a lot!"},
+        {"s": "A", "el": "Χα! Κι εγώ στην τράπεζα έτσι έλεγα. Και πώς είναι μια συνηθισμένη εβδομάδα;", "en": "Ha! I used to say that at the bank too. And what's a normal week like?"},
+        {"s": "B", "el": "Τη Δευτέρα έχω συνάντηση με το αφεντικό μου, στο γραφείο. Τις άλλες μέρες δουλεύω από το σπίτι.", "en": "On Monday I have a meeting with my boss, at the office. The other days I work from home."},
+        {"s": "A", "el": "Από το σπίτι; Με τον υπολογιστή όλη μέρα; Δεν βαριέσαι;", "en": "From home? At the computer all day? Don't you get bored?"},
+        {"s": "B", "el": "Όχι, μου αρέσει. Και μιλάω με τους συναδέλφους μου κάθε μέρα.", "en": "No, I like it. And I talk to my colleagues every day."},
+        {"s": "A", "el": "Και το πρόγραμμά σου; Έχεις χρόνο για την οικογένεια;", "en": "And your schedule? Do you have time for the family?"},
+        {"s": "B", "el": "Τώρα έχω πολλή δουλειά. Αλλά το σχέδιο είναι να έρθω στην Αθήνα για τον γάμο.", "en": "Right now I have a lot of work. But the plan is to come to Athens for the wedding."},
+        {"s": "A", "el": "Ωραίο σχέδιο! Και η εταιρεία σου; Πώς λέγεται;", "en": "Good plan! And your company? What's it called?"},
+        {"s": "B", "el": "Θα σου δείξω, θείε. Κοίτα, εδώ, στον υπολογιστή.", "en": "I'll show you, uncle. Look, here, on the computer."}
+      ],
+      "gloss": [
+        {"el": "ακριβώς", "en": "exactly"},
+        {"el": "βοηθάνε", "en": "they help"},
+        {"el": "τα ξενοδοχεία", "en": "hotels"},
+        {"el": "η τράπεζα", "en": "bank"},
+        {"el": "συνηθισμένη", "en": "ordinary, normal"},
+        {"el": "βαριέσαι", "en": "you get bored"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Με τι ασχολείται ο Κρις;", "en": "What field does Chris work in?"}, "options": ["Με τις τράπεζες", "Με την τεχνητή νοημοσύνη", "Με τα ξενοδοχεία"], "answer": 1, "items": ["w09d4-13"]},
+        {"type": "mc", "q": {"el": "Ποιοι είναι οι πελάτες του;", "en": "Who are his clients?"}, "options": ["Μόνο μεγάλες εταιρείες", "Ξενοδοχεία στην Αθήνα", "Μικρές και μεγάλες εταιρείες"], "answer": 2, "items": ["w09d4-01"]},
+        {"type": "tf", "q": {"el": "Ο Κρις λέει στον θείο πόσα λεφτά κερδίζει.", "en": "Chris tells his uncle how much money he earns."}, "answer": false, "why": "«Εξαρτάται.» He doesn't give a number.", "items": ["w09d4-06", "w09d4-07"]},
+        {"type": "mc", "q": {"el": "Πού είναι ο Κρις τη Δευτέρα;", "en": "Where is Chris on Mondays?"}, "options": ["Στο γραφείο, σε συνάντηση", "Στο σπίτι", "Στην τράπεζα"], "answer": 0, "items": ["w09d4-02", "w09d4-03"]},
+        {"type": "mc", "q": {"el": "Ποιο είναι το σχέδιο του Κρις;", "en": "What is Chris's plan?"}, "options": ["Να δουλέψει από το σπίτι", "Να έρθει στην Αθήνα για τον γάμο", "Να βρει καινούργιους πελάτες"], "answer": 1, "items": ["w09d4-09"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Η δουλειά που κάνω", "en": "που = who, which, that"},
+      "explain": "που joins a description to a noun: η δουλειά που κάνω, ο πελάτης που είδα χθες. It means who, which or that, it never changes, and unlike English it is never left out: 'the client I saw' must be ο πελάτης που είδα. It has no stress mark. With a mark, πού; asks 'where?': Πού είναι ο πελάτης; Ο πελάτης που ήρθε.",
+      "examples": [
+        {"el": "Η εταιρεία που έχω είναι μικρή.", "en": "The company I have is small."},
+        {"el": "Ο πελάτης που είδα χθες έχει τρία ξενοδοχεία.", "en": "The client I saw yesterday has three hotels."},
+        {"el": "Αυτός είναι ο συνάδελφος που μου είπε για την Αθήνα.", "en": "This is the colleague who told me about Athens."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I work in artificial intelligence.", "el": "Ασχολούμαι με την τεχνητή νοημοσύνη.", "items": ["w09d4-13"]},
+        {"en": "What do you do? (What field are you in?)", "el": "Με τι ασχολείσαι;", "items": ["w09d4-12"]},
+        {"en": "Example: 'My company is called Alfa.' Then say your company's real name.", "el": "Η εταιρεία μου λέγεται Άλφα.", "items": ["w09d4-14"]},
+        {"en": "Our clients are small companies.", "el": "Οι πελάτες μας είναι μικρές εταιρείες.", "items": ["w09d4-01", "w02d2-06", "w03d4-03"]},
+        {"en": "I have a meeting at ten.", "el": "Έχω συνάντηση στις δέκα.", "items": ["w09d4-02"]},
+        {"en": "The office is opposite the square.", "el": "Το γραφείο είναι απέναντι από την πλατεία.", "items": ["w09d4-03", "w07d4-11", "w07d4-09"]},
+        {"en": "My colleague is stressed today.", "el": "Ο συνάδελφός μου είναι αγχωμένος σήμερα.", "items": ["w09d4-04", "w08d5-02"]},
+        {"en": "My boss is in a hurry.", "el": "Το αφεντικό μου βιάζεται.", "items": ["w09d4-05", "w08d1-14"]},
+        {"en": "I spend a lot of money on coffee!", "el": "Ξοδεύω πολλά λεφτά για καφέ!", "items": ["w09d4-08", "w09d4-06", "w06d5-14"]},
+        {"en": "Sometimes I earn more, sometimes less.", "el": "Μερικές φορές κερδίζω περισσότερα, μερικές φορές λιγότερα.", "items": ["w09d4-07", "w06d4-04", "w08d4-04", "w08d4-05"]},
+        {"en": "What's the plan for tomorrow?", "el": "Ποιο είναι το σχέδιο για αύριο;", "items": ["w09d4-09", "w02d3-13"]},
+        {"en": "My computer isn't working!", "el": "Ο υπολογιστής μου δεν δουλεύει!", "items": ["w09d4-10", "w02d2-02"]},
+        {"en": "What's your schedule tomorrow?", "el": "Τι πρόγραμμα έχεις αύριο;", "items": ["w09d4-11", "w02d3-13"]},
+        {"en": "The work I do is interesting.", "el": "Η δουλειά που κάνω είναι ενδιαφέρουσα.", "items": ["w02d2-01", "w09d3-11"]},
+        {"en": "The client I saw yesterday is from Corfu.", "el": "Ο πελάτης που είδα χθες είναι από την Κέρκυρα.", "items": ["w09d4-01", "w05d2-08"]},
+        {"en": "I've just had a meeting, that's why I'm late.", "el": "Μόλις είχα συνάντηση, γι' αυτό άργησα.", "items": ["w09d2-08", "w09d4-02", "w09d2-06", "w04d5-12"]},
+        {"en": "While I was working, the computer suddenly stopped.", "el": "Ενώ δούλευα, ξαφνικά ο υπολογιστής σταμάτησε.", "items": ["w09d2-02", "w09d2-03", "w09d4-10"]},
+        {"en": "In the end, everything went well.", "el": "Τελικά όλα πήγαν καλά.", "items": ["w09d2-04"]},
+        {"en": "Congratulations on the new client!", "el": "Συγχαρητήρια για τον καινούργιο πελάτη!", "items": ["w08d5-11", "w09d4-01", "w03d4-09"]},
+        {"en": "Don't be upset, it doesn't matter.", "el": "Μην στενοχωριέσαι, δεν πειράζει.", "items": ["w08d5-09", "w08d5-06"]},
+        {"en": "I'm ready for the meeting.", "el": "Είμαι έτοιμος για τη συνάντηση.", "items": ["w08d5-03", "w09d4-02"]},
+        {"en": "The office? Straight on, then left at the corner.", "el": "Το γραφείο; Ευθεία, και μετά αριστερά στη γωνία.", "items": ["w09d4-03", "w07d4-02", "w07d4-04", "w07d4-06"]},
+        {"en": "How do I get to your office?", "el": "Πώς πάω στο γραφείο σου;", "items": ["w07d4-01", "w09d4-03"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Η δουλειά ___ κάνω είναι ενδιαφέρουσα.", "en": "The work I do is interesting.", "options": ["πού", "που", "ότι"], "answer": 1, "why": "Joining a description to a noun: που, no stress mark.", "items": ["w02d2-01"]},
+        {"type": "gap", "el": "___ είναι το γραφείο σου;", "en": "Where is your office?", "options": ["Που", "Ότι", "Πού"], "answer": 2, "why": "Asking 'where?': πού, with the mark.", "items": ["w09d4-03"]},
+        {"type": "match", "q": {"el": "Λέξεις της δουλειάς.", "en": "Work words."}, "pairs": [["ο πελάτης", "client"], ["η συνάντηση", "meeting"], ["ο συνάδελφος", "colleague"], ["το αφεντικό", "boss"], ["ο υπολογιστής", "computer"], ["το σχέδιο", "plan"]], "items": ["w09d4-01", "w09d4-02", "w09d4-04", "w09d4-05", "w09d4-10", "w09d4-09"]},
+        {"type": "mc", "q": {"el": "Δίνεις λεφτά στο μαγαζί. Τι κάνεις;", "en": "You give money to a shop. What are you doing?"}, "options": ["Κερδίζω.", "Ξοδεύω.", "Ασχολούμαι."], "answer": 1, "items": ["w09d4-08", "w09d4-07"]},
+        {"type": "transform", "q": {"el": "Κάνε μία πρόταση με «που».", "en": "Join them into one sentence with «που»."}, "from": "Είδα έναν πελάτη χθες. Ο πελάτης είναι από την Κέρκυρα.", "el": "Ο πελάτης που είδα χθες είναι από την Κέρκυρα.", "items": ["w09d4-01"]},
+        {"type": "transform", "q": {"el": "Ρώτα τον θείο.", "en": "Ask your uncle what field he's in."}, "from": "Ασχολούμαι με την τεχνητή νοημοσύνη.", "el": "Με τι ασχολείσαι;", "items": ["w09d4-12", "w09d4-13"]},
+        {"type": "order", "en": "My company is called Alfa.", "tokens": ["Η", "εταιρεία", "μου", "λέγεται", "Άλφα."], "items": ["w09d4-14"]},
+        {"type": "order", "en": "I work in artificial intelligence.", "tokens": ["Ασχολούμαι", "με", "την", "τεχνητή", "νοημοσύνη."], "items": ["w09d4-13"]},
+        {"type": "gap", "el": "Ξοδεύω πολλά ___ για καφέ.", "en": "I spend a lot of money on coffee.", "options": ["λεφτά", "λεφτό", "γραφεία"], "answer": 0, "items": ["w09d4-06"]},
+        {"type": "mc", "audio": "Έχω συνάντηση με έναν πελάτη στις τρεις.", "options": ["I have a meeting with my boss at three.", "I have a meeting with a client at three.", "I have three clients today."], "answer": 1, "items": ["w09d4-02", "w09d4-01"]},
+        {"type": "gap", "el": "Μόλις είχα συνάντηση, ___ άργησα.", "en": "I've just had a meeting, that's why I'm late.", "options": ["γι' αυτό", "ενώ", "ακόμα"], "answer": 0, "items": ["w09d2-06", "w09d2-08"]},
+        {"type": "gap", "el": "___ δούλευα, ξαφνικά ήρθε το αφεντικό.", "en": "While I was working, the boss suddenly came in.", "options": ["Τελικά", "Ενώ", "Πια"], "answer": 1, "items": ["w09d2-02", "w09d4-05"]},
+        {"type": "mc", "q": "Your colleague has just won a new client. You say:", "options": ["Περαστικά!", "Δεν πειράζει!", "Συγχαρητήρια!"], "answer": 2, "items": ["w08d5-11"]},
+        {"type": "gap", "el": "Ο συνάδελφός μου είναι πολύ ___ σήμερα: έχει τρεις συναντήσεις.", "en": "My colleague is very stressed today: he has three meetings.", "options": ["αγχωμένος", "αγχωμένη", "έτοιμη"], "answer": 0, "items": ["w08d5-02", "w09d4-04"]},
+        {"type": "gap", "el": "Το γραφείο είναι ___ από το φαρμακείο.", "en": "The office is opposite the pharmacy.", "options": ["απέναντι", "δίπλα", "ευθεία"], "answer": 0, "items": ["w07d4-11", "w09d4-03"]},
+        {"type": "mc", "q": "A new client asks «Πώς πάω στο γραφείο σας;». They want:", "options": ["your office phone number", "directions to your office", "your office hours"], "answer": 1, "items": ["w07d4-01"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θείος Νίκος", "who": "your uncle, 62, retired after forty years at a bank. Curious, practical, asks about money without embarrassment."},
+      "setting": "His balcony. He wants to really understand what your company does: who your clients are, how you earn money, what a normal week looks like.",
+      "goals": [
+        {"el": "Πες με τι ασχολείσαι.", "en": "Say what field you work in."},
+        {"el": "Εξήγησε τι κάνει η εταιρεία σου, με απλά λόγια.", "en": "Explain what your company does, in simple words."},
+        "Describe your clients in one sentence with που.",
+        "Describe a normal week: meetings, the office, working from home."
+      ],
+      "opener": "Λοιπόν, Κρις, πες μου: τι ακριβώς κάνει η εταιρεία σου;",
+      "twist": "He doesn't get 'artificial intelligence' and decides you build robots; explain again with one simple example."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Εξήγησε σε έναν συγγενή τι κάνει η εταιρεία σου και ποιοι είναι οι πελάτες σου. Απάντησε στις ερωτήσεις του.", "en": "Explain to a relative in Greek what your company does and who your clients are; answer their questions."},
+      "phrases": [
+        {"el": "Ασχολούμαι με την τεχνητή νοημοσύνη.", "en": "I work in artificial intelligence."},
+        {"el": "Η εταιρεία μου λέγεται…", "en": "My company is called…"},
+        {"el": "Οι πελάτες μου είναι εταιρείες που…", "en": "My clients are companies that…"},
+        {"el": "Έχω δική μου εταιρεία και δουλεύω και σε μια εταιρεία.", "en": "I have my own company and I also work for a company."},
+        {"el": "Θέλεις να σου δείξω;", "en": "Do you want me to show you?"}
+      ],
+      "relativeNote": {"el": "Κάνε μου ερωτήσεις: τι κάνει η εταιρεία μου, ποιοι είναι οι πελάτες μου, πώς είναι η εβδομάδα μου. Διόρθωσε το «που» και τις λέξεις της δουλειάς.", "en": "Ask me what my company does, who my clients are and what my week is like. Correct «που» and the work words."},
+      "selfCheck": [
+        {"el": "Είπα με τι ασχολούμαι.", "en": "I said what field I work in."},
+        {"el": "Είπα μία πρόταση με «που».", "en": "I made one sentence with «που»."},
+        "I answered at least three of their questions."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Γράψε 50 λέξεις για τη δουλειά σου, για έναν συγγενή που δεν ξέρει τίποτα.", "en": "Write 50 words about your work for a relative who knows nothing about it."},
+      "model": {"el": "Έχω δική μου εταιρεία και δουλεύω και σε μια εταιρεία. Ασχολούμαι με την τεχνητή νοημοσύνη. Κάνουμε προγράμματα που βοηθάνε τις εταιρείες στη δουλειά τους. Οι πελάτες μας είναι μικρές και μεγάλες εταιρείες. Τη Δευτέρα έχω συναντήσεις και τις άλλες μέρες δουλεύω στον υπολογιστή. Μου αρέσει πολύ!", "en": "I have my own company and I also work for a company. I work in artificial intelligence. We make programs that help companies with their work. Our clients are small and big companies. On Mondays I have meetings, and on the other days I work at the computer. I really like it!"},
+      "checklist": [
+        {"el": "Περίπου 50 λέξεις.", "en": "About 50 words."},
+        "One sentence with που (προγράμματα που…).",
+        "ασχολούμαι με + την / τον / το.",
+        "Simple words that a grandparent would understand."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Μια μικρή εταιρεία στην Αθήνα", "en": "A small company in Athens"},
+      "text": [
+        {"el": "Η Σοφία και ο Άρης είναι συνάδελφοι εδώ και δέκα χρόνια.", "en": "Sofia and Aris have been colleagues for ten years."},
+        {"el": "Πριν από δύο χρόνια, άνοιξαν μια μικρή εταιρεία στο Κουκάκι.", "en": "Two years ago, they opened a small company in Koukaki."},
+        {"el": "Ασχολούνται με την τεχνητή νοημοσύνη για ταβέρνες και ξενοδοχεία.", "en": "They work in artificial intelligence for tavernas and hotels."},
+        {"el": "Το πρόγραμμά τους απαντάει στο τηλέφωνο και κλείνει τραπέζια.", "en": "Their program answers the phone and books tables."},
+        {"el": "Έχουν περίπου σαράντα πελάτες, οι περισσότεροι στα νησιά.", "en": "They have about forty clients, most of them on the islands."},
+        {"el": "Το γραφείο τους είναι μικρό, αλλά το σχέδιο είναι μεγάλο: ένα γραφείο και στην Κέρκυρα!", "en": "Their office is small, but the plan is big: an office in Corfu too!"}
+      ],
+      "gloss": [
+        {"el": "εδώ και δέκα χρόνια", "en": "for ten years now"},
+        {"el": "άνοιξαν", "en": "they opened"},
+        {"el": "απαντάει", "en": "it answers"},
+        {"el": "οι περισσότεροι", "en": "most of them"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Με τι ασχολείται η εταιρεία;", "en": "What does the company work in?"}, "options": ["Με ταξί και λεωφορεία", "Με την τεχνητή νοημοσύνη για ταβέρνες και ξενοδοχεία", "Με φαρμακεία"], "answer": 1, "items": ["w09d4-13"]},
+        {"type": "tf", "q": {"el": "Οι περισσότεροι πελάτες τους είναι στην Αθήνα.", "en": "Most of their clients are in Athens."}, "answer": false, "why": "«οι περισσότεροι στα νησιά»", "items": ["w09d4-01"]},
+        {"type": "mc", "q": {"el": "Ποιο είναι το σχέδιο;", "en": "What's the plan?"}, "options": ["Ένα γραφείο και στην Κέρκυρα", "Ένα μεγάλο γραφείο στην Αθήνα", "Περισσότεροι συνάδελφοι"], "answer": 0, "items": ["w09d4-09", "w09d4-03"]}
+      ],
+      "retell": "Present the company aloud as if to a new client: what it does, for whom, and its plan. 60 seconds, then 45, then 30."
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "w04d5",
+  "week": 4,
+  "day": 5,
+  "kind": "lesson",
+  "art": "message",
+  "title": "Yes, no, another time",
+  "canDo": "I can accept or turn down an invitation politely, give a reason, and say I'm running late.",
+  "grammarId": "g-w04d5",
+  "items": [
+    {"id": "w04d5-01", "type": "word", "el": "έρχομαι", "en": "I'm coming", "note": "Also 'I'm on my way': Έρχομαι!"},
+    {"id": "w04d5-02", "type": "word", "el": "έρχεσαι;", "en": "are you coming?"},
+    {"id": "w04d5-03", "type": "word", "el": "βέβαια", "en": "of course"},
+    {"id": "w04d5-04", "type": "chunk", "el": "μια χαρά", "en": "great, just fine", "note": "Also the answer to Τι κάνεις;: Μια χαρά!"},
+    {"id": "w04d5-05", "type": "word", "el": "τέλεια", "en": "perfect", "reg": "casual"},
+    {"id": "w04d5-06", "type": "word", "el": "δυστυχώς", "en": "unfortunately"},
+    {"id": "w04d5-07", "type": "chunk", "el": "έχω δουλειά", "en": "I'm busy, I have work", "note": "The standard reason for saying no."},
+    {"id": "w04d5-08", "type": "chunk", "el": "άλλη φορά", "en": "another time"},
+    {"id": "w04d5-09", "type": "word", "el": "κρίμα", "en": "what a pity", "note": "Κρίμα! when someone can't come."},
+    {"id": "w04d5-10", "type": "word", "el": "αλλά", "en": "but"},
+    {"id": "w04d5-11", "type": "word", "el": "επειδή", "en": "because", "note": "Like γιατί, but it can also start the sentence: Επειδή έχω δουλειά, δεν μπορώ."},
+    {"id": "w04d5-12", "type": "word", "el": "άργησα", "en": "I'm late", "note": "A past form, word for word 'I was late': Συγγνώμη, άργησα!"},
+    {"id": "w04d5-13", "type": "word", "el": "περίμενε", "en": "wait", "note": "To one person you know. Περίμενε λίγο! = Wait a moment!"},
+    {"id": "w04d5-14", "type": "chunk", "el": "φτάνω σε πέντε λεπτά", "en": "I'll be there in five minutes", "note": "The present for the next few minutes, like English 'I'm arriving'."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Ναι, όχι, άλλη φορά", "en": "Yes, no, another time"},
+      "setting": "You're late to meet your cousin Dafni at a café. She calls, and while you hurry she invites you to three more things.",
+      "speakers": {"A": {"name": "ξαδέρφη Δάφνη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Πού είσαι; Είμαι στο καφέ!", "en": "Hey, Chris! Where are you? I'm at the café!"},
+        {"s": "B", "el": "Συγγνώμη, Δάφνη, άργησα! Φτάνω σε πέντε λεπτά.", "en": "Sorry, Dafni, I'm late! I'll be there in five minutes."},
+        {"s": "A", "el": "Εντάξει, περιμένω. Α, και απόψε; Έρχεσαι για μπίρα;", "en": "OK, I'm waiting. Oh, and tonight? Are you coming for a beer?"},
+        {"s": "B", "el": "Απόψε, δυστυχώς, δεν μπορώ, γιατί έχω δουλειά.", "en": "Tonight, unfortunately, I can't, because I'm busy."},
+        {"s": "A", "el": "Κρίμα! Και αύριο; Πάμε σινεμά;", "en": "What a pity! And tomorrow? Shall we go to the cinema?"},
+        {"s": "B", "el": "Θέλω να έρθω, αλλά αύριο πάω στη γιαγιά. Άλλη φορά;", "en": "I want to come, but tomorrow I'm going to grandma's. Another time?"},
+        {"s": "A", "el": "Εντάξει, άλλη φορά. Την Κυριακή κάνω τραπέζι στο σπίτι μου. Έρχεσαι;", "en": "OK, another time. On Sunday I'm having people over for a meal at my place. Are you coming?"},
+        {"s": "B", "el": "Την Κυριακή; Βέβαια! Έρχομαι.", "en": "On Sunday? Of course! I'm coming."},
+        {"s": "A", "el": "Τέλεια! Στις δύο. Θα έρθει και η θεία Ελένη.", "en": "Perfect! At two. Aunt Eleni will come too."},
+        {"s": "B", "el": "Μια χαρά! Τι να φέρω;", "en": "Great! What should I bring?"},
+        {"s": "A", "el": "Τίποτα. Έλα, έλα! Πού είσαι τώρα;", "en": "Nothing. Come on, come on! Where are you now?"},
+        {"s": "B", "el": "Περίμενε, περίμενε… Σε βλέπω! Είμαι εδώ!", "en": "Wait, wait… I can see you! I'm here!"},
+        {"s": "A", "el": "Επιτέλους! Έλα, κάτσε.", "en": "At last! Come, sit down."}
+      ],
+      "gloss": [
+        {"el": "περιμένω", "en": "I'm waiting"},
+        {"el": "σινεμά", "en": "cinema"},
+        {"el": "κάνω τραπέζι", "en": "I'm having people over for a meal"},
+        {"el": "σε βλέπω", "en": "I (can) see you"},
+        {"el": "επιτέλους", "en": "at last"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Why does Chris say «Συγγνώμη» at the start?", "options": ["He's late", "He can't come", "He doesn't understand"], "answer": 0, "items": ["w04d5-12", "w04d5-14"]},
+        {"type": "mc", "q": "Why can't he go out tonight?", "options": ["He's tired", "He's at grandma's", "He's busy with work"], "answer": 2, "items": ["w04d5-06", "w04d5-07"]},
+        {"type": "mc", "q": "What happens with the cinema?", "options": ["He says yes", "He says no, with no reason", "He wants to come, but another time"], "answer": 2, "items": ["w04d5-08", "w04d5-10"]},
+        {"type": "tf", "q": "Chris will go to Dafni's on Sunday.", "answer": true, "why": "«Βέβαια! Έρχομαι.»", "items": ["w04d5-01", "w04d5-02", "w04d5-03"]},
+        {"type": "mc", "q": "How does Dafni react when he says no to tonight?", "options": ["Τέλεια!", "Κρίμα!", "Μια χαρά!"], "answer": 1, "items": ["w04d5-09", "w04d5-05", "w04d5-04"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "γιατί, επειδή, αλλά", "en": "Because and but"},
+      "explain": "To say why, add γιατί or επειδή, both 'because': Δεν μπορώ, γιατί έχω δουλειά. επειδή can also start the sentence: Επειδή έχω δουλειά, δεν μπορώ. To turn a sentence, use αλλά, 'but': Θέλω να έρθω, αλλά δεν μπορώ. A kind Greek refusal has three parts: unfortunately, the reason, another day. Δυστυχώς δεν μπορώ, γιατί έχω δουλειά. Άλλη φορά;",
+      "examples": [
+        {"el": "Θέλω να έρθω, αλλά έχω δουλειά.", "en": "I want to come, but I'm busy."},
+        {"el": "Δεν μπορώ απόψε, γιατί είμαι κουρασμένος.", "en": "I can't tonight, because I'm tired."},
+        {"el": "Επειδή έχω δουλειά, θα έρθω στις εννιά.", "en": "Because I'm busy, I'll come at nine."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "I'm coming!", "el": "Έρχομαι!", "items": ["w04d5-01"]},
+        {"en": "Are you coming tonight?", "el": "Έρχεσαι απόψε;", "items": ["w04d5-02", "w04d1-12"]},
+        {"en": "Of course! I'm coming.", "el": "Βέβαια! Έρχομαι.", "items": ["w04d5-03", "w04d5-01"]},
+        {"en": "Great! See you on Sunday!", "el": "Μια χαρά! Τα λέμε την Κυριακή!", "items": ["w04d5-04", "w04d3-09", "w04d1-07"]},
+        {"en": "Perfect, at eight!", "el": "Τέλεια, στις οχτώ!", "items": ["w04d5-05", "w02d5-03"]},
+        {"en": "Unfortunately I can't.", "el": "Δυστυχώς δεν μπορώ.", "items": ["w04d5-06", "w04d2-04"]},
+        {"en": "I can't tonight, because I'm busy.", "el": "Απόψε δεν μπορώ, γιατί έχω δουλειά.", "items": ["w04d5-07", "w02d3-05", "w04d1-12"]},
+        {"en": "Another time?", "el": "Άλλη φορά;", "items": ["w04d5-08"]},
+        {"en": "What a pity!", "el": "Κρίμα!", "items": ["w04d5-09"]},
+        {"en": "I want to come, but I can't.", "el": "Θέλω να έρθω, αλλά δεν μπορώ.", "items": ["w04d5-10", "w04d2-06", "w04d2-04"]},
+        {"en": "Because I'm busy, I'll come at nine.", "el": "Επειδή έχω δουλειά, θα έρθω στις εννιά.", "items": ["w04d5-11", "w04d5-07", "w04d3-02"]},
+        {"en": "Sorry, I'm late!", "el": "Συγγνώμη, άργησα!", "items": ["w04d5-12", "w01d4-06"]},
+        {"en": "Wait a moment!", "el": "Περίμενε λίγο!", "items": ["w04d5-13", "w01d3-14"]},
+        {"en": "I'll be there in five minutes.", "el": "Φτάνω σε πέντε λεπτά.", "items": ["w04d5-14"]},
+        {"en": "I'll come next week, for sure.", "el": "Θα έρθω την άλλη εβδομάδα, σίγουρα.", "items": ["w04d3-02", "w04d3-12", "w04d3-14"]},
+        {"en": "Maybe on Thursday? We'll see.", "el": "Ίσως την Πέμπτη; Θα δούμε.", "items": ["w04d3-13", "w04d1-04", "w04d3-07"]},
+        {"en": "I'll call you in a little while.", "el": "Θα σε πάρω τηλέφωνο σε λίγο.", "items": ["w04d3-08", "w04d3-11"]},
+        {"en": "Not in the morning, but in the afternoon, yes.", "el": "Το πρωί όχι, αλλά το απόγευμα ναι.", "items": ["w04d5-10", "w02d5-05", "w02d5-07"]},
+        {"en": "I wake up early, because I work.", "el": "Ξυπνάω νωρίς, επειδή δουλεύω.", "items": ["w04d5-11", "w02d5-11", "w02d5-13"]},
+        {"en": "It's late, I have to go.", "el": "Είναι αργά, πρέπει να φύγω.", "items": ["w02d5-14", "w04d2-05", "w04d2-07"]},
+        {"en": "Unfortunately not. On Friday I work.", "el": "Δυστυχώς όχι. Την Παρασκευή δουλεύω.", "items": ["w04d5-06", "w04d1-05"]},
+        {"en": "Wait, what time is it?", "el": "Περίμενε, τι ώρα είναι;", "items": ["w04d5-13", "w02d5-01"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Θέλω να έρθω, ___ δεν μπορώ.", "en": "I want to come, but I can't.", "options": ["γιατί", "αλλά", "επειδή"], "answer": 1, "items": ["w04d5-10"]},
+        {"type": "gap", "el": "Δεν μπορώ, ___ έχω δουλειά.", "en": "I can't, because I'm busy.", "options": ["γιατί", "αλλά", "ίσως"], "answer": 0, "items": ["w02d3-05", "w04d5-07"]},
+        {"type": "transform", "q": "Start with επειδή.", "from": "Δεν μπορώ, γιατί έχω δουλειά.", "el": "Επειδή έχω δουλειά, δεν μπορώ.", "items": ["w04d5-11", "w04d5-07"]},
+        {"type": "mc", "q": "Your cousin can't come. You say:", "options": ["Τέλεια!", "Κρίμα!", "Βέβαια!"], "answer": 1, "items": ["w04d5-09"]},
+        {"type": "mc", "q": "She can come after all. You say:", "options": ["Τέλεια!", "Δυστυχώς.", "Κρίμα!"], "answer": 0, "items": ["w04d5-05", "w04d5-06"]},
+        {"type": "order", "en": "Sorry, I'm late! I'll be there in five minutes.", "tokens": ["Συγγνώμη,", "άργησα!", "Φτάνω", "σε", "πέντε", "λεπτά."], "items": ["w04d5-12", "w04d5-14"]},
+        {"type": "gap", "el": "___ απόψε, Κρις;", "en": "Are you coming tonight, Chris?", "options": ["Έρχομαι", "Έρθω", "Έρχεσαι"], "answer": 2, "items": ["w04d5-02"]},
+        {"type": "mc", "q": "«Βέβαια!» means:", "options": ["Maybe.", "What a pity!", "Of course!"], "answer": 2, "items": ["w04d5-03"]},
+        {"type": "match", "q": "Match the reply.", "pairs": [["Έρχεσαι;", "Βέβαια, έρχομαι!"], ["Πού είσαι;", "Περίμενε, φτάνω!"], ["Τι κάνεις;", "Μια χαρά!"], ["Γιατί όχι;", "Δυστυχώς έχω δουλειά."]], "items": ["w04d5-02", "w04d5-01", "w04d5-03", "w04d5-13", "w04d5-04", "w04d5-06", "w04d5-07"]},
+        {"type": "mc", "q": "A kind Greek refusal has:", "options": ["Just «Όχι.»", "Only «Κρίμα!»", "Unfortunately, a reason, another day"], "answer": 2, "items": ["w04d5-06", "w04d5-08"]},
+        {"type": "transform", "q": "Move it to next week.", "from": "Θα έρθω αύριο.", "el": "Θα έρθω την άλλη εβδομάδα.", "items": ["w04d3-02", "w04d3-12"]},
+        {"type": "gap", "el": "Ξυπνάω ___, στις έξι.", "en": "I wake up early, at six.", "options": ["νωρίς", "αργά", "απόψε"], "answer": 0, "items": ["w02d5-11", "w02d5-13"]},
+        {"type": "gap", "el": "Είναι οχτώ ___ μισή.", "en": "It's half past eight.", "options": ["στις", "και", "η"], "answer": 1, "items": ["w02d5-04"]},
+        {"type": "order", "en": "I want to come, but I'm busy.", "tokens": ["Θέλω", "να", "έρθω,", "αλλά", "έχω", "δουλειά."], "items": ["w04d5-10", "w04d5-07"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "ξαδέρφη Δάφνη", "who": "your cousin, 30, lives in Koukaki and works in marketing. Quick and casual: έλα ρε, τέλεια, σοβαρά;"},
+      "setting": "A phone call in the afternoon. She invites you out tonight, tomorrow and on Sunday, but you can only do one. Accept one, refuse one kindly with a reason, and move one to another day.",
+      "goals": [
+        "Accept one invitation: «Βέβαια! Έρχομαι.»",
+        "Refuse one kindly: δυστυχώς, a reason with γιατί or επειδή, and «Άλλη φορά;».",
+        "Move one to another day, with αλλά.",
+        {"el": "Πες «Κρίμα!» ή «Τέλεια!» τη σωστή στιγμή.", "en": "Say «Κρίμα!» or «Τέλεια!» at the right moment."}
+      ],
+      "opener": "Έλα, Κρις! Τι κάνεις; Έρχεσαι απόψε για μπίρα;",
+      "twist": "At the end she says she is running late for the plan you accepted and asks you to wait; reassure her and ask when she'll be there."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative to invite you to three things in Greek (a coffee, a meal, a walk). Accept one, refuse one kindly with a reason, and move one to another day.",
+      "phrases": [
+        {"el": "Βέβαια! Έρχομαι.", "en": "Of course! I'm coming."},
+        {"el": "Δυστυχώς δεν μπορώ, γιατί έχω δουλειά.", "en": "Unfortunately I can't, because I'm busy."},
+        {"el": "Θέλω να έρθω, αλλά δεν μπορώ απόψε.", "en": "I want to come, but I can't tonight."},
+        {"el": "Άλλη φορά; Την Πέμπτη;", "en": "Another time? On Thursday?"},
+        {"el": "Κρίμα!", "en": "What a pity!"},
+        {"el": "Τέλεια!", "en": "Perfect!"}
+      ],
+      "relativeNote": {"el": "Κάλεσέ με για καφέ, για φαγητό και για βόλτα. Σε ένα θα πω ναι, σε ένα όχι και σε ένα «άλλη φορά». Διόρθωσέ με!", "en": "Invite me for a coffee, a meal and a walk. To one I'll say yes, to one no, and to one 'another time'. Correct me!"},
+      "selfCheck": [
+        {"el": "Ένα ναι, ένα όχι, ένα «άλλη φορά».", "en": "One yes, one no, one 'another time'."},
+        "My 'no' had a reason with γιατί or επειδή.",
+        "I used αλλά at least once."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text a kind refusal to your aunt: unfortunately you can't, give a reason, and offer another day.",
+      "model": {"el": "Θεία, δυστυχώς απόψε δεν μπορώ, γιατί έχω δουλειά. Τι λες για την Πέμπτη; Θα σε πάρω τηλέφωνο αύριο.", "en": "Auntie, unfortunately I can't tonight, because I'm busy. How about Thursday? I'll call you tomorrow."},
+      "checklist": [
+        "δυστυχώς or συγγνώμη first.",
+        "A reason with γιατί or επειδή.",
+        "Another day, as a question ending with ;"
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Τρεις φορές «έλα»", "en": "Three invitations"},
+      "text": [
+        {"el": "Γιαγιά: Κρις, έλα αύριο για φαγητό! Θα κάνω μουσακά.", "en": "Grandma: Chris, come tomorrow for a meal! I'll make moussaka."},
+        {"el": "Κρις: Βέβαια, γιαγιά! Έρχομαι στις δύο.", "en": "Chris: Of course, grandma! I'm coming at two."},
+        {"el": "Θείος Νίκος: Πάμε για ψάρεμα το Σάββατο το πρωί;", "en": "Uncle Nikos: Shall we go fishing on Saturday morning?"},
+        {"el": "Κρις: Δυστυχώς δεν μπορώ, θείε, γιατί έχω δουλειά. Κρίμα!", "en": "Chris: Unfortunately I can't, uncle, because I'm busy. What a pity!"},
+        {"el": "Δάφνη: Έλα ρε! Σινεμά απόψε;", "en": "Dafni: Come on! Cinema tonight?"},
+        {"el": "Κρις: Απόψε είμαι κουρασμένος. Άλλη φορά; Την Πέμπτη;", "en": "Chris: Tonight I'm tired. Another time? On Thursday?"},
+        {"el": "Δάφνη: Οκ, την Πέμπτη. Τέλεια!", "en": "Dafni: OK, Thursday. Perfect!"}
+      ],
+      "gloss": [
+        {"el": "μουσακάς", "en": "moussaka"},
+        {"el": "ψάρεμα", "en": "fishing"},
+        {"el": "έλα ρε!", "en": "come on! (casual, between friends and cousins)"},
+        {"el": "οκ", "en": "OK, in texts"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Which invitation does Chris accept?", "options": ["Grandma's", "Uncle Nikos's", "Dafni's"], "answer": 0},
+        {"type": "mc", "q": "Why does he say no to uncle Nikos?", "options": ["He is tired", "He is busy with work", "He is at grandma's"], "answer": 1},
+        {"type": "tf", "q": "Dafni and Chris will go to the cinema tonight.", "answer": false, "why": "«Άλλη φορά; Την Πέμπτη;»"}
+      ],
+      "retell": "Say all three replies aloud from memory. Then make up a fourth: a no to a coffee, with a different reason. 60 seconds, then 45, then 30."
+    }
+  }
+}

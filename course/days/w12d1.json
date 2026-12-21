@@ -1,0 +1,195 @@
+{
+  "id": "w12d1",
+  "week": 12,
+  "day": 1,
+  "kind": "lesson",
+  "art": "family",
+  "title": "How I've been",
+  "canDo": "I can talk for two minutes about how I have been lately and ask after everyone.",
+  "grammarId": "g-w12d1",
+  "items": [
+    {"id": "w12d1-01", "type": "chunk", "el": "τον τελευταίο καιρό", "en": "lately", "note": "At the start or the end: Τον τελευταίο καιρό δουλεύω πολύ."},
+    {"id": "w12d1-02", "type": "chunk", "el": "πολύ τρέξιμο", "en": "a lot of running around", "note": "Είχα πολύ τρέξιμο = I've been rushed off my feet. τρέχω = I run."},
+    {"id": "w12d1-03", "type": "word", "el": "ξεκουράζομαι", "en": "I rest", "note": "One event: θα ξεκουραστώ, να ξεκουραστώ. Past: ξεκουράστηκα."},
+    {"id": "w12d1-04", "type": "word", "el": "η υγεία", "en": "health", "note": "The toast «στην υγειά μας» is the same word, said with the stress at the end."},
+    {"id": "w12d1-05", "type": "chunk", "el": "πώς είναι η υγεία σου;", "en": "how is your health?", "note": "Older relatives expect this question. To several people: πώς είναι η υγεία σας;"},
+    {"id": "w12d1-06", "type": "chunk", "el": "δόξα τω Θεώ", "en": "thank God (said by older people)", "note": "An old fixed phrase. You will hear it after «Καλά» from every grandparent."},
+    {"id": "w12d1-07", "type": "chunk", "el": "μου έλειψες", "en": "I missed you", "note": "Word for word: you were missing to me. To several people: μου λείψατε."},
+    {"id": "w12d1-08", "type": "chunk", "el": "μου λείπετε", "en": "I miss you all", "note": "To one person: μου λείπεις."},
+    {"id": "w12d1-09", "type": "chunk", "el": "ανυπομονώ να σας δω", "en": "I can't wait to see you all", "note": "To one person: ανυπομονώ να σε δω."},
+    {"id": "w12d1-10", "type": "chunk", "el": "σε σκέφτομαι", "en": "I think of you"},
+    {"id": "w12d1-11", "type": "chunk", "el": "τι κάνουν τα παιδιά;", "en": "how are the kids?", "note": "Ask it about a relative's children, whatever their age."},
+    {"id": "w12d1-12", "type": "chunk", "el": "δώσε φιλιά σε όλους", "en": "give everyone my love", "note": "The warm way to end a call. Word for word: give kisses to everyone."},
+    {"id": "w12d1-13", "type": "chunk", "el": "πότε θα σε δούμε;", "en": "when will we see you?", "note": "You will hear this on every call. Answer with a month, or «Σε λίγο!»"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Η γιαγιά στο τηλέφωνο", "en": "Grandma on the phone"},
+      "setting": {"el": "Η γιαγιά Μαρία παίρνει τηλέφωνο. Θέλει να μάθει πώς είσαι στ' αλήθεια.", "en": "Grandma Maria calls. She wants to know how you really are."},
+      "speakers": {"A": {"name": "γιαγιά Μαρία", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Έλα, Κρις! Η γιαγιά είμαι. Μπορείς να μιλήσεις;", "en": "Hello, Chris! It's grandma. Can you talk?"},
+        {"s": "B", "el": "Έλα, γιαγιά! Ναι, βέβαια. Μου έλειψες! Τι κάνεις;", "en": "Hi, grandma! Yes, of course. I missed you! How are you?"},
+        {"s": "A", "el": "Καλά, πουλάκι μου, δόξα τω Θεώ. Εσύ; Τρως καλά;", "en": "Fine, sweetheart, thank God. And you? Are you eating well?"},
+        {"s": "B", "el": "Τώρα είμαι καλά. Τον τελευταίο καιρό είχα πολλή δουλειά και πολύ τρέξιμο.", "en": "Now I'm fine. Lately I've had a lot of work and a lot of running around."},
+        {"s": "A", "el": "Και ξεκουράζεσαι καθόλου; Κοιμάσαι;", "en": "And do you rest at all? Do you sleep?"},
+        {"s": "B", "el": "Λίγο. Αλλά σε λίγο θα ξεκουραστώ. Το Σαββατοκύριακο δεν θα δουλέψω.", "en": "A little. But soon I'll rest. At the weekend I won't work."},
+        {"s": "A", "el": "Μπράβο. Η υγεία είναι το πιο σημαντικό, παιδί μου.", "en": "Good. Health is the most important thing, my child."},
+        {"s": "B", "el": "Έχεις δίκιο. Εσύ; Πώς είναι η υγεία σου;", "en": "You're right. And you? How's your health?"},
+        {"s": "A", "el": "Έτσι κι έτσι. Πονάει λίγο η πλάτη μου, αλλά έχω μαγειρέψει γεμιστά! Όλα καλά.", "en": "So-so. My back hurts a little, but I've made stuffed vegetables! All good."},
+        {"s": "B", "el": "Περαστικά, γιαγιά! Και ο παππούς; Τι κάνουν όλοι;", "en": "Get well soon, grandma! And grandpa? How is everyone?"},
+        {"s": "A", "el": "Ο παππούς βλέπει μπάλα. Α, και στον δεύτερο όροφο ενοικιάζεται ένα διαμέρισμα. Έλα να μείνεις εδώ!", "en": "Grandpa is watching football. Oh, and a flat on the second floor is for rent. Come and live here!"},
+        {"s": "B", "el": "Χα! Σε σκέφτομαι πολύ, γιαγιά. Μου λείπετε όλοι.", "en": "Ha! I think of you a lot, grandma. I miss you all."},
+        {"s": "A", "el": "Κι εσύ μας λείπεις, αγόρι μου. Πότε θα σε δούμε;", "en": "We miss you too, my boy. When will we see you?"},
+        {"s": "B", "el": "Σε λίγο! Ανυπομονώ να σας δω. Δώσε φιλιά σε όλους!", "en": "Soon! I can't wait to see you all. Give everyone my love!"},
+        {"s": "A", "el": "Θα τους τα δώσω. Να 'σαι καλά, παιδί μου!", "en": "I'll pass them on. Take care, my child!"}
+      ],
+      "gloss": [
+        {"el": "πουλάκι μου", "en": "sweetheart (word for word: my little bird)"},
+        {"el": "καθόλου", "en": "at all"},
+        {"el": "έτσι κι έτσι", "en": "so-so"},
+        {"el": "βλέπει μπάλα", "en": "is watching football (casual)"},
+        {"el": "Θα τους τα δώσω.", "en": "I'll give them to them (the kisses)."}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι λέει ο Κρις για τον τελευταίο καιρό;", "en": "What does Chris say about the last while?"}, "options": ["Ήταν άρρωστος.", "Είχε πολλή δουλειά και πολύ τρέξιμο.", "Ήταν σε διακοπές."], "answer": 1, "items": ["w12d1-01", "w12d1-02"]},
+        {"type": "tf", "q": {"el": "Η γιαγιά είναι πολύ άρρωστη.", "en": "Grandma is very ill."}, "answer": false, "why": "«Έτσι κι έτσι. Πονάει λίγο η πλάτη μου…»", "items": ["w12d1-04", "w12d1-05"]},
+        {"type": "mc", "q": {"el": "Τι θα κάνει ο Κρις το Σαββατοκύριακο;", "en": "What will Chris do at the weekend?"}, "options": ["Θα δουλέψει.", "Θα πάει στη γιαγιά.", "Θα ξεκουραστεί."], "answer": 2, "items": ["w12d1-03"]},
+        {"type": "mc", "q": {"el": "Τι ενοικιάζεται;", "en": "What is for rent?"}, "options": ["Ένα διαμέρισμα", "Ένα μαγαζί", "Ένα αυτοκίνητο"], "answer": 0, "why": "«…στον δεύτερο όροφο ενοικιάζεται ένα διαμέρισμα.»"},
+        {"type": "mc", "q": {"el": "Τι ρωτάει η γιαγιά στο τέλος;", "en": "What does grandma ask at the end?"}, "options": ["Τι δουλειά κάνεις;", "Πότε θα σε δούμε;", "Πού μένεις;"], "answer": 1, "items": ["w12d1-13"]}
+      ],
+      "shadow": [1, 3, 5, 7, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Τώρα, τον τελευταίο καιρό, σε λίγο", "en": "Now, lately, soon: one answer in three times"},
+      "explain": "A real answer to «Τι κάνεις;» from a relative who hasn't seen you in months moves through three times. Now, in the present: Τώρα είμαι καλά. Lately, in the past, usually with είχα or ήμουν: Τον τελευταίο καιρό είχα πολύ τρέξιμο. Soon, with θα and the one-event form: Σε λίγο θα ξεκουραστώ. Three sentences instead of «Καλά». Then turn it round: Εσύ; Πώς είναι η υγεία σου;",
+      "examples": [
+        {"el": "Τώρα είμαι καλά, λίγο κουρασμένος.", "en": "Now I'm fine, a little tired."},
+        {"el": "Τον τελευταίο καιρό είχα πολλή δουλειά.", "en": "Lately I've had a lot of work."},
+        {"el": "Σε λίγο θα ξεκουραστώ.", "en": "Soon I'll rest."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Grandma! Can you talk now?", "el": "Γιαγιά! Μπορείς να μιλήσεις τώρα;", "items": ["w10d1-01", "w02d1-13"]},
+        {"en": "Am I bothering you? I'll call you later.", "el": "Σε ενοχλώ; Σε παίρνω αργότερα.", "items": ["w10d1-02", "w10d1-05"]},
+        {"en": "I can't hear you well. You're breaking up.", "el": "Δεν σε ακούω καλά. Κόβεσαι.", "items": ["w10d1-03", "w10d1-04"]},
+        {"en": "I missed you!", "el": "Μου έλειψες!", "items": ["w12d1-07"]},
+        {"en": "Now I'm fine. Lately I've had a lot of work.", "el": "Τώρα είμαι καλά. Τον τελευταίο καιρό είχα πολλή δουλειά.", "items": ["w12d1-01", "w05d1-06", "w02d2-12"]},
+        {"en": "I've had a lot of running around, but I'm fine.", "el": "Είχα πολύ τρέξιμο, αλλά είμαι καλά.", "items": ["w12d1-02", "w04d5-10"]},
+        {"en": "Soon I'll rest.", "el": "Σε λίγο θα ξεκουραστώ.", "items": ["w12d1-03", "w04d3-11"]},
+        {"en": "On Sundays I rest.", "el": "Την Κυριακή ξεκουράζομαι.", "items": ["w12d1-03", "w04d1-07"]},
+        {"en": "How's your health, grandma?", "el": "Πώς είναι η υγεία σου, γιαγιά;", "items": ["w12d1-05", "w12d1-04"]},
+        {"en": "Health is the most important thing.", "el": "Η υγεία είναι το πιο σημαντικό.", "items": ["w12d1-04", "w09d3-12"]},
+        {"en": "(As grandma answers) Fine, thank God.", "el": "Καλά, δόξα τω Θεώ.", "items": ["w12d1-06"]},
+        {"en": "I miss you all.", "el": "Μου λείπετε όλοι.", "items": ["w12d1-08"]},
+        {"en": "I think of you a lot.", "el": "Σε σκέφτομαι πολύ.", "items": ["w12d1-10"]},
+        {"en": "I can't wait to see you all at the wedding.", "el": "Ανυπομονώ να σας δω στον γάμο.", "items": ["w12d1-09", "w06d2-07"]},
+        {"en": "Auntie, how are the kids?", "el": "Θεία, τι κάνουν τα παιδιά;", "items": ["w12d1-11"]},
+        {"en": "Give everyone my love. Regards to grandpa.", "el": "Δώσε φιλιά σε όλους. Χαιρετίσματα στον παππού.", "items": ["w12d1-12", "w10d1-13"]},
+        {"en": "(What grandma always asks) When will we see you?", "el": "Πότε θα σε δούμε;", "items": ["w12d1-13"]},
+        {"en": "I work every day, except Sunday.", "el": "Δουλεύω καθημερινά, εκτός από την Κυριακή.", "items": ["w11d4-12", "w11d4-13", "w02d2-02"]},
+        {"en": "A flat on the second floor is for rent.", "el": "Ενοικιάζεται ένα διαμέρισμα στον δεύτερο όροφο.", "items": ["w11d4-02", "w11d4-04", "w11d4-05"]},
+        {"en": "I saw an ad for the gym. It's free!", "el": "Είδα μια αγγελία για το γυμναστήριο. Είναι δωρεάν!", "items": ["w11d4-01", "w11d4-10", "w11d3-11", "w05d2-08"]},
+        {"en": "Grandma, have you ever been to Corfu?", "el": "Γιαγιά, έχεις πάει ποτέ στην Κέρκυρα;", "items": ["w11d2-11"]},
+        {"en": "On Saturday we danced at a party. We had a great time!", "el": "Το Σάββατο χορέψαμε σε ένα γλέντι. Περάσαμε ωραία!", "items": ["w11d2-04", "w11d2-05", "w05d5-13"]},
+        {"en": "I'll text you later. Love!", "el": "Θα σου στείλω μήνυμα αργότερα. Φιλιά!", "items": ["w10d1-06", "w10d1-12", "w07d1-06"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "order", "en": "Lately I've had a lot of running around.", "tokens": ["Τον", "τελευταίο", "καιρό", "είχα", "πολύ", "τρέξιμο."], "items": ["w12d1-01", "w12d1-02"]},
+        {"type": "gap", "el": "Σε λίγο θα ___.", "en": "Soon I'll rest.", "options": ["ξεκουράζομαι", "ξεκουραστώ", "ξεκουράστηκα"], "answer": 1, "why": "After θα, one event: the second form.", "items": ["w12d1-03"]},
+        {"type": "gap", "el": "Μου ___ όλοι!", "en": "I miss you all!", "options": ["λείπετε", "έλειψες", "λείπεις"], "answer": 0, "why": "όλοι: you are many, so -ετε.", "items": ["w12d1-08"]},
+        {"type": "transform", "q": {"el": "Πες το σε όλη την οικογένεια.", "en": "Say it to the whole family."}, "from": "Ανυπομονώ να σε δω.", "el": "Ανυπομονώ να σας δω.", "items": ["w12d1-09"]},
+        {"type": "transform", "q": {"el": "Πες το στο παρελθόν.", "en": "Say it in the past: you missed her while you were apart."}, "from": "Μου λείπεις.", "el": "Μου έλειψες.", "items": ["w12d1-07"]},
+        {"type": "mc", "q": {"el": "Η γιαγιά λέει «Καλά, δόξα τω Θεώ». Τι σημαίνει;", "en": "Grandma says «Καλά, δόξα τω Θεώ». What does it mean?"}, "options": ["Not well, sadly.", "Fine, thank God.", "Fine, see you soon."], "answer": 1, "items": ["w12d1-06"]},
+        {"type": "mc", "q": {"el": "Θέλεις να ρωτήσεις για την υγεία της θείας. Λες:", "en": "You want to ask about your aunt's health. You say:"}, "options": ["Πότε θα σε δούμε;", "Τι κάνουν τα παιδιά;", "Πώς είναι η υγεία σου;"], "answer": 2, "items": ["w12d1-05"]},
+        {"type": "mc", "q": {"el": "Κλείνεις το τηλέφωνο με τη θεία. Τι λες στο τέλος;", "en": "You're ending a call with your aunt. What do you say at the end?"}, "options": ["Δώσε φιλιά σε όλους!", "Σε ενοχλώ;", "Κόβεσαι."], "answer": 0, "items": ["w12d1-12"]},
+        {"type": "match", "q": {"el": "Ταίριαξε.", "en": "Match."}, "pairs": [["σε σκέφτομαι", "I think of you"], ["κόβεσαι", "you're breaking up"], ["δεν απάντησες", "you didn't answer"], ["το κινητό", "mobile phone"], ["τι κάνουν τα παιδιά;", "how are the kids?"]], "items": ["w12d1-10", "w10d1-04", "w10d1-08", "w10d1-09", "w12d1-11"]},
+        {"type": "gap", "el": "Ενοικιάζεται ένα διαμέρισμα στον τρίτο ___.", "en": "A flat on the third floor is for rent.", "options": ["σταθμό", "όροφο", "δρόμο"], "answer": 1, "items": ["w11d4-02", "w11d4-04", "w11d4-05"]},
+        {"type": "mc", "q": {"el": "Στην πόρτα του γυμναστηρίου: «Είσοδος δωρεάν». Τι σημαίνει;", "en": "On the gym door: «Είσοδος δωρεάν». What does it mean?"}, "options": ["No entry.", "Exit only.", "Entry is free."], "answer": 2, "items": ["w11d4-08", "w11d4-10"]},
+        {"type": "order", "en": "Have you ever been to Corfu?", "tokens": ["Έχεις", "πάει", "ποτέ", "στην", "Κέρκυρα;"], "items": ["w11d2-11"]},
+        {"type": "gap", "el": "Η γιαγιά δεν έχει ___ ποτέ στην Κέρκυρα.", "en": "Grandma has never been to Corfu.", "options": ["πάω", "πήγε", "πάει"], "answer": 2, "why": "έχω / έχει + the form in -ει.", "items": ["w11d2-13"]},
+        {"type": "order", "en": "Send me a message later.", "tokens": ["Στείλε", "μου", "μήνυμα", "αργότερα."], "items": ["w10d1-10", "w10d1-06"]},
+        {"type": "transform", "q": {"el": "Ρώτα πιο ευγενικά.", "en": "Ask more politely."}, "from": "Μπορείς να μιλήσεις;", "el": "Θα μπορούσες να μιλήσεις τώρα;", "items": ["w10d1-01"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "γιαγιά Μαρία", "who": "your grandmother, 80, from Kypseli in Athens. Cooks for ten, worries that you are thin and tired, says παιδί μου, πουλάκι μου and δόξα τω Θεώ."},
+      "setting": "A phone call: the first five minutes of the big family call. She wants to know how you really are: your health, your work lately, and everyone's news.",
+      "goals": [
+        {"el": "Πες πώς είσαι τώρα, πώς ήταν ο τελευταίος καιρός και τι θα κάνεις σε λίγο.", "en": "Say how you are now, how the last while has been, and what you'll do soon."},
+        {"el": "Μίλα για τη δουλειά σου δύο λεπτά, με «γιατί» και «αλλά».", "en": "Talk about your work for two minutes, with «γιατί» and «αλλά»."},
+        {"el": "Ρώτα για την υγεία της, για τον παππού και για τα παιδιά.", "en": "Ask about her health, grandpa and the kids."},
+        {"el": "Πες της ότι σου λείπουν και ότι ανυπομονείς να τους δεις.", "en": "Tell her you miss them and can't wait to see them."},
+        {"el": "Κλείσε με «Δώσε φιλιά σε όλους».", "en": "Close with «Δώσε φιλιά σε όλους»."}
+      ],
+      "opener": "Έλα, Κρις! Η γιαγιά είμαι. Μπορείς να μιλήσεις, παιδί μου;",
+      "twist": "Halfway through, pretend the line is bad («Κρις; Δεν σε ακούω!»). He must say what is happening in Greek and repeat his last answer slowly and clearly."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": {"el": "Πάρε τηλέφωνο έναν συγγενή. Τρία λεπτά μόνο ελληνικά: πώς είσαι τώρα, πώς ήταν ο τελευταίος καιρός, τι θα κάνεις σε λίγο. Μετά ρώτα για όλους: την υγεία τους, τα παιδιά, τα νέα.", "en": "Call a relative. Three minutes of Greek only: how you are now, how the last while has been, what you'll do soon. Then ask about everyone: their health, the kids, the news."},
+      "phrases": [
+        {"el": "Τον τελευταίο καιρό είχα πολύ τρέξιμο.", "en": "Lately I've had a lot of running around."},
+        {"el": "Τώρα είμαι καλά. Σε λίγο θα ξεκουραστώ.", "en": "Now I'm fine. Soon I'll rest."},
+        {"el": "Πώς είναι η υγεία σου;", "en": "How's your health?"},
+        {"el": "Τι κάνουν τα παιδιά;", "en": "How are the kids?"},
+        {"el": "Μου λείπετε. Ανυπομονώ να σας δω.", "en": "I miss you all. I can't wait to see you."},
+        {"el": "Δώσε φιλιά σε όλους!", "en": "Give everyone my love!"}
+      ],
+      "relativeNote": {"el": "Ρώτα με «Τι κάνεις;» και άφησέ με να μιλήσω τρία λεπτά. Στο τέλος, πες μου μία λέξη που πρέπει να διορθώσω.", "en": "Ask me «Τι κάνεις;» and let me talk for three minutes. At the end, tell me one word I need to fix."},
+      "selfCheck": [
+        {"el": "Μίλησα τρία λεπτά χωρίς αγγλικά.", "en": "I talked for three minutes without English."},
+        {"el": "Είπα τώρα, τον τελευταίο καιρό και σε λίγο.", "en": "I said now, lately and soon."},
+        {"el": "Ρώτησα για την υγεία τους και για τα παιδιά.", "en": "I asked about their health and the kids."}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Γράψε ένα μήνυμα 50 λέξεων στη θεία Ελένη: πώς πέρασες αυτόν τον μήνα, πώς είσαι τώρα, τι θα κάνεις σε λίγο. Ρώτα και για την υγεία της.", "en": "Write a 50-word message to aunt Eleni: how you've been this month, how you are now, what you'll do soon. Ask about her health too."},
+      "model": {"el": "Καλημέρα, θεία! Τι κάνεις; Αυτόν τον μήνα είχα πολύ τρέξιμο, γιατί είχα πολλή δουλειά στην εταιρεία μου. Τώρα είμαι καλά, λίγο κουρασμένος. Το Σαββατοκύριακο θα ξεκουραστώ. Εσύ; Πώς είναι η υγεία σου; Τι κάνουν τα παιδιά; Μου λείπετε πολύ. Ανυπομονώ να σας δω! Φιλιά σε όλους, Κρις", "en": "Good morning, auntie! How are you? This month I've had a lot of running around, because I had a lot of work at my company. Now I'm fine, a little tired. At the weekend I'll rest. And you? How's your health? How are the kids? I miss you all a lot. I can't wait to see you! Love to everyone, Chris"},
+      "checklist": [
+        {"el": "Έγραψα το πριν, το τώρα και το μετά.", "en": "I covered before, now and after."},
+        {"el": "Έκανα δύο ερωτήσεις για τη θεία.", "en": "I asked two questions about my aunt."},
+        "πολλή δουλειά (feminine noun) but πολύ τρέξιμο (neuter noun): πολύς agrees with its noun.",
+        {"el": "Περίπου 50 λέξεις, με όλους τους τόνους.", "en": "About 50 words, with every stress mark."}
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ένα μήνυμα από τη γιαγιά", "en": "A message from grandma"},
+      "text": [
+        {"el": "Καλημέρα, πουλάκι μου!", "en": "Good morning, sweetheart!"},
+        {"el": "Τι κάνεις; Τρως καλά; Κοιμάσαι;", "en": "How are you? Are you eating well? Are you sleeping?"},
+        {"el": "Εμείς είμαστε καλά, δόξα τω Θεώ.", "en": "We are well, thank God."},
+        {"el": "Ο παππούς είχε λίγο πυρετό την Τρίτη, αλλά τώρα είναι μια χαρά.", "en": "Grandpa had a bit of a temperature on Tuesday, but now he's just fine."},
+        {"el": "Χθες ήρθε η θεία σου η Ελένη με τη Δάφνη και φάγαμε όλοι μαζί.", "en": "Yesterday your aunt Eleni came with Dafni and we all ate together."},
+        {"el": "Η Δάφνη έχει πολλή δουλειά τον τελευταίο καιρό, αλλά είναι χαρούμενη.", "en": "Dafni has had a lot of work lately, but she's happy."},
+        {"el": "Μου έλειψες πολύ, παιδί μου. Σε σκέφτομαι κάθε μέρα.", "en": "I've missed you a lot, my child. I think of you every day."},
+        {"el": "Πότε θα σε δούμε; Θα σου φτιάξω παστίτσιο!", "en": "When will we see you? I'll make you pastitsio!"},
+        {"el": "Πάρε με τηλέφωνο την Κυριακή, αν μπορείς.", "en": "Call me on Sunday, if you can."},
+        {"el": "Φιλιά πολλά, η γιαγιά σου", "en": "Lots of love, your grandma"}
+      ],
+      "gloss": [
+        {"el": "πουλάκι μου", "en": "sweetheart (word for word: my little bird)"},
+        {"el": "θα σου φτιάξω", "en": "I'll make you"}
+      ],
+      "questions": [
+        {"type": "tf", "q": {"el": "Ο παππούς είναι ακόμα άρρωστος.", "en": "Grandpa is still ill."}, "answer": false, "why": "«…αλλά τώρα είναι μια χαρά.»"},
+        {"type": "mc", "q": {"el": "Ποιοι έφαγαν μαζί χθες;", "en": "Who ate together yesterday?"}, "options": ["Η γιαγιά και ο Κρις", "Η γιαγιά, ο παππούς, η Ελένη και η Δάφνη", "Ο παππούς και ο θείος Νίκος"], "answer": 1},
+        {"type": "mc", "q": {"el": "Τι θέλει η γιαγιά;", "en": "What does grandma want?"}, "options": ["Να την πάρει τηλέφωνο την Κυριακή", "Να της στείλει φωτογραφίες", "Να φάει παστίτσιο σήμερα"], "answer": 0}
+      ],
+      "retell": {"el": "Πες τα νέα της γιαγιάς χωρίς να κοιτάς: ένα λεπτό, μετά 45, μετά 30 δευτερόλεπτα.", "en": "Say grandma's news without looking: one minute, then 45, then 30 seconds."}
+    }
+  }
+}

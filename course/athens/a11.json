@@ -1,0 +1,127 @@
+{
+  "id": "a11",
+  "group": "Around the city",
+  "title": { "el": "Στο φαρμακείο", "en": "At the pharmacy" },
+  "canDo": {
+    "el": "Μπορώ να πω τι έχω και από πότε, να απαντήσω στις ερωτήσεις στο φαρμακείο και να καταλάβω τι πρέπει να κάνω.",
+    "en": "I can say what is wrong and since when, answer the questions at the pharmacy and understand what I have to do."
+  },
+  "items": [
+    { "id": "a11-01", "type": "chunk", "el": "από πότε;", "en": "since when?", "note": "The first question at any pharmacy or doctor's. Answer: Από χθες. Από το πρωί." },
+    { "id": "a11-02", "type": "chunk", "el": "ένα παυσίπονο", "en": "a painkiller", "note": "The general word. Say what hurts and let the pharmacist choose." },
+    { "id": "a11-03", "type": "word", "el": "η συνταγή", "en": "prescription; also a recipe" },
+    { "id": "a11-04", "type": "chunk", "el": "χρειάζεται συνταγή;", "en": "does it need a prescription?" },
+    { "id": "a11-05", "type": "chunk", "el": "έχετε αλλεργία σε κάτι;", "en": "are you allergic to anything?", "reg": "polite", "note": "You will hear it. Answer: Όχι, σε τίποτα. / Ναι, σε…" },
+    { "id": "a11-06", "type": "chunk", "el": "παίρνετε άλλα φάρμακα;", "en": "are you taking any other medicines?", "reg": "polite", "note": "παίρνω is also 'take' for medicine." },
+    { "id": "a11-07", "type": "chunk", "el": "πόσες φορές τη μέρα;", "en": "how many times a day?" },
+    { "id": "a11-08", "type": "chunk", "el": "γράφει στο κουτί", "en": "it says on the box", "note": "γράφει here means 'it says'. Τι γράφει; What does it say?" },
+    { "id": "a11-09", "type": "chunk", "el": "αν δεν περάσει, να πάτε σε γιατρό", "en": "if it doesn't get better, see a doctor", "reg": "polite", "note": "περνάει: it passes, it gets better. Μου πέρασε: I'm over it." },
+    { "id": "a11-10", "type": "chunk", "el": "με τσίμπησε ένα κουνούπι", "en": "a mosquito bit me", "note": "τσιμπάω: to bite or sting (insects)." }
+  ],
+  "listen": {
+    "minutes": 4,
+    "title": { "el": "Πονάει ο λαιμός μου", "en": "My throat hurts" },
+    "setting": {
+      "el": "Ένα φαρμακείο στο Παγκράτι, το πρωί. Ο Κρις είναι λίγο κρυωμένος.",
+      "en": "A pharmacy in Pagrati, in the morning. Chris has a slight cold."
+    },
+    "speakers": {
+      "A": { "name": "κυρία Άννα", "voice": "high" },
+      "B": { "name": "Κρις", "voice": "low" }
+    },
+    "lines": [
+      { "s": "A", "el": "Καλημέρα σας. Πείτε μου.", "en": "Good morning. How can I help?" },
+      { "s": "B", "el": "Καλημέρα. Πονάει ο λαιμός μου και είμαι λίγο κρυωμένος.", "en": "Good morning. My throat hurts and I have a bit of a cold." },
+      { "s": "A", "el": "Από πότε;", "en": "Since when?" },
+      { "s": "B", "el": "Από χθες το βράδυ.", "en": "Since last night." },
+      { "s": "A", "el": "Πυρετό έχετε;", "en": "Do you have a fever?" },
+      { "s": "B", "el": "Όχι, δεν νομίζω.", "en": "No, I don't think so." },
+      { "s": "A", "el": "Παίρνετε άλλα φάρμακα; Έχετε αλλεργία σε κάτι;", "en": "Are you taking other medicines? Are you allergic to anything?" },
+      { "s": "B", "el": "Όχι, τίποτα. Έχετε κάτι για τον λαιμό; Χρειάζεται συνταγή;", "en": "No, nothing. Do you have something for the throat? Does it need a prescription?" },
+      { "s": "A", "el": "Όχι, δεν χρειάζεται. Ορίστε, αυτό. Θέλετε και ένα παυσίπονο;", "en": "No, it doesn't. Here, this one. Would you like a painkiller too?" },
+      { "s": "B", "el": "Ναι, για κάθε περίπτωση. Πόσες φορές τη μέρα;", "en": "Yes, just in case. How many times a day?" },
+      { "s": "A", "el": "Γράφει στο κουτί. Μετά το φαγητό, όχι με άδειο στομάχι. Και πίνετε πολύ νερό.", "en": "It says on the box. After food, not on an empty stomach. And drink plenty of water." },
+      { "s": "B", "el": "Εντάξει. Κι αν δεν περάσει;", "en": "OK. And if it doesn't get better?" },
+      { "s": "A", "el": "Αν δεν περάσει σε δυο-τρεις μέρες, να πάτε σε γιατρό. Περαστικά!", "en": "If it doesn't get better in two or three days, see a doctor. Get well soon!" },
+      { "s": "B", "el": "Ευχαριστώ πολύ, να είστε καλά!", "en": "Thank you very much, all the best!" }
+    ],
+    "gloss": [
+      { "el": "πείτε μου", "en": "tell me; how can I help?" },
+      { "el": "δεν νομίζω", "en": "I don't think so" },
+      { "el": "με άδειο στομάχι", "en": "on an empty stomach" },
+      { "el": "πίνετε πολύ νερό", "en": "drink plenty of water (polite)" },
+      { "el": "σε δυο-τρεις μέρες", "en": "in two or three days" }
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": { "el": "Τι έχει ο Κρις;", "en": "What is wrong with Chris?" },
+        "options": ["Πονάει το στομάχι του.", "Πονάει ο λαιμός του.", "Έχει πυρετό."],
+        "answer": 1,
+        "items": ["w08d2-04", "w08d2-09"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Από πότε πονάει ο λαιμός του;", "en": "Since when has his throat been hurting?" },
+        "options": ["Από χθες το πρωί", "Από προχθές", "Από χθες το βράδυ"],
+        "answer": 2,
+        "items": ["a11-01", "w05d1-01", "w02d5-08"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Το φάρμακο για τον λαιμό χρειάζεται συνταγή.", "en": "The throat medicine needs a prescription." },
+        "answer": false,
+        "why": "«Όχι, δεν χρειάζεται.»",
+        "items": ["a11-04", "a11-03", "w08d2-12"]
+      },
+      {
+        "type": "mc",
+        "q": { "el": "Ο Κρις ρωτάει «Πόσες φορές τη μέρα;». Τι λέει η κυρία Άννα;", "en": "Chris asks how many times a day. What does Mrs Anna say?" },
+        "options": ["Γράφει στο κουτί.", "Δύο φορές.", "Μόνο το βράδυ."],
+        "answer": 0,
+        "items": ["a11-07", "a11-08"]
+      },
+      {
+        "type": "tf",
+        "q": { "el": "Αν δεν περάσει σε δυο-τρεις μέρες, ο Κρις πρέπει να πάει σε γιατρό.", "en": "If it doesn't get better in two or three days, Chris should see a doctor." },
+        "answer": true,
+        "items": ["a11-09", "w08d2-13", "w04d2-05"]
+      }
+    ],
+    "shadow": [1, 3, 7, 9, 11, 13]
+  },
+  "sayIt": {
+    "minutes": 5,
+    "cues": [
+      { "en": "Good morning. My throat hurts and I have a cold.", "el": "Καλημέρα. Πονάει ο λαιμός μου και είμαι κρυωμένος.", "items": ["w01d1-03", "w08d2-04", "w08d2-09"] },
+      { "en": "Ask your aunt since when it has been hurting.", "el": "Από πότε πονάει, θεία;", "items": ["a11-01", "w01d2-05"] },
+      { "en": "I've had a headache since this morning. Do you have something?", "el": "Πονάει το κεφάλι μου από το πρωί. Έχετε κάτι;", "items": ["w08d2-01", "w02d5-05", "w08d2-11"] },
+      { "en": "A painkiller, please, just in case.", "el": "Ένα παυσίπονο, παρακαλώ, για κάθε περίπτωση.", "items": ["a11-02", "w10d3-12"] },
+      { "en": "Does it need a prescription?", "el": "Χρειάζεται συνταγή;", "items": ["a11-04", "a11-03"] },
+      { "en": "She asks if you're allergic to anything. Say no, to nothing.", "el": "Όχι, δεν έχω αλλεργία σε τίποτα.", "items": ["a11-05", "w05d2-11"] },
+      { "en": "She asks about other medicines. Say you're not taking any.", "el": "Δεν παίρνω άλλα φάρμακα.", "items": ["a11-06", "w08d2-12"] },
+      { "en": "How many times a day? After food?", "el": "Πόσες φορές τη μέρα; Μετά το φαγητό;", "items": ["a11-07", "w02d3-14", "w01d5-03"] },
+      { "en": "Ah, it says on the box. OK, I'll read it.", "el": "Α, γράφει στο κουτί. Εντάξει, θα το διαβάσω.", "items": ["a11-08", "w06d3-12"] },
+      { "en": "A mosquito bit me last night. Do you have something?", "el": "Με τσίμπησε ένα κουνούπι χθες το βράδυ. Έχετε κάτι;", "items": ["a11-10", "w08d2-11"] },
+      { "en": "If it doesn't get better, I'll go to a doctor.", "el": "Αν δεν περάσει, θα πάω σε γιατρό.", "items": ["a11-09", "w04d3-01", "w08d2-13"] },
+      { "en": "Thank you very much. Have a good day.", "el": "Ευχαριστώ πολύ. Καλή συνέχεια!", "items": ["w01d1-12", "w12d4-10"] }
+    ]
+  },
+  "talk": {
+    "minutes": 6,
+    "character": {
+      "name": "κυρία Άννα",
+      "who": "the pharmacist in a neighbourhood pharmacy in Παγκράτι, about 50. Calm, precise and kind; asks short questions («Από πότε;», «Πυρετό έχετε;») and uses εσείς.",
+      "address": "εσείς"
+    },
+    "setting": "A neighbourhood pharmacy in Παγκράτι. Chris comes in with a small everyday problem: a sore throat and a slight cold, a headache, or mosquito bites. She names no real medicines or brands and gives no doses: she says «αυτό», «ένα παυσίπονο», «κάτι για τον λαιμό», points to the instructions on the box, and gives only general advice (after food, drink water, see a doctor if it does not get better).",
+    "goals": [
+      { "el": "Πες τι έχεις και από πότε.", "en": "Say what's wrong and since when." },
+      { "el": "Απάντησε στις ερωτήσεις της: πυρετός, άλλα φάρμακα, αλλεργίες.", "en": "Answer her questions: fever, other medicines, allergies." },
+      { "el": "Ρώτα πόσες φορές τη μέρα και αν χρειάζεται συνταγή.", "en": "Ask how many times a day and whether it needs a prescription." },
+      { "el": "Αν δεν καταλαβαίνεις, πες «Πιο σιγά, παρακαλώ» ή «Μπορείτε να το πείτε αλλιώς;».", "en": "If you don't understand, say «Πιο σιγά, παρακαλώ» or «Μπορείτε να το πείτε αλλιώς;»." }
+    ],
+    "opener": "Καλημέρα σας. Πείτε μου.",
+    "twist": "After a few turns she says she has run out of what he needs («Δεν το έχω αυτή τη στιγμή»). She offers to order it for tomorrow, or sends him to another pharmacy nearby with simple directions (ευθεία, δεξιά, στη γωνία). Chris must understand which, and repeat back where to go or when to come back."
+  }
+}

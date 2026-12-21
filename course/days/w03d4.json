@@ -1,0 +1,191 @@
+{
+  "id": "w03d4",
+  "week": 3,
+  "day": 4,
+  "kind": "lesson",
+  "art": "weather",
+  "title": "Hot, cold, big, small",
+  "canDo": "I can describe things and people with common adjectives that agree.",
+  "grammarId": "g-w03d4",
+  "items": [
+    {"id": "w03d4-01", "type": "word", "el": "καλός, καλή, καλό", "en": "good", "note": "ο καφές είναι καλός, η σαλάτα είναι καλή, το νερό είναι καλό."},
+    {"id": "w03d4-02", "type": "word", "el": "μεγάλος", "en": "big; older", "note": "For people it also means 'older' or 'elderly'.", "link": "As in mega."},
+    {"id": "w03d4-03", "type": "word", "el": "μικρός", "en": "small; younger", "link": "As in micro."},
+    {"id": "w03d4-04", "type": "word", "el": "ζεστός", "en": "hot, warm", "note": "For things: ζεστός καφές. For the weather: κάνει ζέστη."},
+    {"id": "w03d4-05", "type": "word", "el": "κρύος", "en": "cold", "note": "For things only. A person who feels cold says κρυώνω; είμαι κρύος means 'I'm cold-hearted'."},
+    {"id": "w03d4-06", "type": "word", "el": "φρέσκος", "en": "fresh", "note": "-ος, -ια, -ο: φρέσκια σαλάτα."},
+    {"id": "w03d4-07", "type": "word", "el": "ακριβός", "en": "expensive"},
+    {"id": "w03d4-08", "type": "word", "el": "φτηνός", "en": "cheap"},
+    {"id": "w03d4-09", "type": "word", "el": "καινούργιος", "en": "new", "note": "-ος, -ια, -ο: καινούργια κουζίνα."},
+    {"id": "w03d4-10", "type": "word", "el": "παλιός", "en": "old (things)", "note": "-ός, -ιά, -ό: παλιά. For old people, use μεγάλος."},
+    {"id": "w03d4-11", "type": "word", "el": "όμορφος", "en": "beautiful"},
+    {"id": "w03d4-12", "type": "word", "el": "ο καιρός", "en": "weather", "note": "Τι καιρό κάνει; = What's the weather like? Also means 'time': πολύ καιρό = a long time."},
+    {"id": "w03d4-13", "type": "chunk", "el": "κάνει ζέστη", "en": "it's hot (weather)", "note": "Word for word: it makes heat."},
+    {"id": "w03d4-14", "type": "chunk", "el": "κάνει κρύο", "en": "it's cold (weather)"},
+    {"id": "w03d4-15", "type": "word", "el": "κρυώνω", "en": "I'm cold (a person)", "note": "A verb, with no 'I am', as with πεινάω: κρυώνω, κρυώνεις, κρυώνει."}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": {"el": "Στο μπαλκόνι", "en": "On the balcony"},
+      "setting": "Aunt Eleni's balcony in Pagrati, late in the afternoon. Coffee, a salad, and talk about the weather and the flat.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Τι ωραίος καιρός σήμερα! Κάνει ζέστη, ε;", "en": "What lovely weather today! It's hot, isn't it?"},
+        {"s": "B", "el": "Ναι, κάνει ζέστη. Και ο καφές είναι πολύ ζεστός!", "en": "Yes, it's hot. And the coffee is very hot!"},
+        {"s": "A", "el": "Θέλεις έναν φρέντο; Είναι κρύος.", "en": "Do you want a freddo? It's cold."},
+        {"s": "B", "el": "Όχι, ευχαριστώ. Μου αρέσει ο ζεστός καφές.", "en": "No, thanks. I like hot coffee."},
+        {"s": "A", "el": "Σου αρέσει το σπίτι μου; Είναι παλιό, αλλά είναι μεγάλο.", "en": "Do you like my flat? It's old, but it's big."},
+        {"s": "B", "el": "Είναι πολύ όμορφο! Και η κουζίνα;", "en": "It's very beautiful! And the kitchen?"},
+        {"s": "A", "el": "Η κουζίνα είναι καινούργια.", "en": "The kitchen is new."},
+        {"s": "B", "el": "Ακριβή;", "en": "Expensive?"},
+        {"s": "A", "el": "Πολύ ακριβή! Έλα, φάε λίγη σαλάτα. Είναι φρέσκια, από τη λαϊκή.", "en": "Very expensive! Come, have some salad. It's fresh, from the street market."},
+        {"s": "B", "el": "Πολύ καλή! Θεία, τι ώρα είναι; Κρυώνω λίγο.", "en": "Very good! Auntie, what time is it? I'm a bit cold."},
+        {"s": "A", "el": "Οχτώ. Ναι, το βράδυ κάνει λίγο κρύο εδώ. Θέλεις μια ζακέτα;", "en": "Eight. Yes, in the evening it gets a bit cold here. Do you want a cardigan?"},
+        {"s": "B", "el": "Συγγνώμη, τι σημαίνει «ζακέτα»;", "en": "Sorry, what does 'ζακέτα' mean?"},
+        {"s": "A", "el": "Ζακέτα! Για το κρύο! Μια μικρή, του θείου σου.", "en": "A cardigan! For the cold! A small one, your uncle's."},
+        {"s": "B", "el": "Α, καταλαβαίνω. Ναι, ευχαριστώ!", "en": "Ah, I understand. Yes, thank you!"}
+      ],
+      "gloss": [
+        {"el": "αλλά", "en": "but"},
+        {"el": "η κουζίνα", "en": "the kitchen"},
+        {"el": "φάε λίγη σαλάτα", "en": "have some salad"},
+        {"el": "μια ζακέτα", "en": "a cardigan"},
+        {"el": "του θείου σου", "en": "your uncle's"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What is the weather like in the afternoon?", "options": ["Cold", "Hot", "Rainy"], "answer": 1, "items": ["w03d4-13", "w03d4-12"]},
+        {"type": "mc", "q": "Why does Chris say no to the freddo?", "options": ["He likes hot coffee", "It's too expensive", "He isn't thirsty"], "answer": 0, "items": ["w03d4-04", "w03d4-05"]},
+        {"type": "mc", "q": "What is new in Eleni's flat?", "options": ["The balcony", "The whole flat", "The kitchen"], "answer": 2, "items": ["w03d4-09", "w03d4-07"]},
+        {"type": "tf", "q": "The salad is from the supermarket.", "answer": false, "why": "«Είναι φρέσκια, από τη λαϊκή.»", "items": ["w03d4-06"]},
+        {"type": "mc", "q": "At eight in the evening Chris is…", "options": ["very hot", "a bit cold", "hungry"], "answer": 1, "items": ["w03d4-15", "w03d4-14"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Καλός, καλή, καλό", "en": "Describing words follow the noun"},
+      "explain": "A describing word takes the gender of its noun. Most go -ος, -η, -ο: ο καφές είναι καλός, η σαλάτα είναι καλή, το νερό είναι καλό. A few go -ος, -ια, -ο or -ός, -ιά, -ό: φρέσκια, καινούργια, παλιά. Before the noun it agrees too: ένας ζεστός καφές. For weather use κάνει: κάνει ζέστη, κάνει κρύο. A person who is cold says κρυώνω.",
+      "examples": [
+        {"el": "Ο καφές είναι πολύ ζεστός.", "en": "The coffee is very hot."},
+        {"el": "Η σαλάτα είναι φρέσκια.", "en": "The salad is fresh."},
+        {"el": "Το σπίτι είναι μεγάλο και όμορφο.", "en": "The house is big and beautiful."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "The coffee is hot.", "el": "Ο καφές είναι ζεστός.", "items": ["w03d4-04"]},
+        {"en": "The water is cold.", "el": "Το νερό είναι κρύο.", "items": ["w03d4-05"]},
+        {"en": "The salad is fresh.", "el": "Η σαλάτα είναι φρέσκια.", "items": ["w03d4-06", "w03d1-08"]},
+        {"en": "The food is good.", "el": "Το φαγητό είναι καλό.", "items": ["w03d4-01"]},
+        {"en": "Grandma is very good.", "el": "Η γιαγιά είναι πολύ καλή.", "items": ["w03d4-01"]},
+        {"en": "The house is big.", "el": "Το σπίτι είναι μεγάλο.", "items": ["w03d4-02"]},
+        {"en": "The table is small.", "el": "Το τραπέζι είναι μικρό.", "items": ["w03d4-03", "w03d3-08"]},
+        {"en": "The freddo is expensive here.", "el": "Ο φρέντο είναι ακριβός εδώ.", "items": ["w03d4-07"]},
+        {"en": "The beer is cheap.", "el": "Η μπίρα είναι φτηνή.", "items": ["w03d4-08", "w03d3-13"]},
+        {"en": "The phone is new.", "el": "Το τηλέφωνο είναι καινούργιο.", "items": ["w03d4-09"]},
+        {"en": "The house is old and beautiful.", "el": "Το σπίτι είναι παλιό και όμορφο.", "items": ["w03d4-10", "w03d4-11"]},
+        {"en": "Athens is beautiful.", "el": "Η Αθήνα είναι όμορφη.", "items": ["w03d4-11"]},
+        {"en": "What's the weather like?", "el": "Τι καιρό κάνει;", "items": ["w03d4-12"]},
+        {"en": "It's hot today.", "el": "Σήμερα κάνει ζέστη.", "items": ["w03d4-13"]},
+        {"en": "In the evening it's cold.", "el": "Το βράδυ κάνει κρύο.", "items": ["w03d4-14", "w02d5-08"]},
+        {"en": "I'm cold. I'd like a hot tea.", "el": "Κρυώνω. Θα ήθελα ένα ζεστό τσάι.", "items": ["w03d4-15", "w03d2-01", "w03d4-04"]},
+        {"en": "A freddo espresso, medium.", "el": "Έναν φρέντο εσπρέσο, μέτριο.", "items": ["w03d2-02", "w03d2-03"]},
+        {"en": "How much is it? Expensive!", "el": "Πόσο κάνει; Ακριβό!", "items": ["w03d2-07", "w03d4-07"]},
+        {"en": "Cash or card?", "el": "Μετρητά ή κάρτα;", "items": ["w03d2-12", "w03d2-11"]},
+        {"en": "In the morning it's cold; at midday it's hot.", "el": "Το πρωί κάνει κρύο. Το μεσημέρι κάνει ζέστη.", "items": ["w02d5-05", "w02d5-06", "w03d4-14", "w03d4-13"]},
+        {"en": "I don't understand. Slower, please.", "el": "Δεν καταλαβαίνω. Πιο σιγά, παρακαλώ.", "items": ["w01d4-02", "w01d4-04"]},
+        {"en": "What does «ζακέτα» mean?", "el": "Τι σημαίνει «ζακέτα»;", "items": ["w01d4-07"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Η σαλάτα είναι ___.", "options": ["φρέσκος", "φρέσκια", "φρέσκο"], "answer": 1, "items": ["w03d4-06"]},
+        {"type": "gap", "el": "Ο καφές είναι ___.", "options": ["ζεστή", "ζεστό", "ζεστός"], "answer": 2, "items": ["w03d4-04"]},
+        {"type": "gap", "el": "Το νερό είναι ___.", "options": ["κρύο", "κρύος", "κρύα"], "answer": 0, "items": ["w03d4-05"]},
+        {"type": "match", "q": "Match the opposites.", "pairs": [["μεγάλος", "μικρός"], ["ζεστός", "κρύος"], ["ακριβός", "φτηνός"], ["καινούργιος", "παλιός"]], "items": ["w03d4-02", "w03d4-03", "w03d4-04", "w03d4-05", "w03d4-07", "w03d4-08", "w03d4-09", "w03d4-10"]},
+        {"type": "mc", "q": "It's 38 degrees in Athens. You say:", "options": ["Κάνει κρύο.", "Κάνει ζέστη.", "Κρυώνω."], "answer": 1, "items": ["w03d4-13"]},
+        {"type": "mc", "q": "You feel cold. You say:", "options": ["Κρυώνω.", "Είμαι κρύος.", "Είναι κρύο."], "answer": 0, "why": "Είμαι κρύος means 'I'm cold-hearted'.", "items": ["w03d4-15"]},
+        {"type": "transform", "q": "Now say it about the salad (η σαλάτα).", "from": "Ο καφές είναι καλός.", "el": "Η σαλάτα είναι καλή.", "items": ["w03d4-01"]},
+        {"type": "transform", "q": "Now say it about the house (το σπίτι).", "from": "Η Αθήνα είναι όμορφη.", "el": "Το σπίτι είναι όμορφο.", "items": ["w03d4-11"]},
+        {"type": "order", "en": "What's the weather like today?", "tokens": ["Τι", "καιρό", "κάνει", "σήμερα;"], "items": ["w03d4-12"]},
+        {"type": "gap", "el": "Το βράδυ κάνει ___.", "en": "In the evening it's cold.", "options": ["κρύος", "κρυώνω", "κρύο"], "answer": 2, "items": ["w03d4-14"]},
+        {"type": "gap", "el": "Θα ήθελα ___ φρέντο εσπρέσο.", "options": ["ένα", "έναν", "μια"], "answer": 1, "items": ["w03d2-01", "w03d2-02"]},
+        {"type": "gap", "el": "___ κάνει; Τρία ευρώ.", "options": ["Πόσο", "Πού", "Ποια"], "answer": 0, "items": ["w03d2-07", "w03d2-10"]},
+        {"type": "gap", "el": "Ξυπνάω ___ εφτά.", "options": ["στη", "στο", "στις"], "answer": 2, "items": ["w02d5-03", "w02d5-11"]},
+        {"type": "mc", "q": "Your aunt is talking too fast:", "options": ["Κάνει κρύο.", "Πιο σιγά, παρακαλώ.", "Τίποτα άλλο."], "answer": 1, "items": ["w01d4-04"]},
+        {"type": "mc", "q": "Which is right?", "options": ["ένας μικρός καφές", "ένας μικρή καφές", "ένα μικρό καφές"], "answer": 0, "items": ["w03d4-03"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, proud of her flat and her new kitchen."},
+      "setting": "Her balcony in the late afternoon, with coffee. You talk about the weather, her flat and the neighbourhood, and she asks about your home.",
+      "goals": [
+        "Describe the weather with κάνει ζέστη or κάνει κρύο.",
+        "Say three things about her flat, with the right endings.",
+        "Describe your coffee and your food.",
+        "Say you are cold the Greek way: κρυώνω."
+      ],
+      "opener": "Τι ωραίος καιρός σήμερα! Κάνει ζέστη, ε; Πώς είναι ο καφές σου;",
+      "twist": "The wind picks up and it suddenly gets cold. She insists you take a cardigan and go inside; tell her how you feel and agree or refuse."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Describe three things in the room to a relative (big, small, old, new, beautiful). Then ask them what the weather is like where they are.",
+      "phrases": [
+        {"el": "Το σπίτι είναι μεγάλο και όμορφο.", "en": "The house is big and beautiful."},
+        {"el": "Ο καφές είναι ζεστός.", "en": "The coffee is hot."},
+        {"el": "Τι καιρό κάνει εκεί;", "en": "What's the weather like there?"},
+        {"el": "Εδώ κάνει ζέστη.", "en": "It's hot here."},
+        {"el": "Κρυώνω λίγο.", "en": "I'm a bit cold."}
+      ],
+      "relativeNote": {"el": "Σου λέω πώς είναι τα πράγματα γύρω μου. Διόρθωσε τις καταλήξεις: καλός, καλή, καλό.", "en": "I'll tell you what the things around me are like. Correct my endings: καλός, καλή, καλό."},
+      "selfCheck": [
+        {"el": "Καλός, καλή, καλό: σωστά!", "en": "My endings matched the nouns."},
+        "I asked what the weather is like where they are.",
+        "I said κρυώνω, not είμαι κρύος."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text cousin Dafni about today's weather and your coffee.",
+      "model": {"el": "Γεια σου, Δάφνη! Σήμερα κάνει πολύ ζέστη. Πίνω έναν φρέντο. Είναι κρύος και πολύ καλός!", "en": "Hi, Dafni! It's very hot today. I'm drinking a freddo. It's cold and very good!"},
+      "checklist": [
+        "κάνει ζέστη or κάνει κρύο for the weather.",
+        "ο καφές: κρύος, καλός, with -ος.",
+        "Each sentence ends with its mark."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Το σπίτι της θείας Ελένης", "en": "Aunt Eleni's flat"},
+      "text": [
+        {"el": "Το σπίτι της θείας Ελένης είναι στο Παγκράτι.", "en": "Aunt Eleni's flat is in Pagrati."},
+        {"el": "Είναι παλιό, αλλά πολύ όμορφο.", "en": "It's old, but very beautiful."},
+        {"el": "Το σαλόνι είναι μεγάλο και η κουζίνα είναι καινούργια.", "en": "The living room is big and the kitchen is new."},
+        {"el": "Το μπαλκόνι είναι μικρό, αλλά έχει πολλά λουλούδια.", "en": "The balcony is small, but it has lots of flowers."},
+        {"el": "Το καλοκαίρι κάνει ζέστη, και το απόγευμα η θεία πίνει καφέ εκεί.", "en": "In summer it's hot, and in the afternoon aunt drinks coffee out there."},
+        {"el": "Το σπίτι δεν είναι φτηνό, αλλά είναι κοντά σε όλα.", "en": "The flat isn't cheap, but it's close to everything."}
+      ],
+      "gloss": [
+        {"el": "το σαλόνι", "en": "the living room"},
+        {"el": "η κουζίνα", "en": "the kitchen"},
+        {"el": "πολλά λουλούδια", "en": "lots of flowers"},
+        {"el": "το καλοκαίρι", "en": "summer, in summer"},
+        {"el": "κοντά σε όλα", "en": "close to everything"}
+      ],
+      "questions": [
+        {"type": "tf", "q": "The flat is new.", "answer": false, "why": "«Είναι παλιό, αλλά πολύ όμορφο.»"},
+        {"type": "mc", "q": "What is small?", "options": ["The living room", "The kitchen", "The balcony"], "answer": 2},
+        {"type": "mc", "q": "When does Eleni have coffee on the balcony?", "options": ["In the afternoon", "In the morning", "At night"], "answer": 0}
+      ],
+      "retell": "Describe aunt Eleni's flat from memory: 60 seconds, then 45, then 30. Then describe a home you know in three sentences, with the right endings."
+    }
+  }
+}

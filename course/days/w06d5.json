@@ -1,0 +1,193 @@
+{
+  "id": "w06d5",
+  "week": 6,
+  "day": 5,
+  "kind": "lesson",
+  "art": "gift",
+  "title": "Paying and small problems",
+  "canDo": "I can ask what something costs, pay, ask for a bag or gift wrap, and ask opening hours.",
+  "grammarId": "g-w06d5",
+  "items": [
+    {"id": "w06d5-01", "type": "chunk", "el": "πόσο κοστίζει;", "en": "how much does it cost?", "note": "Same as πόσο κάνει; Several things: πόσο κοστίζουν;"},
+    {"id": "w06d5-02", "type": "word", "el": "η τιμή", "en": "price"},
+    {"id": "w06d5-03", "type": "word", "el": "η απόδειξη", "en": "receipt", "note": "Shops must give one; ask for it: την απόδειξη, παρακαλώ."},
+    {"id": "w06d5-04", "type": "word", "el": "τα ρέστα", "en": "change (money back)"},
+    {"id": "w06d5-05", "type": "chunk", "el": "μπορώ να πληρώσω με κάρτα;", "en": "can I pay by card?"},
+    {"id": "w06d5-06", "type": "word", "el": "ανοιχτό", "en": "open", "note": "On a door sign: ΑΝΟΙΧΤΟ."},
+    {"id": "w06d5-07", "type": "word", "el": "κλειστό", "en": "closed", "note": "On a door sign: ΚΛΕΙΣΤΟ."},
+    {"id": "w06d5-08", "type": "chunk", "el": "τι ώρα κλείνετε;", "en": "what time do you close?"},
+    {"id": "w06d5-09", "type": "word", "el": "ανοίγω", "en": "I open", "ex": {"el": "Τι ώρα ανοίγετε;", "en": "What time do you open?"}},
+    {"id": "w06d5-10", "type": "word", "el": "κλείνω", "en": "I close; I book; I hang up", "note": "κλείνω τραπέζι = I book a table; κλείνω το τηλέφωνο = I hang up."},
+    {"id": "w06d5-11", "type": "word", "el": "η σακούλα", "en": "bag (carrier)"},
+    {"id": "w06d5-12", "type": "word", "el": "το δώρο", "en": "gift"},
+    {"id": "w06d5-13", "type": "chunk", "el": "είναι για δώρο", "en": "it's a gift", "note": "Say it and the shop will usually wrap it for you."},
+    {"id": "w06d5-14", "type": "word", "el": "πολλά", "en": "many, a lot", "ex": {"el": "Έχουμε πολλά.", "en": "We have lots (of things)."}}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "A wedding gift in Kolonaki",
+      "setting": "A small gift shop in Kolonaki. Chris needs a present for the couple; the owner uses εσείς.",
+      "speakers": {"A": {"name": "κύριος Άρης", "voice": "low"}, "B": {"name": "Κρις", "voice": "mid"}},
+      "lines": [
+        {"s": "A", "el": "Καλημέρα σας! Τι θα θέλατε;", "en": "Good morning! What would you like?"},
+        {"s": "B", "el": "Καλημέρα. Θέλω ένα δώρο για γάμο.", "en": "Good morning. I want a wedding gift."},
+        {"s": "A", "el": "Ωραία. Έχουμε πολλά. Αυτό το βάζο είναι από την Κρήτη.", "en": "Lovely. We have lots. This vase is from Crete."},
+        {"s": "B", "el": "Πολύ ωραίο. Πόσο κοστίζει;", "en": "Very nice. How much does it cost?"},
+        {"s": "A", "el": "Εκατόν πενήντα ευρώ.", "en": "A hundred and fifty euros."},
+        {"s": "B", "el": "Ωχ, είναι πολύ ακριβό για μένα. Έχετε κάτι πιο φτηνό;", "en": "Oh, that's too expensive for me. Do you have something cheaper?"},
+        {"s": "A", "el": "Βέβαια. Αυτά τα ποτήρια είναι ογδόντα ευρώ. Πολύ καλή τιμή.", "en": "Of course. These glasses are eighty euros. A very good price."},
+        {"s": "B", "el": "Ωραία, θα τα πάρω. Μπορώ να πληρώσω με κάρτα;", "en": "Good, I'll take them. Can I pay by card?"},
+        {"s": "A", "el": "Δυστυχώς, σήμερα το μηχάνημα δεν δουλεύει. Μετρητά, παρακαλώ.", "en": "Unfortunately the card machine isn't working today. Cash, please."},
+        {"s": "B", "el": "Κρίμα. Εντάξει, ορίστε εκατό ευρώ.", "en": "Pity. OK, here's a hundred euros."},
+        {"s": "A", "el": "Τα ρέστα σας, είκοσι ευρώ. Για δώρο είναι; Να σας τα τυλίξω;", "en": "Your change, twenty euros. Is it a gift? Shall I wrap them for you?"},
+        {"s": "B", "el": "Ναι, είναι για δώρο. Και μια σακούλα, παρακαλώ. Και την απόδειξη.", "en": "Yes, it's a gift. And a bag, please. And the receipt."},
+        {"s": "A", "el": "Ορίστε. Η απόδειξη είναι στη σακούλα.", "en": "Here you are. The receipt is in the bag."},
+        {"s": "B", "el": "Ευχαριστώ! Τι ώρα κλείνετε σήμερα;", "en": "Thank you! What time do you close today?"},
+        {"s": "A", "el": "Στις εννιά. Αλλά την Κυριακή είμαστε κλειστά.", "en": "At nine. But on Sunday we're closed."}
+      ],
+      "gloss": [
+        {"el": "θα θέλατε", "en": "would you like (polite)"},
+        {"el": "το βάζο", "en": "vase"},
+        {"el": "τα ποτήρια", "en": "drinking glasses (not τα γυαλιά, which you wear)"},
+        {"el": "το μηχάνημα", "en": "the (card) machine"},
+        {"el": "να σας τα τυλίξω;", "en": "shall I wrap them for you?"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Πόσο κοστίζει το βάζο;", "en": "How much is the vase?"}, "options": ["Ογδόντα ευρώ", "Εκατόν πενήντα ευρώ", "Είκοσι ευρώ"], "answer": 1, "items": ["w06d5-01"]},
+        {"type": "tf", "q": "Chris pays by card.", "answer": false, "why": "The machine isn't working: «Μετρητά, παρακαλώ.»", "items": ["w06d5-05"]},
+        {"type": "mc", "q": "How much change does he get?", "options": ["€20", "€80", "€100"], "answer": 0, "items": ["w06d5-04"]},
+        {"type": "mc", "q": {"el": "Πού είναι η απόδειξη;", "en": "Where is the receipt?"}, "options": ["Στο τραπέζι", "Στην κάρτα", "Στη σακούλα"], "answer": 2, "items": ["w06d5-03", "w06d5-11"]},
+        {"type": "mc", "q": "When is the shop closed?", "options": ["Today at three", "On Sunday", "On Monday morning"], "answer": 1, "items": ["w06d5-07"]}
+      ],
+      "shadow": [3, 5, 7, 11, 13]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Πολύς, πολλή, πολύ", "en": "Much and many agree"},
+      "explain": "With a noun, πολύς means much or many, and it agrees like any describing word: πολύς κόσμος (a lot of people), πολλή δουλειά, πολύ νερό; πολλοί φίλοι, πολλές φορές, πολλά δώρα. Before a describing word, or with a verb, it means 'very' or 'a lot' and never changes: πολύ ακριβό, πεινάω πολύ. On its own, πολλά means 'lots of things': έχουμε πολλά.",
+      "examples": [
+        {"el": "Έχω πολλή δουλειά σήμερα.", "en": "I have a lot of work today."},
+        {"el": "Είναι πολύ ακριβό.", "en": "It's very expensive."},
+        {"el": "Αγόρασα πολλά δώρα.", "en": "I bought lots of gifts."}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "How much does it cost?", "el": "Πόσο κοστίζει;", "items": ["w06d5-01"]},
+        {"en": "How much does this jacket cost?", "el": "Πόσο κοστίζει αυτό το μπουφάν;", "items": ["w06d5-01", "w06d2-06"]},
+        {"en": "The price is very good.", "el": "Η τιμή είναι πολύ καλή.", "items": ["w06d5-02"]},
+        {"en": "Can I pay by card?", "el": "Μπορώ να πληρώσω με κάρτα;", "items": ["w06d5-05"]},
+        {"en": "The receipt, please.", "el": "Την απόδειξη, παρακαλώ.", "items": ["w06d5-03"]},
+        {"en": "Sorry, my change?", "el": "Συγγνώμη, τα ρέστα μου;", "items": ["w06d5-04", "w01d4-06"]},
+        {"en": "Is it open now?", "el": "Είναι ανοιχτό τώρα;", "items": ["w06d5-06", "w02d1-13"]},
+        {"en": "Unfortunately, it's closed.", "el": "Δυστυχώς, είναι κλειστό.", "items": ["w06d5-07", "w04d5-06"]},
+        {"en": "What time do you close?", "el": "Τι ώρα κλείνετε;", "items": ["w06d5-08"]},
+        {"en": "What time do you open tomorrow?", "el": "Τι ώρα ανοίγετε αύριο;", "items": ["w06d5-09"]},
+        {"en": "The bakery opens at seven.", "el": "Ο φούρνος ανοίγει στις εφτά.", "items": ["w06d5-09", "w03d5-09"]},
+        {"en": "The shop closes at nine.", "el": "Το μαγαζί κλείνει στις εννιά.", "items": ["w06d5-10", "w06d2-01"]},
+        {"en": "A bag, please.", "el": "Μια σακούλα, παρακαλώ.", "items": ["w06d5-11"]},
+        {"en": "It's a gift.", "el": "Είναι για δώρο.", "items": ["w06d5-13"]},
+        {"en": "I want a gift for my grandma.", "el": "Θέλω ένα δώρο για τη γιαγιά μου.", "items": ["w06d5-12"]},
+        {"en": "I bought lots of gifts.", "el": "Αγόρασα πολλά δώρα.", "items": ["w06d5-14", "w06d5-12", "w05d3-04"]},
+        {"en": "I have a lot of work.", "el": "Έχω πολλή δουλειά.", "items": ["w02d2-12"]},
+        {"en": "I want to pay, but I don't have cash.", "el": "Θέλω να πληρώσω, αλλά δεν έχω μετρητά.", "items": ["w06d3-02", "w04d5-10", "w03d2-12"]},
+        {"en": "I'll take it, because it's cheap.", "el": "Θα το πάρω, επειδή είναι φτηνό.", "items": ["w06d3-06", "w04d5-11", "w03d4-08"]},
+        {"en": "I want to see it first.", "el": "Θέλω να το δω πρώτα.", "items": ["w06d3-08", "w04d2-14"]},
+        {"en": "The receipt? I lost it!", "el": "Την απόδειξη; Την έχασα!", "items": ["w06d5-03", "w06d1-12"]},
+        {"en": "Do you know her? She's my aunt.", "el": "Την ξέρεις; Είναι η θεία μου.", "items": ["w06d1-03"]},
+        {"en": "Wait, I'll be there in five minutes.", "el": "Περίμενε, φτάνω σε πέντε λεπτά.", "items": ["w04d5-13", "w04d5-14"]},
+        {"en": "Sorry, I'm late!", "el": "Συγγνώμη, άργησα!", "items": ["w04d5-12"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Έχω ___ δουλειά σήμερα.", "en": "I have a lot of work today.", "options": ["πολύ", "πολλή", "πολλά"], "answer": 1, "why": "η δουλειά: a feminine noun, so πολλή.", "items": ["w02d2-12"]},
+        {"type": "gap", "el": "Είναι ___ ακριβό.", "en": "It's very expensive.", "options": ["πολλή", "πολλά", "πολύ"], "answer": 2, "why": "Before a describing word it never changes: πολύ.", "items": ["w03d4-07"]},
+        {"type": "gap", "el": "Αγόρασα ___ δώρα.", "en": "I bought lots of gifts.", "options": ["πολλά", "πολύ", "πολλή"], "answer": 0, "items": ["w06d5-14", "w06d5-12"]},
+        {"type": "mc", "q": "You want to know the price. You ask:", "options": ["Τι ώρα κλείνετε;", "Πόσο κοστίζει;", "Είναι για δώρο."], "answer": 1, "items": ["w06d5-01"]},
+        {"type": "mc", "q": {"el": "Τι σημαίνει «κλειστό»;", "en": "What does «κλειστό» mean?"}, "options": ["closed", "open", "cheap"], "answer": 0, "items": ["w06d5-07"]},
+        {"type": "mc", "q": "The sign on the door says ΑΝΟΙΧΤΟ. The shop is:", "options": ["closed", "on sale", "open"], "answer": 2, "items": ["w06d5-06"]},
+        {"type": "order", "en": "Can I pay by card?", "tokens": ["Μπορώ", "να", "πληρώσω", "με", "κάρτα;"], "items": ["w06d5-05"]},
+        {"type": "order", "en": "What time do you close?", "tokens": ["Τι", "ώρα", "κλείνετε;"], "items": ["w06d5-08"]},
+        {"type": "match", "q": "Match.", "pairs": [["η τιμή", "price"], ["η απόδειξη", "receipt"], ["τα ρέστα", "change"], ["η σακούλα", "bag"], ["το δώρο", "gift"]], "items": ["w06d5-02", "w06d5-03", "w06d5-04", "w06d5-11", "w06d5-12"]},
+        {"type": "transform", "q": "Ask the shop directly (εσείς).", "from": "Τι ώρα ανοίγει το μαγαζί;", "el": "Τι ώρα ανοίγετε;", "items": ["w06d5-09"]},
+        {"type": "transform", "q": "Replace the noun with the small word.", "from": "Βρήκα την απόδειξη.", "el": "Τη βρήκα.", "items": ["w06d1-11", "w06d5-03"]},
+        {"type": "gap", "el": "Τα κλειδιά; Δεν ___ βρίσκω!", "en": "The keys? I can't find them!", "options": ["τα", "το", "την"], "answer": 0, "items": ["w06d1-10", "w06d1-13"]},
+        {"type": "gap", "el": "Θα το ___ με κάρτα.", "en": "I'll pay for it by card.", "options": ["πληρώνω", "πληρώσω"], "answer": 1, "items": ["w06d3-02"]},
+        {"type": "mc", "q": "Your cousin is waiting outside the shop. You text:", "options": ["Περίμενε, φτάνω σε πέντε λεπτά.", "Κρίμα, άλλη φορά.", "Τι ώρα κλείνετε;"], "answer": 0, "items": ["w04d5-13", "w04d5-14"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "κύριος Άρης", "who": "the owner of a small gift shop in Kolonaki, about 60. Polite, proud of his shop, a little pushy.", "address": "εσείς"},
+      "setting": "His gift shop in Kolonaki. You need a wedding gift for the couple.",
+      "goals": [
+        {"el": "Ρώτα «Πόσο κοστίζει;» για δύο πράγματα.", "en": "Ask «Πόσο κοστίζει;» about two things."},
+        "Say the first one is too expensive and ask for something cheaper.",
+        {"el": "Πες «Είναι για δώρο» και ζήτα σακούλα και απόδειξη.", "en": "Say «Είναι για δώρο» and ask for a bag and the receipt."},
+        "Ask what time they close."
+      ],
+      "opener": "Καλημέρα σας! Τι θα θέλατε;",
+      "twist": "When he gives you your change, it is ten euros short; notice it and say so politely."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Ask a relative what a good wedding gift is in Greece and roughly what people spend. Repeat their answer back in your own words.",
+      "phrases": [
+        {"el": "Τι δώρο κάνουμε σε γάμο;", "en": "What gift do people give at a wedding?"},
+        {"el": "Πόσο κοστίζει συνήθως;", "en": "How much does it usually cost?"},
+        {"el": "Πόσα λεφτά δίνουν συνήθως;", "en": "How much money do people usually give?"},
+        {"el": "Είναι πολύ ακριβό;", "en": "Is it very expensive?"},
+        {"el": "Θα το σκεφτώ.", "en": "I'll think about it."}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω να ψωνίζω. Πες μου τι δώρο κάνουμε σε γάμο και πόσο κοστίζει. Διόρθωσέ με στο «πολύ» και στο «πολλά».", "en": "Today I'm learning to shop. Tell me what gift people give at a wedding and how much it costs. Correct my «πολύ» and «πολλά»."},
+      "selfCheck": [
+        {"el": "Ρώτησα τι δώρο κάνουμε.", "en": "I asked what gift people give."},
+        {"el": "Ρώτησα πόσο κοστίζει.", "en": "I asked how much it costs."},
+        "I repeated their answer in my own words."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Text your aunt: you want to buy a wedding gift. Ask her what she thinks and what a gift usually costs.",
+      "model": {"el": "Θεία, καλημέρα! Θέλω να αγοράσω ένα δώρο για τον γάμο. Τι λες; Κάτι για το σπίτι; Πόσο κοστίζει συνήθως ένα δώρο για γάμο; Ευχαριστώ!", "en": "Auntie, good morning! I want to buy a gift for the wedding. What do you think? Something for the home? How much does a wedding gift usually cost? Thanks!"},
+      "checklist": [
+        {"el": "Μια ερώτηση με «Τι λες;».", "en": "One question with «Τι λες;»."},
+        "να αγοράσω: second form, one purchase.",
+        "Every question ends with ;"
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Ώρες λειτουργίας", "en": "Opening hours"},
+      "text": [
+        {"el": "ΩΡΕΣ ΛΕΙΤΟΥΡΓΙΑΣ", "en": "OPENING HOURS"},
+        {"el": "Δευτέρα, Τετάρτη: 9:00 με 15:00", "en": "Monday, Wednesday: 9:00 to 15:00"},
+        {"el": "Τρίτη, Πέμπτη, Παρασκευή: 9:00 με 14:00 και 17:30 με 21:00", "en": "Tuesday, Thursday, Friday: 9:00 to 14:00 and 17:30 to 21:00"},
+        {"el": "Σάββατο: 9:00 με 15:00", "en": "Saturday: 9:00 to 15:00"},
+        {"el": "Κυριακή: κλειστά", "en": "Sunday: closed"},
+        {"el": "Τον Αύγουστο είμαστε κλειστά από τις 10 έως τις 20.", "en": "In August we're closed from the 10th to the 20th."},
+        {"el": "Δεκτές όλες οι κάρτες.", "en": "All cards accepted."}
+      ],
+      "gloss": [
+        {"el": "ώρες λειτουργίας", "en": "opening hours"},
+        {"el": "με, έως", "en": "to, until (between two times or dates)"},
+        {"el": "τον Αύγουστο", "en": "in August"},
+        {"el": "δεκτές", "en": "accepted"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Είναι ανοιχτό την Κυριακή;", "en": "Is it open on Sunday?"}, "options": ["Ναι, το πρωί", "Όχι, είναι κλειστό", "Ναι, το απόγευμα"], "answer": 1, "items": ["w06d5-06", "w06d5-07"]},
+        {"type": "mc", "q": "On Tuesday at 6 pm the shop is…", "options": ["closed", "open"], "answer": 1, "items": ["w06d5-06"]},
+        {"type": "tf", "q": "You can pay by card.", "answer": true, "why": "«Δεκτές όλες οι κάρτες.»", "items": ["w06d5-05"]},
+        {"type": "mc", "q": "On Wednesday, what time does it close?", "options": ["At 15:00", "At 21:00", "At 14:00"], "answer": 0, "items": ["w06d5-10"]}
+      ],
+      "retell": "Tell your aunt the shop's hours aloud: «Τη Δευτέρα ανοίγει στις εννιά και κλείνει στις τρεις…». 60 seconds, then 45, then 30."
+    }
+  }
+}

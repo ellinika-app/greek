@@ -1,0 +1,187 @@
+{
+  "id": "w07d1",
+  "week": 7,
+  "day": 1,
+  "kind": "lesson",
+  "art": "message",
+  "title": "To me, to you, to him, to her",
+  "canDo": "I can say who I told, gave or sent something to.",
+  "grammarId": "g-w07d1",
+  "items": [
+    {"id": "w07d1-01", "type": "chunk", "el": "μου λες;", "en": "will you tell me?", "note": "A soft request, the way family asks: Μου λες τι ώρα είναι;"},
+    {"id": "w07d1-02", "type": "chunk", "el": "σου είπα", "en": "I told you"},
+    {"id": "w07d1-03", "type": "chunk", "el": "του έδωσα", "en": "I gave him", "ex": {"el": "Του έδωσα το δώρο.", "en": "I gave him the gift."}},
+    {"id": "w07d1-04", "type": "chunk", "el": "της έστειλα μήνυμα", "en": "I sent her a message"},
+    {"id": "w07d1-05", "type": "word", "el": "στέλνω", "en": "I send", "note": "Past: έστειλα. Once: να στείλω."},
+    {"id": "w07d1-06", "type": "word", "el": "το μήνυμα", "en": "message", "note": "Plural: τα μηνύματα."},
+    {"id": "w07d1-07", "type": "word", "el": "φέρνω", "en": "I bring", "note": "Once: να φέρω, θα φέρω, which you know."},
+    {"id": "w07d1-08", "type": "chunk", "el": "μου φέρνεις ένα νερό;", "en": "will you bring me a water?"},
+    {"id": "w07d1-09", "type": "word", "el": "δείχνω", "en": "I show"},
+    {"id": "w07d1-10", "type": "chunk", "el": "μου δείχνεις;", "en": "will you show me?"},
+    {"id": "w07d1-11", "type": "chunk", "el": "μας είπαν", "en": "they told us"},
+    {"id": "w07d1-12", "type": "chunk", "el": "σας ευχαριστώ", "en": "thank you (polite, or to several)", "reg": "polite"},
+    {"id": "w07d1-13", "type": "chunk", "el": "τι σου είπε;", "en": "what did he / she tell you?"}
+  ],
+  "sessionA": {
+    "review": {"minutes": 8},
+    "listen": {
+      "minutes": 10,
+      "title": "Who said what about Sunday?",
+      "setting": {"el": "Στην κουζίνα, στην Κυψέλη. Η γιαγιά Μαρία κανονίζει την Κυριακή.", "en": "Grandma Maria's kitchen in Kypseli. She is planning Sunday lunch and wants to know who said what."},
+      "speakers": {"A": {"name": "γιαγιά Μαρία", "voice": "mid"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Κρις, πουλάκι μου, μου λες κάτι; Έρχεται η Ελένη την Κυριακή;", "en": "Chris, sweetheart, will you tell me something? Is Eleni coming on Sunday?"},
+        {"s": "B", "el": "Ναι, γιαγιά. Χθες μου είπε ναι.", "en": "Yes, grandma. Yesterday she told me yes."},
+        {"s": "A", "el": "Και ο Νίκος; Τι σου είπε;", "en": "And Nikos? What did he tell you?"},
+        {"s": "B", "el": "Ο θείος έχει δουλειά. Αλλά του είπα: «Έλα μετά!»", "en": "Uncle is working. But I told him: 'Come afterwards!'"},
+        {"s": "A", "el": "Μπράβο. Και η Δάφνη; Της έστειλες μήνυμα;", "en": "Well done. And Dafni? Did you send her a message?"},
+        {"s": "B", "el": "Ναι, της έστειλα μήνυμα το πρωί. Ακόμα τίποτα.", "en": "Yes, I sent her a message this morning. Nothing yet."},
+        {"s": "A", "el": "Αυτή η Δάφνη! Δεν απαντάει ποτέ.", "en": "That Dafni! She never answers."},
+        {"s": "B", "el": "Α, γιαγιά! Τώρα μου έστειλε!", "en": "Oh, grandma! She's just sent me one!"},
+        {"s": "A", "el": "Τι σου είπε; Μου δείχνεις;", "en": "What did she tell you? Will you show me?"},
+        {"s": "B", "el": "Ορίστε. Λέει: «Θα έρθω, αλλά θα αργήσω λίγο».", "en": "Here. It says: 'I'll come, but I'll be a bit late.'"},
+        {"s": "A", "el": "Ωραία! Όλοι μαζί, λοιπόν. Μου φέρνεις ένα νερό, παιδί μου;", "en": "Lovely! All together, then. Will you bring me a water, dear?"},
+        {"s": "B", "el": "Βέβαια. Ορίστε, γιαγιά.", "en": "Of course. Here you are, grandma."},
+        {"s": "A", "el": "Σε ευχαριστώ, πουλάκι μου. Την Κυριακή φτιάχνω γεμιστά!", "en": "Thank you, sweetheart. On Sunday I'm making stuffed vegetables!"}
+      ],
+      "gloss": [
+        {"el": "πουλάκι μου", "en": "sweetheart (lit. my little bird)"},
+        {"el": "δεν απαντάει", "en": "she doesn't answer"},
+        {"el": "θα αργήσω", "en": "I'll be late"},
+        {"el": "φτιάχνω", "en": "I make"},
+        {"el": "τα γεμιστά", "en": "stuffed tomatoes and peppers"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Ποιος έχει δουλειά;", "en": "Who is working?"}, "options": ["Ο θείος Νίκος", "Η θεία Ελένη", "Η Δάφνη"], "answer": 0, "items": ["w07d1-13"]},
+        {"type": "mc", "q": "What did Chris tell his uncle?", "options": ["Don't come.", "Come afterwards!", "Bring a gift."], "answer": 1, "items": ["w07d1-02"]},
+        {"type": "tf", "q": {"el": "Ο Κρις έστειλε μήνυμα στη Δάφνη.", "en": "Chris sent Dafni a message."}, "answer": true, "why": "«Της έστειλα μήνυμα το πρωί.»", "items": ["w07d1-04", "w07d1-06"]},
+        {"type": "mc", "q": "What does Dafni's reply say?", "options": ["She can't come.", "She'll bring dessert.", "She'll come, but a bit late."], "answer": 2, "items": ["w07d1-06"]},
+        {"type": "mc", "q": "How does grandma ask for water?", "options": ["Μου φέρνεις ένα νερό;", "Μου δείχνεις;", "Μου λες;"], "answer": 0, "items": ["w07d1-08"]}
+      ],
+      "shadow": [1, 3, 5, 7, 9, 11]
+    },
+    "pattern": {
+      "minutes": 5,
+      "title": {"el": "Μου λες; Σου είπα.", "en": "To me, to you: μου, σου, του, της"},
+      "explain": "'To me, to you' uses the same small words as 'my, your', but placed just before the verb: μου λες; (will you tell me?), σου είπα (I told you), του έδωσα (I gave him), της έστειλα (I sent her). Plural: μας (to us), σας (to you all, or polite), τους (to them). The thing given comes after the verb: του έδωσα το δώρο.",
+      "examples": [
+        {"el": "Σου είπα, έρχομαι την Κυριακή.", "en": "I told you, I'm coming on Sunday."},
+        {"el": "Της έστειλα μήνυμα χθες.", "en": "I sent her a message yesterday."},
+        {"el": "Μου φέρνεις ένα νερό;", "en": "Will you bring me a water?"}
+      ]
+    },
+    "sayIt": {
+      "minutes": 12,
+      "cues": [
+        {"en": "Will you tell me?", "el": "Μου λες;", "items": ["w07d1-01"]},
+        {"en": "Will you tell me what time it is?", "el": "Μου λες τι ώρα είναι;", "items": ["w07d1-01", "w02d5-01"]},
+        {"en": "I told you, I'm coming on Sunday.", "el": "Σου είπα, έρχομαι την Κυριακή.", "items": ["w07d1-02", "w04d5-01"]},
+        {"en": "I gave him the gift.", "el": "Του έδωσα το δώρο.", "items": ["w07d1-03", "w06d5-12"]},
+        {"en": "I gave him my jacket.", "el": "Του έδωσα το μπουφάν μου.", "items": ["w07d1-03", "w06d2-06"]},
+        {"en": "I sent her a message yesterday.", "el": "Της έστειλα μήνυμα χθες.", "items": ["w07d1-04", "w05d1-01"]},
+        {"en": "I send messages every day.", "el": "Στέλνω μηνύματα κάθε μέρα.", "items": ["w07d1-05"]},
+        {"en": "The message was very nice.", "el": "Το μήνυμα ήταν πολύ ωραίο.", "items": ["w07d1-06", "w05d1-04"]},
+        {"en": "I always bring wine.", "el": "Πάντα φέρνω κρασί.", "items": ["w07d1-07", "w06d4-01"]},
+        {"en": "Will you bring me a water?", "el": "Μου φέρνεις ένα νερό;", "items": ["w07d1-08"]},
+        {"en": "Will you bring me the keys?", "el": "Μου φέρνεις τα κλειδιά;", "items": ["w07d1-08", "w06d1-13"]},
+        {"en": "Will you show me?", "el": "Μου δείχνεις;", "items": ["w07d1-10"]},
+        {"en": "I'm showing her the house.", "el": "Της δείχνω το σπίτι.", "items": ["w07d1-09", "w02d1-06"]},
+        {"en": "They told us yesterday.", "el": "Μας είπαν χθες.", "items": ["w07d1-11"]},
+        {"en": "Thank you! (to several people, or politely)", "el": "Σας ευχαριστώ!", "items": ["w07d1-12"]},
+        {"en": "What did she tell you?", "el": "Τι σου είπε;", "items": ["w07d1-13"]},
+        {"en": "Where were you yesterday? I sent you a message.", "el": "Πού ήσουν χθες; Σου έστειλα μήνυμα.", "items": ["w05d1-08", "w07d1-04"]},
+        {"en": "It was lovely. We were all together.", "el": "Ήταν ωραία. Ήμασταν όλοι μαζί.", "items": ["w05d1-10", "w05d1-05", "w04d4-08"]},
+        {"en": "The day before yesterday I had a lot of work.", "el": "Προχθές είχα πολλή δουλειά.", "items": ["w05d1-11", "w05d1-06"]},
+        {"en": "I'll tell you tomorrow.", "el": "Θα σου πω αύριο.", "items": ["w06d4-07"]},
+        {"en": "Let me tell you: I sent him the gift.", "el": "Να σου πω: του έστειλα το δώρο.", "items": ["w06d4-06", "w07d1-05"]},
+        {"en": "I often send her messages.", "el": "Της στέλνω συχνά μηνύματα.", "items": ["w06d4-03", "w07d1-05"]},
+        {"en": "I'll think about it and tell you.", "el": "Θα το σκεφτώ και θα σου πω.", "items": ["w06d4-09", "w06d4-07"]},
+        {"en": "This shirt fits me.", "el": "Αυτό το πουκάμισο μου κάνει.", "items": ["w06d2-03", "w06d2-10"]}
+      ]
+    },
+    "build": {
+      "minutes": 10,
+      "drills": [
+        {"type": "gap", "el": "Η γιαγιά; ___ έστειλα μήνυμα.", "en": "Grandma? I sent her a message.", "options": ["Του", "Της", "Μου"], "answer": 1, "items": ["w07d1-04"]},
+        {"type": "gap", "el": "Ο παππούς; ___ έδωσα το δώρο.", "en": "Grandpa? I gave him the gift.", "options": ["Του", "Της", "Τους"], "answer": 0, "items": ["w07d1-03"]},
+        {"type": "gap", "el": "Τι ___ είπε η θεία;", "en": "What did aunt tell you?", "options": ["μου", "σου", "σας"], "answer": 1, "items": ["w07d1-13"]},
+        {"type": "gap", "el": "___ ευχαριστώ, κυρία Άννα!", "en": "Thank you, Mrs Anna! (polite)", "options": ["Σου", "Μας", "Σας"], "answer": 2, "items": ["w07d1-12"]},
+        {"type": "mc", "q": "You want grandma to show you the old photos. You ask:", "options": ["Μου δείχνεις;", "Μου φέρνεις;", "Μου λες;"], "answer": 0, "items": ["w07d1-10"]},
+        {"type": "mc", "q": {"el": "«Μας είπαν» σημαίνει:", "en": "«Μας είπαν» means:"}, "options": ["we told them", "they told us", "you told us"], "answer": 1, "items": ["w07d1-11"]},
+        {"type": "order", "en": "I sent her a message.", "tokens": ["Της", "έστειλα", "μήνυμα."], "items": ["w07d1-04", "w07d1-06"]},
+        {"type": "order", "en": "Will you bring me a water?", "tokens": ["Μου", "φέρνεις", "ένα", "νερό;"], "items": ["w07d1-08"]},
+        {"type": "transform", "q": "Say it about grandpa (to him).", "from": "Της έδωσα το δώρο.", "el": "Του έδωσα το δώρο.", "items": ["w07d1-03"]},
+        {"type": "transform", "q": "Say it about your aunt (to her).", "from": "Του έστειλα μήνυμα.", "el": "Της έστειλα μήνυμα.", "items": ["w07d1-04"]},
+        {"type": "transform", "q": "Put it in the past.", "from": "Σου λέω.", "el": "Σου είπα.", "items": ["w07d1-02"]},
+        {"type": "match", "q": "Match.", "pairs": [["στέλνω", "I send"], ["φέρνω", "I bring"], ["δείχνω", "I show"], ["το μήνυμα", "message"], ["μου λες;", "will you tell me?"]], "items": ["w07d1-05", "w07d1-07", "w07d1-09", "w07d1-06", "w07d1-01"]},
+        {"type": "gap", "el": "Πού ___ χθες;", "en": "Where were you yesterday?", "options": ["ήμουν", "ήσουν", "ήταν"], "answer": 1, "items": ["w05d1-08"]},
+        {"type": "mc", "q": "Your cousin asks «Πώς ήταν η γιορτή;». You answer:", "options": ["Θα το σκεφτώ.", "Του έδωσα.", "Ήταν ωραία!"], "answer": 2, "items": ["w05d1-10", "w05d1-09"]}
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "γιαγιά Μαρία", "who": "your grandmother, 80, lives in Kypseli. Cooks for ten, worries you are too thin; παιδί μου, πουλάκι μου."},
+      "setting": "Her kitchen in Kypseli. She is planning Sunday lunch and wants to know exactly who said what to whom.",
+      "goals": [
+        {"el": "Πες τι σου είπε η θεία και τι σου είπε ο θείος.", "en": "Say what aunt told you and what uncle told you."},
+        "Say you sent Dafni a message: «Της έστειλα μήνυμα».",
+        "Ask her «Τι σου είπε…;» about one person.",
+        {"el": "Ζήτα της κάτι: «Μου φέρνεις…;» ή «Μου δείχνεις…;»", "en": "Ask her for something: «Μου φέρνεις…;» or «Μου δείχνεις…;»"}
+      ],
+      "opener": "Κρις, πουλάκι μου, μου λες κάτι; Τι σου είπε η θεία σου για την Κυριακή;",
+      "twist": "She has heard from κυρία Σούλα that θείος Νίκος isn't coming at all; tell her what he actually said to you and set the story straight."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Pass on a real message between two relatives in Greek: what one told you, and what you told the other («Μου είπε η θεία…», «Του είπα…»).",
+      "phrases": [
+        {"el": "Μου είπε η θεία ότι έρχεται.", "en": "Aunt told me she's coming."},
+        {"el": "Του είπα: «Έλα την Κυριακή».", "en": "I told him: 'Come on Sunday.'"},
+        {"el": "Της έστειλα μήνυμα.", "en": "I sent her a message."},
+        {"el": "Τι σου είπε;", "en": "What did he / she tell you?"},
+        {"el": "Σου στέλνει φιλιά!", "en": "She sends you her love!"}
+      ],
+      "relativeNote": {"el": "Σήμερα μαθαίνω μου, σου, του, της. Σου φέρνω ένα μήνυμα από την οικογένεια. Διόρθωσε το «του» και το «της».", "en": "Today I'm learning μου, σου, του, της. I'm bringing you a message from the family. Correct my «του» and «της»."},
+      "selfCheck": [
+        {"el": "Είπα σε έναν συγγενή τι μου είπε ένας άλλος.", "en": "I told one relative what another one told me."},
+        {"el": "Είπα «μου είπε» και «του είπα» ή «της είπα».", "en": "I said «μου είπε» and «του είπα» or «της είπα»."},
+        "I asked «Τι σου είπε;» at least once."
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": {"el": "Γράψε στη γιαγιά ένα μήνυμα από τη Δάφνη.", "en": "Text grandma, passing on a message from Dafni."},
+      "model": {"el": "Γιαγιά, η Δάφνη μου έστειλε μήνυμα. Θα έρθει την Κυριακή, αλλά στις δύο. Της είπα: «Έλα νωρίς!» Τα λέμε!", "en": "Grandma, Dafni sent me a message. She'll come on Sunday, but at two. I told her: 'Come early!' See you!"},
+      "checklist": [
+        {"el": "«Μου έστειλε» και «της είπα».", "en": "«Μου έστειλε» and «της είπα»."},
+        "μου and της come right before the verb.",
+        "One αλλά to add a 'but'."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Τρία μηνύματα", "en": "Three family messages"},
+      "text": [
+        {"el": "Θεία Ελένη: Μαμά, μου είπε ο Νίκος ότι θα έρθει την Κυριακή στις τρεις.", "en": "Aunt Eleni: Mum, Nikos told me he'll come on Sunday at three."},
+        {"el": "Γιαγιά Μαρία: Στις τρεις; Εγώ σας είπα στις δύο! Του το λες;", "en": "Grandma Maria: At three? I told you all two o'clock! Will you tell him?"},
+        {"el": "Θεία Ελένη: Του έστειλα μήνυμα. Λέει: «Εντάξει, στις δύο. Θα φέρω το κρασί».", "en": "Aunt Eleni: I sent him a message. He says: 'OK, at two. I'll bring the wine.'"},
+        {"el": "Γιαγιά Μαρία: Ωραία. Και η Δάφνη να φέρει ψωμί!", "en": "Grandma Maria: Good. And Dafni should bring bread!"},
+        {"el": "Δάφνη: Σας άκουσα! Θα φέρω ψωμί και γλυκό!", "en": "Dafni: I heard you! I'll bring bread and a dessert!"}
+      ],
+      "gloss": [
+        {"el": "ότι", "en": "that"},
+        {"el": "του το λες;", "en": "will you tell him (it)?"},
+        {"el": "να φέρει", "en": "she should bring"},
+        {"el": "σας άκουσα", "en": "I heard you (all)"}
+      ],
+      "questions": [
+        {"type": "mc", "q": {"el": "Τι ώρα θέλει η γιαγιά;", "en": "What time does grandma want?"}, "options": ["Στις τρεις", "Στις δύο", "Στη μία"], "answer": 1},
+        {"type": "mc", "q": "Who will bring the wine?", "options": ["Uncle Nikos", "Dafni", "Aunt Eleni"], "answer": 0, "items": ["w07d1-07"]},
+        {"type": "tf", "q": {"el": "Η Δάφνη θα φέρει ψωμί και γλυκό.", "en": "Dafni will bring bread and a dessert."}, "answer": true}
+      ],
+      "retell": "Tell the story of the three messages: who told what to whom («Η θεία είπε…», «Του έστειλε…»). 60 seconds, then 45, then 30."
+    }
+  }
+}

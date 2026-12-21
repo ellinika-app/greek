@@ -1,0 +1,178 @@
+{
+  "id": "w03d6",
+  "week": 3,
+  "day": 6,
+  "kind": "review",
+  "art": "star",
+  "title": "Week 3 review and mini-test",
+  "canDo": "I can get through a café, a market stall and a taverna in Greek, politely.",
+  "items": [],
+  "sessionA": {
+    "review": {"minutes": 15},
+    "listen": {
+      "minutes": 8,
+      "title": {"el": "Μια μέρα στην Αθήνα", "en": "A day in Athens"},
+      "setting": "Aunt Eleni plans one long Saturday with you: the λαϊκή in the morning, a café at midday, a taverna in the evening.",
+      "speakers": {"A": {"name": "θεία Ελένη", "voice": "high"}, "B": {"name": "Κρις", "voice": "low"}},
+      "lines": [
+        {"s": "A", "el": "Καλημέρα! Πάμε στη λαϊκή; Θέλουμε ντομάτες και πορτοκάλια.", "en": "Good morning! Shall we go to the market? We need tomatoes and oranges."},
+        {"s": "B", "el": "Καλημέρα, θεία! Πόσο; Ένα κιλό;", "en": "Good morning, auntie! How much? A kilo?"},
+        {"s": "A", "el": "Δύο κιλά πορτοκάλια και ένα κιλό ντομάτες. Και μισό κιλό ελιές.", "en": "Two kilos of oranges and a kilo of tomatoes. And half a kilo of olives."},
+        {"s": "B", "el": "Εντάξει. Και μετά, καφές;", "en": "OK. And then, coffee?"},
+        {"s": "A", "el": "Ναι, το μεσημέρι, στο Κουκάκι. Τι θα πάρεις;", "en": "Yes, at midday, in Koukaki. What will you have?"},
+        {"s": "B", "el": "Έναν φρέντο εσπρέσο, μέτριο. Κάνει ζέστη!", "en": "A freddo espresso, medium. It's hot!"},
+        {"s": "A", "el": "Εγώ ένα ζεστό τσάι. Κρυώνω πάντα!", "en": "A hot tea for me. I'm always cold!"},
+        {"s": "B", "el": "Ζεστό τσάι; Σήμερα;", "en": "Hot tea? Today?"},
+        {"s": "A", "el": "Ναι! Και το βράδυ, ταβέρνα με τον θείο. Τι σου αρέσει;", "en": "Yes! And in the evening, a taverna with your uncle. What do you like?"},
+        {"s": "B", "el": "Μου αρέσει πάρα πολύ το ψάρι. Και οι σαλάτες.", "en": "I really like fish. And salads."},
+        {"s": "A", "el": "Ωραία. Ένα τραπέζι για τέσσερις, στις εννιά. Ο θείος σου παραγγέλνει για όλους, όπως πάντα.", "en": "Good. A table for four, at nine. Your uncle orders for everyone, as always."},
+        {"s": "B", "el": "Για όλους! Τι θα φάμε, θεία;", "en": "For everyone! What shall we eat, auntie?"},
+        {"s": "A", "el": "Όλα! Άντε, πάμε στη λαϊκή!", "en": "Everything! Come on, let's go to the market!"}
+      ],
+      "gloss": [
+        {"el": "πάμε", "en": "let's go; shall we go"},
+        {"el": "πάντα", "en": "always"},
+        {"el": "παραγγέλνει", "en": "orders (food)"},
+        {"el": "όπως πάντα", "en": "as always"},
+        {"el": "άντε", "en": "come on"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "What do they buy at the market?", "options": ["Oranges, tomatoes and olives", "Eggs and oil", "Fish and wine"], "answer": 0, "items": ["w03d5-01", "w03d5-02", "w03d5-04"]},
+        {"type": "mc", "q": "What does Eleni drink at the café?", "options": ["A freddo", "A hot tea", "Water"], "answer": 1, "items": ["w03d4-04"]},
+        {"type": "tf", "q": "Chris likes fish very much.", "answer": true, "why": "«Μου αρέσει πάρα πολύ το ψάρι.»", "items": ["w03d1-01", "w03d1-14"]},
+        {"type": "mc", "q": "What time is the taverna?", "options": ["At eight", "At ten", "At nine"], "answer": 2, "items": ["w03d3-09"]}
+      ],
+      "shadow": [1, 3, 5, 9, 11]
+    },
+    "test": {
+      "minutes": 22,
+      "title": "Week 3 mini-test",
+      "passPercent": 70,
+      "sections": [
+        {
+          "skill": "listening",
+          "title": "By ear",
+          "intro": "You hear each line once or twice. Tap what it means.",
+          "questions": [
+            {"type": "mc", "audio": "Θα ήθελα έναν φρέντο εσπρέσο, σκέτο.", "options": ["A freddo espresso, no sugar.", "A freddo espresso, sweet.", "A Greek coffee, no sugar."], "answer": 0, "items": ["w03d2-01", "w03d2-02", "w03d2-03"]},
+            {"type": "mc", "audio": "Δεν μου αρέσουν τα λαχανικά.", "options": ["I like vegetables.", "I don't like vegetables.", "I don't like fruit."], "answer": 1, "items": ["w03d1-02", "w03d1-09"]},
+            {"type": "mc", "audio": "Ένα τραπέζι για τέσσερις, παρακαλώ.", "options": ["A table for two, please.", "The menu for four, please.", "A table for four, please."], "answer": 2, "items": ["w03d3-09"]},
+            {"type": "mc", "audio": "Σήμερα κάνει κρύο. Κρυώνω!", "options": ["It's cold today. I'm cold!", "It's hot today. I'm hot!", "The coffee is cold today."], "answer": 0, "items": ["w03d4-14", "w03d4-15"]},
+            {"type": "mc", "audio": "Πόσο κάνουν οι ελιές; Τέσσερα ευρώ το κιλό.", "options": ["The olives are 14 euros.", "The olives are 4 euros a kilo.", "The tomatoes are 4 euros a kilo."], "answer": 1, "items": ["w03d5-08", "w03d5-04", "w03d2-10"]},
+            {"type": "mc", "audio": "Με κάρτα ή μετρητά;", "options": ["For here or to take away?", "Anything else?", "Card or cash?"], "answer": 2, "items": ["w03d2-11", "w03d2-12"]}
+          ]
+        },
+        {
+          "skill": "speaking",
+          "title": "Out loud",
+          "intro": "Say it in Greek, then listen and mark yourself. Understandable counts as right.",
+          "questions": [
+            {"type": "say", "en": "I really like cheese.", "el": "Μου αρέσει πάρα πολύ το τυρί.", "items": ["w03d1-01", "w03d1-11", "w03d1-14"]},
+            {"type": "say", "en": "A freddo espresso, medium, to take away.", "el": "Έναν φρέντο εσπρέσο, μέτριο, πακέτο.", "items": ["w03d2-02", "w03d2-03", "w03d2-14"]},
+            {"type": "say", "en": "The bill, please.", "el": "Τον λογαριασμό, παρακαλώ.", "items": ["w03d2-08"]},
+            {"type": "say", "en": "A beer for me, and salad for everyone.", "el": "Μια μπίρα για μένα, και σαλάτα για όλους.", "items": ["w03d3-12", "w03d3-13", "w03d3-14"]},
+            {"type": "say", "en": "Do you speak Greek? We speak a little.", "el": "Μιλάς ελληνικά; Μιλάμε λίγο.", "items": ["w03d3-01", "w03d3-02"]},
+            {"type": "say", "en": "The salad is fresh and the coffee is hot.", "el": "Η σαλάτα είναι φρέσκια και ο καφές είναι ζεστός.", "items": ["w03d4-06", "w03d4-04"]},
+            {"type": "say", "en": "Half a kilo of olives. How much are they?", "el": "Μισό κιλό ελιές. Πόσο κάνουν;", "items": ["w03d5-07", "w03d5-04", "w03d5-08"]},
+            {"type": "say", "en": "That's all, thank you.", "el": "Αυτά, ευχαριστώ.", "items": ["w03d5-13"]}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "A taverna menu",
+          "intro": "Read the menu, then answer.",
+          "text": [
+            {"el": "Χωριάτικη σαλάτα: 8 €", "en": "Greek salad: 8"},
+            {"el": "Τζατζίκι: 4 €", "en": "Tzatziki: 4"},
+            {"el": "Μουσακάς: 11 €", "en": "Moussaka: 11"},
+            {"el": "Ψάρι της ημέρας: 15 €", "en": "Fish of the day: 15"},
+            {"el": "Παγωτό: 4 €", "en": "Ice cream: 4"},
+            {"el": "Μπίρα: 4,50 €", "en": "Beer: 4.50"},
+            {"el": "Νερό: 1 €", "en": "Water: 1"}
+          ],
+          "questions": [
+            {"type": "mc", "q": "Which is the most expensive?", "options": ["The moussaka", "The fish of the day", "The beer"], "answer": 1},
+            {"type": "mc", "q": "Two dishes cost 4 euros. Which?", "options": ["Tzatziki and ice cream", "Beer and water", "Salad and tzatziki"], "answer": 0},
+            {"type": "tf", "q": "A beer costs more than a tzatziki.", "answer": true},
+            {"type": "mc", "q": "You want something sweet. You order:", "options": ["Τζατζίκι", "Παγωτό", "Μουσακά"], "answer": 1, "items": ["w03d1-13"]}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "A short text",
+          "questions": [
+            {"type": "write", "task": "Write a short invitation to eat out: to a relative, a taverna, when, and what you like there.", "model": {"el": "Γεια σου, θεία! Θέλεις ταβέρνα αύριο το βράδυ, στις εννιά; Μου αρέσει πολύ το ψάρι εκεί. Ένα τραπέζι για τέσσερις;", "en": "Hi, auntie! Do you want to go to a taverna tomorrow evening, at nine? I really like the fish there. A table for four?"}, "checklist": ["A time with στις.", "μου αρέσει or μου αρέσουν, agreeing with the food.", "At least one question ending with ;", "Every word of two or more syllables has its stress mark."]}
+          ]
+        }
+      ]
+    }
+  },
+  "sessionB": {
+    "talk": {
+      "minutes": 20,
+      "character": {"name": "θεία Ελένη", "who": "your aunt, 58, from Pagrati in Athens. Warm, talkative, always cold, always hungry for a plan."},
+      "setting": "One long outing together: choose a café, order, then decide where to eat tonight.",
+      "goals": [
+        "Order your coffee your way and pay.",
+        "Describe the weather and your drink.",
+        "Say what you like and don't like for dinner.",
+        "Agree a taverna, a time and how many people."
+      ],
+      "opener": "Καλημέρα, αγόρι μου! Λοιπόν, πάμε για καφέ; Πού θέλεις;",
+      "twist": "Uncle Nikos calls: he can't come at nine, only at ten, and he wants meat, not fish. Change the plan with her."
+    },
+    "mission": {
+      "minutes": 12,
+      "task": "Order a real coffee or meal in Greek. If you can't today, role-play the whole order with a relative as the waiter: greeting, order, how sweet, here or takeaway, price, payment.",
+      "phrases": [
+        {"el": "Θα ήθελα…, παρακαλώ.", "en": "I'd like…, please."},
+        {"el": "Σκέτο, μέτριο ή γλυκό.", "en": "No sugar, medium or sweet."},
+        {"el": "Πόσο κάνει;", "en": "How much is it?"},
+        {"el": "Με κάρτα, παρακαλώ.", "en": "By card, please."},
+        {"el": "Τον λογαριασμό, παρακαλώ.", "en": "The bill, please."},
+        {"el": "Τίποτα άλλο, ευχαριστώ.", "en": "Nothing else, thank you."}
+      ],
+      "relativeNote": {"el": "Είσαι ο σερβιτόρος. Μίλα μου στον πληθυντικό, σαν σε πελάτη, και στο τέλος διόρθωσε τα λάθη μου.", "en": "You're the waiter. Speak to me with εσείς, as to a customer, and at the end correct my mistakes."},
+      "selfCheck": [
+        "I ordered, asked the price and paid in Greek.",
+        {"el": "Με τον σερβιτόρο: εσείς!", "en": "I used εσείς with the waiter."},
+        {"el": "Μόνο ελληνικά, από την αρχή ως το τέλος!", "en": "Greek only, from start to finish!"}
+      ]
+    },
+    "write": {
+      "minutes": 8,
+      "task": "Message the family group chat: where to eat tomorrow evening, and what you like there.",
+      "model": {"el": "Γεια σας! Αύριο το βράδυ, ταβέρνα στο Παγκράτι; Μου αρέσει πάρα πολύ το ψάρι εκεί, και η σαλάτα είναι πολύ φρέσκια. Ένα τραπέζι για έξι, στις εννιά;", "en": "Hi everyone! Tomorrow evening, a taverna in Pagrati? I really like the fish there, and the salad is very fresh. A table for six, at nine?"},
+      "checklist": [
+        "Γεια σας: you are writing to several people.",
+        "One thing you like, with the right ending on its describing word.",
+        "A time and the number of people."
+      ]
+    },
+    "read": {
+      "minutes": 5,
+      "title": {"el": "Μια καλή ταβέρνα", "en": "A good taverna"},
+      "text": [
+        {"el": "Μια μικρή ταβέρνα στο Παγκράτι, κοντά στην πλατεία.", "en": "A small taverna in Pagrati, near the square."},
+        {"el": "Τα τραπέζια είναι έξω, κάτω από τα δέντρα.", "en": "The tables are outside, under the trees."},
+        {"el": "Το ψάρι είναι φρέσκο και η χωριάτικη πολύ καλή.", "en": "The fish is fresh and the Greek salad very good."},
+        {"el": "Το κρασί είναι του σπιτιού, κρύο και φτηνό.", "en": "The wine is the house wine, cold and cheap."},
+        {"el": "Ο σερβιτόρος μιλάει γρήγορα, αλλά είναι πολύ καλός.", "en": "The waiter talks fast, but he's very nice."},
+        {"el": "Δεν είναι ακριβή: τριάντα ευρώ για δύο.", "en": "It isn't expensive: thirty euros for two."}
+      ],
+      "gloss": [
+        {"el": "κοντά στην πλατεία", "en": "near the square"},
+        {"el": "έξω, κάτω από τα δέντρα", "en": "outside, under the trees"},
+        {"el": "η χωριάτικη", "en": "Greek village salad"},
+        {"el": "του σπιτιού", "en": "of the house, house (wine)"},
+        {"el": "ο σερβιτόρος", "en": "the waiter"}
+      ],
+      "questions": [
+        {"type": "mc", "q": "Where are the tables?", "options": ["Inside", "Outside, under the trees", "On a balcony"], "answer": 1},
+        {"type": "tf", "q": "The taverna is expensive.", "answer": false, "why": "«Δεν είναι ακριβή: τριάντα ευρώ για δύο.»"},
+        {"type": "mc", "q": "What is the wine like?", "options": ["Cold and cheap", "Old and expensive", "Warm"], "answer": 0}
+      ],
+      "retell": "Describe the taverna from memory: 60 seconds, then 45, then 30. Then recommend a place you like in three sentences."
+    }
+  }
+}
